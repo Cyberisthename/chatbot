@@ -1,0 +1,37 @@
+Wiki 5000 {'simplewiki': 50141}
+Wiki 10000 {'simplewiki': 86651}
+Wiki 15000 {'simplewiki': 120220}
+Wiki 20000 {'simplewiki': 153684}
+Wiki 25000 {'simplewiki': 188449}
+Wiki 25000 {'simplewiki': 188449}
+Wiki done 30000 {'simplewiki': 218461}
+Book osbooks-physics modules 101 glossary 471 {'simplewiki': 218461, 'openstax': 1441, 'openstax_glossary': 445}
+Book osbooks-chemistry-bundle modules 279 glossary 1362 {'simplewiki': 218461, 'openstax': 4427, 'openstax_glossary': 1304}
+Book osbooks-biology-bundle modules 856 glossary 6627 {'simplewiki': 218461, 'openstax': 14405, 'openstax_glossary': 6279}
+Book osbooks-us-history modules 1034 glossary 7037 {'simplewiki': 218461, 'openstax': 17808, 'openstax_glossary': 6686}
+{
+  "built_at": "2026-11-09T08:55:04.450965-05:00",
+  "simplewiki_articles": 30000,
+  "book_modules": 1034,
+  "glossary_definitions": 7037,
+  "passages": {
+    "simplewiki": 218461,
+    "openstax": 17808,
+    "openstax_glossary": 6686,
+    "targeted": 272
+  },
+  "total_passages": 243227,
+  "typed_cards": 818,
+  "wikidata_resolved_slots": {
+    "birth date": 12,
+    "found date": 49,
+    "start date": 3,
+    "end date": 3,
+    "capital": 2,
+    "death date": 9
+  },
+  "unresolved_wikidata_entities": 73,
+  "sqlite_bytes": 180432896,
+  "duplicate_raw_bytes": 0,
+  "note": "Reuses frozen source downloads. Full bounded Wiki articles and textbook paragraphs/glossaries, excluding assessments; no network, embeddings, or model."
+}

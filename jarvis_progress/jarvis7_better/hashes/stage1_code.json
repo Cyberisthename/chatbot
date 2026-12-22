@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-11-09T14:06:06.292015-05:00",
+  "files": [
+    {
+      "path": "/workspace/jarvis/jarvis7_better/web_server.py",
+      "sha256": "1e41a97a538f5165cf8de04234c9581e42709fb9ff44d867ef36a843d1e422e8"
+    },
+    {
+      "path": "/workspace/jarvis/jarvis7_better/j7/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/workspace/jarvis/jarvis7_better/j7/core.py",
+      "sha256": "67990b7b556f589a25571a084866315ef7ce81d2dd2c7fbaccf18118d6ed30c5"
+    },
+    {
+      "path": "/workspace/jarvis/jarvis7_better/j7/opinions.py",
+      "sha256": "b091bccec39379575ff1416ee5b62f7fe28d85f123d3b3cf14141fa9ea72dc1b"
+    },
+    {
+      "path": "/workspace/jarvis/jarvis7_better/eval/score_stage1.py",
+      "sha256": "dc557a20d8505962d4ed5613a1c813d4107fa1c7b6b6f9982d174f526baa945b"
+    },
+    {
+      "path": "/workspace/jarvis/jarvis7_better/eval/stage1.json",
+      "sha256": "04e55a1d7467460efccb595af127bc288f50be29f4c36354b389b60c59a3ba65"
+    },
+    {
+      "path": "/workspace/jarvis/jarvis7_better/eval/STAGE1_FREEZE.json",
+      "sha256": "bb2fe2213feaf32d515cf3b78afe0851b44c35d3fe4643367cd6a191c3c55243"
+    },
+    {
+      "path": "/workspace/jarvis/jarvis7_better/SOURCES.md",
+      "sha256": "41d0e08522cba1c94d8c05f312f2f90c6cbc9c08b4a16943a15c856178b8f5da"
+    }
+  ]
+}

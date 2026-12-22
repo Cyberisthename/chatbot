@@ -1,0 +1,18 @@
+{
+  "note": "Non-scored schema fixture only. Not in the item set.",
+  "raw_input": "Who wrote the example booklet?",
+  "interpretations": [
+    {
+      "id": "ex0",
+      "intent": "ask_fact",
+      "entities": [{"id": "e_ex", "type": "work", "aliases": ["example booklet"]}],
+      "relations": [],
+      "known": [],
+      "unknown": [{"slot": "author_of_example_booklet"}],
+      "false_or_denied": [],
+      "constraints": [],
+      "rivals": [],
+      "confidence": 0.2
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+SimpleWiki articles 5000 chunks 5654
+SimpleWiki articles 10000 chunks 11095
+SimpleWiki articles 15000 chunks 16429
+SimpleWiki articles 15000 chunks 16429
+SimpleWiki articles 20000 chunks 21816
+SimpleWiki articles 25000 chunks 27136
+SimpleWiki articles 30000 chunks 32384
+{
+  "built_at": "2026-11-09T08:16:36.775732-05:00",
+  "simplewiki_articles": 30000,
+  "chunks": {
+    "simplewiki": 32384,
+    "openstax": 5255,
+    "targeted": 115,
+    "wikidata": 139
+  },
+  "total_chunks": 37893,
+  "wikidata_entities": 52,
+  "wikidata_cards": 139,
+  "permissive_dialogue_prefixes": 0,
+  "sqlite_bytes": 65495040,
+  "text_and_raw_bytes": 492051076,
+  "note": "BM25 excerpt bank, not learned understanding; no embedding weights or hosted calls."
+}

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/jarvis/jarvis6_cooldown/tests/voice_http.py", line 14, in <module>
+    r=ask('hi');assert not r['diagnostics']['own_voice']['enabled']
+  File "/workspace/jarvis/jarvis6_cooldown/tests/voice_http.py", line 11, in ask
+    assert 'draft'not in json.dumps(d['diagnostics'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

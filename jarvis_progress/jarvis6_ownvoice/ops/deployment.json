@@ -1,0 +1,41 @@
+{
+  "status": "live_raw",
+  "old_pid": 135266,
+  "store": "/workspace/jarvis/jarvis6_ownvoice/store/live_taught_facts.jsonl",
+  "source_store": "/workspace/jarvis/jarvis6_ownvoice/store/live_taught_facts.jsonl",
+  "source_sha256": "b50149e9d99cb6e63cfda6713094dc46a83f2a91bf666d86818eeb68a59f7608",
+  "swapped": true,
+  "started_et": "2026-11-09T11:11:09.531012-05:00",
+  "worker_port": 8106,
+  "baseline_checks": 38,
+  "worker_pid": 137842,
+  "live_pid": 137889,
+  "build": "1208a9a92d86bfe5",
+  "predeploy_checks": 38,
+  "predeploy_voice": {
+    "checks": 22,
+    "own_attempts": 11,
+    "own_accepted": 0,
+    "max_wall_seconds": 3.2589836420011125
+  },
+  "predeploy_raw": {
+    "checks": 8,
+    "max_wall_seconds": 2.8309202709970123
+  },
+  "rollback_standby_pid": 138407,
+  "swap_seconds": 0.38333482300004107,
+  "swapped_et": "2026-11-09T11:12:29.038604-05:00",
+  "postdeploy_checks": 38,
+  "postdeploy_raw": {
+    "checks": 8,
+    "max_wall_seconds": 3.4489113080016978
+  },
+  "health": 200,
+  "ngrok_status": 302,
+  "ngrok_redirect_host": "idp.ngrok.com",
+  "frozen_unchanged": true,
+  "frozen_files": 67,
+  "verified_et": "2026-11-09T11:12:40.470481-05:00",
+  "rollback_standby_retired": true,
+  "old_worker_retired": true
+}

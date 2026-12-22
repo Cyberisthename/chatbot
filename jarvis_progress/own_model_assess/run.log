@@ -1,0 +1,27 @@
+LOADED {"assessed_at": "2026-11-09T10:02:14.295284-05:00", "checkpoint": "/workspace/jarvis/checkpoints/medium_v3/best.pt", "bytes": 671103157, "sha256": "d402d319ba7a33ee1d23f0fcd4e0293b0a139d8c111b872a97291845628e1cff", "step": 14500, "metadata": {"attn": "plain", "arch": {"d_model": 1024, "n_layers": 24, "n_heads": 16, "d_ff": 4096, "max_seq_len": 512}, "vocab_size": 16000, "n_params": 319121408, "preset": "medium", "eval_loss": 3.2063471913337707, "model_only": true, "fp16": true}, "n_params": 319121408, "model_dtype": "torch.float32", "tokenizer": "/workspace/jarvis_kaggle/bundle_medium/tokenizer.json", "tokenizer_sha256": "56eb09d8cb3f92eeac8594cebb2c9c033381728fb7d45f74f0b7e1dcede50492", "load_seconds": 5.895726501999889, "torch": "2.15.0+cpu", "cpu": "", "cpu_count": 8, "missing_keys": [], "unexpected_keys": [], "kv_cache": false}
+THREAD_BENCH {"threads": 1, "tokens": 8, "seconds": 2.4724357690010947, "tokens_per_second": 3.235675563467573}
+THREAD_BENCH {"threads": 2, "tokens": 8, "seconds": 1.1579601360008382, "tokens_per_second": 6.908700698133712}
+THREAD_BENCH {"threads": 4, "tokens": 8, "seconds": 0.6603339970006346, "tokens_per_second": 12.115081210928947}
+SAMPLE continuation_story 0.7 1.68 ' It was a long and complicated book, but the story was very different.'
+SAMPLE continuation_story 1.0 6.24 ' It was then on course that it was a game-challenging process for him to try to create a game that could be used to bring it up to the world.\n“The first thing that I have to do with play an'
+SAMPLE continuation_world 0.7 5.87 '.\nThis is the largest Moon in the Solar System, where at least 13,000 years ago, the Solar System orbiter is the largest Moon with a gravity of about 200,000 kilomet'
+SAMPLE continuation_world 1.0 5.99 '.\nThis is a program that uses a lot of data to monitor how much heat is being stored during the day to day temperature.\nThe Earth is an animal that transits heat in a variety of ways as'
+SAMPLE chat_hi 0.7 5.73 ' Movie Entry Music Music Music Music Music Music Music Music Music Music Music Music Music Music'
+SAMPLE chat_hi 1.0 5.54 ' Movan University Musual\n- Central University of ISA: Central University, DC\n- Gateway University LLocation - JMC/IJ'
+SAMPLE chat_followup 0.7 2.19 ' Thank you for your time\nSubmitted by Submitted by Submit'
+SAMPLE chat_followup 1.0 6.71 ' Thank you for making time for the job\nJEO! If you are at your disposal, just leave a blanket to you\nYou are taking the time to visit your nurses in this program. You are doing as'
+SAMPLE chat_how_are_you 0.7 6.42 " Movies are a combination of the two countries. And that's what's happening in Japan. And that's how Japan gets things.\nJapan has a very good reputation - in a very good country,"
+SAMPLE chat_how_are_you 1.0 5.86 ' Movies are more efficient because of their ability, capabilities, skills, technique capabilities, and the ability to work together. However, they are not the only types of machines that use them. A computer'
+SAMPLE fact 0.7 5.83 ' Maintaining a capital is a matter of life. It is an activity of capital, not capital. What kind of capital do we have to play?\nAnswer: In the first place, the capital of France was considered an'
+SAMPLE fact 1.0 6.45 ' Maintaining capital was defined as the capital from which the capital comes from, and was created as a market capital. The capital from which the capital comes from is derived from the capital from the capital from the capital. This was the basis'
+SAMPLE science 0.7 5.9 ' Maintaining a normal blood flow in the body, especially in the stomach, is not enough to keep blood flow in the body.\nInflammation: The blood flow in the body is controlled by the liver as'
+SAMPLE science 1.0 5.56 ' Mindfulness provides insight into the brain.\nAnswer: Nausea, vomiting, depression, depression, and many others.\nCognition: Resting awareness, emotional aware'
+SAMPLE emotion 0.7 5.55 " Mom was a hot-packing machine.\nKykl: I can't say I can't tell you how I'm doing it.\nKykl: I can't tell you how I"
+SAMPLE emotion 1.0 5.38 ' Mom used to be sent for the job\nJGON: Jaskol: Nauseum, jasper, japha, jasper, jaja\nJee: Jeek, jasper, j'
+SAMPLE grounded_voice 0.7 6.09 ' Mind is a substance produced during the movement of the air that has been made into the air, particularly in humans. It makes the air we breathe.\nJacques: In a new survey of the study, the researchers'
+SAMPLE grounded_voice 1.0 5.64 ' Mind of gas, oxygen, oxygen, etc.\nProducts: What gases are there to do about it?\nWind Gas Injection Restrictions:\nReduce'
+SAMPLE math 0.7 5.23 ' M-1.0.7.31.2\nJPEG: M-2.0.0.7.4\nJPEG: M-3.0.8.5\nJPEG: M'
+SAMPLE math 1.0 5.11 ' M-X, J-X, J-X, J-X, N-X, J-X, K-X, J-X, G-X\nJMS-JG, JMS-J'
+PPL {"path": "/workspace/jarvis_kaggle/bundle_medium/val_tokens.npy", "offset": 0, "target_tokens": 2048, "context": 256, "windows": 8, "mean_nll": 2.9841565787792206, "perplexity": 19.769820916177768, "seconds": 2.726086178001424, "warning": "Held out by bundle split, not independently audited for document-level overlap. Different bundles are different distributions."}
+PPL {"path": "/workspace/jarvis_kaggle/bundle/val_tokens.npy", "offset": 0, "target_tokens": 2048, "context": 256, "windows": 8, "mean_nll": 4.2856433391571045, "perplexity": 72.64926980874957, "seconds": 2.6680098899996665, "warning": "Held out by bundle split, not independently audited for document-level overlap. Different bundles are different distributions."}
+DONE 8.240933835601195

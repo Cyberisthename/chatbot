@@ -1,0 +1,33 @@
+{
+  "vocab_size": 16000,
+  "pad_id": 0,
+  "eos_id": 1,
+  "unk_id": 2,
+  "ctx": 512,
+  "n_texts": 413366,
+  "n_fineweb_chunks": 342368,
+  "n_local_chunks": 70998,
+  "n_train_tokens": 195999745,
+  "n_val_tokens": 3999745,
+  "packs_included": [
+    "literature",
+    "history",
+    "cyber_ai"
+  ],
+  "fineweb": {
+    "dataset": "HuggingFaceFW/fineweb-edu",
+    "config": "sample-10BT",
+    "license": "odc-by",
+    "attribution": "FineWeb-Edu (HuggingFaceFW), ODC-By"
+  },
+  "institutional_books": "EXCLUDED from this Kaggle bundle \u2014 terms forbid redistribution; local-only shard is separate",
+  "chinchilla_note": "~196M tokens for a ~320M-param model is still far below Chinchilla (~6B tokens). Expect undertraining; FineWeb helps but is not enough alone.",
+  "sources": [
+    "HuggingFaceFW/fineweb-edu sample-10BT (ODC-By)",
+    "chatbot_newest training JSONs",
+    "brain_adapter_pkg dataset JSONL",
+    "knowledge/literature, history, cyber_ai passages",
+    "knowledge/raw_dl Gutenberg chunks",
+    "casual_chat.jsonl (oversampled)"
+  ]
+}

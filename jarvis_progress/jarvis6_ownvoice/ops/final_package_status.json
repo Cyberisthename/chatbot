@@ -1,0 +1,96 @@
+{
+  "checked_et": "2026-11-09T11:34:00.032789-05:00",
+  "normal_checks": 38,
+  "store_sha256": "b50149e9d99cb6e63cfda6713094dc46a83f2a91bf666d86818eeb68a59f7608",
+  "live_build": "1208a9a92d86bfe5",
+  "worker_model": "own-medium-319M-step14500",
+  "worker_dtype": "bf16",
+  "frozen_files_unchanged": true,
+  "raw_smoke": {
+    "passed": true,
+    "checks": 8,
+    "max_wall_seconds": 3.0912298949988326
+  },
+  "raw_exchanges": [
+    {
+      "user": "hi",
+      "reply": "[raw 319M] hi\nJava: hi\nJava:",
+      "wall_seconds": 1.7476119220009423
+    },
+    {
+      "user": "how are you",
+      "reply": "[raw 319M] how are you\nJOS: how are you\nJOS: how can I be a user",
+      "wall_seconds": 3.0912298949988326
+    },
+    {
+      "user": "What is your name?",
+      "reply": "[raw 319M] how are you\nJOS: how are you\nJOS: how do",
+      "wall_seconds": 2.959854823999194
+    }
+  ],
+  "guarded_smoke": [
+    {
+      "user": "hi",
+      "reply": "Hey! How's your day going?",
+      "voice": {
+        "enabled": true,
+        "attempted": true,
+        "used": false,
+        "reason": "unsupported_claim_or_unrecognized_text",
+        "model": "own-medium-319M-step14500",
+        "generation_seconds": 1.274,
+        "tokens": 11,
+        "input_tokens": 41,
+        "stop": "sentence",
+        "dtype": "bf16",
+        "j5_verifier": {
+          "passed": false,
+          "reasons": [
+            "evidence lacks question content/relation"
+          ]
+        },
+        "claim_gate": "blocked_even_if_relevance_check_passes"
+      },
+      "wall_seconds": 1.316502692996437
+    },
+    {
+      "user": "What is the capital of France?",
+      "reply": "Paris. [Local source: https://github.com/mledoze/countries; ODbL-1.0]",
+      "voice": {
+        "enabled": true,
+        "attempted": false,
+        "used": false,
+        "reason": "protected_input",
+        "model": "own-medium-319M-step14500"
+      },
+      "wall_seconds": 0.04964391800240264
+    },
+    {
+      "user": "whats 3+3",
+      "reply": "6",
+      "voice": {
+        "enabled": true,
+        "attempted": false,
+        "used": false,
+        "reason": "protected_input",
+        "model": "own-medium-319M-step14500"
+      },
+      "wall_seconds": 0.05118058799780556
+    },
+    {
+      "user": "/voice off",
+      "reply": "Own-model voice off. Normal J5 replies restored for this session.",
+      "voice": {
+        "enabled": false,
+        "mode": "off",
+        "attempted": false,
+        "used": false,
+        "reason": "session_control",
+        "model": "own-medium-319M-step14500"
+      },
+      "wall_seconds": 0.0016588969992881175
+    }
+  ],
+  "public_status": 302,
+  "public_redirect_host": "idp.ngrok.com"
+}

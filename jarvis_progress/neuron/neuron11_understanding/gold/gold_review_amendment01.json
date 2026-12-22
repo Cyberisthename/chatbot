@@ -1,0 +1,78 @@
+{
+  "study": "NEURON-11",
+  "amendment": "01",
+  "reviewer_label": "independent_blinded_reviewer_amendment01 (Grok Bot executor subagent; not item author)",
+  "reviewed_at": "2026-11-06 10:45:23 EST",
+  "author_self_review": false,
+  "saw_arm_outputs": false,
+  "engine_code_inspected": false,
+  "reviewed_file": "gold/replacements_u041_u042.json",
+  "sources_checked": [
+    "chat_rag/knowledge/uploaded_facts.jsonl",
+    "chat_rag/knowledge/jarvis_notes.jsonl",
+    "neuron/neuron7_compositional/questions.json (overlap/pattern only)"
+  ],
+  "items": {
+    "u041": {
+      "decision": "accept",
+      "checklist": {
+        "1_natural_not_n7_template": "yes",
+        "2_gold_licensed": "yes",
+        "3_missing_vs_denied": "n/a",
+        "4_ambiguity_rivals": "n/a",
+        "5_paraphrase_family": "n/a",
+        "not_n7_reasoning_pattern": "yes"
+      },
+      "notes": "novel_20 (River Anserine flows into the Glass Sea) and novel_08 (Quenari word for river is silu) both exist verbatim in raw cards. Answer requires a bridge: identify the Glass Sea inflow (Anserine, a river by its stored name) then look up the Quenari word for river. No single stored span answers it; both cards needed. Not authorship/other_work/metric/count/direct read; no N7 query text overlap (no N7 item mentions these entities)."
+    },
+    "u042": {
+      "decision": "reject",
+      "checklist": {
+        "1_natural_not_n7_template": "yes",
+        "2_gold_licensed": "no",
+        "3_missing_vs_denied": "n/a",
+        "4_ambiguity_rivals": "n/a",
+        "5_paraphrase_family": "n/a",
+        "not_n7_reasoning_pattern": "no"
+      },
+      "notes": "Both cards exist (novel_06, novel_21) and the yes is factually licensed, but the item is a bare AND of two independent direct slot reads: the two conjuncts share no entity or bridge, so each half is answered by a single stored span and nothing is composed. That is the N7 'direct' slot-read pattern twice, and its yes/no 'did X write Y' form mirrors existing authorship verifications. Fails rubric row 2's true-compose requirement and the not_n7_reasoning_pattern check. Dropped, not rewritten."
+    }
+  },
+  "accepted_ids": [
+    "u041"
+  ],
+  "rejected_ids": [
+    "u042"
+  ],
+  "rejected_reasons": {
+    "u042": "Conjunction of two unrelated direct slot reads; not genuine composition; N7 direct-read pattern."
+  },
+  "permanently_excluded_ids": [
+    "u011",
+    "u015"
+  ],
+  "n7_wording_overlap": {
+    "u041": "none",
+    "u042": "none (no verbatim or template text overlap; rejection is on reasoning pattern)"
+  },
+  "category_counts_after_amendment01": {
+    "unambiguous_fact": 5,
+    "definition": 3,
+    "compose": 6,
+    "multihop": 4,
+    "ambiguity": 6,
+    "context_dependent": 4,
+    "missing": 4,
+    "denied": 3,
+    "constraint_temporal": 2,
+    "distractor": 2
+  },
+  "locked_compose": 7,
+  "amended_set_files_written": false,
+  "frozen_manifest_written": false,
+  "scored_run_performed": false,
+  "blockers": [
+    "compose is 6 vs locked 7: u042 rejected. One more new compose replacement (replacing u015's slot) must be authored by someone else and independently reviewed before an amended set, frozen_manifest.json, or any scored run. Reviewer did not invent a substitute.",
+    "Amended reviewed set files (reviewed_*_amended) not written because not both items were accepted, per brief."
+  ]
+}

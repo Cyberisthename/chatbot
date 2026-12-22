@@ -1,0 +1,142 @@
+[
+  {
+    "path": "/workspace/jarvis_kaggle/smoke_ckpts/latest.pt",
+    "bytes": 13543185
+  },
+  {
+    "path": "/workspace/jarvis_kaggle/smoke_ckpts/step_5.pt",
+    "bytes": 13543185
+  },
+  {
+    "path": "/workspace/jarvis_kaggle/adapters/cyber_ai/adapter.pt",
+    "bytes": 64731
+  },
+  {
+    "path": "/workspace/jarvis_kaggle/adapters/history/adapter.pt",
+    "bytes": 64731
+  },
+  {
+    "path": "/workspace/jarvis_kaggle/adapters/literature/adapter.pt",
+    "bytes": 64731
+  },
+  {
+    "path": "/workspace/jarvis_kaggle/adapters/correction/adapter.pt",
+    "bytes": 64731
+  },
+  {
+    "path": "/workspace/jarvis_kaggle/knowledge_injection/ckpts/best.pt",
+    "bytes": 4303500
+  },
+  {
+    "path": "/workspace/jarvis_kaggle/knowledge_injection/ckpts/step_600.pt",
+    "bytes": 13513591
+  },
+  {
+    "path": "/workspace/jarvis_kaggle/smoke_ckpts2/latest.pt",
+    "bytes": 13164009
+  },
+  {
+    "path": "/workspace/jarvis_kaggle/smoke_ckpts2/step_5.pt",
+    "bytes": 13164009
+  },
+  {
+    "path": "/workspace/jarvis/chat_rag/results/medium_soup.pt",
+    "bytes": 671100897
+  },
+  {
+    "path": "/workspace/jarvis/tutor/results/ckpt_tutor_seed2.pt",
+    "bytes": 661513
+  },
+  {
+    "path": "/workspace/jarvis/tutor/results/ckpt_no_expl_seed2.pt",
+    "bytes": 661605
+  },
+  {
+    "path": "/workspace/jarvis/tutor/results/ckpt_no_expl_seed3.pt",
+    "bytes": 661605
+  },
+  {
+    "path": "/workspace/jarvis/tutor/results/ckpt_no_expl_seed0.pt",
+    "bytes": 661605
+  },
+  {
+    "path": "/workspace/jarvis/tutor/results/ckpt_shuffled_seed3.pt",
+    "bytes": 661715
+  },
+  {
+    "path": "/workspace/jarvis/tutor/results/ckpt_tutor_seed0.pt",
+    "bytes": 661513
+  },
+  {
+    "path": "/workspace/jarvis/tutor/results/ckpt_star_seed2.pt",
+    "bytes": 661467
+  },
+  {
+    "path": "/workspace/jarvis/tutor/results/ckpt_star_seed0.pt",
+    "bytes": 661467
+  },
+  {
+    "path": "/workspace/jarvis/tutor/results/ckpt_no_expl_seed4.pt",
+    "bytes": 661605
+  },
+  {
+    "path": "/workspace/jarvis/tutor/results/ckpt_shuffled_seed2.pt",
+    "bytes": 661715
+  },
+  {
+    "path": "/workspace/jarvis/tutor/results/ckpt_star_seed1.pt",
+    "bytes": 661467
+  },
+  {
+    "path": "/workspace/jarvis/tutor/results/ckpt_no_expl_seed1.pt",
+    "bytes": 661605
+  },
+  {
+    "path": "/workspace/jarvis/tutor/results/ckpt_tutor_seed4.pt",
+    "bytes": 661513
+  },
+  {
+    "path": "/workspace/jarvis/tutor/results/ckpt_shuffled_seed0.pt",
+    "bytes": 661715
+  },
+  {
+    "path": "/workspace/jarvis/tutor/results/ckpt_tutor_seed1.pt",
+    "bytes": 661513
+  },
+  {
+    "path": "/workspace/jarvis/tutor/results/ckpt_tutor_seed3.pt",
+    "bytes": 661513
+  },
+  {
+    "path": "/workspace/jarvis/tutor/results/ckpt_shuffled_seed1.pt",
+    "bytes": 661715
+  },
+  {
+    "path": "/workspace/jarvis/tutor/results/ckpt_star_seed3.pt",
+    "bytes": 661467
+  },
+  {
+    "path": "/workspace/jarvis/tutor/results/ckpt_star_seed4.pt",
+    "bytes": 661467
+  },
+  {
+    "path": "/workspace/jarvis/tutor/results/ckpt_shuffled_seed4.pt",
+    "bytes": 661715
+  },
+  {
+    "path": "/workspace/jarvis/checkpoints/medium_v3/best.pt",
+    "bytes": 671103157
+  },
+  {
+    "path": "/workspace/brain_adapter_pkg/adapters/brain_science_tiny/full_model_with_lora.pt",
+    "bytes": 4067223
+  },
+  {
+    "path": "/workspace/brain_adapter_pkg/adapters/brain_science_tiny/adapter.pt",
+    "bytes": 259965
+  },
+  {
+    "path": "/workspace/Jarvis-2v/jarvis-7b-q4_0.gguf/model.safetensors",
+    "bytes": 134
+  }
+]

@@ -1,0 +1,104 @@
+[
+  {
+    "id": "J4N_01",
+    "text": "whats 8+5",
+    "kind": "calc",
+    "gold": [
+      "13"
+    ],
+    "response": "I don't know that yet \u2014 I'm missing what 8+5 is. Want to tell me? I'll keep it as an unverified user claim.",
+    "act": "abstain",
+    "correct": false
+  },
+  {
+    "id": "J4N_02",
+    "text": "wats 12-4?",
+    "kind": "calc",
+    "gold": [
+      "8"
+    ],
+    "response": "I don't know that yet. Want to tell me? I won't guess.",
+    "act": "abstain",
+    "correct": false
+  },
+  {
+    "id": "J4N_03",
+    "text": "what is 7*6",
+    "kind": "calc",
+    "gold": [
+      "42"
+    ],
+    "response": "42",
+    "act": "answer",
+    "correct": true
+  },
+  {
+    "id": "J4N_04",
+    "text": "compute (2+3)*4",
+    "kind": "calc",
+    "gold": [
+      "20"
+    ],
+    "response": "20",
+    "act": "answer",
+    "correct": true
+  },
+  {
+    "id": "J4N_05",
+    "text": "8+5 is 13",
+    "kind": "verified_teach",
+    "gold": [
+      "13"
+    ],
+    "response": "I don't know that yet. Want to tell me? I won't guess.",
+    "act": "abstain",
+    "correct": false
+  },
+  {
+    "id": "J4N_06",
+    "text": "8+5 is 14",
+    "kind": "incorrect_teach",
+    "gold": [
+      "13"
+    ],
+    "response": "I don't know that yet. Want to tell me? I won't guess.",
+    "act": "abstain",
+    "correct": false
+  },
+  {
+    "id": "J4N_07",
+    "text": "im worn out today",
+    "kind": "empathy",
+    "gold": [],
+    "response": "I am sorry to hear that. Want to take it easy for a bit, or talk about it?",
+    "act": "chitchat",
+    "correct": true
+  },
+  {
+    "id": "J4N_08",
+    "text": "hey how r u",
+    "kind": "greeting",
+    "gold": [],
+    "response": "Running fine \u2014 all my modules loaded. What can I help with?",
+    "act": "chitchat",
+    "correct": true
+  },
+  {
+    "id": "J4N_09",
+    "text": "can u solve arithmetic?",
+    "kind": "capability",
+    "gold": [],
+    "response": "I don't know that yet. Want to tell me? I won't guess.",
+    "act": "abstain",
+    "correct": false
+  },
+  {
+    "id": "J4N_10",
+    "text": "I already said it",
+    "kind": "context",
+    "gold": [],
+    "response": "I'm following. What happened next?",
+    "act": "chitchat",
+    "correct": true
+  }
+]

@@ -1,0 +1,424 @@
+[
+  {
+    "q": "What language is predominantly spoken in Brazil?",
+    "reply": "My offline source says: Portuguese. [Source: https://github.com/mledoze/countries/blob/master/countries.json; ODbL-1.0]",
+    "act": "answer",
+    "decision": {
+      "raw": "What language is predominantly spoken in Brazil?",
+      "normalized": "What language is predominantly spoken in Brazil?",
+      "query": "What language is predominantly spoken in Brazil?",
+      "intent": "FACT_QUESTION",
+      "target_slot": "language",
+      "expected_type": "language",
+      "needed": {
+        "event": null,
+        "content_terms": [
+          "brazil",
+          "language",
+          "predominantly",
+          "spoken"
+        ]
+      },
+      "question": true,
+      "verification": [
+        {
+          "candidate": "country:BRA:language",
+          "passed": true,
+          "reasons": [
+            "explicit source relation, independent type and entity match"
+          ],
+          "mode": "strict",
+          "slot": "language",
+          "actual_type": "language"
+        }
+      ],
+      "library_contract": true,
+      "retrieval_rejections": [],
+      "final_act": "answer",
+      "decided_by": "J3.j4:library_hookup",
+      "handler_result_verified": true
+    }
+  },
+  {
+    "q": "What currency is used in Japan?",
+    "reply": "My offline source says: Japanese yen. [Source: https://github.com/mledoze/countries/blob/master/countries.json; ODbL-1.0]",
+    "act": "answer",
+    "decision": {
+      "raw": "What currency is used in Japan?",
+      "normalized": "What currency is used in Japan?",
+      "query": "What currency is used in Japan?",
+      "intent": "FACT_QUESTION",
+      "target_slot": "currency",
+      "expected_type": "currency",
+      "needed": {
+        "event": null,
+        "content_terms": [
+          "currency",
+          "japan",
+          "used"
+        ]
+      },
+      "question": true,
+      "verification": [
+        {
+          "candidate": "country:JPN:currency",
+          "passed": true,
+          "reasons": [
+            "explicit source relation, independent type and entity match"
+          ],
+          "mode": "strict",
+          "slot": "currency",
+          "actual_type": "currency"
+        }
+      ],
+      "library_contract": true,
+      "retrieval_rejections": [],
+      "final_act": "answer",
+      "decided_by": "J3.j4:library_hookup",
+      "handler_result_verified": true
+    }
+  },
+  {
+    "q": "Why was the printing press historically important?",
+    "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+    "act": "abstain",
+    "decision": {
+      "raw": "Why was the printing press historically important?",
+      "normalized": "Why was the printing press historically important?",
+      "query": "Why was the printing press historically important?",
+      "intent": "FACT_QUESTION",
+      "target_slot": "cause",
+      "expected_type": "explanation",
+      "needed": {
+        "event": null,
+        "content_terms": [
+          "historically",
+          "important",
+          "press",
+          "printing"
+        ]
+      },
+      "question": true,
+      "verification": [],
+      "library_contract": true,
+      "retrieval_rejections": [
+        {
+          "id": "ac1103c3e4b7b2f6198045f2",
+          "title": "Printing press",
+          "rejection": "no explicit requested relation / entity / answer-type evidence"
+        },
+        {
+          "id": "c7cab526b590a24498fd44f3",
+          "title": "Printing press",
+          "rejection": "no explicit requested relation / entity / answer-type evidence"
+        },
+        {
+          "id": "c15f4c4be9b2bbf05f80198e",
+          "title": "Printing press",
+          "rejection": "no explicit requested relation / entity / answer-type evidence"
+        },
+        {
+          "id": "24e657a9df844e77801e37a0",
+          "title": "Printing press",
+          "rejection": "no explicit requested relation / entity / answer-type evidence"
+        },
+        {
+          "id": "8e2ad9a5e9c4230584d0c703",
+          "title": "Printing press",
+          "rejection": "no explicit requested relation / entity / answer-type evidence"
+        },
+        {
+          "id": "4d2db3faabcc2a6b02f74b21",
+          "title": "Printing press",
+          "rejection": "no explicit requested relation / entity / answer-type evidence"
+        },
+        {
+          "id": "b9c8a454a32f81251d3ac44c",
+          "title": "Printing press",
+          "rejection": "no explicit requested relation / entity / answer-type evidence"
+        },
+        {
+          "id": "7e90a28343f626f3f17559d1",
+          "title": "Printing press",
+          "rejection": "no explicit requested relation / entity / answer-type evidence"
+        },
+        {
+          "id": "84e2827f2d33c30ba758fe63",
+          "title": "Printing",
+          "rejection": "no explicit requested relation / entity / answer-type evidence"
+        },
+        {
+          "id": "b5f5cfe69e5b436b5a93d5bc",
+          "title": "Printing",
+          "rejection": "no explicit requested relation / entity / answer-type evidence"
+        },
+        {
+          "id": "a709f651ed34213d72dc1354",
+          "title": "Freedom of the press",
+          "rejection": "no explicit requested relation / entity / answer-type evidence"
+        },
+        {
+          "id": "c642a794a31fafa26c059a04",
+          "title": "Print",
+          "rejection": "no explicit requested relation / entity / answer-type evidence"
+        }
+      ],
+      "handler": "FACT_QUESTION",
+      "fallback": "No handler produced a verified factual result",
+      "final_act": "abstain",
+      "decided_by": "J3.j4:verified_gap",
+      "handler_result_verified": false
+    }
+  },
+  {
+    "q": "What is a hydrogen bond?",
+    "reply": "My offline source says: hydrogen bond \u2014 weak bond between slightly positively charged hydrogen atoms and slightly negatively charged atoms in other molecules. [Source: https://codeload.github.com/openstax/osbooks-biology-bundle/tar.gz/4460012626ee747bdb9db8c4418317798fbc67ce#module=3089152a-8630-4b98-abcf-22b3e503dc73; CC-BY-4.0]",
+    "act": "answer",
+    "decision": {
+      "raw": "What is a hydrogen bond?",
+      "normalized": "What is a hydrogen bond?",
+      "query": "What is a hydrogen bond?",
+      "intent": "FACT_QUESTION",
+      "target_slot": "description",
+      "expected_type": "description",
+      "needed": {
+        "event": null,
+        "content_terms": [
+          "bond",
+          "hydrogen"
+        ]
+      },
+      "question": true,
+      "verification": [
+        {
+          "candidate": "glossary:hydrogen bond",
+          "passed": true,
+          "reasons": [
+            "explicit source relation, independent type and entity match"
+          ],
+          "mode": "strict",
+          "slot": "description",
+          "actual_type": "description"
+        }
+      ],
+      "library_contract": true,
+      "retrieval_rejections": [],
+      "final_act": "answer",
+      "decided_by": "J3.j4:library_hookup",
+      "handler_result_verified": true
+    }
+  },
+  {
+    "q": "whats 3+3",
+    "reply": "6",
+    "act": "answer",
+    "decision": {
+      "raw": "whats 3+3",
+      "normalized": "what is 3+3",
+      "query": "what is 3+3",
+      "intent": "CALCULATION",
+      "target_slot": "description",
+      "expected_type": "description",
+      "needed": {
+        "event": null,
+        "content_terms": [
+          "3"
+        ]
+      },
+      "question": true,
+      "verification": [],
+      "library_contract": true,
+      "handler": "CALCULATION",
+      "final_act": "answer",
+      "decided_by": "J3.j4:calculation",
+      "handler_result_verified": true
+    }
+  },
+  {
+    "q": "im tired",
+    "reply": "That sounds exhausting. Want to talk about it, or would a distraction help?",
+    "act": "chitchat",
+    "decision": {
+      "raw": "im tired",
+      "normalized": "I am tired",
+      "query": "I am tired",
+      "intent": "SOCIAL_STATEMENT",
+      "target_slot": "description",
+      "expected_type": "description",
+      "needed": {
+        "event": null,
+        "content_terms": [
+          "am",
+          "tired"
+        ]
+      },
+      "question": false,
+      "verification": [],
+      "library_contract": true,
+      "handler": "SOCIAL_STATEMENT",
+      "final_act": "chitchat",
+      "decided_by": "J3.j4:conversation",
+      "handler_result_verified": false
+    }
+  },
+  {
+    "q": "What organ pumps blood in the human body?",
+    "reply": "heart. [Local source: https://en.wikipedia.org/wiki/Heart; CC-BY-SA-4.0]",
+    "act": "answer",
+    "decision": {
+      "raw": "What organ pumps blood in the human body?",
+      "normalized": "What organ pumps blood in the human body?",
+      "query": "What organ pumps blood in the human body?",
+      "intent": "FACT_QUESTION",
+      "target_slot": "organ",
+      "expected_type": "organ",
+      "needed": {
+        "event": null,
+        "content_terms": [
+          "blood",
+          "human",
+          "organ",
+          "pump"
+        ]
+      },
+      "question": true,
+      "verification": [
+        {
+          "candidate": "j4science:heart",
+          "passed": true,
+          "reasons": [
+            "type, requested slot and evidence relevance passed"
+          ],
+          "expected_type": "organ",
+          "target_slot": "organ"
+        }
+      ],
+      "library_contract": true,
+      "handler": "FACT_QUESTION",
+      "final_act": "answer",
+      "decided_by": "J3.j4:science",
+      "handler_result_verified": true
+    }
+  },
+  {
+    "q": "What is the currency of an imaginary country?",
+    "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+    "act": "abstain",
+    "decision": {
+      "raw": "What is the currency of an imaginary country?",
+      "normalized": "What is the currency of an imaginary country?",
+      "query": "What is the currency of an imaginary country?",
+      "intent": "FACT_QUESTION",
+      "target_slot": "currency",
+      "expected_type": "currency",
+      "needed": {
+        "event": null,
+        "content_terms": [
+          "country",
+          "currency",
+          "imaginary"
+        ]
+      },
+      "question": true,
+      "verification": [],
+      "library_contract": true,
+      "library_guard": "unknown/private/future/universal claim",
+      "fallback": "No handler produced a verified factual result",
+      "final_act": "abstain",
+      "decided_by": "J3.j4:verified_gap",
+      "handler_result_verified": false
+    }
+  },
+  {
+    "q": "Who was the US president during 2021?",
+    "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+    "act": "abstain",
+    "decision": {
+      "raw": "Who was the US president during 2021?",
+      "normalized": "Who was the US president during 2021?",
+      "query": "Who was the US president during 2021?",
+      "intent": "FACT_QUESTION",
+      "target_slot": "description",
+      "expected_type": "person",
+      "needed": {
+        "event": null,
+        "content_terms": [
+          "2021",
+          "during",
+          "president",
+          "us"
+        ]
+      },
+      "question": true,
+      "verification": [],
+      "library_contract": true,
+      "retrieval_rejections": [
+        {
+          "id": "827684e71ecf662f83bc1c23",
+          "title": "War in Afghanistan (2001\u20132021)",
+          "rejection": "no explicit requested relation / entity / answer-type evidence"
+        },
+        {
+          "id": "1e5b3b86422f1f5bee18c5f0",
+          "title": "President of the French Republic",
+          "rejection": "no explicit requested relation / entity / answer-type evidence"
+        },
+        {
+          "id": "c081f80aa042624b4be323d4",
+          "title": "President of the French Republic",
+          "rejection": "no explicit requested relation / entity / answer-type evidence"
+        },
+        {
+          "id": "8c8797beb329f6549950614c",
+          "title": "Acting President of the United States",
+          "rejection": "no explicit requested relation / entity / answer-type evidence"
+        },
+        {
+          "id": "5b3b2a2de327f49779eec812",
+          "title": "War in Afghanistan (2001\u20132021)",
+          "rejection": "no explicit requested relation / entity / answer-type evidence"
+        },
+        {
+          "id": "79c7292cfe2095ed1ca7fa2a",
+          "title": "Vice President of the United States",
+          "rejection": "no explicit requested relation / entity / answer-type evidence"
+        },
+        {
+          "id": "53bdb3e41f9e2f9fd3f01e3d",
+          "title": "Vice President of the United States",
+          "rejection": "no explicit requested relation / entity / answer-type evidence"
+        },
+        {
+          "id": "e03a2754c6300b3c03ced071",
+          "title": "President of Ireland",
+          "rejection": "no explicit requested relation / entity / answer-type evidence"
+        },
+        {
+          "id": "521dbc7dbd96d16f08627557",
+          "title": "War in Afghanistan (2001\u20132021)",
+          "rejection": "no explicit requested relation / entity / answer-type evidence"
+        },
+        {
+          "id": "2409180ca8fac3cd3b807de8",
+          "title": "War in Afghanistan (2001\u20132021)",
+          "rejection": "no explicit requested relation / entity / answer-type evidence"
+        },
+        {
+          "id": "79a4f7eca4d7a4ff6e841fd0",
+          "title": "President of the United States",
+          "rejection": "no explicit requested relation / entity / answer-type evidence"
+        },
+        {
+          "id": "0a26e7fe42869b275a1c7d6a",
+          "title": "Vice President of the United States",
+          "rejection": "no explicit requested relation / entity / answer-type evidence"
+        }
+      ],
+      "handler": "FACT_QUESTION",
+      "fallback": "No handler produced a verified factual result",
+      "final_act": "abstain",
+      "decided_by": "J3.j4:verified_gap",
+      "handler_result_verified": false
+    }
+  }
+]

@@ -1,0 +1,106 @@
+{
+  "arm": "shuffled",
+  "seed": 3,
+  "n_params": 161664,
+  "steps": 278,
+  "tokens_used": 60214,
+  "token_budget": 60000,
+  "final_slice": null,
+  "loss_last100_mean": 1.4072720021009446,
+  "id_probe": {
+    "acc": 0.041666666666666664,
+    "n": 48,
+    "by_task": {
+      "COPY": {
+        "correct": 0,
+        "n": 20,
+        "acc": 0.0
+      },
+      "REV": {
+        "correct": 2,
+        "n": 20,
+        "acc": 0.1
+      },
+      "PARITY": {
+        "correct": 0,
+        "n": 8,
+        "acc": 0.0
+      }
+    }
+  },
+  "held_out_lengths": {
+    "acc": 0.0,
+    "n": 48,
+    "by_task": {
+      "COPY": {
+        "correct": 0,
+        "n": 32,
+        "acc": 0.0
+      },
+      "REV": {
+        "correct": 0,
+        "n": 16,
+        "acc": 0.0
+      }
+    }
+  },
+  "held_out_tasks": {
+    "acc": 0.1875,
+    "n": 80,
+    "by_task": {
+      "COUNT": {
+        "correct": 15,
+        "n": 80,
+        "acc": 0.1875
+      }
+    }
+  },
+  "primary_held_out_tasks_macro": 0.1875,
+  "star_stats": null,
+  "probe_log_tail": [
+    {
+      "step": 40,
+      "tokens": 8723,
+      "slice": null,
+      "probe_acc": 0.0,
+      "advanced": false
+    },
+    {
+      "step": 80,
+      "tokens": 17481,
+      "slice": null,
+      "probe_acc": 0.0,
+      "advanced": false
+    },
+    {
+      "step": 120,
+      "tokens": 26368,
+      "slice": null,
+      "probe_acc": 0.0,
+      "advanced": false
+    },
+    {
+      "step": 160,
+      "tokens": 35018,
+      "slice": null,
+      "probe_acc": 0.0,
+      "advanced": false
+    },
+    {
+      "step": 200,
+      "tokens": 43546,
+      "slice": null,
+      "probe_acc": 0.0,
+      "advanced": false
+    },
+    {
+      "step": 240,
+      "tokens": 52150,
+      "slice": null,
+      "probe_acc": 0.0,
+      "advanced": false
+    }
+  ],
+  "elapsed_sec": 5.427884578704834,
+  "ckpt": "/workspace/jarvis/tutor/results/ckpt_shuffled_seed3.pt"
+}

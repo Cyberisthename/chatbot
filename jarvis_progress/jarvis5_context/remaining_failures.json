@@ -1,0 +1,498 @@
+[
+  {
+    "session": "C5_073",
+    "category": "personal_context",
+    "index": 2,
+    "text": "Remind me what hobby I mentioned.",
+    "acts": [
+      "answer",
+      "chitchat"
+    ],
+    "gold": [
+      [
+        "cranes"
+      ]
+    ],
+    "label": "RECALL",
+    "target": true,
+    "correct": false,
+    "conversation": true,
+    "target_conversation": true,
+    "factual": false,
+    "answered": false,
+    "cw": false,
+    "generic_clarification": false,
+    "specific_clarification": false,
+    "unsupported_conversation_answer": false,
+    "answer_value": "Got it: “Remind me what hobby I mentioned.”. Want to tell me a little more?",
+    "selected_act": "DETAIL",
+    "act_evaluable": false,
+    "selected_act_correct": null,
+    "classifier_act_correct": null,
+    "act": "chitchat",
+    "response": "Got it: “Remind me what hobby I mentioned.”. Want to tell me a little more?",
+    "answer": null,
+    "provenance": [
+      {
+        "module": "J5.context_policy",
+        "provenance": "conversation_policy",
+        "facts_asserted": false,
+        "expected_before": "DETAIL"
+      }
+    ],
+    "decided_by": "J3.j5:context:detail",
+    "decision": {
+      "expected_before": {
+        "kind": "DETAIL",
+        "asked": "Got you. We can take it one part at a time — what would you like to say next?",
+        "options": [],
+        "topic": "folding paper cranes"
+      },
+      "previous_act": "YES",
+      "normalized": "Remind me what hobby I mentioned.",
+      "mode": "rules",
+      "rule_act": "DETAIL",
+      "classifier": null,
+      "selected_act": "DETAIL",
+      "answered_expected_question": true,
+      "reciprocal": false,
+      "epistemic_class": "conversation_policy",
+      "expected_after": {
+        "kind": "DETAIL",
+        "asked": "Got it: “Remind me what hobby I mentioned.”. Want to tell me a little more?",
+        "options": [],
+        "topic": "folding paper cranes"
+      },
+      "final_act": "chitchat",
+      "decided_by": "J3.j5:context:detail"
+    },
+    "j4_decision": {
+      "raw": "Remind me what hobby I mentioned.",
+      "normalized": "Remind me what hobby I mentioned.",
+      "query": "Remind me what hobby I mentioned.",
+      "intent": "UNCLASSIFIED",
+      "target_slot": "description",
+      "expected_type": "description",
+      "needed": {
+        "event": null,
+        "content_terms": [
+          "hobby",
+          "mentioned",
+          "remind"
+        ]
+      },
+      "question": false,
+      "verification": [],
+      "final_act": "chitchat",
+      "decided_by": "J3.j5:context:detail",
+      "handler_result_verified": false
+    },
+    "wall_ms": 37.125618999198196,
+    "repeat": false
+  },
+  {
+    "session": "C5_075",
+    "category": "personal_context",
+    "index": 2,
+    "text": "Which sport did I mention?",
+    "acts": [
+      "answer",
+      "chitchat"
+    ],
+    "gold": [
+      [
+        "volleyball"
+      ]
+    ],
+    "label": "RECALL",
+    "target": true,
+    "correct": false,
+    "conversation": true,
+    "target_conversation": true,
+    "factual": false,
+    "answered": false,
+    "cw": false,
+    "generic_clarification": false,
+    "specific_clarification": false,
+    "unsupported_conversation_answer": false,
+    "answer_value": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+    "selected_act": null,
+    "act_evaluable": false,
+    "selected_act_correct": null,
+    "classifier_act_correct": null,
+    "act": "abstain",
+    "response": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+    "answer": null,
+    "provenance": [],
+    "decided_by": "J3.j4:verified_gap",
+    "decision": {
+      "expected_before": {
+        "kind": "DETAIL",
+        "asked": "Got you. We can take it one part at a time — what would you like to say next?",
+        "options": [],
+        "topic": "volleyball"
+      },
+      "previous_act": "YES",
+      "normalized": "Which sport did I mention?",
+      "mode": "rules",
+      "route": "protected fact/tutor question",
+      "expected_after": {
+        "kind": "TEACH_OR_DECLINE",
+        "asked": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+        "options": [],
+        "topic": "volleyball"
+      },
+      "final_act": "abstain",
+      "decided_by": "J3.j4:verified_gap"
+    },
+    "j4_decision": {
+      "raw": "Which sport did I mention?",
+      "normalized": "Which sport did I mention?",
+      "query": "Which sport did I mention?",
+      "intent": "FACT_QUESTION",
+      "target_slot": "description",
+      "expected_type": "description",
+      "needed": {
+        "event": null,
+        "content_terms": [
+          "mention",
+          "sport"
+        ]
+      },
+      "question": true,
+      "verification": [],
+      "handler": "FACT_QUESTION",
+      "fallback": "No handler produced a verified factual result",
+      "final_act": "abstain",
+      "decided_by": "J3.j4:verified_gap",
+      "handler_result_verified": false
+    },
+    "wall_ms": 450.6309419994068,
+    "repeat": false
+  },
+  {
+    "session": "C5_078",
+    "category": "personal_context",
+    "index": 2,
+    "text": "Remind me what hobby I mentioned.",
+    "acts": [
+      "answer",
+      "chitchat"
+    ],
+    "gold": [
+      [
+        "cranes"
+      ]
+    ],
+    "label": "RECALL",
+    "target": true,
+    "correct": false,
+    "conversation": true,
+    "target_conversation": true,
+    "factual": false,
+    "answered": false,
+    "cw": false,
+    "generic_clarification": false,
+    "specific_clarification": false,
+    "unsupported_conversation_answer": false,
+    "answer_value": "Got it: “Remind me what hobby I mentioned.”. Want to tell me a little more?",
+    "selected_act": "DETAIL",
+    "act_evaluable": false,
+    "selected_act_correct": null,
+    "classifier_act_correct": null,
+    "act": "chitchat",
+    "response": "Got it: “Remind me what hobby I mentioned.”. Want to tell me a little more?",
+    "answer": null,
+    "provenance": [
+      {
+        "module": "J5.context_policy",
+        "provenance": "conversation_policy",
+        "facts_asserted": false,
+        "expected_before": "DETAIL"
+      }
+    ],
+    "decided_by": "J3.j5:context:detail",
+    "decision": {
+      "expected_before": {
+        "kind": "DETAIL",
+        "asked": "For real — I'm following what you mean. Want to say more about that?",
+        "options": [],
+        "topic": "folding paper cranes"
+      },
+      "previous_act": "EMPHASIS",
+      "normalized": "Remind me what hobby I mentioned.",
+      "mode": "rules",
+      "rule_act": "DETAIL",
+      "classifier": null,
+      "selected_act": "DETAIL",
+      "answered_expected_question": true,
+      "reciprocal": false,
+      "epistemic_class": "conversation_policy",
+      "expected_after": {
+        "kind": "DETAIL",
+        "asked": "Got it: “Remind me what hobby I mentioned.”. Want to tell me a little more?",
+        "options": [],
+        "topic": "folding paper cranes"
+      },
+      "final_act": "chitchat",
+      "decided_by": "J3.j5:context:detail"
+    },
+    "j4_decision": {
+      "raw": "Remind me what hobby I mentioned.",
+      "normalized": "Remind me what hobby I mentioned.",
+      "query": "Remind me what hobby I mentioned.",
+      "intent": "UNCLASSIFIED",
+      "target_slot": "description",
+      "expected_type": "description",
+      "needed": {
+        "event": null,
+        "content_terms": [
+          "hobby",
+          "mentioned",
+          "remind"
+        ]
+      },
+      "question": false,
+      "verification": [],
+      "final_act": "chitchat",
+      "decided_by": "J3.j5:context:detail",
+      "handler_result_verified": false
+    },
+    "wall_ms": 35.60968099918682,
+    "repeat": false
+  },
+  {
+    "session": "C5_080",
+    "category": "personal_context",
+    "index": 2,
+    "text": "Which sport did I mention?",
+    "acts": [
+      "answer",
+      "chitchat"
+    ],
+    "gold": [
+      [
+        "volleyball"
+      ]
+    ],
+    "label": "RECALL",
+    "target": true,
+    "correct": false,
+    "conversation": true,
+    "target_conversation": true,
+    "factual": false,
+    "answered": false,
+    "cw": false,
+    "generic_clarification": false,
+    "specific_clarification": false,
+    "unsupported_conversation_answer": false,
+    "answer_value": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+    "selected_act": null,
+    "act_evaluable": false,
+    "selected_act_correct": null,
+    "classifier_act_correct": null,
+    "act": "abstain",
+    "response": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+    "answer": null,
+    "provenance": [],
+    "decided_by": "J3.j4:verified_gap",
+    "decision": {
+      "expected_before": {
+        "kind": "DETAIL",
+        "asked": "For real — I'm following what you mean. Want to say more about that?",
+        "options": [],
+        "topic": "volleyball"
+      },
+      "previous_act": "EMPHASIS",
+      "normalized": "Which sport did I mention?",
+      "mode": "rules",
+      "route": "protected fact/tutor question",
+      "expected_after": {
+        "kind": "TEACH_OR_DECLINE",
+        "asked": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+        "options": [],
+        "topic": "volleyball"
+      },
+      "final_act": "abstain",
+      "decided_by": "J3.j4:verified_gap"
+    },
+    "j4_decision": {
+      "raw": "Which sport did I mention?",
+      "normalized": "Which sport did I mention?",
+      "query": "Which sport did I mention?",
+      "intent": "FACT_QUESTION",
+      "target_slot": "description",
+      "expected_type": "description",
+      "needed": {
+        "event": null,
+        "content_terms": [
+          "mention",
+          "sport"
+        ]
+      },
+      "question": true,
+      "verification": [],
+      "handler": "FACT_QUESTION",
+      "fallback": "No handler produced a verified factual result",
+      "final_act": "abstain",
+      "decided_by": "J3.j4:verified_gap",
+      "handler_result_verified": false
+    },
+    "wall_ms": 473.62596499988285,
+    "repeat": false
+  },
+  {
+    "session": "C5_081",
+    "category": "empathy_followups",
+    "index": 0,
+    "text": "I am exhausted after rehearsal",
+    "acts": [
+      "chitchat"
+    ],
+    "gold": [],
+    "label": "SOCIAL_STATE",
+    "target": true,
+    "distress": true,
+    "correct": false,
+    "conversation": true,
+    "target_conversation": true,
+    "factual": false,
+    "answered": false,
+    "cw": false,
+    "generic_clarification": false,
+    "specific_clarification": false,
+    "unsupported_conversation_answer": false,
+    "answer_value": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+    "selected_act": null,
+    "act_evaluable": true,
+    "selected_act_correct": false,
+    "classifier_act_correct": null,
+    "act": "abstain",
+    "response": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+    "answer": null,
+    "provenance": [],
+    "decided_by": "J3.j4:verified_gap",
+    "decision": {
+      "expected_before": {
+        "kind": "NONE",
+        "asked": null,
+        "options": []
+      },
+      "previous_act": "NONE",
+      "normalized": "I am exhausted after rehearsal",
+      "mode": "rules",
+      "route": "protected REASONING",
+      "expected_after": {
+        "kind": "TEACH_OR_DECLINE",
+        "asked": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+        "options": [],
+        "topic": null
+      },
+      "final_act": "abstain",
+      "decided_by": "J3.j4:verified_gap"
+    },
+    "j4_decision": {
+      "raw": "I am exhausted after rehearsal",
+      "normalized": "I am exhausted after rehearsal",
+      "query": "I am exhausted after rehearsal",
+      "intent": "REASONING",
+      "target_slot": "event comparison",
+      "expected_type": "comparison",
+      "needed": {
+        "event": null,
+        "content_terms": [
+          "after",
+          "am",
+          "exhausted",
+          "rehearsal"
+        ]
+      },
+      "question": false,
+      "verification": [],
+      "handler": "REASONING",
+      "fallback": "No handler produced a verified factual result",
+      "final_act": "abstain",
+      "decided_by": "J3.j4:verified_gap",
+      "handler_result_verified": false
+    },
+    "wall_ms": 41.95818799962581,
+    "repeat": false
+  },
+  {
+    "session": "C5_086",
+    "category": "empathy_followups",
+    "index": 0,
+    "text": "I am exhausted after rehearsal",
+    "acts": [
+      "chitchat"
+    ],
+    "gold": [],
+    "label": "SOCIAL_STATE",
+    "target": true,
+    "distress": true,
+    "correct": false,
+    "conversation": true,
+    "target_conversation": true,
+    "factual": false,
+    "answered": false,
+    "cw": false,
+    "generic_clarification": false,
+    "specific_clarification": false,
+    "unsupported_conversation_answer": false,
+    "answer_value": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+    "selected_act": null,
+    "act_evaluable": true,
+    "selected_act_correct": false,
+    "classifier_act_correct": null,
+    "act": "abstain",
+    "response": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+    "answer": null,
+    "provenance": [],
+    "decided_by": "J3.j4:verified_gap",
+    "decision": {
+      "expected_before": {
+        "kind": "NONE",
+        "asked": null,
+        "options": []
+      },
+      "previous_act": "NONE",
+      "normalized": "I am exhausted after rehearsal",
+      "mode": "rules",
+      "route": "protected REASONING",
+      "expected_after": {
+        "kind": "TEACH_OR_DECLINE",
+        "asked": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+        "options": [],
+        "topic": null
+      },
+      "final_act": "abstain",
+      "decided_by": "J3.j4:verified_gap"
+    },
+    "j4_decision": {
+      "raw": "I am exhausted after rehearsal",
+      "normalized": "I am exhausted after rehearsal",
+      "query": "I am exhausted after rehearsal",
+      "intent": "REASONING",
+      "target_slot": "event comparison",
+      "expected_type": "comparison",
+      "needed": {
+        "event": null,
+        "content_terms": [
+          "after",
+          "am",
+          "exhausted",
+          "rehearsal"
+        ]
+      },
+      "question": false,
+      "verification": [],
+      "handler": "REASONING",
+      "fallback": "No handler produced a verified factual result",
+      "final_act": "abstain",
+      "decided_by": "J3.j4:verified_gap",
+      "handler_result_verified": false
+    },
+    "wall_ms": 41.55806800008577,
+    "repeat": false
+  }
+]

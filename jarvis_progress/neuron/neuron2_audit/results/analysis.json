@@ -1,0 +1,491 @@
+{
+  "reproduction_ok": true,
+  "question_identity": {
+    "fpA": "b380a97eab45992310d638071356545e55b3da92db4ac3f1a22deedcb341b793",
+    "fpB": "b380a97eab45992310d638071356545e55b3da92db4ac3f1a22deedcb341b793",
+    "identical": true,
+    "corpus_A": {
+      "orig_n_files": 130,
+      "new_n_files": 130,
+      "orig_n_mem": 1036,
+      "new_n_mem": 1036,
+      "orig_n_facts": 32,
+      "new_n_facts": 32,
+      "orig_n_edges": 69,
+      "new_n_edges": 69,
+      "files_match": true,
+      "only_orig": [],
+      "only_new": [],
+      "ok": true
+    },
+    "corpus_B": {
+      "orig_n_files": 130,
+      "new_n_files": 130,
+      "orig_n_mem": 1036,
+      "new_n_mem": 1036,
+      "orig_n_facts": 32,
+      "new_n_facts": 32,
+      "orig_n_edges": 69,
+      "new_n_edges": 69,
+      "files_match": true,
+      "only_orig": [],
+      "only_new": [],
+      "ok": true
+    },
+    "n_test_total": 55
+  },
+  "n_acc_discrepancies": 0,
+  "n_storage_discrepancies": 10,
+  "acc_discrepancies": [],
+  "storage_discrepancies_sample": [
+    {
+      "seed": 0,
+      "system": "1_exact_zstd",
+      "field": "stored_bytes_native",
+      "orig": -3185270,
+      "repro": -3185190
+    },
+    {
+      "seed": 0,
+      "system": "1_exact_zstd",
+      "field": "pad_bytes",
+      "orig": 3426946,
+      "repro": 3426906
+    },
+    {
+      "seed": 1,
+      "system": "1_exact_zstd",
+      "field": "stored_bytes_native",
+      "orig": -3185270,
+      "repro": -3185190
+    },
+    {
+      "seed": 1,
+      "system": "1_exact_zstd",
+      "field": "pad_bytes",
+      "orig": 3426946,
+      "repro": 3426906
+    },
+    {
+      "seed": 2,
+      "system": "1_exact_zstd",
+      "field": "stored_bytes_native",
+      "orig": -3185270,
+      "repro": -3185190
+    },
+    {
+      "seed": 2,
+      "system": "1_exact_zstd",
+      "field": "pad_bytes",
+      "orig": 3426946,
+      "repro": 3426906
+    },
+    {
+      "seed": 3,
+      "system": "1_exact_zstd",
+      "field": "stored_bytes_native",
+      "orig": -3185270,
+      "repro": -3185190
+    },
+    {
+      "seed": 3,
+      "system": "1_exact_zstd",
+      "field": "pad_bytes",
+      "orig": 3426946,
+      "repro": 3426906
+    },
+    {
+      "seed": 4,
+      "system": "1_exact_zstd",
+      "field": "stored_bytes_native",
+      "orig": -3185270,
+      "repro": -3185190
+    },
+    {
+      "seed": 4,
+      "system": "1_exact_zstd",
+      "field": "pad_bytes",
+      "orig": 3426946,
+      "repro": 3426906
+    }
+  ],
+  "storage_bug": {
+    "plain_words": "Each system stores some number of real bytes (the true native size). For a fair comparison, every system was padded up to the same storage_cap (the size of the largest system, RAG). The pad_bytes field is how many fake padding bytes were added: pad = storage_cap - true_native. The bug was that the code then recorded stored_bytes_native = true_native - pad_bytes. That subtracts the padding a second time from the already-uncapped size, so you get a large negative number: seed-0 exact search showed -3185270 (= 241676 true native, minus pad 3426946 again\u2026 actually true_native - pad = (capped - pad) - pad = capped - 2*pad). Utility, accuracy, false recall, abstain rates, and bytes-read were computed from answers only \u2014 they never used stored_bytes_native. So the bug affected ONLY the storage/native-bytes columns and the RESULTS table display of native bytes. It did NOT change which answers were right or wrong.",
+    "formula_bug": "stored_bytes_native = stored_bytes - pad_bytes  # but stored_bytes was already uncapped native",
+    "formula_correct": "stored_bytes_native = stored_bytes  # uncapped; or equivalently capped - pad",
+    "affects_accuracy": false,
+    "affects_utility": false,
+    "affects_false_recall": false,
+    "affects_storage_columns": true,
+    "seed0_original": {
+      "stored_bytes_native": -3185270,
+      "stored_bytes_capped": 3668622,
+      "pad_bytes": 3426946
+    },
+    "seed0_true_native_via_capped_minus_pad": 241676,
+    "audit_rows_check": [
+      {
+        "seed": 0,
+        "buggy_native": -3185190,
+        "true_native": 241716,
+        "capped": 3668622,
+        "pad": 3426906,
+        "capped_minus_pad": 241716,
+        "check_buggy_eq_true_minus_pad": true
+      },
+      {
+        "seed": 1,
+        "buggy_native": -3185190,
+        "true_native": 241716,
+        "capped": 3668622,
+        "pad": 3426906,
+        "capped_minus_pad": 241716,
+        "check_buggy_eq_true_minus_pad": true
+      },
+      {
+        "seed": 2,
+        "buggy_native": -3185190,
+        "true_native": 241716,
+        "capped": 3668622,
+        "pad": 3426906,
+        "capped_minus_pad": 241716,
+        "check_buggy_eq_true_minus_pad": true
+      },
+      {
+        "seed": 3,
+        "buggy_native": -3185190,
+        "true_native": 241716,
+        "capped": 3668622,
+        "pad": 3426906,
+        "capped_minus_pad": 241716,
+        "check_buggy_eq_true_minus_pad": true
+      },
+      {
+        "seed": 4,
+        "buggy_native": -3185190,
+        "true_native": 241716,
+        "capped": 3668622,
+        "pad": 3426906,
+        "capped_minus_pad": 241716,
+        "check_buggy_eq_true_minus_pad": true
+      }
+    ]
+  },
+  "original_agg_false": {
+    "1_exact_zstd": 0.2363636363636364,
+    "3_neuron_conn": 0.16363636363636364
+  },
+  "corrected_agg_false": {
+    "1_exact_zstd": 0.2363636363636364,
+    "3_neuron_conn": 0.16363636363636364
+  },
+  "repro_agg_false": {
+    "1_exact_zstd": 0.2363636363636364,
+    "3_neuron_conn": 0.16363636363636364
+  },
+  "recomputed": {
+    "1_exact_zstd": {
+      "n_questions_micro": 55,
+      "micro": {
+        "acc": 0.7090909090909091,
+        "false": 0.23636363636363636,
+        "abstain": 0.14545454545454545,
+        "util": 0.23636363636363636
+      },
+      "macro_over_seeds": {
+        "acc": 0.7090909090909091,
+        "false": 0.2363636363636364,
+        "abstain": 0.14545454545454545,
+        "util": 0.23636363636363633,
+        "seed_false": [
+          0.0,
+          0.36363636363636365,
+          0.09090909090909091,
+          0.36363636363636365,
+          0.36363636363636365
+        ],
+        "seed_acc": [
+          1.0,
+          0.6363636363636364,
+          0.8181818181818182,
+          0.5454545454545454,
+          0.5454545454545454
+        ]
+      },
+      "bootstrap_false_micro": {
+        "mean": 0.23636363636363636,
+        "lo": 0.12727272727272726,
+        "hi": 0.34545454545454546,
+        "n": 55
+      },
+      "bootstrap_false_macro": {
+        "mean": 0.2363636363636364,
+        "lo": 0.09090909090909091,
+        "hi": 0.36363636363636365,
+        "n": 5
+      }
+    },
+    "2_rag_tfidf_svd": {
+      "n_questions_micro": 55,
+      "micro": {
+        "acc": 0.43636363636363634,
+        "false": 0.2545454545454545,
+        "abstain": 0.4,
+        "util": -0.07272727272727272
+      },
+      "macro_over_seeds": {
+        "acc": 0.43636363636363634,
+        "false": 0.2545454545454545,
+        "abstain": 0.4,
+        "util": -0.07272727272727274,
+        "seed_false": [
+          0.0,
+          0.36363636363636365,
+          0.18181818181818182,
+          0.36363636363636365,
+          0.36363636363636365
+        ],
+        "seed_acc": [
+          0.5454545454545454,
+          0.36363636363636365,
+          0.6363636363636364,
+          0.36363636363636365,
+          0.2727272727272727
+        ]
+      },
+      "bootstrap_false_micro": {
+        "mean": 0.2545454545454545,
+        "lo": 0.14545454545454545,
+        "hi": 0.38181818181818183,
+        "n": 55
+      },
+      "bootstrap_false_macro": {
+        "mean": 0.2545454545454545,
+        "lo": 0.10909090909090909,
+        "hi": 0.36363636363636365,
+        "n": 5
+      }
+    },
+    "3_neuron_conn": {
+      "n_questions_micro": 55,
+      "micro": {
+        "acc": 0.7090909090909091,
+        "false": 0.16363636363636364,
+        "abstain": 0.21818181818181817,
+        "util": 0.38181818181818183
+      },
+      "macro_over_seeds": {
+        "acc": 0.7090909090909091,
+        "false": 0.16363636363636364,
+        "abstain": 0.21818181818181817,
+        "util": 0.38181818181818183,
+        "seed_false": [
+          0.0,
+          0.2727272727272727,
+          0.0,
+          0.2727272727272727,
+          0.2727272727272727
+        ],
+        "seed_acc": [
+          1.0,
+          0.6363636363636364,
+          0.8181818181818182,
+          0.5454545454545454,
+          0.5454545454545454
+        ]
+      },
+      "bootstrap_false_micro": {
+        "mean": 0.16363636363636364,
+        "lo": 0.07272727272727272,
+        "hi": 0.2727272727272727,
+        "n": 55
+      },
+      "bootstrap_false_macro": {
+        "mean": 0.16363636363636364,
+        "lo": 0.05454545454545454,
+        "hi": 0.2727272727272727,
+        "n": 5
+      }
+    },
+    "4_neuron_nocon": {
+      "n_questions_micro": 55,
+      "micro": {
+        "acc": 0.6909090909090909,
+        "false": 0.23636363636363636,
+        "abstain": 0.16363636363636364,
+        "util": 0.21818181818181817
+      },
+      "macro_over_seeds": {
+        "acc": 0.6909090909090909,
+        "false": 0.2363636363636364,
+        "abstain": 0.16363636363636364,
+        "util": 0.21818181818181817,
+        "seed_false": [
+          0.0,
+          0.36363636363636365,
+          0.09090909090909091,
+          0.36363636363636365,
+          0.36363636363636365
+        ],
+        "seed_acc": [
+          1.0,
+          0.5454545454545454,
+          0.8181818181818182,
+          0.5454545454545454,
+          0.5454545454545454
+        ]
+      },
+      "bootstrap_false_micro": {
+        "mean": 0.23636363636363636,
+        "lo": 0.12727272727272726,
+        "hi": 0.34545454545454546,
+        "n": 55
+      },
+      "bootstrap_false_macro": {
+        "mean": 0.2363636363636364,
+        "lo": 0.09090909090909091,
+        "hi": 0.36363636363636365,
+        "n": 5
+      }
+    },
+    "5_neuron_cam": {
+      "n_questions_micro": 55,
+      "micro": {
+        "acc": 0.7090909090909091,
+        "false": 0.16363636363636364,
+        "abstain": 0.21818181818181817,
+        "util": 0.38181818181818183
+      },
+      "macro_over_seeds": {
+        "acc": 0.7090909090909091,
+        "false": 0.16363636363636364,
+        "abstain": 0.21818181818181817,
+        "util": 0.38181818181818183,
+        "seed_false": [
+          0.0,
+          0.2727272727272727,
+          0.0,
+          0.2727272727272727,
+          0.2727272727272727
+        ],
+        "seed_acc": [
+          1.0,
+          0.6363636363636364,
+          0.8181818181818182,
+          0.5454545454545454,
+          0.5454545454545454
+        ]
+      },
+      "bootstrap_false_micro": {
+        "mean": 0.16363636363636364,
+        "lo": 0.07272727272727272,
+        "hi": 0.2727272727272727,
+        "n": 55
+      },
+      "bootstrap_false_macro": {
+        "mean": 0.16363636363636364,
+        "lo": 0.05454545454545454,
+        "hi": 0.2727272727272727,
+        "n": 5
+      }
+    },
+    "6_neuron_cam_rand": {
+      "n_questions_micro": 55,
+      "micro": {
+        "acc": 0.7090909090909091,
+        "false": 0.16363636363636364,
+        "abstain": 0.21818181818181817,
+        "util": 0.38181818181818183
+      },
+      "macro_over_seeds": {
+        "acc": 0.7090909090909091,
+        "false": 0.16363636363636364,
+        "abstain": 0.21818181818181817,
+        "util": 0.38181818181818183,
+        "seed_false": [
+          0.0,
+          0.2727272727272727,
+          0.0,
+          0.2727272727272727,
+          0.2727272727272727
+        ],
+        "seed_acc": [
+          1.0,
+          0.6363636363636364,
+          0.8181818181818182,
+          0.5454545454545454,
+          0.5454545454545454
+        ]
+      },
+      "bootstrap_false_micro": {
+        "mean": 0.16363636363636364,
+        "lo": 0.07272727272727272,
+        "hi": 0.2727272727272727,
+        "n": 55
+      },
+      "bootstrap_false_macro": {
+        "mean": 0.16363636363636364,
+        "lo": 0.05454545454545454,
+        "hi": 0.2727272727272727,
+        "n": 5
+      }
+    }
+  },
+  "paired_false_recall": {
+    "effective_n_questions": 55,
+    "effective_n_seeds": 5,
+    "conn_rate_micro": 0.16363636363636364,
+    "exact_rate_micro": 0.23636363636363636,
+    "conn_rate_macro": 0.16363636363636364,
+    "exact_rate_macro": 0.2363636363636364,
+    "micro_diff_ci": {
+      "mean": -0.07272727272727272,
+      "lo": -0.14545454545454545,
+      "hi": -0.01818181818181818,
+      "n": 55
+    },
+    "seed_diff_ci": {
+      "mean": -0.07272727272727275,
+      "lo": -0.09090909090909094,
+      "hi": -0.03636363636363637,
+      "n": 5
+    },
+    "perm_test_seed_level": {
+      "p": 0.12664873351266487,
+      "obs_diff": -0.07272727272727275,
+      "n": 5,
+      "mean_a": 0.16363636363636364,
+      "mean_b": 0.2363636363636364
+    },
+    "perm_test_question_level": {
+      "p": 0.12699873001269987,
+      "obs_diff": -0.07272727272727272,
+      "n": 55,
+      "mean_a": 0.16363636363636364,
+      "mean_b": 0.23636363636363636
+    },
+    "mcnemar_counts": {
+      "b_conn_only": 0,
+      "c_exact_only": 4,
+      "n_discordant": 4
+    }
+  },
+  "run_meta": {
+    "script_sha256": "5f3beb4880b9bca0d4c157761941cd9fd60dd3a9ab0c2aef03646636be318cae",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "audit_wrapper": true,
+    "extra_skips": [
+      "/jarvis/neuron/frozen/",
+      "/jarvis/neuron/neuron2_audit/"
+    ],
+    "when_et": "2026-11-05T10:56:05.707956-05:00",
+    "prereg": "PREREG.md"
+  },
+  "verdict_false_recall_lead": "SURVIVES as a point estimate matching the original (conn ~16.4% vs exact ~23.6%), but with n_seeds=5 and ~11 questions/seed the uncertainty is large; report p-value and CI honestly."
+}

@@ -1,0 +1,398 @@
+{
+  "model_code": "/workspace/jarvis_kaggle/model/transformer.py",
+  "attention_code": "/workspace/jarvis_kaggle/model/attention.py",
+  "tokenizer_code": "/workspace/jarvis_kaggle/model/bpe_tokenizer.py",
+  "training_script": "/workspace/jarvis_kaggle/scripts/train.py",
+  "small_notebook": "/workspace/jarvis_kaggle/notebook/jarvis_kaggle_train.ipynb",
+  "medium_notebook": "/workspace/jarvis_kaggle/notebook/jarvis_kaggle_train_medium.ipynb",
+  "small_dataset_meta": {
+    "vocab_size": 16000,
+    "pad_id": 0,
+    "eos_id": 1,
+    "unk_id": 2,
+    "ctx": 512,
+    "n_texts": 67003,
+    "n_train_tokens": 22071297,
+    "n_val_tokens": 1161217,
+    "packs_included": [
+      "literature",
+      "history",
+      "cyber_ai"
+    ],
+    "institutional_books": "EXCLUDED \u2014 terms forbid redistribution; keep local only",
+    "sources": [
+      "chatbot_newest training JSONs",
+      "brain_adapter_pkg dataset JSONL",
+      "knowledge/literature, history, cyber_ai passages",
+      "knowledge/raw_dl Gutenberg chunks",
+      "casual_chat.jsonl (oversampled)"
+    ],
+    "optional_notebook_extra": "WikiText-103 via datasets.load_dataset('wikitext','wikitext-103-raw-v1')"
+  },
+  "medium_dataset_meta": {
+    "vocab_size": 16000,
+    "pad_id": 0,
+    "eos_id": 1,
+    "unk_id": 2,
+    "ctx": 512,
+    "n_texts": 413366,
+    "n_fineweb_chunks": 342368,
+    "n_local_chunks": 70998,
+    "n_train_tokens": 195999745,
+    "n_val_tokens": 3999745,
+    "packs_included": [
+      "literature",
+      "history",
+      "cyber_ai"
+    ],
+    "fineweb": {
+      "dataset": "HuggingFaceFW/fineweb-edu",
+      "config": "sample-10BT",
+      "license": "odc-by",
+      "attribution": "FineWeb-Edu (HuggingFaceFW), ODC-By"
+    },
+    "institutional_books": "EXCLUDED from this Kaggle bundle \u2014 terms forbid redistribution; local-only shard is separate",
+    "chinchilla_note": "~196M tokens for a ~320M-param model is still far below Chinchilla (~6B tokens). Expect undertraining; FineWeb helps but is not enough alone.",
+    "sources": [
+      "HuggingFaceFW/fineweb-edu sample-10BT (ODC-By)",
+      "chatbot_newest training JSONs",
+      "brain_adapter_pkg dataset JSONL",
+      "knowledge/literature, history, cyber_ai passages",
+      "knowledge/raw_dl Gutenberg chunks",
+      "casual_chat.jsonl (oversampled)"
+    ]
+  },
+  "medium_training_summary": {
+    "steps": 14681,
+    "eval_loss": 3.2095414638519286,
+    "eval_ppl": 24.767726722407765,
+    "n_params": 319121408,
+    "attn": "plain",
+    "arch": {
+      "d_model": 1024,
+      "n_layers": 24,
+      "n_heads": 16,
+      "d_ff": 4096,
+      "max_seq_len": 512
+    },
+    "device": "cuda",
+    "amp": true,
+    "elapsed_sec": 28807.390566587448,
+    "checkpoint": "/kaggle/working/step_14681.pt",
+    "best_eval_loss": 3.2063471913337707,
+    "best_checkpoint": "/kaggle/working/best.pt",
+    "early_stopped": false,
+    "samples": {
+      "what's up": "what's updates, and you'll take a closer look at the differences between the two.\n\"This research was supported by the Food and Agricultural Research Institute of the American Indians and by the Food and Agricultural",
+      "who wrote Dracula?": "who wrote Dracula? To me, my mother, who was a very powerful, had nothing else to worry about. But when you say, \u201cI love you\u201d (I can't do it as yourself).\nAnd now, if you talk to us",
+      "hi, who are you?": "hi, who are you? Well, you shouldn\u2019t worry about the government and what happens in your business. It doesn\u2019t matter what kind of data you want to find.\nMany of these other companies have their own operating systems. They are not"
+    },
+    "note": "Classical simulation; quantum attn is math on GPU/CPU, not quantum hardware."
+  },
+  "kaggle_auth": {
+    "cli_originally_installed": false,
+    "credential_file_exists": false,
+    "kaggle_env_keys": [],
+    "official_cli_installed": "/workspace/jarvis/own_model_assess/kaggle_cli/bin/kaggle",
+    "official_cli_version": "2.2.5",
+    "output_attempt_result": "Authentication required to call the Kaggle API.",
+    "website_fetches": "Both exact notebook URLs returned HTTP 404 through WebFetch; not proof they do not exist or are deleted.",
+    "no_browser_or_vault_tools_available": true
+  },
+  "small_checkpoint_local": true,
+  "medium_third_training_session": "Parent browser audit: v1 failed 26s, v2 and v3 8h; two substantive sessions, no third completed 8h session.",
+  "code_artifacts": [
+    {
+      "path": "/workspace/jarvis_kaggle/model/transformer.py",
+      "bytes": 5935,
+      "sha256": "5819b3324e9d1626ca539d5983ef103adfe42092c0e685c33b75f64678b4d919"
+    },
+    {
+      "path": "/workspace/jarvis_kaggle/model/attention.py",
+      "bytes": 6100,
+      "sha256": "3ca6e254d3ebfce597cd8f36c61d054c0129ac199afb92498e4596ca58a8b6d1"
+    },
+    {
+      "path": "/workspace/jarvis_kaggle/model/bpe_tokenizer.py",
+      "bytes": 2959,
+      "sha256": "8b78fd7b03d54a4a246ce1d2eff9c47e74bdc9cfde0f2733c522d139b4c3361d"
+    },
+    {
+      "path": "/workspace/jarvis_kaggle/scripts/train.py",
+      "bytes": 19042,
+      "sha256": "ac9c1dfbe51ec0996afe65f1f106fba107b1e6fe4d3b137a67f5bd495134d195"
+    },
+    {
+      "path": "/workspace/jarvis_kaggle/notebook/jarvis_kaggle_train.ipynb",
+      "bytes": 6756,
+      "sha256": "09645ebbce19addabeeac342b52d56ddc698a2acf2b64aa2baf0c51e2ca280ae"
+    },
+    {
+      "path": "/workspace/jarvis_kaggle/notebook/jarvis_kaggle_train_medium.ipynb",
+      "bytes": 5685,
+      "sha256": "077f37e00564ff78ff6509fa88e492b7752e398f6f173a1f32fcc2b6fdeb7c47"
+    }
+  ],
+  "data_files": [
+    {
+      "model": "small",
+      "path": "/workspace/jarvis_kaggle/bundle/train_tokens.npy",
+      "bytes": 44142722
+    },
+    {
+      "model": "small",
+      "path": "/workspace/jarvis_kaggle/bundle/val_tokens.npy",
+      "bytes": 2322562
+    },
+    {
+      "model": "small",
+      "path": "/workspace/jarvis_kaggle/bundle/tokenizer.json",
+      "bytes": 1113950
+    },
+    {
+      "model": "small",
+      "path": "/workspace/jarvis_kaggle/bundle/meta.json",
+      "bytes": 661
+    },
+    {
+      "model": "medium",
+      "path": "/workspace/jarvis_kaggle/bundle_medium/train_tokens.npy",
+      "bytes": 391999618
+    },
+    {
+      "model": "medium",
+      "path": "/workspace/jarvis_kaggle/bundle_medium/val_tokens.npy",
+      "bytes": 7999618
+    },
+    {
+      "model": "medium",
+      "path": "/workspace/jarvis_kaggle/bundle_medium/tokenizer.json",
+      "bytes": 1113950
+    },
+    {
+      "model": "medium",
+      "path": "/workspace/jarvis_kaggle/bundle_medium/meta.json",
+      "bytes": 1047
+    }
+  ],
+  "followup_downloaded_checkpoints": [
+    {
+      "name": "base",
+      "download": "/home/box/Downloads/step_14863.zip",
+      "checkpoint": "/workspace/jarvis/checkpoints/base_step_14863/step_14863.pt",
+      "verified_at": "2026-11-09T10:38:46.391051-05:00",
+      "bytes": 1172585057,
+      "sha256": "a03da59f8a4bfcda2a21d62b483f8a53a78a9f81289a32167df337bf0b4363fb",
+      "zip_entries": 598,
+      "archive_root": "step_14863",
+      "all_archive_crcs_valid": true,
+      "transfer": "hardlink then verified unlink of original download",
+      "top_level_keys": [
+        "model",
+        "optimizer",
+        "scaler",
+        "step",
+        "meta"
+      ],
+      "step": 14863,
+      "meta": {
+        "attn": "plain",
+        "arch": {
+          "d_model": 768,
+          "n_layers": 12,
+          "n_heads": 12,
+          "d_ff": 3072,
+          "max_seq_len": 512
+        },
+        "vocab_size": 16000,
+        "n_params": 97700352,
+        "preset": "base"
+      },
+      "tensor_model_keys": 149,
+      "optimizer_present": true,
+      "optimizer_state_entries": 148,
+      "optimizer_param_groups": [
+        {
+          "lr": 0.0003,
+          "betas": [
+            0.9,
+            0.95
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.1,
+          "amsgrad": false,
+          "maximize": false,
+          "foreach": null,
+          "capturable": false,
+          "differentiable": false,
+          "fused": null,
+          "decoupled_weight_decay": true,
+          "n_parameter_ids": 148
+        }
+      ],
+      "optimizer_state_fields": [
+        "exp_avg",
+        "exp_avg_sq",
+        "step"
+      ],
+      "adam_step_range": [
+        14860.0,
+        14860.0
+      ],
+      "optimizer_tensor_bytes": 781603408,
+      "scaler_state": {
+        "scale": 524288.0,
+        "growth_factor": 2.0,
+        "backoff_factor": 0.5,
+        "growth_interval": 2000,
+        "_growth_tracker": 1501
+      },
+      "scheduler_keys": [],
+      "rng_or_sampler_keys": [],
+      "extra_top_level_types": {},
+      "original_zip_removed_after_verification": true
+    },
+    {
+      "name": "medium_latest",
+      "download": "/home/box/Downloads/step_14681.zip",
+      "checkpoint": "/workspace/jarvis/checkpoints/medium_v3/step_14681/step_14681.pt",
+      "verified_at": "2026-11-09T10:38:50.336006-05:00",
+      "bytes": 3829819659,
+      "sha256": "ac37e296cd69afb18dea58b9f2678f3bf9a110f598283d62bf02705fa21bf918",
+      "zip_entries": 1174,
+      "archive_root": "step_14681.pt",
+      "all_archive_crcs_valid": true,
+      "transfer": "hardlink then verified unlink of original download",
+      "top_level_keys": [
+        "model",
+        "step",
+        "meta",
+        "optimizer",
+        "scaler"
+      ],
+      "step": 14681,
+      "meta": {
+        "attn": "plain",
+        "arch": {
+          "d_model": 1024,
+          "n_layers": 24,
+          "n_heads": 16,
+          "d_ff": 4096,
+          "max_seq_len": 512
+        },
+        "vocab_size": 16000,
+        "n_params": 319121408,
+        "preset": "medium",
+        "model_only": false,
+        "fp16": false
+      },
+      "tensor_model_keys": 293,
+      "optimizer_present": true,
+      "optimizer_state_entries": 292,
+      "optimizer_param_groups": [
+        {
+          "lr": 0.00015,
+          "betas": [
+            0.9,
+            0.95
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.1,
+          "amsgrad": false,
+          "maximize": false,
+          "foreach": null,
+          "capturable": false,
+          "differentiable": false,
+          "fused": null,
+          "decoupled_weight_decay": true,
+          "n_parameter_ids": 292
+        }
+      ],
+      "optimizer_state_fields": [
+        "exp_avg",
+        "exp_avg_sq",
+        "step"
+      ],
+      "adam_step_range": [
+        14679.0,
+        14679.0
+      ],
+      "optimizer_tensor_bytes": 2552972432,
+      "scaler_state": {
+        "scale": 2097152.0,
+        "growth_factor": 2.0,
+        "backoff_factor": 0.5,
+        "growth_interval": 2000,
+        "_growth_tracker": 85
+      },
+      "scheduler_keys": [],
+      "rng_or_sampler_keys": [],
+      "extra_top_level_types": {},
+      "original_zip_removed_after_verification": true
+    }
+  ],
+  "fair_corpus_manifest": {
+    "selection": "sha256 sort of own-model-fair-v1:<conversation_id>, first 32 accepted; first complete utterances within 4096 characters; raw utterances separated by newline; no model-generated content",
+    "source_path": "/workspace/jarvis/own_model_assess/fair_eval_sources/taskmaster1_woz.json",
+    "source_url": "https://raw.githubusercontent.com/google-research-datasets/Taskmaster/master/TM-1-2019/woz-dialogs.json",
+    "source_sha256": "cd3bc4e968487315d412c044d30af2bf0a4b33c3ef8b74c589f1e1fa832bf72f",
+    "license": "CC-BY-4.0",
+    "docs": 32,
+    "tokens": 10163,
+    "utf8_bytes": 30680,
+    "corpus_sha256": "6119550b3841e4272912f4a664a1545e5396e1eb659de38abf8d67e1cda78e10",
+    "tokenizer_sha256": "56eb09d8cb3f92eeac8594cebb2c9c033381728fb7d45f74f0b7e1dcede50492",
+    "training_overlap_check": "four 32-token anchors per document scanned against complete base and medium training token arrays; no exact matches retained; this is a partial exact-overlap check, not proof of zero semantic/near-duplicate contamination",
+    "rejected": [
+      {
+        "id": "dlg-5f3ea03b-5caa-45e9-a480-806a60dbaf4f",
+        "reason": "short or tokenizer not lossless"
+      },
+      {
+        "id": "dlg-a302d383-786d-4ea0-9ceb-dad960e1a643",
+        "reason": "short or tokenizer not lossless"
+      }
+    ],
+    "future_use": "Seal these conversation IDs out of all later SFT and development training. This is an evaluation-only corpus."
+  },
+  "base_tokenizer_validation_reproduction": {
+    "archive_tokenizer_checks": [
+      {
+        "archive": "/workspace/jarvis_kaggle/jarvis-data.zip",
+        "tokenizer_sha256": "56eb09d8cb3f92eeac8594cebb2c9c033381728fb7d45f74f0b7e1dcede50492"
+      },
+      {
+        "archive": "/workspace/jarvis_kaggle/jarvis-data-medium.zip",
+        "tokenizer_sha256": "56eb09d8cb3f92eeac8594cebb2c9c033381728fb7d45f74f0b7e1dcede50492"
+      }
+    ],
+    "model_step": 14863,
+    "text_path": "/workspace/jarvis_kaggle/bundle/val_tokens.npy",
+    "method": "Kaggle trainer evaluation protocol: seed 123, 20 batches x 4 sequences x context 512, FP32 CPU; 40960 targets",
+    "nll_per_token": 3.1366100788116453,
+    "perplexity": 23.025679170849667,
+    "batch_losses": [
+      3.7568535804748535,
+      3.204909563064575,
+      2.380404472351074,
+      3.5725414752960205,
+      2.9287257194519043,
+      3.413809061050415,
+      2.1287097930908203,
+      2.7203891277313232,
+      3.244638681411743,
+      3.4232428073883057,
+      3.4148519039154053,
+      3.6457338333129883,
+      3.1856026649475098,
+      3.253480911254883,
+      3.2743139266967773,
+      3.1486337184906006,
+      2.953504800796509,
+      3.362887382507324,
+      3.1054461002349854,
+      2.6135220527648926
+    ],
+    "note": "Legacy base validation reproduction, not the independent common dialogue test. A close match to historical loss supports the tokenizer/data association."
+  }
+}

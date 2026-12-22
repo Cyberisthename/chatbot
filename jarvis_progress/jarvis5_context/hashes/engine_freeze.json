@@ -1,0 +1,105 @@
+{
+  "frozen_at": "2026-11-09T09:43:05.465086-05:00",
+  "files": [
+    {
+      "path": "j5/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "j5/acts.py",
+      "bytes": 5024,
+      "sha256": "2d563a8a21e811366888b2e09a86eedc9afc68db08d6544e955e26f6aea5f24e"
+    },
+    {
+      "path": "j5/core.py",
+      "bytes": 14708,
+      "sha256": "f7b3d3efdbf4c2a87776dbda58bd3fe621ea927e6885822bd49500137e7b9be0"
+    },
+    {
+      "path": "j5/model.py",
+      "bytes": 653,
+      "sha256": "b3fc8196da79aecd356ef5f4e0acfba453c937db9517a08471a0c85214551f31"
+    },
+    {
+      "path": "models/TRAINING_REPORT.json",
+      "bytes": 4959,
+      "sha256": "10fe2f198661b9849479852e7f5573b76d3d57ef8ec76dc7b3aba561022d1827"
+    },
+    {
+      "path": "models/context_intent.joblib",
+      "bytes": 7155026,
+      "sha256": "8b3c357a8c38bda90363c9f982ef42f7e0b0e2937a348a61a332ac295420e7dd"
+    },
+    {
+      "path": "data/ENVIRONMENT.txt",
+      "bytes": 2074,
+      "sha256": "ed7eb41c3e959dab2e538c20e68244fd44c4e9e3f57e96a3b589e78dacc26143"
+    },
+    {
+      "path": "data/SOURCES.md",
+      "bytes": 2200,
+      "sha256": "4a6cc85a9900ffb6ddcc448e811a4be9856a6cda5636093560338e6e74bd71e4"
+    },
+    {
+      "path": "data/train.jsonl",
+      "bytes": 10104529,
+      "sha256": "3876b49c83eb147dbba090f58ee398e5e30ae9c7cd22efe8144791eb7cf475be"
+    },
+    {
+      "path": "data/validation.jsonl",
+      "bytes": 4305428,
+      "sha256": "9364b42037574b42abd29b70b1b73c9bb5d213316f0e2cddfd8f470311a5607d"
+    },
+    {
+      "path": "eval/FREEZE.json",
+      "bytes": 743,
+      "sha256": "782c0bccace34911868f599973ba15b243440eb0f34cc66cd1b8eedb14cfb4dc"
+    },
+    {
+      "path": "eval/PREREGISTRATION.txt",
+      "bytes": 2297,
+      "sha256": "059b1c7f7a204c1242dba25cdb47682cdccc64eac4615234b14d636c8947eb1b"
+    },
+    {
+      "path": "eval/heldout_120_sessions.jsonl",
+      "bytes": 53880,
+      "sha256": "e2560bde76b31d8cee561f00ced5d01abda694770ec947ea702ac40b283d98d5"
+    },
+    {
+      "path": "eval/run_once.py",
+      "bytes": 3210,
+      "sha256": "2388571f509a28a0c7a4d16d97899b17961268c9571371a737022cd5cb2a2111"
+    },
+    {
+      "path": "eval/score.py",
+      "bytes": 4492,
+      "sha256": "ed7b88f0276ab0df502972713421b83adea4a5550f8e4a4e1dfc416d971b757d"
+    },
+    {
+      "path": "tests/context_http.py",
+      "bytes": 2113,
+      "sha256": "54d6191a4953216bb1d6fc044971ed49f78566bc1d13136f362d73fa06fca343"
+    },
+    {
+      "path": "tests/dev.py",
+      "bytes": 1907,
+      "sha256": "d6b8411a6cc0c7f3d268ad5b193b19b122ddebfd51f98f3e09b4f289a7c0a2fd"
+    },
+    {
+      "path": "tests/regression_http.py",
+      "bytes": 2521,
+      "sha256": "2964abe6b5f3551588f3b0014a70c562be7a3326213873d4b7c32131de4e7ed4"
+    },
+    {
+      "path": "train_intent.py",
+      "bytes": 8102,
+      "sha256": "2983fea60db4772e47bbe9b5564bd63bab01ced053b7aa8a17cf7e6422c3efc8"
+    },
+    {
+      "path": "web_server.py",
+      "bytes": 5154,
+      "sha256": "3b2ed5e38a5df8c914781e83a45e75147865253b5648e506a0f5ca10c8207694"
+    }
+  ]
+}

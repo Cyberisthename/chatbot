@@ -1,0 +1,18 @@
+{
+  "sft3_step": 915,
+  "is_new": true,
+  "r2_val_ce": 3.081716344271523,
+  "metrics": {
+    "old_val_ce": 3.241296112537384,
+    "old_val_ppl": 25.566837780651326,
+    "fair_bpb": 1.4642022389556426,
+    "fair_nll_per_token": 3.0637967938174766,
+    "fair_tokens": 10163,
+    "fair_utf8_bytes": 30680,
+    "r2_val_ce": 3.081716344271523,
+    "r1_val_ce": 2.455065494562937,
+    "r2_val_tokens": 4403,
+    "r1_val_tokens": 5517
+  },
+  "sha256": "788cf98c15266958fbb8658a0e08a7aaade589814d8853d4a214688f8538f1e7"
+}

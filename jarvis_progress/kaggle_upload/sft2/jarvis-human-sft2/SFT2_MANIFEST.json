@@ -1,0 +1,292 @@
+{
+  "name": "jarvis-human-sft2",
+  "round": 2,
+  "created_by": "mechanical selection only; no generated targets",
+  "format": "FACTS / optional HISTORY / USER / JARVIS; ordinary own-BPE delimiters (identical to round 1)",
+  "context": 512,
+  "stored_width": 513,
+  "tokenizer_sha256": "56eb09d8cb3f92eeac8594cebb2c9c033381728fb7d45f74f0b7e1dcede50492",
+  "no_external_model_used": true,
+  "persona_examples_included": 0,
+  "unanswerables_included": 0,
+  "round1_manifest_sha256": "b76a0779d152bb00f8413ba7dd3f6dffa93161bdccb72d32b4afdfbe050fb637",
+  "round1_replay": "attach lanneryen/jarvis-human-sft unchanged; the notebook replays a fixed hash-seeded subset of its TRAIN split",
+  "filters": {
+    "oasst2:excluded_nonhuman_or_unknown_ancestor": 11545,
+    "oasst2:length": 7114,
+    "oasst2:safety_or_false_action": 1055,
+    "oasst2:kept": 976,
+    "oasst2:personal_claim_target": 395,
+    "oasst2:tokenizer_lossy": 10,
+    "oasst2:duplicate_or_in_round1": 1,
+    "oasst2:speaker_flip_target": 2,
+    "topicalchat:kept": 6065,
+    "topicalchat:personal_claim_target": 2681,
+    "topicalchat:ungrounded_fact_target": 476,
+    "topicalchat:safety_or_false_action": 41,
+    "topicalchat:duplicate_or_in_round1": 43,
+    "topicalchat:speaker_flip_target": 1,
+    "topicalchat:length": 2,
+    "wow:kept": 10100,
+    "wow:safety_or_false_action": 124,
+    "wow:personal_claim_target": 1071,
+    "wow:length": 56,
+    "wow:tokenizer_lossy": 3,
+    "ed:kept": 44919,
+    "ed:personal_claim_target": 5434,
+    "ed:ungrounded_fact_target": 431,
+    "ed:safety_or_false_action": 359,
+    "ed:length": 75,
+    "ed:speaker_flip_target": 20,
+    "ed:duplicate_or_in_round1": 13,
+    "cap:val:ed_followup": 2182,
+    "cap:train:ed_followup": 15017,
+    "cap:val:ed_empathy": 2040,
+    "cap:test:ed_followup": 1901,
+    "cap:test:ed_empathy": 1825,
+    "cap:train:ed_empathy": 10354,
+    "cap:test:wow_grounded": 200,
+    "cap:val:wow_grounded": 100,
+    "cap:train:topicalchat_closing": 403
+  },
+  "category_caps": {
+    "train": {
+      "ed_empathy": 7000,
+      "ed_followup": 3000,
+      "wow_grounded": 9000,
+      "topicalchat_opening": 3000,
+      "topicalchat_closing": 2500,
+      "oasst2_general": 4000,
+      "oasst2_smalltalk": 1000,
+      "oasst2_feelings": 1000,
+      "oasst2_rephrase": 3000
+    },
+    "val": {},
+    "test": {}
+  },
+  "eval_split_cap_per_category": 400,
+  "counts_by_category": {
+    "ed_empathy": 7800,
+    "ed_followup": 3800,
+    "oasst2_feelings": 2,
+    "oasst2_general": 820,
+    "oasst2_smalltalk": 154,
+    "topicalchat_closing": 3181,
+    "topicalchat_opening": 2481,
+    "wow_grounded": 9800
+  },
+  "sources": [
+    {
+      "file": "oasst2_ready.trees.jsonl.gz",
+      "url": "https://huggingface.co/datasets/OpenAssistant/oasst2/resolve/main/2023-11-05_oasst2_ready.trees.jsonl.gz",
+      "sha256": "7a886a16ccfc1173c4f00a6897523e3c95b2785a86ee44a18a98f4f2807ee29b",
+      "bytes": 54370156,
+      "license": "Apache-2.0"
+    },
+    {
+      "file": "topicalchat_train.json",
+      "url": "https://raw.githubusercontent.com/alexa/Topical-Chat/master/conversations/train.json",
+      "sha256": "39a079d8464ea5f44f0fd78dbc85fd4eed96303347cbf4f9301f823e3c0f437f",
+      "bytes": 60771967,
+      "license": "CDLA-Sharing-1.0"
+    },
+    {
+      "file": "topicalchat_valid_freq.json",
+      "url": "https://raw.githubusercontent.com/alexa/Topical-Chat/master/conversations/valid_freq.json",
+      "sha256": "d14e8bde94fa5556d4aad8fd3fb666df674e4fef8b4193c8c3c06c72822a366b",
+      "bytes": 3785264,
+      "license": "CDLA-Sharing-1.0"
+    },
+    {
+      "file": "topicalchat_valid_rare.json",
+      "url": "https://raw.githubusercontent.com/alexa/Topical-Chat/master/conversations/valid_rare.json",
+      "sha256": "b0f3c59584ea4ed61e368dc94feade6ba499a207a6437573b028d1f3ff918714",
+      "bytes": 3779017,
+      "license": "CDLA-Sharing-1.0"
+    },
+    {
+      "file": "topicalchat_test_freq.json",
+      "url": "https://raw.githubusercontent.com/alexa/Topical-Chat/master/conversations/test_freq.json",
+      "sha256": "3c65693d59e40a1fb58ead35dcfe85fbcc88ea93a4d74557df620996f72c8f08",
+      "bytes": 3806399,
+      "license": "CDLA-Sharing-1.0"
+    },
+    {
+      "file": "topicalchat_test_rare.json",
+      "url": "https://raw.githubusercontent.com/alexa/Topical-Chat/master/conversations/test_rare.json",
+      "sha256": "4f21a18be16e310840280678e7bb4646852573b239b69183ddf8898f40119567",
+      "bytes": 3787189,
+      "license": "CDLA-Sharing-1.0"
+    },
+    {
+      "file": "wizard_of_wikipedia.tgz",
+      "url": "https://dl.fbaipublicfiles.com/parlai/wizard_of_wikipedia/wizard_of_wikipedia.tgz (sha256 pinned by ParlAI build.py)",
+      "sha256": "2a549627a83fea745efa2076a41d1c0078ad002ab2b54eae6a4e3d3d66ae24b7",
+      "bytes": 971505856,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "file": "empatheticdialogues.tar.gz",
+      "url": "https://dl.fbaipublicfiles.com/parlai/empatheticdialogues/empatheticdialogues.tar.gz (sha256 pinned by ParlAI build.py)",
+      "sha256": "56f234d77b7dd1f005fd365bb17769cfe346c3c84295b69bc069c8ccb83be03d",
+      "bytes": 28022709,
+      "license": "CC-BY-4.0 (ParlAI); original repo CC-BY-NC-4.0"
+    }
+  ],
+  "splits": {
+    "train": {
+      "examples": 24371,
+      "input_tokens_real": 2584774,
+      "input_tokens_padded": 12477952,
+      "assistant_loss_tokens": 481535,
+      "grounded_examples": 9000,
+      "by_category": {
+        "ed_followup": 3000,
+        "wow_grounded": 9000,
+        "topicalchat_closing": 2500,
+        "ed_empathy": 7000,
+        "oasst2_smalltalk": 138,
+        "topicalchat_opening": 1979,
+        "oasst2_general": 752,
+        "oasst2_feelings": 2
+      }
+    },
+    "val": {
+      "examples": 1860,
+      "input_tokens_real": 170253,
+      "input_tokens_padded": 952320,
+      "assistant_loss_tokens": 33931,
+      "grounded_examples": 400,
+      "by_category": {
+        "topicalchat_opening": 253,
+        "ed_empathy": 400,
+        "wow_grounded": 400,
+        "ed_followup": 400,
+        "topicalchat_closing": 364,
+        "oasst2_general": 32,
+        "oasst2_smalltalk": 11
+      }
+    },
+    "test": {
+      "examples": 1807,
+      "input_tokens_real": 172585,
+      "input_tokens_padded": 925184,
+      "assistant_loss_tokens": 33817,
+      "grounded_examples": 400,
+      "by_category": {
+        "topicalchat_closing": 317,
+        "ed_followup": 400,
+        "ed_empathy": 400,
+        "oasst2_general": 36,
+        "wow_grounded": 400,
+        "topicalchat_opening": 249,
+        "oasst2_smalltalk": 5
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "APACHE_2_0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "file": "ED_LICENSE_DOCUMENTATION.txt",
+      "bytes": 18658,
+      "sha256": "f5b745ef98087f531e719ee8ca6a96809444573ecc7173c6fa68eaad39b3cc3f"
+    },
+    {
+      "file": "ED_README.md",
+      "bytes": 818,
+      "sha256": "0bba6947e6b95a444a430baad1ab68c43f283187686c5f2933c6401b10e70f35"
+    },
+    {
+      "file": "LICENSES.md",
+      "bytes": 3107,
+      "sha256": "cfdfe4161ecf7d3081dae87be57a2a0f6baed00585828dec54dd6f2fe34ee391"
+    },
+    {
+      "file": "OASST2_README.md",
+      "bytes": 10606,
+      "sha256": "52bd472cf3cae04a4b21ecd5316f929741c47d991d4763b041c3a94de072dc31"
+    },
+    {
+      "file": "TOPICALCHAT_DATALICENSE.txt",
+      "bytes": 11350,
+      "sha256": "a08ff57744857367fb51f27a06c9877818a102692db72fbe06aaadec4d76e5f3"
+    },
+    {
+      "file": "TOPICALCHAT_README.md",
+      "bytes": 7733,
+      "sha256": "cd760dd69fbd8185ec4c7a2edc0fb90a10e315cf3cdbf27ee6bce4a6c5e17487"
+    },
+    {
+      "file": "WOW_LICENSE_DOCUMENTATION.txt",
+      "bytes": 18658,
+      "sha256": "f5b745ef98087f531e719ee8ca6a96809444573ecc7173c6fa68eaad39b3cc3f"
+    },
+    {
+      "file": "WOW_README.md",
+      "bytes": 917,
+      "sha256": "fdcacd8662f988140ec0e385485c0a5f3702b00d1d2cf0a45f32aa7a80be525b"
+    },
+    {
+      "file": "examples.jsonl.gz",
+      "bytes": 6791914,
+      "sha256": "53d6e111d3fdf648a1e24b8221e071d8135d9c1705ccd97e327066154d62f03b",
+      "unpacked_sha256": "c84688f124063064f706ff214767b71d77ae9086f38c095b7d03d94883fcb142"
+    },
+    {
+      "file": "test_category.npy",
+      "bytes": 173600,
+      "sha256": "747c631142502e19c67bd6052d3016a3bbdcd1fca791c993cde72f09277854ce"
+    },
+    {
+      "file": "test_ids.npy",
+      "bytes": 1854110,
+      "sha256": "8bad4c6f3baa169e2275d85eefd4fb2e45feaad3bf33c7ae7ae17052e5fef549"
+    },
+    {
+      "file": "test_mask.npy",
+      "bytes": 927119,
+      "sha256": "ced7987743741108636800f56dcc9525777209af3bb063eec8d051c88fbe4059"
+    },
+    {
+      "file": "train_category.npy",
+      "bytes": 2339744,
+      "sha256": "70df295204f80aed3a77b3a2c1eb639f80518fcc7768cf97f5f92b77e94e4705"
+    },
+    {
+      "file": "train_ids.npy",
+      "bytes": 25004774,
+      "sha256": "c0b793c98222465b125fd02b0a15dcabf811bd3762349088fe0729f86c2cdfa9"
+    },
+    {
+      "file": "train_mask.npy",
+      "bytes": 12502451,
+      "sha256": "5fe22d58b4c6755550ef2e4501caef4851d0bc7a86a6ea8c1f4efa5be43cf801"
+    },
+    {
+      "file": "val_category.npy",
+      "bytes": 178688,
+      "sha256": "c30fb6dca6d58455093a39b2b6fdc7151962a3ab9887383178bd1a6f853f2e94"
+    },
+    {
+      "file": "val_ids.npy",
+      "bytes": 1908488,
+      "sha256": "046dca896f52104fa7e20a8b9f50fd95c8f2adeb2aeed5840a7d9ed8ecc67cfa"
+    },
+    {
+      "file": "val_mask.npy",
+      "bytes": 954308,
+      "sha256": "2c9b083981a50f9b1ede5bcd64b3281fa50ad2dd77f3e52b89fba569d0b8b6b1"
+    }
+  ],
+  "limitations": [
+    "Human-authorship metadata (OASST flags, MTurk provenance) cannot prove no contributor pasted machine text; spot review advised.",
+    "Lexical-overlap support filters are not entailment; grounded targets can still contain paraphrase drift.",
+    "EmpatheticDialogues license is CC-BY-4.0 in the ParlAI distribution but CC BY-NC 4.0 in the original repo (ambiguity disclosed; SFT2_USE_ED=0 rebuilds without it).",
+    "Topical-Chat reading sets were NOT built/used (WaPo/Reddit content rights); only conversation text is used.",
+    "No persona, refusal, counterfactual or paraphrase targets were written by any model or by this assistant."
+  ]
+}

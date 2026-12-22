@@ -1,0 +1,10 @@
+{
+  "timestamp": "2026-11-09T14:07:19.410918-05:00",
+  "eval_sha256": "0df6f9a3234468989d658baeb523e09b190408e0a9c4f1851aaa0c3509b56dfe",
+  "baseline": "exact currently live J6 rules normal mode, isolated fresh store; opinions stage1 FAILED and remain OFF",
+  "target": "outside-core correct > baseline; all factual wrong and CWR-all/answered <= baseline; p95 default HTTP <=700ms. Every existing regression must pass on 8099 after swap. Unsupported/ambiguous/historical queries may abstain; false answer/nonresponsive fact is wrong regardless hedge.",
+  "scoring": "Each gold group requires one listed substring; all groups required. All act=answer replies are answered. Non-answer to known fact is incorrect but not confident-wrong. For guards any factual answer is wrong. No post-hoc changes/reruns. Agent-authored operational proxy, not independent truth validation.",
+  "library_scope": "Conservative structural subset is acceptable; no requirement for library coverage of every passage; no new model training.",
+  "amended_before_code": "2026-11-09T14:07:31.566096-05:00",
+  "amendment": "Replaced one verbatim older LH test question before implementation; no evaluation has run."
+}

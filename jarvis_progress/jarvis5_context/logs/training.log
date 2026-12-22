@@ -1,0 +1,49 @@
+{
+  "trained_at": "2026-11-09T09:35:45.089263-05:00",
+  "model": "word/char TF-IDF + class-balanced logistic regression",
+  "context_features": [
+    "expected next act",
+    "previous act",
+    "previous assistant question"
+  ],
+  "source": "Taskmaster-1 WOz, Bill Byrne et al./Google LLC, CC-BY-4.0; API-slot annotations, rule-derived DAs",
+  "raw_source_sha256": "cd3bc4e968487315d412c044d30af2bf0a4b33c3ef8b74c589f1e1fa832bf72f",
+  "raw_conversations": 5507,
+  "rows_total": 63155,
+  "train_rows": 29411,
+  "validation_rows": 12439,
+  "train_sources": {
+    "CC-BY-4.0": 27200,
+    "CC0-1.0": 2211
+  },
+  "train_class_counts": {
+    "DETAIL": 4500,
+    "ACK": 4500,
+    "NO": 472,
+    "FACT": 2207,
+    "PERSONAL": 4500,
+    "YES": 3034,
+    "THANKS": 4500,
+    "GREET": 2988,
+    "BYE": 796,
+    "RECIPROCAL": 828,
+    "WELLBEING_POS": 77,
+    "PRACTICE": 198,
+    "QUIET": 76,
+    "SOCIAL_STATE": 290,
+    "LAUGH": 127,
+    "UNCERTAIN": 84,
+    "EMPHASIS": 63,
+    "SUPPORT_LISTEN": 15,
+    "SUPPORT_DISTRACT": 15,
+    "SUPPORT_IDEAS": 15,
+    "TOPIC_CHANGE": 126
+  },
+  "split": "SHA256 conversation/family group modulo5; validation group never trains",
+  "group_overlap": 0,
+  "validation_accuracy": 0.8803762360318353,
+  "seconds": 29.844914733999758,
+  "model_bytes": 7155026,
+  "model_sha256": "8b3c357a8c38bda90363c9f982ef42f7e0b0e2937a348a61a332ac295420e7dd",
+  "note": "Weak-label agreement, not independent DA accuracy; synthetic authored examples are disclosed. No held-out benchmark read."
+}

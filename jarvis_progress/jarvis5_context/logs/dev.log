@@ -1,0 +1,24 @@
+hi -> chitchat Hey! How's your day going?
+good you -> chitchat Glad to hear it! I'm here and ready to chat. What are you up to?
+nm -> chitchat Fair enough — a quiet moment. We can just chat or practice something small. Which sounds better?
+bet -> chitchat Got you. We can take it one part at a time — what would you like to say next?
+I'm tired -> chitchat That sounds exhausting. Would you like ideas, a distraction, or just someone to listen?
+just listen -> chitchat I'm listening — no advice unless you ask. What would you like to get off your chest?
+mostly my commute -> chitchat I’m following — you said “mostly my commute”. What has that been like for you?
+nah -> chitchat No pressure. We can pause or change the topic whenever you want.
+What is the capital of France? -> answer Paris. [Local source: https://github.com/mledoze/countries; ODbL-1.0]
+and Germany? -> answer Berlin. [Local source: https://github.com/mledoze/countries; ODbL-1.0]
+how about Japan? -> answer Tokyo. [Local source: https://github.com/mledoze/countries; ODbL-1.0]
+I enjoy building model trains -> chitchat I’m following — you said “I enjoy building model trains”. What has that been like for you?
+new topic: photography -> chitchat Sure — we can switch to photography. What would you like to start with?
+what is 3+3 -> answer 6
+Can we practice addition? -> chitchat Try this addition practice problem: 8 + 5. What do you get?
+13 -> chitchat Correct — 8 + 5 = 13. Want another practice problem?
+another one -> chitchat Try this addition practice problem: 6 + 9. What do you get?
+When was the Qelvan bridge built? -> abstain I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.
+It was built in 1827. -> learn Got it — I'll remember that Qelvan bridge was built in 1827. I'll keep it as something you told me, not a checked fact.
+When was the Qelvan bridge built? -> answer You told me Qelvan bridge was built in 1827. I haven't checked that against a source.
+When was the Tarlon tower built? -> abstain I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.
+3+3 is 6 -> chitchat Yes — I checked it locally: 3+3 = 6. Your statement matches; no unverified teaching needed.
+I just did -> chitchat You're right — you did. I checked your earlier calculation: 3+3 = 6. That was verified by local arithmetic, so I won't ask you to teach it again.
+DEV PASS 23

@@ -1,0 +1,35 @@
+RUN_TRAINING = True  # Preflight ALWAYS runs first and fails closed.
+LOCAL_CPU_PREFLIGHT = False  # box smoke only; can never train on CPU.
+INPUT_ROOT = Path("/kaggle/input")
+OUTPUT = Path("/kaggle/working/jarvis_distill3_output")
+HOURS = 3.75  # hard global wall incl. preflight + final tests (Kaggle limit 12 h)
+SEED = 4444
+LR = 5e-5  # continuing from DISTILL-2 best (LR already ~2.4e-5 at step 7500); half of DISTILL-2's 1e-4 peak, unfrozen upper blocks only
+LR_FLOOR_FRAC = 0.10
+WARMUP_STEPS = 150
+WEIGHT_DECAY = 0.01
+MICRO = 8
+GROUPS_R1 = 2  # 2 micro-batches of round-1 replay per optimizer step (50% of rows)
+GROUPS_R2 = 2  # 2 micro-batches of round-2 per optimizer step; effective batch 32 rows as before
+CTX = 512
+BATCH = 2  # only used by the unchanged helper evaluate()
+EVAL_EVERY = 500
+PATIENCE = 6  # evals without a new best (= 3000 steps)
+W_CE = {'r2': 1.0, 'r1': 0.5}   # human-target CE weight per source
+W_KLA = {'r2': 1.0, 'r1': 2.0}  # KL(teacher||student) on assistant positions
+W_KLP = {'r2': 0.5, 'r1': 1.0}  # KL on prompt / FACTS / HISTORY positions
+KL_TEMP = 1.0
+SEL_W_R2 = 0.3
+SEL_W_R1 = 0.7
+R1_VAL_SLACK = 0.10  # E2: r1_test_ce <= SFT-800 r1_test_ce + 0.10 (unchanged)
+STUDENTS = [('D8', [0, 3, 6, 9, 13, 16, 19, 23], 165 * 60, 117647360)]  # train cap 2 h 45 min
+FINAL_RESERVE_SECONDS = 15 * 60
+D8_INIT_SHA = 'f6f26a06ac791e0eb9d60ac975add23640c83d3c097fc0363f7b02c4d364a332'
+D8_INIT_STEP = 7500
+DISTILL1_D8_SHA = '0664f73986fbf8b6e6187740198de4ef5aee9feda75076be9f85381fda130ff7'  # parent of the DISTILL-2 best (lineage pin)
+FREEZE_BLOCKS = 4  # student blocks 0,1,2,3 (teacher layers 0,3,6,9)
+EXPECTED_FROZEN_PARAMS = 67_276_800  # tok_emb (tied lm_head) + pos_emb + blocks 0-3
+EXPECTED_TRAINABLE_PARAMS = 50_370_560  # blocks 4-7 + ln_f
+PREREG_SHA = '__PREREG_SHA_FILLED_BY_BUILD__'
+VOICE_ITEMS_SHA = '9e3d51d83e0a0b41b0337f666c1d077f2fd396d34b461aa5ef5404754b2677f9'
+VOICE_ITEMS_JSON = r'''__VOICE_ITEMS_FILLED_BY_BUILD__'''

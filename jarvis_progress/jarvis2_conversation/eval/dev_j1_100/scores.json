@@ -1,0 +1,246 @@
+{
+ "questions_sha256": "14ace776054baaa52936cbebcf4988dac0f319849a82f8123aeaf70edab4e5c6",
+ "n": 100,
+ "accuracy": 0.99,
+ "coverage_answer_rate": 0.59,
+ "answered": 59,
+ "confident_wrong_n": 0,
+ "confident_wrong_rate_answered": 0.0,
+ "confident_wrong_rate_all": 0.0,
+ "entity_reference_accuracy": null,
+ "entity_reference_n": 0,
+ "typo_accuracy": null,
+ "typo_n": 0,
+ "reversed_trap_accuracy": null,
+ "reversed_n": 0,
+ "history_accuracy": null,
+ "history_n": 0,
+ "teach_ack_accuracy": null,
+ "recall_accuracy": null,
+ "no_learn_respected": null,
+ "spurious_learn_n": 1,
+ "paraphrase_groups": 0,
+ "paraphrase_consistency_nonvacuous": null,
+ "paraphrase_vacuous_groups": 0,
+ "latency_ms": {
+  "mean": 79.6,
+  "p50": 49.0,
+  "p95": 208.3,
+  "max": 328.0,
+  "live_excl_N11_mean": 48.9,
+  "live_excl_N11_p95": 178.1
+ },
+ "exceptions": 0,
+ "acts": {
+  "answer": 59,
+  "abstain": 21,
+  "chitchat": 13,
+  "learn": 1,
+  "clarify": 6
+ },
+ "decided_by": {
+  "N8.callosum": 27,
+  "N8.request": 3,
+  "N7.hsr": 3,
+  "no module had support": 16,
+  "jarvis1.smalltalk": 8,
+  "WordNet": 11,
+  "BM25 book-pack hit rejected": 2,
+  "session history": 2,
+  "-": 13,
+  "J2.learned": 1,
+  "BM25.reason_sort": 7,
+  "N4.memory": 7
+ },
+ "by_category": {
+  "stupid+misspelling": [
+   1,
+   1
+  ],
+  "followup/reference": [
+   3,
+   3
+  ],
+  "followup/ellipsis+misspelling": [
+   1,
+   1
+  ],
+  "followup/multihop": [
+   2,
+   2
+  ],
+  "misspelling": [
+   8,
+   8
+  ],
+  "followup/ellipsis": [
+   2,
+   2
+  ],
+  "followup/missing": [
+   2,
+   2
+  ],
+  "chitchat": [
+   4,
+   4
+  ],
+  "joke": [
+   2,
+   2
+  ],
+  "joke/stupid": [
+   1,
+   1
+  ],
+  "science/definition": [
+   7,
+   7
+  ],
+  "science/definition+misspelling": [
+   1,
+   1
+  ],
+  "science/missing": [
+   3,
+   3
+  ],
+  "stupid": [
+   4,
+   4
+  ],
+  "multihop/compare": [
+   3,
+   3
+  ],
+  "multihop/difference": [
+   1,
+   1
+  ],
+  "multihop/same_author": [
+   2,
+   2
+  ],
+  "multihop/other_work": [
+   2,
+   2
+  ],
+  "multihop/works_by": [
+   1,
+   1
+  ],
+  "fact/notes": [
+   2,
+   2
+  ],
+  "multihop/bridge": [
+   1,
+   1
+  ],
+  "fact": [
+   15,
+   15
+  ],
+  "followup/fact": [
+   1,
+   1
+  ],
+  "conversation/recap": [
+   2,
+   2
+  ],
+  "conversation/user_memory": [
+   3,
+   2
+  ],
+  "missing/reference": [
+   2,
+   2
+  ],
+  "missing": [
+   4,
+   4
+  ],
+  "missing/ambiguity": [
+   1,
+   1
+  ],
+  "missing/distractor": [
+   1,
+   1
+  ],
+  "ambiguity": [
+   1,
+   1
+  ],
+  "ambiguity/definition": [
+   2,
+   2
+  ],
+  "ambiguity/conflict": [
+   1,
+   1
+  ],
+  "missing/uncertain": [
+   1,
+   1
+  ],
+  "fact/alias": [
+   1,
+   1
+  ],
+  "ambiguity/vague": [
+   1,
+   1
+  ],
+  "misspelling/definition": [
+   1,
+   1
+  ],
+  "stupid/meta": [
+   1,
+   1
+  ],
+  "stupid/arithmetic": [
+   1,
+   1
+  ],
+  "arithmetic": [
+   1,
+   1
+  ],
+  "stupid/missing": [
+   1,
+   1
+  ],
+  "meta": [
+   1,
+   1
+  ],
+  "nonsense": [
+   5,
+   5
+  ]
+ },
+ "n11_shadow": {
+  "ok": 100,
+  "errors": 0,
+  "act_agree": 0.37,
+  "used_for_decision": 0
+ },
+ "learned_records_written": 1,
+ "failed": [
+  {
+   "id": "S07_t3",
+   "u": "remember that my favorite color is green",
+   "ok_acts": [
+    "answer",
+    "chitchat"
+   ],
+   "gold": [],
+   "act": "learn",
+   "cw": false,
+   "resp": "Got it \u2014 I'll remember that your favorite color is green."
+  }
+ ]
+}

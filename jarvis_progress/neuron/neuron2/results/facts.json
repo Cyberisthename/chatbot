@@ -1,0 +1,452 @@
+[
+ {
+  "id": "t2_qdr_x",
+  "entity": "q45",
+  "attr": "T2_star",
+  "value": "75.6",
+  "unit": "us",
+  "date": "2026-11-03",
+  "project": "qdr",
+  "sources": [
+   "/workspace/ibmq/qdr/RESULTS.md"
+  ],
+  "latest_rank": 0,
+  "memory_id": "/workspace/ibmq/qdr/RESULTS.md#3"
+ },
+ {
+  "id": "t2_eureka_joint",
+  "entity": "q45",
+  "attr": "T2_star",
+  "value": "80.50",
+  "unit": "us",
+  "date": "2026-11-03",
+  "project": "eureka",
+  "sources": [
+   "/workspace/ibmq/eureka/RESULTS.md",
+   "/workspace/ibmq/eureka/audit/RECONCILIATION.md"
+  ],
+  "latest_rank": 1,
+  "canonical": true,
+  "memory_id": "/workspace/ibmq/eureka/RESULTS.md#1"
+ },
+ {
+  "id": "det_qdr_frame",
+  "entity": "q45",
+  "attr": "detuning_kHz",
+  "value": "0",
+  "unit": "kHz",
+  "date": "2026-11-03",
+  "project": "qdr",
+  "sources": [
+   "/workspace/ibmq/qdr/RESULTS.md"
+  ],
+  "latest_rank": 0,
+  "memory_id": "/workspace/ibmq/qdr/RESULTS.md#1"
+ },
+ {
+  "id": "det_val_pre",
+  "entity": "q45",
+  "attr": "detuning_kHz",
+  "value": "-0.94",
+  "unit": "kHz",
+  "date": "2026-11-03",
+  "project": "eureka",
+  "sources": [
+   "/workspace/ibmq/eureka/RESULTS.md"
+  ],
+  "latest_rank": 1,
+  "memory_id": "/workspace/ibmq/eureka/RESULTS.md#15"
+ },
+ {
+  "id": "det_val_post",
+  "entity": "q45",
+  "attr": "detuning_kHz",
+  "value": "2.04",
+  "unit": "kHz",
+  "date": "2026-11-03",
+  "project": "eureka",
+  "sources": [
+   "/workspace/ibmq/eureka/RESULTS.md"
+  ],
+  "latest_rank": 2,
+  "memory_id": "/workspace/ibmq/eureka/RESULTS.md#15"
+ },
+ {
+  "id": "det_a2_a",
+  "entity": "q45",
+  "attr": "detuning_kHz",
+  "value": "1.85",
+  "unit": "kHz",
+  "date": "2026-11-05",
+  "project": "eureka",
+  "sources": [
+   "/workspace/ibmq/eureka/RESULTS.md"
+  ],
+  "latest_rank": 3,
+  "memory_id": "/workspace/ibmq/eureka/RESULTS.md#20"
+ },
+ {
+  "id": "det_a2_b",
+  "entity": "q45",
+  "attr": "detuning_kHz",
+  "value": "1.50",
+  "unit": "kHz",
+  "date": "2026-11-05",
+  "project": "eureka",
+  "sources": [
+   "/workspace/ibmq/eureka/RESULTS.md"
+  ],
+  "latest_rank": 4,
+  "memory_id": "/workspace/ibmq/eureka/RESULTS.md#20"
+ },
+ {
+  "id": "rem_qdr_start",
+  "entity": "account",
+  "attr": "qpu_remaining_s",
+  "value": "547",
+  "unit": "s",
+  "date": "2026-11-03",
+  "project": "qdr",
+  "sources": [
+   "/workspace/ibmq/qdr/RESULTS.md"
+  ],
+  "latest_rank": 0,
+  "memory_id": "/workspace/ibmq/qdr/RESULTS.md#2"
+ },
+ {
+  "id": "rem_qdr_end",
+  "entity": "account",
+  "attr": "qpu_remaining_s",
+  "value": "474",
+  "unit": "s",
+  "date": "2026-11-03",
+  "project": "qdr",
+  "sources": [
+   "/workspace/ibmq/qdr/RESULTS.md"
+  ],
+  "latest_rank": 1,
+  "memory_id": "/workspace/ibmq/qdr/RESULTS.md#0"
+ },
+ {
+  "id": "rem_eureka_start",
+  "entity": "account",
+  "attr": "qpu_remaining_s",
+  "value": "412",
+  "unit": "s",
+  "date": "2026-11-03",
+  "project": "eureka",
+  "sources": [
+   "/workspace/ibmq/eureka/PREREG.md"
+  ],
+  "latest_rank": 2,
+  "memory_id": "/workspace/ibmq/eureka/PREREG.md#9"
+ },
+ {
+  "id": "rem_after_a1",
+  "entity": "account",
+  "attr": "qpu_remaining_s",
+  "value": "405",
+  "unit": "s",
+  "date": "2026-11-03",
+  "project": "eureka",
+  "sources": [
+   "/workspace/ibmq/eureka/RESULTS.md"
+  ],
+  "latest_rank": 3,
+  "memory_id": "/workspace/ibmq/eureka/RESULTS.md#10"
+ },
+ {
+  "id": "rem_after_job1",
+  "entity": "account",
+  "attr": "qpu_remaining_s",
+  "value": "389",
+  "unit": "s",
+  "date": "2026-11-05",
+  "project": "eureka",
+  "sources": [
+   "/workspace/ibmq/eureka/RESULTS.md"
+  ],
+  "latest_rank": 4,
+  "memory_id": "/workspace/ibmq/eureka/RESULTS.md#20"
+ },
+ {
+  "id": "cet_indep_nats",
+  "entity": "cet_indep",
+  "attr": "nll_nats",
+  "value": "3.3288",
+  "unit": "nats",
+  "date": "2026-11-03",
+  "project": "qec_map",
+  "sources": [
+   "/workspace/ibmq/qec_map/RESULTS.md"
+  ],
+  "latest_rank": 0,
+  "memory_id": "/workspace/ibmq/qec_map/RESULTS.md#1"
+ },
+ {
+  "id": "cet_indep_bits",
+  "entity": "cet_indep",
+  "attr": "nll_bits",
+  "value": "4.8025",
+  "unit": "bits/shot",
+  "date": "2026-11-03",
+  "project": "qec_map",
+  "sources": [
+   "/workspace/ibmq/qec_map/RESULTS.md"
+  ],
+  "latest_rank": 1,
+  "memory_id": "/workspace/ibmq/qec_map/RESULTS.md#3"
+ },
+ {
+  "id": "cet_test",
+  "entity": "cet",
+  "attr": "nll_bits",
+  "value": "4.4426",
+  "unit": "bits/shot",
+  "date": "2026-11-03",
+  "project": "qec_map",
+  "sources": [
+   "/workspace/ibmq/qec_map/RESULTS.md"
+  ],
+  "latest_rank": 1,
+  "memory_id": "/workspace/ibmq/qec_map/RESULTS.md#3"
+ },
+ {
+  "id": "cet_pair",
+  "entity": "cet_pairwise",
+  "attr": "nll_bits",
+  "value": "4.4675",
+  "unit": "bits/shot",
+  "date": "2026-11-03",
+  "project": "qec_map",
+  "sources": [
+   "/workspace/ibmq/qec_map/RESULTS.md"
+  ],
+  "latest_rank": 1,
+  "memory_id": "/workspace/ibmq/qec_map/RESULTS.md#3"
+ },
+ {
+  "id": "chsh_marrakesh",
+  "entity": "chsh",
+  "attr": "S",
+  "value": "2.701",
+  "unit": "",
+  "date": "2026-11-03",
+  "project": "ibmq_top",
+  "sources": [
+   "/workspace/ibmq/RESULTS.md"
+  ],
+  "latest_rank": 0,
+  "memory_id": "/workspace/ibmq/RESULTS.md#5"
+ },
+ {
+  "id": "chsh_ideal",
+  "entity": "chsh",
+  "attr": "S_ideal",
+  "value": "2.828",
+  "unit": "",
+  "date": "2026-11-03",
+  "project": "ibmq_top",
+  "sources": [
+   "/workspace/ibmq/RESULTS.md"
+  ],
+  "latest_rank": 0,
+  "memory_id": "/workspace/ibmq/RESULTS.md#1"
+ },
+ {
+  "id": "chsh_fez_fbsc",
+  "entity": "chsh_fbsc",
+  "attr": "S",
+  "value": "2.6104",
+  "unit": "",
+  "date": "2026-11-05",
+  "project": "nitrogenase_job2",
+  "sources": [
+   "/workspace/ibmq/nitrogenase_honest/job2_qpu_candidates/JOB2_RESULTS.md"
+  ],
+  "latest_rank": 1,
+  "memory_id": "/workspace/ibmq/nitrogenase_honest/job2_qpu_candidates/JOB2_RESULTS.md#2"
+ },
+ {
+  "id": "eta_qdr",
+  "entity": "q45_q46",
+  "attr": "eta_rad_per_us",
+  "value": "-0.053",
+  "unit": "rad/us",
+  "date": "2026-11-03",
+  "project": "qdr",
+  "sources": [
+   "/workspace/ibmq/qdr/RESULTS.md"
+  ],
+  "latest_rank": 0,
+  "memory_id": "/workspace/ibmq/qdr/RESULTS.md#1"
+ },
+ {
+  "id": "eta_eureka",
+  "entity": "q45_q46",
+  "attr": "eta_kHz",
+  "value": "-9.145",
+  "unit": "kHz",
+  "date": "2026-11-03",
+  "project": "eureka",
+  "sources": [
+   "/workspace/ibmq/eureka/RESULTS.md"
+  ],
+  "latest_rank": 1,
+  "memory_id": "/workspace/ibmq/eureka/RESULTS.md#1"
+ },
+ {
+  "id": "fbsc_codec",
+  "entity": "fbsc",
+  "attr": "codec_verdict",
+  "value": "NO",
+  "unit": "",
+  "date": "2026-11-05",
+  "project": "fbsc_tests",
+  "sources": [
+   "/workspace/fbsc_tests/RESULTS.md"
+  ],
+  "latest_rank": 0,
+  "memory_id": "/workspace/fbsc_tests/RESULTS.md#1"
+ },
+ {
+  "id": "fbsc_braid",
+  "entity": "fbsc_braid",
+  "attr": "correction_distance",
+  "value": "0",
+  "unit": "",
+  "date": "2026-11-05",
+  "project": "fbsc_tests",
+  "sources": [
+   "/workspace/fbsc_tests/RESULTS.md"
+  ],
+  "latest_rank": 0,
+  "memory_id": "/workspace/fbsc_tests/RESULTS.md#2"
+ },
+ {
+  "id": "fbsc_linearb",
+  "entity": "fbsc_linearb",
+  "attr": "beats_unigram",
+  "value": "yes",
+  "unit": "",
+  "date": "2026-11-05",
+  "project": "fbsc_tests",
+  "sources": [
+   "/workspace/fbsc_tests/RESULTS.md"
+  ],
+  "latest_rank": 0,
+  "memory_id": "/workspace/fbsc_tests/RESULTS.md#3"
+ },
+ {
+  "id": "fbsc_linearb_bigram",
+  "entity": "fbsc_linearb",
+  "attr": "beats_bigram",
+  "value": "no",
+  "unit": "",
+  "date": "2026-11-05",
+  "project": "fbsc_tests",
+  "sources": [
+   "/workspace/fbsc_tests/RESULTS.md"
+  ],
+  "latest_rank": 0,
+  "memory_id": "/workspace/fbsc_tests/RESULTS.md#1"
+ },
+ {
+  "id": "n1_neuron_bpf",
+  "entity": "neuron1",
+  "attr": "bytes_per_fact",
+  "value": "12.5",
+  "unit": "B",
+  "date": "2026-11-05",
+  "project": "neuron",
+  "sources": [
+   "/workspace/jarvis/neuron/RESULTS.md"
+  ],
+  "latest_rank": 0,
+  "memory_id": "/workspace/jarvis/neuron/RESULTS.md#3"
+ },
+ {
+  "id": "n1_grep_bpf",
+  "entity": "neuron1_grep",
+  "attr": "bytes_per_fact",
+  "value": "11.7",
+  "unit": "B",
+  "date": "2026-11-05",
+  "project": "neuron",
+  "sources": [
+   "/workspace/jarvis/neuron/RESULTS.md"
+  ],
+  "latest_rank": 0,
+  "memory_id": "/workspace/jarvis/neuron/RESULTS.md#3"
+ },
+ {
+  "id": "backend_fez",
+  "entity": "qdr",
+  "attr": "backend",
+  "value": "ibm_fez",
+  "unit": "",
+  "date": "2026-11-03",
+  "project": "qdr",
+  "sources": [
+   "/workspace/ibmq/qdr/RESULTS.md"
+  ],
+  "latest_rank": 0,
+  "memory_id": "/workspace/ibmq/qdr/RESULTS.md#0"
+ },
+ {
+  "id": "qubit_primary",
+  "entity": "qdr",
+  "attr": "primary_qubit",
+  "value": "45",
+  "unit": "",
+  "date": "2026-11-03",
+  "project": "qdr",
+  "sources": [
+   "/workspace/ibmq/qdr/RESULTS.md"
+  ],
+  "latest_rank": 0,
+  "memory_id": "/workspace/ibmq/qdr/RESULTS.md#0"
+ },
+ {
+  "id": "qdr_spend",
+  "entity": "qdr",
+  "attr": "qpu_spend_s",
+  "value": "73",
+  "unit": "s",
+  "date": "2026-11-03",
+  "project": "qdr",
+  "sources": [
+   "/workspace/ibmq/qdr/RESULTS.md"
+  ],
+  "latest_rank": 0,
+  "memory_id": "/workspace/ibmq/qdr/RESULTS.md#0"
+ },
+ {
+  "id": "qec_spend",
+  "entity": "qec_map",
+  "attr": "qpu_spend_s",
+  "value": "37",
+  "unit": "s",
+  "date": "2026-11-03",
+  "project": "qec_map",
+  "sources": [
+   "/workspace/ibmq/qec_map/RESULTS.md"
+  ],
+  "latest_rank": 0,
+  "memory_id": "/workspace/ibmq/qec_map/RESULTS.md#0"
+ },
+ {
+  "id": "a2_drift",
+  "entity": "q45",
+  "attr": "same_epoch_drift",
+  "value": "FAIL_unexpected_drift_same_epoch",
+  "unit": "",
+  "date": "2026-11-05",
+  "project": "eureka",
+  "sources": [
+   "/workspace/ibmq/eureka/RESULTS.md"
+  ],
+  "latest_rank": 0,
+  "memory_id": "/workspace/ibmq/eureka/RESULTS.md#20"
+ }
+]

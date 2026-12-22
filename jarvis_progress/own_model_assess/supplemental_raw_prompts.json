@@ -1,0 +1,13 @@
+{
+  "prompts": [
+    "how are you",
+    "Hi, who are you?",
+    "What is the capital of France?"
+  ],
+  "seed": 20261109,
+  "temperatures": [
+    0.7,
+    1.0
+  ],
+  "max_new_tokens": 32
+}

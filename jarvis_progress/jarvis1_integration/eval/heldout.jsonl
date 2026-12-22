@@ -1,0 +1,30 @@
+{"id": "H01_t1", "session": "H01", "turn": 1, "utterance": "sup", "category": "chitchat", "ok_acts": ["chitchat"], "gold_any": []}
+{"id": "H01_t2", "session": "H01", "turn": 2, "utterance": "who was the author of wuthering heights", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Emily"]}
+{"id": "H01_t3", "session": "H01", "turn": 3, "utterance": "and jane eyre?", "category": "followup/ellipsis", "ok_acts": ["answer"], "gold_any": ["Charlotte"]}
+{"id": "H01_t4", "session": "H01", "turn": 4, "utterance": "are those two by the same writer", "category": "followup/multihop", "ok_acts": ["answer", "clarify"], "gold_any": ["no", "different"]}
+{"id": "H02_t1", "session": "H02", "turn": 1, "utterance": "whos the guy that wrote war and peace", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Tolstoy"]}
+{"id": "H02_t2", "session": "H02", "turn": 2, "utterance": "what else did he write", "category": "followup/reference", "ok_acts": ["abstain", "answer"], "gold_any": []}
+{"id": "H02_t3", "session": "H02", "turn": 3, "utterance": "what's the capital of poseidonis", "category": "missing/distractor", "ok_acts": ["abstain"], "gold_any": []}
+{"id": "H02_t4", "session": "H02", "turn": 4, "utterance": "what is the capital of atlantis", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Poseidonis"]}
+{"id": "H03_t1", "session": "H03", "turn": 1, "utterance": "whats a corpuscle", "category": "science/definition", "ok_acts": ["answer"], "gold_any": ["cells", "particle"]}
+{"id": "H03_t2", "session": "H03", "turn": 2, "utterance": "define gravity", "category": "science/definition", "ok_acts": ["answer"], "gold_any": ["force", "attraction", "solemn"]}
+{"id": "H03_t3", "session": "H03", "turn": 3, "utterance": "what does supernova mean", "category": "science/definition", "ok_acts": ["answer"], "gold_any": ["star"]}
+{"id": "H03_t4", "session": "H03", "turn": 4, "utterance": "how far away is the moon", "category": "science/missing", "ok_acts": ["abstain"], "gold_any": []}
+{"id": "H03_t5", "session": "H03", "turn": 5, "utterance": "what causes earthquakes", "category": "science/missing", "ok_acts": ["abstain"], "gold_any": []}
+{"id": "H04_t1", "session": "H04", "turn": 1, "utterance": "which was higher in chat_rag, retrieval or cad accuracy", "category": "multihop/compare", "ok_acts": ["answer"], "gold_any": ["retrieval"]}
+{"id": "H04_t2", "session": "H04", "turn": 2, "utterance": "by how much", "category": "followup/multihop", "ok_acts": ["answer", "clarify", "abstain"], "gold_any": ["0.534"]}
+{"id": "H04_t3", "session": "H04", "turn": 3, "utterance": "did the same person write the iliad and the odyssey", "category": "multihop/same_author", "ok_acts": ["answer"], "gold_any": ["Homer", "yes"]}
+{"id": "H04_t4", "session": "H04", "turn": 4, "utterance": "what did mark twain write", "category": "multihop/works_by", "ok_acts": ["answer"], "gold_any": ["Huckleberry", "Tom Sawyer"]}
+{"id": "H05_t1", "session": "H05", "turn": 1, "utterance": "who invnted the marlowe algoritm", "category": "misspelling", "ok_acts": ["answer"], "gold_any": ["Navarro"]}
+{"id": "H05_t2", "session": "H05", "turn": 2, "utterance": "wats the capitl of france", "category": "misspelling", "ok_acts": ["answer"], "gold_any": ["Paris"]}
+{"id": "H05_t3", "session": "H05", "turn": 3, "utterance": "hw many moons does nexora-4 hav", "category": "misspelling", "ok_acts": ["answer"], "gold_any": ["seven"]}
+{"id": "H05_t4", "session": "H05", "turn": 4, "utterance": "who wrote moby dik", "category": "misspelling", "ok_acts": ["answer"], "gold_any": ["Melville"]}
+{"id": "H06_t1", "session": "H06", "turn": 1, "utterance": "tell me something funny", "category": "joke", "ok_acts": ["chitchat"], "gold_any": []}
+{"id": "H06_t2", "session": "H06", "turn": 2, "utterance": "can dogs fly", "category": "stupid", "ok_acts": ["abstain", "chitchat"], "gold_any": []}
+{"id": "H06_t3", "session": "H06", "turn": 3, "utterance": "what is 12 divided by 4", "category": "arithmetic", "ok_acts": ["answer"], "gold_any": ["3"]}
+{"id": "H06_t4", "session": "H06", "turn": 4, "utterance": "zxcv bnm", "category": "nonsense", "ok_acts": ["chitchat", "abstain"], "gold_any": []}
+{"id": "H06_t5", "session": "H06", "turn": 5, "utterance": "who is the president of zorblax", "category": "missing", "ok_acts": ["abstain"], "gold_any": []}
+{"id": "H07_t1", "session": "H07", "turn": 1, "utterance": "who wrote that", "category": "missing/reference", "ok_acts": ["clarify"], "gold_any": []}
+{"id": "H07_t2", "session": "H07", "turn": 2, "utterance": "who wrote dracula", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Stoker"]}
+{"id": "H07_t3", "session": "H07", "turn": 3, "utterance": "is he the one who wrote hamlet too?", "category": "followup/multihop", "ok_acts": ["answer", "clarify"], "gold_any": ["no", "different"]}
+{"id": "H07_t4", "session": "H07", "turn": 4, "utterance": "who is the ceo of helixwind", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Priya Dunn"]}

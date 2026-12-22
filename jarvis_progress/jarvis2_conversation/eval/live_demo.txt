@@ -1,0 +1,42 @@
+YOU: hey jarvis
+JARVIS: Hey! What's on your mind?
+   [jarvis1.smalltalk; 33.1 ms; ctx=[]; fixes=[]]
+YOU: whos the guy that wrote war and peace
+JARVIS: Leo Tolstoy (that's the author my notes have for war and peace).
+   [N4.memory; 327.5 ms; ctx=[]; fixes=[['whos', 'who is']]]
+YOU: who wrote moby dik
+JARVIS: Moby Dick; Or, The Whale was written by Herman Melville.
+   [N8.callosum(N7.hsr); 46.7 ms; ctx=[]; fixes=[['moby dik', 'moby dick']]]
+YOU: what else did he write
+JARVIS: Moby Dick; Or, The Whale is the only Herman Melville work in my notes — I don't have anything else by them.
+   [N8.request(author); 40.8 ms; ctx=["pronoun -> 'Herman Melville' (entity focus)"]; fixes=[]]
+YOU: who wrote the brothers karamazov
+JARVIS: The Brothers Karamazov was written by Fyodor Dostoyevsky.
+   [N8.callosum(N7.hsr); 47.9 ms; ctx=[]; fixes=[]]
+YOU: what else did he write
+JARVIS: Besides that, Fyodor Dostoyevsky wrote Crime and Punishment — at least, that's what's in my notes.
+   [N8.request(author); 41.6 ms; ctx=["pronoun -> 'Fyodor Dostoyevsky' (entity focus)"]; fixes=[]]
+YOU: what's the capital of poseidonis
+JARVIS: I don't have a capital for Poseidonis. In my notes it's the other way round: Poseidonis is the capital of Atlantis.
+   [J2.direction_guard; 30.9 ms; ctx=[]; fixes=[["what's", 'what is']]]
+YOU: when did the berlin wall fall
+JARVIS: That one's not in my notes, and I'd rather not guess. If you tell me the answer, I'll remember it for next time.
+   [no module had support; 241.6 ms; ctx=[]; fixes=[]]
+YOU: it fell in 1989
+JARVIS: Thanks — got it. I'll remember that the berlin wall fell in 1989.
+   [J2.learned(store); 32.9 ms; ctx=[]; fixes=[]]
+YOU: when did the berlin wall come down
+JARVIS: You told me the berlin wall fell in 1989. (That's from you — I haven't checked it against a source.)
+   [J2.learned(user_taught); 41.8 ms; ctx=[]; fixes=[]]
+YOU: who took constantinople
+JARVIS: The Ottoman Sultan Muhammad II. H. G. Wells, A Short History of the World puts it like this: “In 1453 the Ottoman Sultan, Muhammad II, took Constantinople, attacking it from the European side with a great number of guns.”
+   [J2.history(verified card); 40.5 ms; ctx=[]; fixes=[]]
+YOU: when was that
+JARVIS: 1453. H. G. Wells, A Short History of the World puts it like this: “In 1453 the Ottoman Sultan, Muhammad II, took Constantinople, attacking it from the European side with a great number of guns.”
+   [J2.history(verified card); 43.9 ms; ctx=["it/there/that -> 'fall of constantinople' (event focus)"]; fixes=[]]
+YOU: who was aristotle's student
+JARVIS: Alexander (the Great). H. G. Wells, A Short History of the World puts it like this: “For a time Aristotle was tutor to Alexander, the king’s son, who was destined to achieve very great things of which we shall soon be telling.”
+   [J2.history(verified card); 39.8 ms; ctx=[]; fixes=[]]
+YOU: who was his mother
+JARVIS: Olympias. H. G. Wells, A Short History of the World puts it like this: “He was assassinated; it is believed at the instigation of his queen Olympias, Alexander’s mother.”
+   [J2.history(verified card); 41.1 ms; ctx=["pronoun -> 'Alexander' (entity focus)"]; fixes=[]]

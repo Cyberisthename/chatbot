@@ -1,0 +1,40 @@
+{
+  "archive_tokenizer_checks": [
+    {
+      "archive": "/workspace/jarvis_kaggle/jarvis-data.zip",
+      "tokenizer_sha256": "56eb09d8cb3f92eeac8594cebb2c9c033381728fb7d45f74f0b7e1dcede50492"
+    },
+    {
+      "archive": "/workspace/jarvis_kaggle/jarvis-data-medium.zip",
+      "tokenizer_sha256": "56eb09d8cb3f92eeac8594cebb2c9c033381728fb7d45f74f0b7e1dcede50492"
+    }
+  ],
+  "model_step": 14863,
+  "text_path": "/workspace/jarvis_kaggle/bundle/val_tokens.npy",
+  "method": "Kaggle trainer evaluation protocol: seed 123, 20 batches x 4 sequences x context 512, FP32 CPU; 40960 targets",
+  "nll_per_token": 3.1366100788116453,
+  "perplexity": 23.025679170849667,
+  "batch_losses": [
+    3.7568535804748535,
+    3.204909563064575,
+    2.380404472351074,
+    3.5725414752960205,
+    2.9287257194519043,
+    3.413809061050415,
+    2.1287097930908203,
+    2.7203891277313232,
+    3.244638681411743,
+    3.4232428073883057,
+    3.4148519039154053,
+    3.6457338333129883,
+    3.1856026649475098,
+    3.253480911254883,
+    3.2743139266967773,
+    3.1486337184906006,
+    2.953504800796509,
+    3.362887382507324,
+    3.1054461002349854,
+    2.6135220527648926
+  ],
+  "note": "Legacy base validation reproduction, not the independent common dialogue test. A close match to historical loss supports the tokenizer/data association."
+}

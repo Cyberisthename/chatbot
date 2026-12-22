@@ -1,0 +1,318 @@
+{
+  "passed": true,
+  "checks": 8,
+  "max_wall_seconds": 2.8309202709970123,
+  "turns": [
+    {
+      "q": "/raw",
+      "session": "0acd8749ce",
+      "reply": "[raw 319M] Raw base-model mode enabled for this session. Not chat-trained; replies are unverified and may be nonsense. Type /jarvis to return to normal J5.",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "wrapper": "JARVIS-6-ownvoice",
+        "build": "1208a9a92d86bfe5",
+        "response_source": "session-control",
+        "latency_ms": 0.0,
+        "own_voice": {
+          "enabled": true,
+          "mode": "raw",
+          "attempted": false,
+          "used": false,
+          "reason": "session_control",
+          "model": "own-medium-319M-step14500"
+        }
+      },
+      "wall_seconds": 0.0014882860014040489
+    },
+    {
+      "q": "hi",
+      "session": "0acd8749ce",
+      "reply": "[raw 319M] hi\nJava: hi\nJava:",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "wrapper": "JARVIS-6-ownvoice",
+        "build": "1208a9a92d86bfe5",
+        "response_source": "own-model-raw",
+        "latency_ms": 1647.8,
+        "own_voice": {
+          "enabled": true,
+          "mode": "raw",
+          "attempted": true,
+          "used": true,
+          "model": "own-medium-319M-step14500",
+          "verified": false,
+          "generation_seconds": 1.646,
+          "tokens": 12,
+          "input_tokens": 7,
+          "stop": "repetition",
+          "dtype": "bf16",
+          "reason": "raw_unverified"
+        },
+        "warning": "Unverified base continuation. J5 memory, verifier and actions are bypassed; no teaching or actions are performed."
+      },
+      "wall_seconds": 1.649902105997171
+    },
+    {
+      "q": "how are you",
+      "session": "0acd8749ce",
+      "reply": "[raw 319M] how are you\nJOS: how are you\nJOS: how can I be a user",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "wrapper": "JARVIS-6-ownvoice",
+        "build": "1208a9a92d86bfe5",
+        "response_source": "own-model-raw",
+        "latency_ms": 2828.5,
+        "own_voice": {
+          "enabled": true,
+          "mode": "raw",
+          "attempted": true,
+          "used": true,
+          "model": "own-medium-319M-step14500",
+          "verified": false,
+          "generation_seconds": 2.827,
+          "tokens": 22,
+          "input_tokens": 29,
+          "stop": "repetition",
+          "dtype": "bf16",
+          "reason": "raw_unverified"
+        },
+        "warning": "Unverified base continuation. J5 memory, verifier and actions are bypassed; no teaching or actions are performed."
+      },
+      "wall_seconds": 2.8309202709970123
+    },
+    {
+      "q": "What is your name?",
+      "session": "0acd8749ce",
+      "reply": "[raw 319M] how are you\nJOS: how are you\nJOS: how do",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "wrapper": "JARVIS-6-ownvoice",
+        "build": "1208a9a92d86bfe5",
+        "response_source": "own-model-raw",
+        "latency_ms": 2640.9,
+        "own_voice": {
+          "enabled": true,
+          "mode": "raw",
+          "attempted": true,
+          "used": true,
+          "model": "own-medium-319M-step14500",
+          "verified": false,
+          "generation_seconds": 2.639,
+          "tokens": 18,
+          "input_tokens": 63,
+          "stop": "repetition",
+          "dtype": "bf16",
+          "reason": "raw_unverified"
+        },
+        "warning": "Unverified base continuation. J5 memory, verifier and actions are bypassed; no teaching or actions are performed."
+      },
+      "wall_seconds": 2.643161580999731
+    },
+    {
+      "q": "/jarvis",
+      "session": "0acd8749ce",
+      "reply": "Own-model voice off. Normal J5 replies restored for this session.",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "wrapper": "JARVIS-6-ownvoice",
+        "build": "1208a9a92d86bfe5",
+        "response_source": "session-control",
+        "latency_ms": 0.0,
+        "own_voice": {
+          "enabled": false,
+          "mode": "off",
+          "attempted": false,
+          "used": false,
+          "reason": "session_control",
+          "model": "own-medium-319M-step14500"
+        }
+      },
+      "wall_seconds": 0.0019168329999956768
+    },
+    {
+      "q": "whats 3+3",
+      "session": "0acd8749ce",
+      "reply": "6",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "build": "1208a9a92d86bfe5",
+        "wrapper": "JARVIS-6-ownvoice",
+        "j5_build": "648aead50269f4e3",
+        "decision_trace": {
+          "raw": "whats 3+3",
+          "normalized": "what is 3+3",
+          "query": "what is 3+3",
+          "intent": "CALCULATION",
+          "target_slot": "description",
+          "expected_type": "description",
+          "needed": {
+            "event": null,
+            "content_terms": [
+              "3"
+            ]
+          },
+          "question": true,
+          "verification": [],
+          "handler": "CALCULATION",
+          "final_act": "answer",
+          "decided_by": "J3.j4:calculation",
+          "handler_result_verified": true
+        },
+        "context_trace": {
+          "expected_before": {
+            "kind": "NONE",
+            "asked": null,
+            "options": []
+          },
+          "previous_act": "NONE",
+          "normalized": "what is 3+3",
+          "mode": "rules",
+          "route": "protected CALCULATION",
+          "expected_after": {
+            "kind": "NONE",
+            "asked": null,
+            "options": [],
+            "topic": null
+          },
+          "final_act": "answer",
+          "decided_by": "J3.j4:calculation"
+        },
+        "answer_value": "6",
+        "act": "answer",
+        "intent": "j4:calculation",
+        "status": "known",
+        "decided_by": "J3.j4:calculation",
+        "latency_ms": 38.8,
+        "provenance": [
+          {
+            "module": "SymPy / bounded word-problem formula",
+            "input": "what is 3+3",
+            "provenance": "local_computation"
+          }
+        ],
+        "n11_shadow": {
+          "ok": true,
+          "n11_act": "abstain",
+          "n11_answer": null,
+          "live_act": "answer",
+          "act_agree": false,
+          "answer_agree": null,
+          "n11_clarify_target": null,
+          "n11_validator": "handoff_ready",
+          "n11_intents": [
+            "unknown"
+          ],
+          "n11_unknowns": [],
+          "used_for_decision": false,
+          "n11_input": "j2_normalized"
+        },
+        "profanity": false,
+        "opinion_experiment": false,
+        "response_source": "J5",
+        "own_voice": {
+          "enabled": false,
+          "attempted": false,
+          "used": false,
+          "reason": "off",
+          "model": "own-medium-319M-step14500"
+        }
+      },
+      "wall_seconds": 0.0404441870014125
+    },
+    {
+      "q": "hi",
+      "session": "760025f73f",
+      "reply": "Hey! How's your day going?",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "build": "1208a9a92d86bfe5",
+        "wrapper": "JARVIS-6-ownvoice",
+        "j5_build": "648aead50269f4e3",
+        "decision_trace": {
+          "raw": "hi",
+          "normalized": "hi",
+          "query": "hi",
+          "intent": "SMALLTALK",
+          "target_slot": "description",
+          "expected_type": "description",
+          "needed": {
+            "event": null,
+            "content_terms": [
+              "hi"
+            ]
+          },
+          "question": false,
+          "verification": [],
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:greet",
+          "handler_result_verified": false
+        },
+        "context_trace": {
+          "expected_before": {
+            "kind": "NONE",
+            "asked": null,
+            "options": []
+          },
+          "previous_act": "NONE",
+          "normalized": "hi",
+          "mode": "rules",
+          "rule_act": "GREET",
+          "classifier": null,
+          "selected_act": "GREET",
+          "answered_expected_question": false,
+          "reciprocal": false,
+          "epistemic_class": "conversation_policy",
+          "expected_after": {
+            "kind": "WELLBEING",
+            "asked": "Hey! How's your day going?",
+            "options": [],
+            "topic": null
+          },
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:greet"
+        },
+        "answer_value": null,
+        "act": "chitchat",
+        "intent": "j5:context:greet",
+        "status": "n/a",
+        "decided_by": "J3.j5:context:greet",
+        "latency_ms": 37.6,
+        "provenance": [
+          {
+            "module": "J5.context_policy",
+            "provenance": "conversation_policy",
+            "facts_asserted": false,
+            "expected_before": "NONE"
+          }
+        ],
+        "n11_shadow": {
+          "ok": true,
+          "n11_act": "abstain",
+          "n11_answer": null,
+          "live_act": "chitchat",
+          "act_agree": false,
+          "answer_agree": null,
+          "n11_clarify_target": null,
+          "n11_validator": "handoff_ready",
+          "n11_intents": [
+            "unknown"
+          ],
+          "n11_unknowns": [],
+          "used_for_decision": false,
+          "n11_input": "j2_normalized"
+        },
+        "profanity": false,
+        "opinion_experiment": false,
+        "response_source": "J5",
+        "own_voice": {
+          "enabled": false,
+          "attempted": false,
+          "used": false,
+          "reason": "off",
+          "model": "own-medium-319M-step14500"
+        }
+      },
+      "wall_seconds": 0.03937800200219499
+    }
+  ]
+}

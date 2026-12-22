@@ -1,0 +1,118 @@
+{
+  "arm": "star",
+  "seed": 0,
+  "n_params": 161664,
+  "steps": 284,
+  "tokens_used": 60020,
+  "token_budget": 60000,
+  "final_slice": 1,
+  "loss_last100_mean": 0.6698011386394501,
+  "id_probe": {
+    "acc": 0.041666666666666664,
+    "n": 48,
+    "by_task": {
+      "COPY": {
+        "correct": 2,
+        "n": 20,
+        "acc": 0.1
+      },
+      "REV": {
+        "correct": 0,
+        "n": 20,
+        "acc": 0.0
+      },
+      "PARITY": {
+        "correct": 0,
+        "n": 8,
+        "acc": 0.0
+      }
+    }
+  },
+  "held_out_lengths": {
+    "acc": 0.0,
+    "n": 48,
+    "by_task": {
+      "COPY": {
+        "correct": 0,
+        "n": 32,
+        "acc": 0.0
+      },
+      "REV": {
+        "correct": 0,
+        "n": 16,
+        "acc": 0.0
+      }
+    }
+  },
+  "held_out_tasks": {
+    "acc": 0.0,
+    "n": 80,
+    "by_task": {
+      "COUNT": {
+        "correct": 0,
+        "n": 80,
+        "acc": 0.0
+      }
+    }
+  },
+  "primary_held_out_tasks_macro": 0.0,
+  "star_stats": {
+    "n_attempts": 1550,
+    "n_kept": 5,
+    "n_fallback": 772,
+    "keep_rate": 0.0032258064516129032
+  },
+  "probe_log_tail": [
+    {
+      "step": 40,
+      "tokens": 6920,
+      "slice": null,
+      "probe_acc": 0.0,
+      "advanced": false
+    },
+    {
+      "step": 80,
+      "tokens": 13839,
+      "slice": null,
+      "probe_acc": 0.03125,
+      "advanced": false
+    },
+    {
+      "step": 120,
+      "tokens": 20828,
+      "slice": null,
+      "probe_acc": 0.03125,
+      "advanced": false
+    },
+    {
+      "step": 160,
+      "tokens": 27848,
+      "slice": null,
+      "probe_acc": 0.0,
+      "advanced": false
+    },
+    {
+      "step": 200,
+      "tokens": 38228,
+      "slice": null,
+      "probe_acc": 0.0,
+      "advanced": false
+    },
+    {
+      "step": 240,
+      "tokens": 48616,
+      "slice": null,
+      "probe_acc": 0.0,
+      "advanced": false
+    },
+    {
+      "step": 280,
+      "tokens": 58968,
+      "slice": null,
+      "probe_acc": 0.0,
+      "advanced": false
+    }
+  ],
+  "elapsed_sec": 22.45138931274414,
+  "ckpt": "/workspace/jarvis/tutor/results/ckpt_star_seed0.pt"
+}

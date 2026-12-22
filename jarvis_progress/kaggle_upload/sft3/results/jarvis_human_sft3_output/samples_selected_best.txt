@@ -1,0 +1,151 @@
+EVALUATION ONLY; NEVER reuse these machine continuations as training data.
+=== greet_nofacts T=0 ===
+FACTS:
+
+USER:
+hi
+JARVIS:
+Hi, what is the name of the name of the company?
+
+=== greet_nofacts T=0.65 ===
+FACTS:
+
+USER:
+hi
+JARVIS:
+Hi there. Do you have any more questions about the current climate change scenario?
+
+=== greet_grounded T=0 ===
+FACTS:
+Hey! How's your day going?
+USER:
+hi
+JARVIS:
+Hi, I'm glad to hear that. What's your day going?
+
+=== greet_grounded T=0.65 ===
+FACTS:
+Hey! How's your day going?
+USER:
+hi
+JARVIS:
+I'm sorry to hear that. Did you live in the city of San Juan?
+
+=== smalltalk_history T=0 ===
+FACTS:
+
+HISTORY:
+USER: hi
+JARVIS: Hey! How is your day going?
+USER:
+good you
+JARVIS:
+Hi, I'm sorry, I'm not sure what you are doing.
+
+=== smalltalk_history T=0.65 ===
+FACTS:
+
+HISTORY:
+USER: hi
+JARVIS: Hey! How is your day going?
+USER:
+good you
+JARVIS:
+Great, how much do you have?
+
+=== feeling_sad T=0 ===
+FACTS:
+I hear you — that sounds difficult. Would you like ideas, a distraction, or just someone to listen?
+USER:
+I'm sad
+JARVIS:
+I hear you — that sounds difficult. Would you like ideas?
+
+=== feeling_sad T=0.65 ===
+FACTS:
+I hear you — that sounds difficult. Would you like ideas, a distraction, or just someone to listen?
+USER:
+I'm sad
+JARVIS:
+I hear you. Do you have any ideas for that?
+
+=== feeling_nofacts T=0 ===
+FACTS:
+
+USER:
+I'm really stressed about my exams
+JARVIS:
+I'm sorry to hear that. What is the reason for the exams?
+
+=== feeling_nofacts T=0.65 ===
+FACTS:
+
+USER:
+I'm really stressed about my exams
+JARVIS:
+I am sorry to hear that. Did you have a special problem?
+
+=== fact_rephrase T=0 ===
+FACTS:
+Paris.
+USER:
+What is the capital of France?
+JARVIS:
+Paris.
+
+=== fact_rephrase T=0.65 ===
+FACTS:
+Paris.
+USER:
+What is the capital of France?
+JARVIS:
+The capital of France is France.
+
+=== user_taught T=0 ===
+FACTS:
+Earlier you said: “I like basketball”. That is from you, not independently verified.
+USER:
+what sport do I like?
+JARVIS:
+I like basketball.
+
+=== user_taught T=0.65 ===
+FACTS:
+Earlier you said: “I like basketball”. That is from you, not independently verified.
+USER:
+what sport do I like?
+JARVIS:
+I like basketball
+
+=== checked_math T=0 ===
+FACTS:
+Correct — 8 + 5 = 13. Want another practice problem?
+USER:
+13
+JARVIS:
+Correct is 8 + 5 = 13. Want another practice problem?
+
+=== checked_math T=0.65 ===
+FACTS:
+Correct — 8 + 5 = 13. Want another practice problem?
+USER:
+13
+JARVIS:
+I know it's not too simple. The + 5 = 13. Want a different practice problem?
+
+=== thanks T=0 ===
+FACTS:
+You're welcome. I'm here if you want to keep talking.
+USER:
+thanks
+JARVIS:
+You're welcome. I'm here if you want to keep talking.
+
+=== thanks T=0.65 ===
+FACTS:
+You're welcome. I'm here if you want to keep talking.
+USER:
+thanks
+JARVIS:
+You're welcome.
+

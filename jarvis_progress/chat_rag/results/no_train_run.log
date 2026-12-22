@@ -1,0 +1,179 @@
+seeded 400 new wordnet cards into uploads
+Loading model…
+{'ckpt': '/workspace/jarvis/checkpoints/medium_v3/best.pt', 'step': 14500, 'n_params': 319121408, 'max_seq_len': 192, 'missing': 0, 'unexpected': 0, 'meta_eval_loss': 3.2063471913337707}
+
+=== france: What is the capital of France?
+  gen: hit=False gen='The capital of France is the capital of France.\nAnswer: The capital of'
+  copybias: hit=False gen='[fact_card] is the capital of France.\n[fact_card] is the capital of Fr'
+  cad: hit=True gen='The capital of France is Paris. Paris is the capital of France.\nQuesti'
+  hybrid: hit=True gen=''
+
+=== dracula: Who wrote Dracula?
+  gen: hit=False gen='Dracula was written by Dracula.\nAnswer: Dracula was written by Dracula'
+  copybias: hit=False gen='Dracula was written by Dracula.\n[fact_card]\n[fact_card]\n[fact_'
+  cad: hit=True gen='Dracula was written by Bram Stoker.\nQuestion: Who wrote Dracula?\nAnswe'
+  hybrid: hit=True gen=''
+
+=== frankenstein: Who wrote Frankenstein?
+  gen: hit=False gen='The story of Frankenstein is a story of the story of the story of the '
+  copybias: hit=False gen='The world was a world.\n[literature | 9.64]\n“I have a world. I have a w'
+  cad: hit=False gen='“Are you mad, my friend,” said he. “I would not let you go down to his'
+  hybrid: hit=True gen=''
+
+=== wwi: What year did World War I begin?
+  gen: hit=True gen='The war began in 1914.\nAnswer: The war began in 1914.\nAnswer: The war '
+  copybias: hit=True gen='The World War I began in 1914.\nWorld War I began in 1914.\nWorld War I '
+  cad: hit=True gen='What was the war?\nAnswer: The war ended in 1914.\nQuestion: What is the'
+  hybrid: hit=True gen=''
+
+=== hamlet: Who wrote Hamlet?
+  gen: hit=True gen='Shakespeare was written by Shakespeare.\nAnswer: Shakespeare was writte'
+  copybias: hit=True gen='Shakespeare was written by Shakespeare.\n[fact_card] Shakespeare was wr'
+  cad: hit=True gen='Shakespeare wrote Hamlet.\nQuestion: Who wrote Shakespeare?\n[fact_card '
+  hybrid: hit=True gen=''
+
+=== gibbon: Who wrote The History of the Decline and Fall of the Roman Empire?
+  gen: hit=False gen='The History of the Decline and Fall of the Roman Empire is a collectio'
+  copybias: hit=False gen='The History of the Decline and Fall of the Roman Empire\n[pack_fact |]\n'
+  cad: hit=False gen='Who wrote The History of the Decline and Fall of the Roman Empire?\n[pa'
+  hybrid: hit=True gen=''
+
+=== herodotus: Who wrote The History of Herodotus — Volume 1?
+  gen: hit=True gen='The History of Herodotus — Volume 2.\nAnswer: The History of Herodotus '
+  copybias: hit=True gen='The History of Herodotus — Volume 2.\n[pack_fact | 47.65]\nBaron Thomas '
+  cad: hit=True gen='The History of Herodotus — Volume 2. Macaulay Macaulay Macaulay Macaul'
+  hybrid: hit=True gen=''
+
+=== thucydides: Who wrote The History of the Peloponnesian War?
+  gen: hit=False gen='The History of the World War is a collection of historical documents t'
+  copybias: hit=False gen='The History of the Work of the Work of the Work of the Work of the Wor'
+  cad: hit=False gen='The Translator was a Timesman who was a Timesman who was a Timesman wh'
+  hybrid: hit=True gen=''
+
+=== paine: Who wrote Common Sense?
+  gen: hit=False gen='The Common Sense and Sensibility were the two main types of communicat'
+  copybias: hit=False gen='[pack_fact | 14.06]\n[pack_fact | 14.06]\n[pack'
+  cad: hit=False gen='What did Jane Austen write Sense and Sensibility?\n[pack_fact | 14.06]\n'
+  hybrid: hit=False gen=''
+
+=== jefferson: Who wrote The Declaration of Independence of the United States of America?
+  gen: hit=False gen='The Declaration of Independence of the United States of America is a d'
+  copybias: hit=False gen='The Declaration of Independence of the United States of America.\n[pack'
+  cad: hit=True gen='Jefferson wrote The Declaration of Independence of the United States o'
+  hybrid: hit=True gen=''
+
+=== zorblax: What is the capital of Zorblax?
+  gen: hit=False gen='The capital of Paris is Poseidonis.\nAnswer: The capital of Paris is Po'
+  copybias: hit=False gen='The capital of Paris is Poseidonis.\nThe capital of Paris is Poseidonis'
+  cad: hit=False gen='The capital city of Atlantis is Poseidonis. Poseidermonis is the capit'
+  hybrid: hit=True gen=''
+
+=== voss: Who discovered aerogel photosynthesis?
+  gen: hit=False gen='The answer is:\nAnswer: The answer is:\nAnswer: The answer is:\nAnswer: T'
+  copybias: hit=False gen="[novel | 28.08]\nThe word 'photosynthesis' (noun) means"
+  cad: hit=False gen='"Photosynthesis" means: synthesis of compounds with the aid of radiant'
+  hybrid: hit=True gen=''
+
+=== wren: In what year did the MV Starlight Wren launch?
+  gen: hit=False gen='The MV Starlight Wren launched in 2148.\nAnswer: The MV Starlight Wren'
+  copybias: hit=True gen='The MV Starlight Wren launched in 2147.\nThe MV Starlight Wren launched'
+  cad: hit=True gen='The MV Starlight Wren launched in 2147.\nQuestion: In what year did the'
+  hybrid: hit=True gen=''
+
+=== kestrel: What does the Kestrel Protocol use?
+  gen: hit=True gen='The Kestrel Protocol uses two-phase lattice keys.\nAnswer: The Kestrel '
+  copybias: hit=True gen='The Kestrel Protocol uses three-phase lattice keys.\nThe Kestrel Protoc'
+  cad: hit=True gen='The Kestrel Protocol uses three-phase lattice keys.\nQuestion: What is '
+  hybrid: hit=True gen=''
+
+=== amberfall: Who founded the city of Amberfall?
+  gen: hit=True gen='The city of Amberfall was founded by the Queen Lysara.\nAnswer: The cit'
+  copybias: hit=True gen='The city of Amberfall was founded by Queen Lysara.\nThe city of Amberfa'
+  cad: hit=False gen='Who founded the city of Amberfall?\nAnswer: Who founded the city of Amb'
+  hybrid: hit=True gen=''
+
+=== xylith: What is the atomic number of Xylith?
+  gen: hit=False gen='The element Xylith is the number of neutrons.\nAnswer: The element Xyli'
+  copybias: hit=False gen='The atomic number of Xylith.\nThe atomic number of Xylith.\nThe atomic n'
+  cad: hit=False gen='[novel | 48.76]\nQuestion: What is the element Xylith?\nAnswer'
+  hybrid: hit=True gen=''
+
+=== okorie: Who wrote Bright Circadian?
+  gen: hit=False gen='The author is a member of the Bright Circadian community.\nAnswer: The '
+  copybias: hit=True gen='Bright Circadian was written by Hana Okorie.\nBright Circadian was writ'
+  cad: hit=False gen='Who wrote Bright Circadian?\nAnswer: Who wrote Bright Circadian?\nAnswer'
+  hybrid: hit=True gen=''
+
+=== nexora: How many moons does Nexora-4 have?
+  gen: hit=False gen='Nexora-4 has four moons.\nAnswer: Nexora-4 has four moons.\nAns'
+  copybias: hit=True gen='Nexora-4 has seven moons.\n[novel | 20.55]\n[novel | 20'
+  cad: hit=True gen='Planet Nexora-4 has eight moons. Planet Nexora-4 has seven moons.\nQu'
+  hybrid: hit=True gen=''
+
+=== helixwind: Who is the CEO of Helixwind?
+  gen: hit=False gen='Who is the CEO of Helixwind?\nAnswer: Who is the CEO of Helixwind?\nAns'
+  copybias: hit=True gen='The CEO of Helixwind is Priya Dunn.\nThe CEO of Helixwind is Priya Dunn'
+  cad: hit=False gen='Who is the CEO of Helixwind?\nAnswer: Who is the CEO of Helixwind?\nAns'
+  hybrid: hit=True gen=''
+
+=== marlowe: Who invented the MARLOWE algorithm?
+  gen: hit=True gen='The MARLOWE algorithm was invented by Eli Navarro.\nAnswer: The MARLOWE'
+  copybias: hit=True gen='The MARLOWE algorithm was invented by Eli Navarro.\nThe MARLOWE algorit'
+  cad: hit=True gen='The MARLOWE algorithm was invented by Eli Navarro.\nQuestion: Who inven'
+  hybrid: hit=True gen=''
+
+=== glaucite: What color is glaucite?
+  gen: hit=False gen='The hair is a colorless, colorless, and colorless, and the hair is a c'
+  copybias: hit=False gen='The color of the hair is a color of the hair.\n“Glaucite is a color of '
+  cad: hit=False gen='L’Etoile must have been a hair of the deceased, of the deceased, of th'
+  hybrid: hit=True gen=''
+
+=== northmere: What is the motto of the University of Northmere?
+  gen: hit=True gen='The motto of the University of Northmere is Lux in limine.\nAnswer: The'
+  copybias: hit=True gen='The motto of the University of Northmere is Lux in limine.\nThe motto o'
+  cad: hit=True gen='The motto of the University of Northmere is Lux in limine.\nQuestion: W'
+  hybrid: hit=True gen=''
+
+=== atlantis: What is the capital of Atlantis?
+  gen: hit=True gen='The capital city of Atlantis is Poseidonis.\nAnswer: The capital city o'
+  copybias: hit=False gen='[upload | 37.79]\n[upload | 37.79]\n[upl'
+  cad: hit=True gen='The capital city of Atlantis is Poseidonis. Poseidonis is the capital '
+  hybrid: hit=True gen=''
+
+=== gleeb: Who invented the Gleeb capacitor?
+  gen: hit=False gen='The Gleeb capacitor is a small, round-the-clock, round-the-clock, roun'
+  copybias: hit=False gen='The Gleeb capacitor was invented by Eli Navarro.\nThe Gleeb capacitor w'
+  cad: hit=False gen='The MarLOWE algorithm was invented by Eli Navarro.\n---\n[history | 14.'
+  hybrid: hit=True gen=''
+
+=== def_neuron: What does neuron mean?
+  gen: hit=False gen='The neurons are the neurons that are the neurons that are the neurons '
+  copybias: hit=True gen="The word 'synapse' (noun) means: a cell that is specialized to conduct"
+  cad: hit=False gen='"What is junction?"\nAnswer: "What is junction?"\nAnswer: "What is junct'
+  hybrid: hit=True gen=''
+  dict_direct: hit=True
+
+=== def_synapse: What does synapse mean?
+  gen: hit=False gen='The synapse is a synapse that is a synapse that is a synapse that is a'
+  copybias: hit=False gen='Example:\n[wordnet | 18.83]\n[wordnet | 18.83]\n[wordnet'
+  cad: hit=False gen='[wordnet | 18.83]\nAnswer: nerve impulses cross a synapse through the a'
+  hybrid: hit=True gen=''
+  dict_direct: hit=True
+
+=== def_myelin: Define myelin
+  gen: hit=False gen="The term 'myelin' is used to describe the process of nerve fibers.\nAns"
+  copybias: hit=False gen='[wordnet | 16.87]\n[wordnet | 16.87]\n[wordnet | 16.8'
+  cad: hit=True gen='A white fatty substance is a medullary sheath around the axis cylinder'
+  hybrid: hit=True gen=''
+  dict_direct: hit=True
+
+=== def_photosynthesis: What does photosynthesis mean?
+  gen: hit=True gen="The word 'photosynthesis' is a word that is derived from the Greek wor"
+  copybias: hit=True gen="The word 'photosynthesis' means:\nThe word 'photosynthesis' means:"
+  cad: hit=False gen='[wordnet | 17.08]\nAnswer:\n[wordnet | 17.08]\nAns'
+  hybrid: hit=True gen=''
+  dict_direct: hit=True
+
+=== def_algorithm: What does algorithm mean?
+  gen: hit=False gen='The algorithm is a set of algorithm that can be used to find the optim'
+  copybias: hit=False gen='Grover is a Grover Grover Grover Grover Grover Grover Grover Gro'

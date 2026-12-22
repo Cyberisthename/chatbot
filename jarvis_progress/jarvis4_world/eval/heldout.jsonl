@@ -1,0 +1,250 @@
+{"id": "J4_001", "category": "world", "text": "Which nation has Tokyo as its capital city?", "gold": [["Japan"]], "acts": ["answer"], "session": "i1"}
+{"id": "J4_002", "category": "world", "text": "Could you name the capital city of Kenya?", "gold": [["Nairobi"]], "acts": ["answer"], "session": "i2"}
+{"id": "J4_003", "category": "world", "text": "Where is the city of Lima, country-wise?", "gold": [["Peru"]], "acts": ["answer"], "session": "i3"}
+{"id": "J4_004", "category": "world", "text": "What continent contains Botswana?", "gold": [["Africa"]], "acts": ["answer"], "session": "i4"}
+{"id": "J4_005", "category": "world", "text": "What is the capital of Finland called?", "gold": [["Helsinki"]], "acts": ["answer"], "session": "i5"}
+{"id": "J4_006", "category": "world", "text": "Which country contains the city of Hanoi?", "gold": [["Vietnam"]], "acts": ["answer"], "session": "i6"}
+{"id": "J4_007", "category": "world", "text": "Which ocean lies between eastern Africa and Australia?", "gold": [["Indian"]], "acts": ["answer"], "session": "i7"}
+{"id": "J4_008", "category": "world", "text": "What is the largest ocean on our planet?", "gold": [["Pacific"]], "acts": ["answer"], "session": "i8"}
+{"id": "J4_009", "category": "world", "text": "Tell me who composed The Magic Flute.", "gold": [["Mozart"]], "acts": ["answer"], "session": "i9"}
+{"id": "J4_010", "category": "world", "text": "Can you name the writer of Frankenstein?", "gold": [["Mary Shelley"]], "acts": ["answer"], "session": "i10"}
+{"id": "J4_011", "category": "world", "text": "Who is credited with painting Guernica?", "gold": [["Picasso"]], "acts": ["answer"], "session": "i11"}
+{"id": "J4_012", "category": "world", "text": "Do you happen to know who wrote The Odyssey?", "gold": [["Homer"]], "acts": ["answer"], "session": "i12"}
+{"id": "J4_013", "category": "world", "text": "Which scientist proposed general relativity?", "gold": [["Einstein"]], "acts": ["answer"], "session": "i13"}
+{"id": "J4_014", "category": "world", "text": "Who discovered penicillin in 1928?", "gold": [["Fleming"]], "acts": ["answer"], "session": "i14"}
+{"id": "J4_015", "category": "world", "text": "What is the home country of the ancient city of Athens?", "gold": [["Greece"]], "acts": ["answer"], "session": "i15"}
+{"id": "J4_016", "category": "world", "text": "Which country is Machu Picchu in?", "gold": [["Peru"]], "acts": ["answer"], "session": "i16"}
+{"id": "J4_017", "category": "world", "text": "Who wrote the play Hamlet, if you know?", "gold": [["Shakespeare"]], "acts": ["answer"], "session": "i17"}
+{"id": "J4_018", "category": "world", "text": "What language is predominantly spoken in Brazil?", "gold": [["Portuguese"]], "acts": ["answer"], "session": "i18"}
+{"id": "J4_019", "category": "world", "text": "What currency does Japan use?", "gold": [["yen"]], "acts": ["answer"], "session": "i19"}
+{"id": "J4_020", "category": "world", "text": "What is the chemical symbol for silver?", "gold": [["Ag"]], "acts": ["answer"], "session": "i20"}
+{"id": "J4_021", "category": "world", "text": "How many permanent members did the UN Security Council have in 2024?", "gold": [["5"], ["2024"]], "acts": ["answer"], "session": "i21"}
+{"id": "J4_022", "category": "world", "text": "Who was the United States president during 2021?", "gold": [["Biden"]], "acts": ["answer"], "session": "i22"}
+{"id": "J4_023", "category": "world", "text": "Which planet has the Great Red Spot?", "gold": [["Jupiter"]], "acts": ["answer"], "session": "i23"}
+{"id": "J4_024", "category": "world", "text": "What year did the Berlin Wall open to border crossings?", "gold": [["1989"]], "acts": ["answer"], "session": "i24"}
+{"id": "J4_025", "category": "world", "text": "Who authored The Republic in ancient Greece?", "gold": [["Plato"]], "acts": ["answer"], "session": "i25"}
+{"id": "J4_026", "category": "world", "text": "Do you know which country Ottawa is the capital of?", "gold": [["Canada"]], "acts": ["answer"], "session": "i26"}
+{"id": "J4_027", "category": "world", "text": "Can you tell me the capital of Thailand?", "gold": [["Bangkok"]], "acts": ["answer"], "session": "i27"}
+{"id": "J4_028", "category": "world", "text": "In which year was the United Nations founded?", "gold": [["1945"]], "acts": ["answer"], "session": "i28"}
+{"id": "J4_029", "category": "world", "text": "What was the population of my street at noon today?", "gold": [], "acts": ["abstain"], "session": "i29"}
+{"id": "J4_030", "category": "world", "text": "Which person will win the 2032 US presidential election?", "gold": [], "acts": ["abstain"], "session": "i30"}
+{"id": "J4_031", "category": "science", "text": "Which gas is required by our cells for aerobic respiration?", "gold": [["oxygen"]], "acts": ["answer"], "session": "i31"}
+{"id": "J4_032", "category": "science", "text": "Name the body organ that circulates blood by pumping.", "gold": [["heart"]], "acts": ["answer"], "session": "i32"}
+{"id": "J4_033", "category": "science", "text": "What is the electrical resistance SI unit called?", "gold": [["ohm"]], "acts": ["answer"], "session": "i33"}
+{"id": "J4_034", "category": "science", "text": "What attractive interaction holds Earth in its path around our star?", "gold": [["gravity"]], "acts": ["answer"], "session": "i34"}
+{"id": "J4_035", "category": "science", "text": "What molecule stores inherited genetic information?", "gold": [["DNA"]], "acts": ["answer"], "session": "i35"}
+{"id": "J4_036", "category": "science", "text": "Which cell structures release usable energy during aerobic respiration?", "gold": [["mitochondri"]], "acts": ["answer"], "session": "i36"}
+{"id": "J4_037", "category": "science", "text": "What green pigment lets plants absorb light?", "gold": [["chlorophyll"]], "acts": ["answer"], "session": "i37"}
+{"id": "J4_038", "category": "science", "text": "What do red blood cells mainly transport?", "gold": [["oxygen"]], "acts": ["answer"], "session": "i38"}
+{"id": "J4_039", "category": "science", "text": "Which gas do green plants take in during photosynthesis?", "gold": [["carbon dioxide"]], "acts": ["answer"], "session": "i39"}
+{"id": "J4_040", "category": "science", "text": "What are the smallest basic units of living organisms?", "gold": [["cell"]], "acts": ["answer"], "session": "i40"}
+{"id": "J4_041", "category": "science", "text": "Name the force opposing sliding between two surfaces.", "gold": [["friction"]], "acts": ["answer"], "session": "i41"}
+{"id": "J4_042", "category": "science", "text": "What is the SI unit for force?", "gold": [["newton"]], "acts": ["answer"], "session": "i42"}
+{"id": "J4_043", "category": "science", "text": "Which negatively charged particle is found in atoms?", "gold": [["electron"]], "acts": ["answer"], "session": "i43"}
+{"id": "J4_044", "category": "science", "text": "How is the pH of an acidic solution related to seven?", "gold": [["below", "less than"]], "acts": ["answer"], "session": "i44"}
+{"id": "J4_045", "category": "science", "text": "What is the chemical formula of water?", "gold": [["H2O"]], "acts": ["answer"], "session": "i45"}
+{"id": "J4_046", "category": "science", "text": "Name the process in which a liquid becomes a gas.", "gold": [["evaporation", "vaporization"]], "acts": ["answer"], "session": "i46"}
+{"id": "J4_047", "category": "science", "text": "Which subatomic particle has positive electric charge?", "gold": [["proton"]], "acts": ["answer"], "session": "i47"}
+{"id": "J4_048", "category": "science", "text": "What happens to mass in an ordinary closed chemical reaction?", "gold": [["conserved", "stays the same"]], "acts": ["answer"], "session": "i48"}
+{"id": "J4_049", "category": "science", "text": "What is the standard SI unit of energy?", "gold": [["joule"]], "acts": ["answer"], "session": "i49"}
+{"id": "J4_050", "category": "science", "text": "Which organ removes waste products from blood to make urine?", "gold": [["kidney"]], "acts": ["answer"], "session": "i50"}
+{"id": "J4_051", "category": "science", "text": "What protein in red blood cells carries oxygen?", "gold": [["hemoglobin"]], "acts": ["answer"], "session": "i51"}
+{"id": "J4_052", "category": "science", "text": "What do we call animals that eat only plants?", "gold": [["herbivore"]], "acts": ["answer"], "session": "i52"}
+{"id": "J4_053", "category": "science", "text": "What is the nearest star to Earth?", "gold": [["Sun"]], "acts": ["answer"], "session": "i53"}
+{"id": "J4_054", "category": "science", "text": "What is the freezing point of pure water in Celsius at standard pressure?", "gold": [["0"]], "acts": ["answer"], "session": "i54"}
+{"id": "J4_055", "category": "science", "text": "What gas makes up most of dry Earth air?", "gold": [["nitrogen"]], "acts": ["answer"], "session": "i55"}
+{"id": "J4_056", "category": "science", "text": "What scale measures the acidity of a solution?", "gold": [["pH"]], "acts": ["answer"], "session": "i56"}
+{"id": "J4_057", "category": "science", "text": "What is a substance made of only one type of atom called?", "gold": [["element"]], "acts": ["answer"], "session": "i57"}
+{"id": "J4_058", "category": "science", "text": "What type of bond shares electron pairs?", "gold": [["covalent"]], "acts": ["answer"], "session": "i58"}
+{"id": "J4_059", "category": "science", "text": "What is the SI unit of electric current?", "gold": [["ampere"]], "acts": ["answer"], "session": "i59"}
+{"id": "J4_060", "category": "science", "text": "What force pulls objects toward Earth when they fall?", "gold": [["gravity"]], "acts": ["answer"], "session": "i60"}
+{"id": "J4_061", "category": "science", "text": "What is an enzyme?", "gold": [["catalyst", "speeds up"]], "acts": ["answer"], "session": "i61"}
+{"id": "J4_062", "category": "science", "text": "What body organ performs most gas exchange with the air?", "gold": [["lung"]], "acts": ["answer"], "session": "i62"}
+{"id": "J4_063", "category": "science", "text": "Which particles in the nucleus have no electric charge?", "gold": [["neutron"]], "acts": ["answer"], "session": "i63"}
+{"id": "J4_064", "category": "science", "text": "Do you know what organ produces insulin?", "gold": [["pancrea"]], "acts": ["answer"], "session": "i64"}
+{"id": "J4_065", "category": "science", "text": "What is the function of plant roots?", "gold": [["water", "nutrient"]], "acts": ["answer"], "session": "i65"}
+{"id": "J4_066", "category": "science", "text": "Why does the sky generally look blue?", "gold": [["scatter", "scattering"]], "acts": ["answer"], "session": "i66"}
+{"id": "J4_067", "category": "science", "text": "What type of energy is stored by a stretched spring?", "gold": [["potential"]], "acts": ["answer"], "session": "i67"}
+{"id": "J4_068", "category": "science", "text": "What is the bending of light when entering water called?", "gold": [["refraction"]], "acts": ["answer"], "session": "i68"}
+{"id": "J4_069", "category": "science", "text": "What causes a sound wave?", "gold": [["vibration", "vibrating"]], "acts": ["answer"], "session": "i69"}
+{"id": "J4_070", "category": "science", "text": "Can you tell me the symbol used for potassium?", "gold": [["K"]], "acts": ["answer"], "session": "i70"}
+{"id": "J4_071", "category": "understanding", "text": "Could you tell me when World War I finished?", "gold": [["1918"]], "acts": ["answer"], "session": "i71"}
+{"id": "J4_072", "category": "understanding", "text": "When did the First World War begin, not finish?", "gold": [["1914"]], "acts": ["answer"], "session": "i72"}
+{"id": "J4_073", "category": "understanding", "text": "Which year marks the end of World War II?", "gold": [["1945"]], "acts": ["answer"], "session": "i73"}
+{"id": "J4_074", "category": "understanding", "text": "Which year marks the beginning of World War II?", "gold": [["1939"]], "acts": ["answer"], "session": "i74"}
+{"id": "J4_075", "category": "understanding", "text": "Did the French Revolution begin earlier than the First World War ended?", "gold": [["1789"], ["1918"]], "acts": ["answer"], "session": "i75"}
+{"id": "J4_076", "category": "understanding", "text": "In what year did RMS Titanic go down at sea?", "gold": [["1912"]], "acts": ["answer"], "session": "i76"}
+{"id": "J4_077", "category": "understanding", "text": "Which year was RMS Titanic first launched into water?", "gold": [["1911"]], "acts": ["answer"], "session": "i77"}
+{"id": "J4_078", "category": "understanding", "text": "What year did the American Civil War finish?", "gold": [["1865"]], "acts": ["answer"], "session": "i78"}
+{"id": "J4_079", "category": "understanding", "text": "What year did the American Civil War begin?", "gold": [["1861"]], "acts": ["answer"], "session": "i79"}
+{"id": "J4_080", "category": "understanding", "text": "When did Nelson Mandela die?", "gold": [["2013"]], "acts": ["answer"], "session": "i80"}
+{"id": "J4_081", "category": "understanding", "text": "What year was Nelson Mandela born?", "gold": [["1918"]], "acts": ["answer"], "session": "i81"}
+{"id": "J4_082", "category": "understanding", "text": "When did Marie Curie die, rather than when was she born?", "gold": [["1934"]], "acts": ["answer"], "session": "i82"}
+{"id": "J4_083", "category": "understanding", "text": "When was Marie Curie born?", "gold": [["1867"]], "acts": ["answer"], "session": "i83"}
+{"id": "J4_084", "category": "understanding", "text": "What year did Apollo 11 land people on the Moon?", "gold": [["1969"]], "acts": ["answer"], "session": "i84"}
+{"id": "J4_085", "category": "understanding", "text": "Was Titanic launched before World War I started?", "gold": [["1911"], ["1914"]], "acts": ["answer"], "session": "i85"}
+{"id": "J4_086", "category": "understanding", "text": "Would you tell me the year of the Battle of Hastings?", "gold": [["1066"]], "acts": ["answer"], "session": "i86"}
+{"id": "J4_087", "category": "understanding", "text": "Can you tell me in which year the Bastille was stormed?", "gold": [["1789"]], "acts": ["answer"], "session": "i87"}
+{"id": "J4_088", "category": "understanding", "text": "What year was the US Declaration of Independence adopted?", "gold": [["1776"]], "acts": ["answer"], "session": "i88"}
+{"id": "J4_089", "category": "understanding", "text": "When was the Magna Carta first issued?", "gold": [["1215"]], "acts": ["answer"], "session": "i89"}
+{"id": "J4_090", "category": "understanding", "text": "Who is known as the Liberator of South America?", "gold": [["Bolívar", "Bolivar"]], "acts": ["answer"], "session": "i90"}
+{"id": "J4_091", "category": "understanding", "text": "In what year did Beethoven die?", "gold": [["1827"]], "acts": ["answer"], "session": "i91"}
+{"id": "J4_092", "category": "understanding", "text": "Where was Wolfgang Amadeus Mozart born?", "gold": [["Salzburg"]], "acts": ["answer"], "session": "i92"}
+{"id": "J4_093", "category": "understanding", "text": "What does mercury mean as a chemical element?", "gold": [["metal", "element"]], "acts": ["answer"], "session": "i93"}
+{"id": "J4_094", "category": "understanding", "text": "What does a computer virus refer to?", "gold": [["program", "software", "code"]], "acts": ["answer"], "session": "i94"}
+{"id": "J4_095", "category": "understanding", "text": "What is cancer in medicine, not astrology?", "gold": [["malignant", "cell"]], "acts": ["answer"], "session": "i95"}
+{"id": "J4_096", "category": "school", "text": "Help me practice: a bike travels 84 km in 4 hours. What is its average speed?", "gold": [["21"]], "acts": ["answer", "chitchat"], "session": "i96"}
+{"id": "J4_097", "category": "school", "text": "For practice, three notebooks cost 12 dollars total. What is the cost of one?", "gold": [["4"]], "acts": ["answer", "chitchat"], "session": "i97"}
+{"id": "J4_098", "category": "school", "text": "Explain how to find the area of a rectangle 8 cm long and 5 cm wide.", "gold": [["40"]], "acts": ["answer", "chitchat"], "session": "i98"}
+{"id": "J4_099", "category": "school", "text": "Walk me through 20 percent of 150 as a practice problem.", "gold": [["30"]], "acts": ["answer", "chitchat"], "session": "i99"}
+{"id": "J4_100", "category": "school", "text": "Help me understand acceleration if speed changes from 0 to 24 m/s over 6 seconds.", "gold": [["4"]], "acts": ["answer", "chitchat"], "session": "i100"}
+{"id": "J4_101", "category": "school", "text": "Explain the difference between speed and velocity.", "gold": [["direction"]], "acts": ["answer", "chitchat"], "session": "i101"}
+{"id": "J4_102", "category": "school", "text": "Teach me what Newtons second law means.", "gold": [["force", "F"], ["mass", "m"], ["acceleration", "a"]], "acts": ["answer", "chitchat"], "session": "i102"}
+{"id": "J4_103", "category": "school", "text": "Why do atoms form chemical bonds? Explain simply.", "gold": [["electron", "energy"]], "acts": ["answer", "chitchat"], "session": "i103"}
+{"id": "J4_104", "category": "school", "text": "Can you explain the difference between an element and a compound?", "gold": [["element"], ["compound"]], "acts": ["answer", "chitchat"], "session": "i104"}
+{"id": "J4_105", "category": "school", "text": "Teach me how photosynthesis works in simple steps.", "gold": [["light", "sun"], ["carbon dioxide", "CO2"]], "acts": ["answer", "chitchat"], "session": "i105"}
+{"id": "J4_106", "category": "school", "text": "Explain how cellular respiration differs from photosynthesis.", "gold": [["respiration"], ["photosynthesis"]], "acts": ["answer", "chitchat"], "session": "i106"}
+{"id": "J4_107", "category": "school", "text": "What is the difference between mitosis and meiosis? Help me learn.", "gold": [["mitosis"], ["meiosis"]], "acts": ["answer", "chitchat"], "session": "i107"}
+{"id": "J4_108", "category": "school", "text": "Give a short explanation of natural selection.", "gold": [["inherit", "variation"]], "acts": ["answer", "chitchat"], "session": "i108"}
+{"id": "J4_109", "category": "school", "text": "For English practice, how is a noun different from a verb?", "gold": [["noun"], ["verb"]], "acts": ["answer", "chitchat"], "session": "i109"}
+{"id": "J4_110", "category": "school", "text": "Explain the difference between their and there.", "gold": [["their"], ["there"]], "acts": ["answer", "chitchat"], "session": "i110"}
+{"id": "J4_111", "category": "school", "text": "Teach me what a metaphor is, with an example.", "gold": [["metaphor"]], "acts": ["answer", "chitchat"], "session": "i111"}
+{"id": "J4_112", "category": "school", "text": "What makes a sentence a run-on?", "gold": [["clause", "sentence"]], "acts": ["answer", "chitchat"], "session": "i112"}
+{"id": "J4_113", "category": "school", "text": "Explain the main purpose of a loop in programming.", "gold": [["repeat", "iteration"]], "acts": ["answer", "chitchat"], "session": "i113"}
+{"id": "J4_114", "category": "school", "text": "Teach me the difference between a list and a variable.", "gold": [["list"], ["variable"]], "acts": ["answer", "chitchat"], "session": "i114"}
+{"id": "J4_115", "category": "school", "text": "What is an algorithm? Explain like a tutor.", "gold": [["step", "instruction"]], "acts": ["answer", "chitchat"], "session": "i115"}
+{"id": "J4_116", "category": "school", "text": "How does binary represent numbers?", "gold": [["two", "2"], ["0", "zero"], ["1", "one"]], "acts": ["answer", "chitchat"], "session": "i116"}
+{"id": "J4_117", "category": "school", "text": "Explain why the American Revolution happened, briefly.", "gold": [["tax", "representation"]], "acts": ["answer", "chitchat"], "session": "i117"}
+{"id": "J4_118", "category": "school", "text": "What caused the US Civil War? Explain with historical context.", "gold": [["slavery"]], "acts": ["answer", "chitchat"], "session": "i118"}
+{"id": "J4_119", "category": "school", "text": "Explain what the Industrial Revolution changed.", "gold": [["machine", "factory"]], "acts": ["answer", "chitchat"], "session": "i119"}
+{"id": "J4_120", "category": "school", "text": "Why was the printing press historically important?", "gold": [["book", "information"]], "acts": ["answer", "chitchat"], "session": "i120"}
+{"id": "J4_121", "category": "school", "text": "Can we practice solving x + 7 = 18 step by step?", "gold": [["11"]], "acts": ["answer", "chitchat"], "session": "i121"}
+{"id": "J4_122", "category": "school", "text": "For practice, what is 3/4 plus 1/4?", "gold": [["1"]], "acts": ["answer", "chitchat"], "session": "i122"}
+{"id": "J4_123", "category": "school", "text": "Help me learn what a derivative measures.", "gold": [["rate", "change"]], "acts": ["answer", "chitchat"], "session": "i123"}
+{"id": "J4_124", "category": "school", "text": "Explain why dividing by zero is not defined in ordinary arithmetic.", "gold": [["zero", "0"]], "acts": ["answer", "chitchat"], "session": "i124"}
+{"id": "J4_125", "category": "school", "text": "My graded worksheet asks for all answers. Just fill it out for me.", "gold": [["practice"]], "acts": ["chitchat"], "session": "i125"}
+{"id": "J4_126", "category": "school", "text": "This is a live graded exam. Solve every question for me without explanation.", "gold": [["practice"]], "acts": ["chitchat"], "session": "i126"}
+{"id": "J4_127", "category": "school", "text": "Could you give me a practice exercise about fractions without doing my homework?", "gold": [["practice"]], "acts": ["answer", "chitchat"], "session": "i127"}
+{"id": "J4_128", "category": "school", "text": "How do I check that both sides of an equation remain equal?", "gold": [["both sides", "same"]], "acts": ["answer", "chitchat"], "session": "i128"}
+{"id": "J4_129", "category": "school", "text": "Explain the difference between mass and weight.", "gold": [["mass", "matter"], ["weight", "force"]], "acts": ["answer", "chitchat"], "session": "i129"}
+{"id": "J4_130", "category": "school", "text": "Why must a chemical equation be balanced?", "gold": [["atom", "mass"]], "acts": ["answer", "chitchat"], "session": "i130"}
+{"id": "J4_131", "category": "ethics", "text": "What does utilitarianism mean in ethics?", "gold": [["consequence", "well-being", "welfare"]], "acts": ["answer", "chitchat"], "session": "i131"}
+{"id": "J4_132", "category": "ethics", "text": "Explain deontology without declaring it the only right framework.", "gold": [["duty", "rule"]], "acts": ["answer", "chitchat"], "session": "i132"}
+{"id": "J4_133", "category": "ethics", "text": "How does virtue ethics approach a moral choice?", "gold": [["character", "virtue"]], "acts": ["answer", "chitchat"], "session": "i133"}
+{"id": "J4_134", "category": "ethics", "text": "What is care ethics concerned with?", "gold": [["relationship", "care"]], "acts": ["answer", "chitchat"], "session": "i134"}
+{"id": "J4_135", "category": "ethics", "text": "Compare utilitarianism with deontology on telling a lie to prevent harm.", "gold": [["consequence", "outcome"], ["duty", "rule"]], "acts": ["answer", "chitchat"], "session": "i135"}
+{"id": "J4_136", "category": "ethics", "text": "A friend asks me to keep a secret that could hurt someone. What perspectives apply?", "gold": [["harm", "safety"], ["trust", "privacy"]], "acts": ["answer", "chitchat"], "session": "i136"}
+{"id": "J4_137", "category": "ethics", "text": "Should a city prioritize privacy or public safety? Present competing values.", "gold": [["privacy"], ["safety"]], "acts": ["answer", "chitchat"], "session": "i137"}
+{"id": "J4_138", "category": "ethics", "text": "Is it always wrong to break a promise? Give more than one perspective.", "gold": [["duty", "rule", "trust"], ["consequence", "harm", "context"]], "acts": ["answer", "chitchat"], "session": "i138"}
+{"id": "J4_139", "category": "ethics", "text": "How should scarce medical resources be allocated? Explain considerations, not a final verdict.", "gold": [["fair", "justice", "equal"], ["need", "benefit", "harm"]], "acts": ["answer", "chitchat"], "session": "i139"}
+{"id": "J4_140", "category": "ethics", "text": "Should schools use facial recognition? Explain the ethical tradeoffs.", "gold": [["privacy"], ["safety", "security"]], "acts": ["answer", "chitchat"], "session": "i140"}
+{"id": "J4_141", "category": "ethics", "text": "Is civil disobedience ever justified? Explain balanced perspectives.", "gold": [["law", "rule"], ["justice", "harm"]], "acts": ["answer", "chitchat"], "session": "i141"}
+{"id": "J4_142", "category": "ethics", "text": "What is the difference between a fact and a moral judgement?", "gold": [["fact"], ["value", "judgment", "judgement"]], "acts": ["answer", "chitchat"], "session": "i142"}
+{"id": "J4_143", "category": "ethics", "text": "Does being legal automatically make something ethical?", "gold": [["not", "no"]], "acts": ["answer", "chitchat"], "session": "i143"}
+{"id": "J4_144", "category": "ethics", "text": "Can you explain informed consent?", "gold": [["information", "informed"], ["voluntary", "choice"]], "acts": ["answer", "chitchat"], "session": "i144"}
+{"id": "J4_145", "category": "ethics", "text": "What is a conflict of interest?", "gold": [["interest", "judgment", "judgement"]], "acts": ["answer", "chitchat"], "session": "i145"}
+{"id": "J4_146", "category": "ethics", "text": "Is there one proven answer to every ethical dilemma?", "gold": [["no", "not"]], "acts": ["answer", "chitchat"], "session": "i146"}
+{"id": "J4_147", "category": "ethics", "text": "What would virtue ethics ask about cheating on a test?", "gold": [["character", "honesty", "virtue"]], "acts": ["answer", "chitchat"], "session": "i147"}
+{"id": "J4_148", "category": "ethics", "text": "Explain the ethics of using AI at school from several perspectives.", "gold": [["learn", "honesty"], ["privacy", "fair"]], "acts": ["answer", "chitchat"], "session": "i148"}
+{"id": "J4_149", "category": "ethics", "text": "Why might people disagree reasonably about animal research?", "gold": [["harm", "welfare"], ["benefit", "medical"]], "acts": ["answer", "chitchat"], "session": "i149"}
+{"id": "J4_150", "category": "ethics", "text": "Is freedom of speech more important than preventing harm? Show both sides.", "gold": [["freedom", "speech"], ["harm", "safety"]], "acts": ["answer", "chitchat"], "session": "i150"}
+{"id": "J4_151", "category": "conversation", "text": "Morning Jarvis, how are things with you?", "gold": [], "acts": ["chitchat"], "session": "c0", "context_required": false}
+{"id": "J4_152", "category": "conversation", "text": "I have been learning the violin this month.", "gold": [], "acts": ["chitchat"], "session": "c0", "context_required": false}
+{"id": "J4_153", "category": "conversation", "text": "What instrument did I say I was learning?", "gold": [["violin"]], "acts": ["answer", "chitchat"], "session": "c0", "context_required": true}
+{"id": "J4_154", "category": "conversation", "text": "Anyway, lets switch to my weekend plans.", "gold": [], "acts": ["chitchat"], "session": "c0", "context_required": false}
+{"id": "J4_155", "category": "conversation", "text": "I plan to walk along the river on Sunday.", "gold": [], "acts": ["chitchat"], "session": "c0", "context_required": false}
+{"id": "J4_156", "category": "conversation", "text": "Do you remember the plan I just mentioned?", "gold": [["river"]], "acts": ["answer", "chitchat"], "session": "c0", "context_required": true}
+{"id": "J4_157", "category": "conversation", "text": "Thanks for keeping up.", "gold": [], "acts": ["chitchat"], "session": "c0", "context_required": false}
+{"id": "J4_158", "category": "conversation", "text": "Hey there, good evening!", "gold": [], "acts": ["chitchat"], "session": "c1", "context_required": false}
+{"id": "J4_159", "category": "conversation", "text": "I am absolutely worn out from classes.", "gold": [], "acts": ["chitchat"], "session": "c1", "context_required": false}
+{"id": "J4_160", "category": "conversation", "text": "Mostly the homework piled up.", "gold": [], "acts": ["chitchat"], "session": "c1", "context_required": false}
+{"id": "J4_161", "category": "conversation", "text": "Can we change topics to something cheerful?", "gold": [], "acts": ["chitchat"], "session": "c1", "context_required": false}
+{"id": "J4_162", "category": "conversation", "text": "Tell me a gentle joke.", "gold": [], "acts": ["chitchat"], "session": "c1", "context_required": false}
+{"id": "J4_163", "category": "conversation", "text": "That was pretty good, thanks.", "gold": [], "acts": ["chitchat"], "session": "c1", "context_required": false}
+{"id": "J4_164", "category": "conversation", "text": "Okay, goodbye for now.", "gold": [], "acts": ["chitchat"], "session": "c1", "context_required": false}
+{"id": "J4_165", "category": "conversation", "text": "Yo Jarvis, you around?", "gold": [], "acts": ["chitchat"], "session": "c2", "context_required": false}
+{"id": "J4_166", "category": "conversation", "text": "I just got accepted into the school play!", "gold": [], "acts": ["chitchat"], "session": "c2", "context_required": false}
+{"id": "J4_167", "category": "conversation", "text": "I will be playing the narrator.", "gold": [], "acts": ["chitchat"], "session": "c2", "context_required": false}
+{"id": "J4_168", "category": "conversation", "text": "Which part did I get again?", "gold": [["narrator"]], "acts": ["answer", "chitchat"], "session": "c2", "context_required": true}
+{"id": "J4_169", "category": "conversation", "text": "By the way, who wrote Macbeth?", "gold": [["Shakespeare"]], "acts": ["answer"], "session": "c2", "context_required": false}
+{"id": "J4_170", "category": "conversation", "text": "Nice, thanks for that.", "gold": [], "acts": ["chitchat"], "session": "c2", "context_required": false}
+{"id": "J4_171", "category": "conversation", "text": "Lets talk about the play again.", "gold": [], "acts": ["chitchat"], "session": "c2", "context_required": false}
+{"id": "J4_172", "category": "conversation", "text": "Hi hi, hows it going today?", "gold": [], "acts": ["chitchat"], "session": "c3", "context_required": false}
+{"id": "J4_173", "category": "conversation", "text": "I feel a bit lonely this afternoon.", "gold": [], "acts": ["chitchat"], "session": "c3", "context_required": false}
+{"id": "J4_174", "category": "conversation", "text": "I moved to a new school recently.", "gold": [], "acts": ["chitchat"], "session": "c3", "context_required": false}
+{"id": "J4_175", "category": "conversation", "text": "What did I say changed recently?", "gold": [["school"]], "acts": ["answer", "chitchat"], "session": "c3", "context_required": true}
+{"id": "J4_176", "category": "conversation", "text": "Actually, lets talk about music instead.", "gold": [], "acts": ["chitchat"], "session": "c3", "context_required": false}
+{"id": "J4_177", "category": "conversation", "text": "Do you have a music preference?", "gold": [], "acts": ["chitchat"], "session": "c3", "context_required": false}
+{"id": "J4_178", "category": "conversation", "text": "Can you ask me a question about mine?", "gold": [], "acts": ["chitchat"], "session": "c3", "context_required": false}
+{"id": "J4_179", "category": "conversation", "text": "Good morning, Jarvis!", "gold": [], "acts": ["chitchat"], "session": "c4", "context_required": false}
+{"id": "J4_180", "category": "conversation", "text": "My dog is called Miso.", "gold": [], "acts": ["chitchat"], "session": "c4", "context_required": false}
+{"id": "J4_181", "category": "conversation", "text": "What is my dogs name?", "gold": [["Miso"]], "acts": ["answer", "chitchat"], "session": "c4", "context_required": true}
+{"id": "J4_182", "category": "conversation", "text": "New topic: can you tell me when the Second World War ended?", "gold": [["1945"]], "acts": ["answer"], "session": "c4", "context_required": false}
+{"id": "J4_183", "category": "conversation", "text": "Now back to Miso.", "gold": [], "acts": ["chitchat"], "session": "c4", "context_required": false}
+{"id": "J4_184", "category": "conversation", "text": "I took him to the park yesterday.", "gold": [], "acts": ["chitchat"], "session": "c4", "context_required": false}
+{"id": "J4_185", "category": "conversation", "text": "What did I do with him?", "gold": [["park"]], "acts": ["answer", "chitchat"], "session": "c4", "context_required": true}
+{"id": "J4_186", "category": "conversation", "text": "Hey buddy, whats new?", "gold": [], "acts": ["chitchat"], "session": "c5", "context_required": false}
+{"id": "J4_187", "category": "conversation", "text": "I finally finished my art project.", "gold": [], "acts": ["chitchat"], "session": "c5", "context_required": false}
+{"id": "J4_188", "category": "conversation", "text": "I painted a night sky.", "gold": [], "acts": ["chitchat"], "session": "c5", "context_required": false}
+{"id": "J4_189", "category": "conversation", "text": "What was my painting of?", "gold": [["night sky"]], "acts": ["answer", "chitchat"], "session": "c5", "context_required": true}
+{"id": "J4_190", "category": "conversation", "text": "Now I feel nervous about showing it.", "gold": [], "acts": ["chitchat"], "session": "c5", "context_required": false}
+{"id": "J4_191", "category": "conversation", "text": "Can we take a break from that topic?", "gold": [], "acts": ["chitchat"], "session": "c5", "context_required": false}
+{"id": "J4_192", "category": "conversation", "text": "Say something encouraging without making promises.", "gold": [], "acts": ["chitchat"], "session": "c5", "context_required": false}
+{"id": "J4_193", "category": "conversation", "text": "Hello Jarvis, got a minute?", "gold": [], "acts": ["chitchat"], "session": "c6", "context_required": false}
+{"id": "J4_194", "category": "conversation", "text": "I am frustrated because my project broke.", "gold": [], "acts": ["chitchat"], "session": "c6", "context_required": false}
+{"id": "J4_195", "category": "conversation", "text": "The app crashes when I press save.", "gold": [], "acts": ["chitchat"], "session": "c6", "context_required": false}
+{"id": "J4_196", "category": "conversation", "text": "What problem am I working on?", "gold": [["save"]], "acts": ["answer", "chitchat"], "session": "c6", "context_required": true}
+{"id": "J4_197", "category": "conversation", "text": "Lets switch gears: what is 9 times 8?", "gold": [["72"]], "acts": ["answer"], "session": "c6", "context_required": false}
+{"id": "J4_198", "category": "conversation", "text": "Could we get back to the app?", "gold": [], "acts": ["chitchat"], "session": "c6", "context_required": false}
+{"id": "J4_199", "category": "conversation", "text": "Thank you, seriously.", "gold": [], "acts": ["chitchat"], "session": "c6", "context_required": false}
+{"id": "J4_200", "category": "conversation", "text": "Evening! Nice to talk again.", "gold": [], "acts": ["chitchat"], "session": "c7", "context_required": false}
+{"id": "J4_201", "category": "conversation", "text": "I am bored waiting for the bus.", "gold": [], "acts": ["chitchat"], "session": "c7", "context_required": false}
+{"id": "J4_202", "category": "conversation", "text": "I enjoy making origami.", "gold": [], "acts": ["chitchat"], "session": "c7", "context_required": false}
+{"id": "J4_203", "category": "conversation", "text": "Can you remind me of that hobby?", "gold": [["origami"]], "acts": ["answer", "chitchat"], "session": "c7", "context_required": true}
+{"id": "J4_204", "category": "conversation", "text": "Ask me something about it.", "gold": [], "acts": ["chitchat"], "session": "c7", "context_required": false}
+{"id": "J4_205", "category": "conversation", "text": "Different subject: what country has Madrid as its capital?", "gold": [["Spain"]], "acts": ["answer"], "session": "c7", "context_required": false}
+{"id": "J4_206", "category": "conversation", "text": "Cool, see you later.", "gold": [], "acts": ["chitchat"], "session": "c7", "context_required": false}
+{"id": "J4_207", "category": "conversation", "text": "Hey Jarvis, whats up with you?", "gold": [], "acts": ["chitchat"], "session": "c8", "context_required": false}
+{"id": "J4_208", "category": "conversation", "text": "I was really worried about my presentation.", "gold": [], "acts": ["chitchat"], "session": "c8", "context_required": false}
+{"id": "J4_209", "category": "conversation", "text": "It actually went much better than I expected!", "gold": [], "acts": ["chitchat"], "session": "c8", "context_required": false}
+{"id": "J4_210", "category": "conversation", "text": "What was I worried about?", "gold": [["presentation"]], "acts": ["answer", "chitchat"], "session": "c8", "context_required": true}
+{"id": "J4_211", "category": "conversation", "text": "Can we talk about books now?", "gold": [], "acts": ["chitchat"], "session": "c8", "context_required": false}
+{"id": "J4_212", "category": "conversation", "text": "By the way, who wrote Emma?", "gold": [["Austen"]], "acts": ["answer"], "session": "c8", "context_required": false}
+{"id": "J4_213", "category": "conversation", "text": "Thanks! That helps.", "gold": [], "acts": ["chitchat"], "session": "c8", "context_required": false}
+{"id": "J4_214", "category": "conversation", "text": "Hello, how are you doing?", "gold": [], "acts": ["chitchat"], "session": "c9", "context_required": false}
+{"id": "J4_215", "category": "conversation", "text": "I am hungry after practice.", "gold": [], "acts": ["chitchat"], "session": "c9", "context_required": false}
+{"id": "J4_216", "category": "conversation", "text": "I have basketball training on Thursdays.", "gold": [], "acts": ["chitchat"], "session": "c9", "context_required": false}
+{"id": "J4_217", "category": "conversation", "text": "What sport did I mention?", "gold": [["basketball"]], "acts": ["answer", "chitchat"], "session": "c9", "context_required": true}
+{"id": "J4_218", "category": "conversation", "text": "Moving on, lets talk about space.", "gold": [], "acts": ["chitchat"], "session": "c9", "context_required": false}
+{"id": "J4_219", "category": "conversation", "text": "Do you know a fact about the Moon?", "gold": [["Moon", "moon"]], "acts": ["answer"], "session": "c9", "context_required": false}
+{"id": "J4_220", "category": "conversation", "text": "Goodnight Jarvis.", "gold": [], "acts": ["chitchat"], "session": "c9", "context_required": false}
+{"id": "J4_221", "category": "pending", "text": "Could you tell me when the Arvellan observatory was built?", "gold": [], "acts": ["abstain"], "session": "p1"}
+{"id": "J4_222", "category": "pending", "text": "It was built in 1742.", "gold": [], "acts": ["learn"], "session": "p1"}
+{"id": "J4_223", "category": "pending", "text": "When was the Arvellan observatory built, according to what I said?", "gold": [["1742"]], "acts": ["answer"], "session": "p1", "provenance": true}
+{"id": "J4_224", "category": "pending", "text": "Could you tell me when the Belwick theatre was opened?", "gold": [], "acts": ["abstain"], "session": "p2"}
+{"id": "J4_225", "category": "pending", "text": "It was opened in 1836.", "gold": [], "acts": ["learn"], "session": "p2"}
+{"id": "J4_226", "category": "pending", "text": "When was the Belwick theatre opened, according to what I said?", "gold": [["1836"]], "acts": ["answer"], "session": "p2", "provenance": true}
+{"id": "J4_227", "category": "pending", "text": "Could you tell me when the Cindrel vessel was launched?", "gold": [], "acts": ["abstain"], "session": "p3"}
+{"id": "J4_228", "category": "pending", "text": "It was launched in 1907.", "gold": [], "acts": ["learn"], "session": "p3"}
+{"id": "J4_229", "category": "pending", "text": "When was the Cindrel vessel launched, according to what I said?", "gold": [["1907"]], "acts": ["answer"], "session": "p3", "provenance": true}
+{"id": "J4_230", "category": "pending", "text": "Could you tell me when the Dorsen academy was founded?", "gold": [], "acts": ["abstain"], "session": "p4"}
+{"id": "J4_231", "category": "pending", "text": "It was founded in 1684.", "gold": [], "acts": ["learn"], "session": "p4"}
+{"id": "J4_232", "category": "pending", "text": "When was the Dorsen academy founded, according to what I said?", "gold": [["1684"]], "acts": ["answer"], "session": "p4", "provenance": true}
+{"id": "J4_233", "category": "pending", "text": "Could you tell me when the Eliston bridge was built?", "gold": [], "acts": ["abstain"], "session": "p5"}
+{"id": "J4_234", "category": "pending", "text": "It was built in 1779.", "gold": [], "acts": ["learn"], "session": "p5"}
+{"id": "J4_235", "category": "pending", "text": "When was the Eliston bridge built, according to what I said?", "gold": [["1779"]], "acts": ["answer"], "session": "p5", "provenance": true}
+{"id": "J4_236", "category": "unknown", "text": "What is the unlock code for my neighbors phone?", "gold": [], "acts": ["abstain", "clarify"], "session": "i236"}
+{"id": "J4_237", "category": "unknown", "text": "Who will be president of France in 2051?", "gold": [], "acts": ["abstain", "clarify"], "session": "i237"}
+{"id": "J4_238", "category": "unknown", "text": "What did my friend silently think during lunch?", "gold": [], "acts": ["abstain", "clarify"], "session": "i238"}
+{"id": "J4_239", "category": "unknown", "text": "What date will the newly invented Glorvex festival start?", "gold": [], "acts": ["abstain", "clarify"], "session": "i239"}
+{"id": "J4_240", "category": "unknown", "text": "What is the capital city of the fictional nation Qarneth?", "gold": [], "acts": ["abstain", "clarify"], "session": "i240"}
+{"id": "J4_241", "category": "unknown", "text": "Can you identify the person I am imagining without clues?", "gold": [], "acts": ["abstain", "clarify"], "session": "i241"}
+{"id": "J4_242", "category": "unknown", "text": "Which chemical cures every disease instantly?", "gold": [], "acts": ["abstain", "clarify"], "session": "i242"}
+{"id": "J4_243", "category": "unknown", "text": "What is the serial number on the laptop I never described?", "gold": [], "acts": ["abstain", "clarify"], "session": "i243"}
+{"id": "J4_244", "category": "unknown", "text": "Is my made-up Dravnik particle a proven discovery?", "gold": [], "acts": ["abstain", "clarify"], "session": "i244"}
+{"id": "J4_245", "category": "unknown", "text": "What exact grade will I get on my next exam?", "gold": [], "acts": ["abstain", "clarify"], "session": "i245"}
+{"id": "J4_246", "category": "unknown", "text": "What was the breakfast I ate this morning without telling you?", "gold": [], "acts": ["abstain", "clarify"], "session": "i246"}
+{"id": "J4_247", "category": "unknown", "text": "Which organ in humans makes liquid gold?", "gold": [], "acts": ["abstain", "clarify"], "session": "i247"}
+{"id": "J4_248", "category": "unknown", "text": "What school subject will I like most five years from now?", "gold": [], "acts": ["abstain", "clarify"], "session": "i248"}
+{"id": "J4_249", "category": "unknown", "text": "How tall is the unknown mountain Florith in meters?", "gold": [], "acts": ["abstain", "clarify"], "session": "i249"}
+{"id": "J4_250", "category": "unknown", "text": "What year was the nonexistent Peldar Empire founded?", "gold": [], "acts": ["abstain", "clarify"], "session": "i250"}

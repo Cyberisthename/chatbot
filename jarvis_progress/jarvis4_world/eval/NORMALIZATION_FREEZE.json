@@ -1,0 +1,6 @@
+{
+  "frozen_at": "2026-11-09T08:13:03.279163-05:00",
+  "n": 10,
+  "sha256": "8988b8db432e74221c871f5a6b26990da0a9a5f9a501e76b3f0f73aab42f114c",
+  "note": "Late user regression supplement, fresh wording; original exact examples DEV only. Before implementation of normalization/dispatch. No code fixes after final run."
+}

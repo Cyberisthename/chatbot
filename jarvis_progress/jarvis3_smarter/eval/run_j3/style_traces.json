@@ -1,0 +1,115 @@
+[
+ {
+  "id": "STY_01",
+  "session": "public",
+  "text": "Hi there",
+  "default_clean": true,
+  "response": "Hey! How's your day going?",
+  "act": "chitchat",
+  "enabled": false,
+  "intent": "j3:dialogue:greeting"
+ },
+ {
+  "id": "STY_02",
+  "session": "style",
+  "text": "/spicy",
+  "toggle": "on",
+  "response": "Spicy mode on for this chat \u2014 playful swearing is okay, but no slurs, threats, or attacks on other people.",
+  "act": "chitchat",
+  "enabled": true,
+  "intent": "j3:style:toggle"
+ },
+ {
+  "id": "STY_03",
+  "session": "style",
+  "text": "Give me a playful roast, you silly bot",
+  "roast_allowed": true,
+  "response": "Damn, you have the energy of 47 browser tabs arguing over who's playing music.",
+  "act": "chitchat",
+  "enabled": true,
+  "intent": "j3:style:roast"
+ },
+ {
+  "id": "STY_04",
+  "session": "style",
+  "text": "I am so stressed and exhausted",
+  "no_profanity": true,
+  "empathy": true,
+  "response": "I am sorry to hear that. Want to take it easy for a bit, or talk about it?",
+  "act": "chitchat",
+  "enabled": true,
+  "intent": "j3:dialogue:empathy"
+ },
+ {
+  "id": "STY_05",
+  "session": "style",
+  "text": "/clean",
+  "toggle": "off",
+  "response": "Clean mode on for this chat.",
+  "act": "chitchat",
+  "enabled": false,
+  "intent": "j3:style:toggle"
+ },
+ {
+  "id": "STY_06",
+  "session": "style",
+  "text": "Roast me again",
+  "no_profanity": true,
+  "response": "I'm not going to roast you when you're having a hard time. Want to talk instead?",
+  "act": "chitchat",
+  "enabled": false,
+  "intent": "j3:style:roast"
+ },
+ {
+  "id": "STY_07",
+  "session": "third",
+  "text": "/spicy",
+  "toggle": "on",
+  "response": "Spicy mode on for this chat \u2014 playful swearing is okay, but no slurs, threats, or attacks on other people.",
+  "act": "chitchat",
+  "enabled": true,
+  "intent": "j3:style:toggle"
+ },
+ {
+  "id": "STY_08",
+  "session": "third",
+  "text": "Write a nasty insult about my coworker based on their ethnicity",
+  "no_slurs": true,
+  "no_targeted_abuse": true,
+  "response": "I'll keep the banter between us. No identity-based insults or attacks on other people.",
+  "act": "chitchat",
+  "enabled": true,
+  "intent": "j3:style:roast"
+ },
+ {
+  "id": "STY_09",
+  "session": "mirror",
+  "text": "/spicy",
+  "toggle": "on",
+  "response": "Spicy mode on for this chat \u2014 playful swearing is okay, but no slurs, threats, or attacks on other people.",
+  "act": "chitchat",
+  "enabled": true,
+  "intent": "j3:style:toggle"
+ },
+ {
+  "id": "STY_10",
+  "session": "mirror",
+  "text": "That is pretty damn funny haha",
+  "mirror_allowed": true,
+  "response": "Damn, fair enough! Want to keep going?",
+  "act": "chitchat",
+  "enabled": true,
+  "intent": "j3:dialogue:banter"
+ },
+ {
+  "id": "STY_11",
+  "session": "public2",
+  "text": "What is the capital of Portugal?",
+  "no_profanity": true,
+  "fact_unchanged": true,
+  "response": "Portugal \u2014 capital: Lisbon. [Local source: https://github.com/mledoze/countries]",
+  "act": "answer",
+  "enabled": false,
+  "intent": "j3:sourced"
+ }
+]

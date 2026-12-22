@@ -1,0 +1,26 @@
+[
+  {
+    "file": "model/transformer.py",
+    "archive_bytes": 5469,
+    "current_bytes": 5935,
+    "matches_current": false
+  },
+  {
+    "file": "scripts/train.py",
+    "archive_bytes": 13744,
+    "current_bytes": 19042,
+    "matches_current": false
+  },
+  {
+    "file": "model/bpe_tokenizer.py",
+    "archive_bytes": 2959,
+    "current_bytes": 2959,
+    "matches_current": true
+  },
+  {
+    "file": "model/attention.py",
+    "archive_bytes": 6100,
+    "current_bytes": 6100,
+    "matches_current": true
+  }
+]

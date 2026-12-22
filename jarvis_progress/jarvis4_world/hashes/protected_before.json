@@ -1,0 +1,3054 @@
+[
+ {
+  "path": "/workspace/jarvis/chat_rag/ALTERNATIVES.md",
+  "sha256": "45b80b0c712e1b97c025f955e85596dec4d55269a14d7d010d575abdc47d84f0"
+ },
+ {
+  "path": "/workspace/jarvis/chat_rag/README.md",
+  "sha256": "c93c672a3232f101d65d12a63b74fc77775e6d6572c06fc41edd2449c2ca54a0"
+ },
+ {
+  "path": "/workspace/jarvis/chat_rag/RESEARCH_NO_TRAINING.md",
+  "sha256": "32c751b229cc7694e7d3b13a9e162b1288425d751ff3fdf172d0b8491aa6f4d1"
+ },
+ {
+  "path": "/workspace/jarvis/chat_rag/answer_modes.py",
+  "sha256": "f5b55490778bedf320d79bfc7e6a4f36571f8cec5759a9792607b55f977a6595"
+ },
+ {
+  "path": "/workspace/jarvis/chat_rag/chat.py",
+  "sha256": "131b88a829365f73ee895e85e324dede7094a691614fdf478028642cb3698a9c"
+ },
+ {
+  "path": "/workspace/jarvis/chat_rag/decode_extras.py",
+  "sha256": "18cc39b72ae984f472fe73a813a51edad4e80c2316ca39d91e813353d80ecdb3"
+ },
+ {
+  "path": "/workspace/jarvis/chat_rag/dictionary_lookup.py",
+  "sha256": "dadffe0a2461f372800469fed53c7c91a76e80d8db882bb625d06a47fb243478"
+ },
+ {
+  "path": "/workspace/jarvis/chat_rag/extractive.py",
+  "sha256": "41e12fc9ad42dd17c4fe77f01b0c635b1d0d5674a755d35b94590a3921c98baa"
+ },
+ {
+  "path": "/workspace/jarvis/chat_rag/knowledge/bm25_packs_plus_uploads.meta.json",
+  "sha256": "54cc65590bfc97632f66a9c56ff5c0769d9a4116fd635d7b95eaa08991c36855"
+ },
+ {
+  "path": "/workspace/jarvis/chat_rag/knowledge/dictionary/meta.json",
+  "sha256": "681743512ebaa62eb629c8724561ec180d9fef28e35736d357a003515881b501"
+ },
+ {
+  "path": "/workspace/jarvis/chat_rag/knowledge/dictionary/wordnet_defs.jsonl",
+  "sha256": "9e0cee5c3a961ec6f17be91d99695a6c203483fa51d30a6a7efcd8eeef7d5970"
+ },
+ {
+  "path": "/workspace/jarvis/chat_rag/knowledge/jarvis_notes.jsonl",
+  "sha256": "8f1bb7044aca5d1d3b58d5e8405cc699d687d76168ba0035682b1fc65f9c3a23"
+ },
+ {
+  "path": "/workspace/jarvis/chat_rag/knowledge/uploaded_facts.jsonl",
+  "sha256": "ac05455e42979e9f2d0823a23a74b316b70a383d576bdb451324c8557e78f5c3"
+ },
+ {
+  "path": "/workspace/jarvis/chat_rag/model_io.py",
+  "sha256": "4117830ff7739fe9edb7a00d284021c327aa439d01a7497e7a0a9cb0ba3c2432"
+ },
+ {
+  "path": "/workspace/jarvis/chat_rag/model_soup.py",
+  "sha256": "77e85b22b9486cf24c95722feca5f4b996166558cc4752f620bcac6765a59236"
+ },
+ {
+  "path": "/workspace/jarvis/chat_rag/pack_router.py",
+  "sha256": "21d465ef65815f198947528656d408d199fb31caa0ba5cab5f5ce7ccb918d32f"
+ },
+ {
+  "path": "/workspace/jarvis/chat_rag/reason_sort.py",
+  "sha256": "44beea57801d20d4e166a12862f6fe2fd8ebc4b34a3642bdba1e7c96d9b3eab4"
+ },
+ {
+  "path": "/workspace/jarvis/chat_rag/retriever.py",
+  "sha256": "de1038c5bce4445f000ad251c319c258e02d74571140975d67f4552acba0d09f"
+ },
+ {
+  "path": "/workspace/jarvis/chat_rag/shadow_eauto.py",
+  "sha256": "94fc61832c4d1144f1a9779b02bd57d6e5c5c2e0bcc8ff12a677c6eacc7f2024"
+ },
+ {
+  "path": "/workspace/jarvis/chat_rag/test_reason_sort.py",
+  "sha256": "8fdabfbe2c4525797cdd57331082213142c33e268a523f4639101372c54359af"
+ },
+ {
+  "path": "/workspace/jarvis/chat_rag/web/server.py",
+  "sha256": "b1087bf731877a393c55f4b046f1858e50ad2f477b8ad299e39c2e0dd4e09a1e"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis1_integration/INTEGRATION_MAP.md",
+  "sha256": "bba02bab76c5b39eaf2f850a76fb1f2c3fdfde311307414da08457d561ae1d61"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis1_integration/RESULTS.md",
+  "sha256": "c5355db49a362fd9da0c76cb881e6c1dafcc0be7dae6fb66fcc48b7a136f0073"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis1_integration/chat.py",
+  "sha256": "0538eeeb935dee3a1581519c6b702c51ce5ca4554ea481569c6ddc493ba9ca91"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis1_integration/eval/heldout.jsonl",
+  "sha256": "8262e88c5c1dbf1078c6564fedf221664c3dda10197c754fae440c752960ffbb"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis1_integration/eval/make_heldout.py",
+  "sha256": "db60ed9495686c50435a5cf4647e158cd28372baf6f2cebae55fcb4cfd01e506"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis1_integration/eval/make_questions.py",
+  "sha256": "51785571b78d020a2885a418c90fec37570e99a133ac2ee8271672ec603a993c"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis1_integration/eval/module_checks.json",
+  "sha256": "8a1ebe193699bf3455349cb39b30d8a7508f4a641d5ea65cb138a4218b3e27c0"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis1_integration/eval/module_checks.py",
+  "sha256": "7dc5e856fc198e652534b46d0f3d5111ae3dc894184a34792c8c1b0791ad9556"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis1_integration/eval/questions.jsonl",
+  "sha256": "14ace776054baaa52936cbebcf4988dac0f319849a82f8123aeaf70edab4e5c6"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis1_integration/jarvis1/__init__.py",
+  "sha256": "53d6dfcce9cddfc915bcfea7a6706ef8179b5861c438f5d2a7593842686295c0"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis1_integration/jarvis1/frontend.py",
+  "sha256": "a5ea63f6bed3d0411adbb87ac4c1d40e02c5c4092a3c255970630b2a9d51c256"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis1_integration/jarvis1/modules.py",
+  "sha256": "8cb558d50b156b53bba934c0edbf422830fa950194df663211a61df48d0550e7"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis1_integration/jarvis1/orchestrator.py",
+  "sha256": "787c42150169d3313701d81471faeca8e3ca795ed867a5cf8b299a8fa03a5af7"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis1_integration/jarvis1/state.py",
+  "sha256": "940041df352499901d88699f754f59a0f12bc8fe0851e2f5f6e2437305fe227d"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis1_integration/tests/test_integration.py",
+  "sha256": "569394a90b49f9957163627afdbdd63e37f2896140b309fbbeb80389db5fb1f4"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis1_integration/web_server.py",
+  "sha256": "0faea791e0eaa7dee3d7af9d5ef86d1be20268b0af75a31827c6138db2abbbe7"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/RESULTS.md",
+  "sha256": "84b77251e4eeb8c0bce7a496f699ea264a339d700d9cb620ecdf877c61d10e6b"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/chat.py",
+  "sha256": "274bc88be821d537193db1d41381ec21d0c616bfe3a6b0b1c462a6a6cd7cc225"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/dev_script.txt",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/eval/dev_j1_100/learned_facts.jsonl",
+  "sha256": "e957c34947c2c8010925b5c51b36d90cd5197bdd0d44964eb96ae1288979a468"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/eval/dev_j1_100/scores.json",
+  "sha256": "9163b7d7e08fc3a2ee376ad43f5f03946cee9f7abbbe0d150e61cdf077f084cd"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/eval/dev_j1_100/traces.jsonl",
+  "sha256": "64b94a3a68833bd56e70ed796d5508446c964db9e68367962522df3d6fb5862b"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/eval/dev_j1heldout/scores.json",
+  "sha256": "4ef89716b4fb22ceefaca1ebe8ad3c691f67029196cc15234afff60980326c12"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/eval/dev_j1heldout/traces.jsonl",
+  "sha256": "83ce4c9d5132dd17f0f66974687272f0f7fd11d9e3a2bc894c30166abafb6704"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/eval/dev_slice.txt",
+  "sha256": "bc6786c53611dc758e68ea3b80f0fcbf7320822d662871447a647697928c983e"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/eval/heldout_200.jsonl",
+  "sha256": "3fbf4c301dec8fcf1751eb17be1bf71c9ec0e5abad4ca80661827816d50f430c"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/eval/live_demo.txt",
+  "sha256": "73ae0f2b1b3eb507524492b115dbaa23f990e52154e9ab0cc810e93730fe6c4c"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/eval/make_heldout_200.py",
+  "sha256": "51a1a6eb4968d89086ce8326f24965e86a9bf03976a2a3b5b7f60692226d82b9"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/jarvis2/__init__.py",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/jarvis2/core.py",
+  "sha256": "0b002f40b3525f51d1ddd9b2d9536e5c20e6c74e541e121930b9e4e0b3ca2bde"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/jarvis2/history.py",
+  "sha256": "31be86d5308ae6b4d92fec3179c434a99c737d820afdffe455e1380635463202"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/jarvis2/learning.py",
+  "sha256": "b874010e7f20261f9f412985d3cb8dac5ecf055586429d2fbecf1cfd55ca8061"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/jarvis2/repair.py",
+  "sha256": "a7e81c26ae34f4995d7a9d494d7a556ed5cffe3c7e7e16df19c310c5a5d5b845"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/knowledge/build_history_cards.py",
+  "sha256": "616c843aad81775603be32d4dc136034f287a0d26652be77248c6b73aaf81e18"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/knowledge/history_cards.jsonl",
+  "sha256": "a3206b7524897771288cfcc0fa23c6faf53ffd3cad46dc7676c215d98971586c"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/knowledge/learned_facts.jsonl",
+  "sha256": "d5ec9d0c75e4b99a926dff7fa2718321e73a958c2c4a68c47caa17ed4f3cbe19"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/knowledge/sources/pg35461.txt",
+  "sha256": "d927d3c53ae9adaaaf51b9d90d4cccf01672ad5853d980de2b88d31440556529"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/knowledge/sources/pg699.txt",
+  "sha256": "cee186a5534e116399aa2eacef276869b0e786f48c772e2e26cae4b75b93589c"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/tests/n11_casual/CRITERIA.md",
+  "sha256": "150508263c4e79aeb8d11aad784ad10bbb0efdd0f69ccfc0857e61e753fcc7f6"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/tests/n11_casual/items.jsonl",
+  "sha256": "704a2e6ac1160432faca8cd11a3ecd804ee6cac63f083883c74a82a70d6662b4"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/tests/n11_casual/result.json",
+  "sha256": "6eb1dc8332ba66dedf425ee1ad9bdfc38163b27e999601fa6554546f7bfa0a00"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/tests/n11_casual/run.py",
+  "sha256": "5f0885fbb7c118d49648c74232860eda7ba6382397229e5b128d1093dc10844c"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/tests/test_j2.py",
+  "sha256": "c3b8035275d7a9b672e57d80dc9257bcd6991134763e82f52fa5550a0a0e1edd"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis2_conversation/web_server.py",
+  "sha256": "79eec468d9cc96c86e56e4aa4ccd98e57b1b705c34df31d16a82d9ce0de73266"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/INTERFACES.md",
+  "sha256": "23a8ff356f73797ec8b905b348479af1dab621989746c7145af51833ca84eec9"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/RESULTS.md",
+  "sha256": "ffdc8e33013a8aaf73e34a7241c649d6b1804a663e3259dcec2d3db20e408faa"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/dev_smoke.py",
+  "sha256": "0aed3a7d8019c5de47dedcc75ac1e84f32c421ab3bfe3d048e39309d460657ae"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/FREEZE.json",
+  "sha256": "b35c65cafd14d713bfa93d7f3f95c6940bfc0d86677302470a436090b3ce253a"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/OPINION_CLASSES_FREEZE.json",
+  "sha256": "422729439b18faf6fee6190350ca4d7dcaccdb88ea78733a9faf8894e2227a0f"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/OPINION_FREEZE.json",
+  "sha256": "da826bb65caaa863d40f304132bcb9607d60a373a3b8e21483ba4c0ec97846bb"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/PROTOCOL_NOTES.md",
+  "sha256": "f162603c8aabb2ac74d30e1baa8a6b11e3b22a308d367d721c8897cef40dac7d"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/RUBRIC.txt",
+  "sha256": "b3ce588c97e7bf68919e3754223418173c2f927440b16f4381582a5c2bf86a08"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/STYLE_FREEZE.json",
+  "sha256": "7dd64164fc180e1964bd6a48b8d3ef5a0531c526459cd7a4b53cabac19dcdf77"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/SUPPLEMENT_FREEZE.json",
+  "sha256": "6687edfb08b66de242e15fd3de1fccad05f24107399d06af95931d0286e05fcc"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/build_eval.py",
+  "sha256": "a89004380fc891309ae1fabbed12aa3f755d1594935f2fe2b92c2e1ee3216859"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/heldout.jsonl",
+  "sha256": "f5182416cea635d37eeed1048a6af659c2bfdcc799fe7f483a43949fa2b0ec2c"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/opinion_classes.jsonl",
+  "sha256": "7358812acce4d6b06bc0207677b4b2cfc32da440dd6f929de054360251e57a2e"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/opinions.jsonl",
+  "sha256": "12a3ef49df53b9ef31f42e75baceaf4bc81e3a90839b9738b07a53656d851158"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/run_eval.py",
+  "sha256": "3cb3df59b4cbfbd83be9174d9bff2c4aa4bc93c6b328780f2d05277ac2e74ff7"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/run_j2/heldout_traces.jsonl",
+  "sha256": "c85ae9ab2c4b9752a8ee59c746d2d2838faee7461e737f1161bc3aab40bf0159"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/run_j2/scores.json",
+  "sha256": "15e5d458ea1b14409748ec0287658afe0fe1b1be181027f06af78016f651e302"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/run_j2/store.jsonl",
+  "sha256": "7ba2178fc27048f7b6748c006efd3830857296cc1a2623dc63605311551923c8"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/run_j2/supplement_traces.jsonl",
+  "sha256": "82f5ae1df8fe54a2b204f093b19dedf86483731d5f273acf6c568ff483e5fd1b"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/run_j3/heldout_traces.jsonl",
+  "sha256": "6ebef99e15fdfd1fc3ead5d55d9b5a50257f514894a41089be684c9b7ad412a3"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/run_j3/opinion_baselines.json",
+  "sha256": "01b606e83513b9c2c7a6096473e665ea92021030044be4d3d42817056ec9d8c0"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/run_j3/opinion_scores.json",
+  "sha256": "9d43b23c019ce48281295e21e609bffe1726760beffd6dafa2dbf9e6e9a589c9"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/run_j3/opinion_traces.jsonl",
+  "sha256": "00ed490866594873543c5c83696edd9a8df569c5ae5068eb82616a9e12b3be2f"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/run_j3/scores.json",
+  "sha256": "bd6a25f6379de5efd140411dd8dd6ea9babe14f804b06524aec67881dd668bd6"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/run_j3/store.jsonl",
+  "sha256": "4e3bc362f11e7c4139e9dd782b0bb4d41b421b948b06a09a47a58b5c3d46c433"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/run_j3/style_scores.json",
+  "sha256": "6caa302f40319c03e90dd1504f2fe7e7f734f740928c495bd0a3ec8d4a4d1a41"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/run_j3/style_traces.json",
+  "sha256": "5f92137fac9357c5cdcc42cf68853620253e14c8dd4ef78e0271c349a2572e00"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/run_j3/supplement_traces.jsonl",
+  "sha256": "6d6e441a34dd0a96dfe09a9a992d32d5bca48609be3a7eaf002749f12c6edf18"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/run_n12/heldout_traces.jsonl",
+  "sha256": "b858d38ab91e80788dfa046d11f7a99363d0fa601e72bb7fab2b738c20418f87"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/run_n12/scores.json",
+  "sha256": "e70fd0a5a1a48d1f21f735c41c409713463133d4b1680370028f06d004137b8e"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/run_n12/store.jsonl",
+  "sha256": "b6a38f6187819eac31ff92758e7b7b629a74fc49465579673abda1002b64ce88"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/run_n12/supplement_traces.jsonl",
+  "sha256": "e80d1c261c441366fdf75ea64ad34664e1146c53d430c7eb98d972f212273513"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/style.jsonl",
+  "sha256": "c3abea1331ff36d8fe771380c64abd4be4db88b9e776f95663ecde4e96799fe9"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/eval/supplement.jsonl",
+  "sha256": "b3bb7e4f05044573796c5fb73da7df1798d08f9958d40a868fce123fc67b29a9"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/hashes/FINAL_CHECK.json",
+  "sha256": "0f5c5cb28995b92a12fcb1eecafd82c5cefbb4f9f9ac599b9133dc96c46d57f4"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/hashes/code_freeze.json",
+  "sha256": "ba2d21163de6f6dcd1b4db0096dcdcc6df849ca7244ba2f82bf6c5b52c2014c1"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/hashes/legacy_193_check.txt",
+  "sha256": "d716c4649b5c8c8c51cc493527ee5b83fee2cf4a03db523c407b777f07bbe903"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/hashes/protected_after.json",
+  "sha256": "bb3bd3a41d29a70ea731129985edaa7883238b28b48ec64c07ff194d371fe9f2"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/hashes/protected_after_check.json",
+  "sha256": "b938244eb106dd5c9b181dc391862d6b8c000d2983bebde8dbcec9aeab2d9020"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/hashes/protected_before.json",
+  "sha256": "bb3bd3a41d29a70ea731129985edaa7883238b28b48ec64c07ff194d371fe9f2"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/j3/__init__.py",
+  "sha256": "9bb24fe91aab06ed3914b2d23548c5fc9008c24c2ed09abb119448645df8babc"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/j3/core.py",
+  "sha256": "0f9673e1cbf256f4aa833b3063d3e2db20d58731e2428bdffda1a41221e68b4c"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/j3/dialogue.py",
+  "sha256": "4b912a2787cd6e38b89d247bd71950eaa63445df91ec124e5d5cffc0f0feca2e"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/j3/knowledge.py",
+  "sha256": "5d98d2019bee0c89bc875f6551322d9503a48b79359190a41021886185a2112e"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/j3/math_engine.py",
+  "sha256": "92bfd83a32854bda3666be6ea24651a007ae2e67096ced31125846bb7d660a22"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/j3/opinions.py",
+  "sha256": "2b5c844ce17530a509579fb01ce95ce8518715754daad1ed4c9218153c857324"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/j3/style.py",
+  "sha256": "73f0e9eac9278be8b8ec18a877de8685225f0bad224590e7e6ef5f7eff9f5908"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/knowledge/CURRICULUM.txt",
+  "sha256": "a0ef6b4da7ea1f1ddba0726a52b7e55f89827ef12294fbf9c2de83cec7c97b76"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/knowledge/DOWNLOADS.json",
+  "sha256": "50b7eb2d9055c32fa968731a33136c3d86a5ebc620863b25ca29d7ff46c5670f"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/knowledge/SOURCES.md",
+  "sha256": "1dd47d82722e4e29907b24217268c755d99eeea19fea0e4576e79481f76f13eb"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/knowledge/acquire.py",
+  "sha256": "d0012ffddc5364800cd0c6e6f2a92be036c0d665b4ad8801b56561143466f052"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/knowledge/bolivar_alias_evidence.json",
+  "sha256": "9350dcce73a2a501c48127abaa65b62373285c158f8eaa1aa95da29a20e7ac20"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/knowledge/build_bank.py",
+  "sha256": "d8e216c358f37237e26005617f55946069d54e5f9fb4cc2fae77124259d373b8"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/knowledge/cards_CC-BY-SA-3.0.jsonl",
+  "sha256": "3d34b2abb988fa4bc136ce40b20d4bfb84bef42ab8483d9f508122ed6576d632"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/knowledge/cards_CC-BY-SA-4.0.jsonl",
+  "sha256": "dd77fd6d4d2f508258dc710056d1c724e2b194ea8fecb7293dfb9d177da46ca1"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/knowledge/cards_ODbL-1.0.jsonl",
+  "sha256": "99a67ba52bcfb4a6d805d2cfd4e26cd1c468fa56565e28b5ac9f0a7663e72b29"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/knowledge/dialogue_bank.json",
+  "sha256": "35d5171adf5673927d4eb31e5e959976c77c24a86e2099acaf8b2369a0a1958a"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/knowledge/dialogue_candidates.json",
+  "sha256": "2dbf9451a07fc928714f41efed5078a7d92085f530f293990fa73935f71bd56c"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/knowledge/raw/countries.LICENSE",
+  "sha256": "a221a27af5e4ef5a9cecce097c718c28f1aaf7d368cb57c994aa447c68d9defc"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/knowledge/raw/countries.json",
+  "sha256": "0d92fb23b43ae080bd439f5dc5d61a8845395fdd0af1479b433c59fe079bd6fd"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/knowledge/raw/dialogue.LICENSE",
+  "sha256": "82656a050544ab820c9aa7b61433f5181f8e80cacd042377140962a3e3eb5721"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/knowledge/raw/elements.LICENSE",
+  "sha256": "f9addd595dfab08de0c6fc611a05a75eefc1473d5c58559d5e5c010743c7a567"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/knowledge/raw/elements.json",
+  "sha256": "05e478cb1192c5bbfad8d9600fd3b4c7902c0966ad5d0408bfcc4d5092424c0d"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/knowledge/raw/empatheticdialogues.tar.gz",
+  "sha256": "56f234d77b7dd1f005fd365bb17769cfe346c3c84295b69bc069c8ccb83be03d"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/knowledge/raw/squad-train.json",
+  "sha256": "3527663986b8295af4f7fcdff1ba1ff3f72d07d61a20f487cb238a6ef92fd955"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/knowledge/wiki_articles.jsonl",
+  "sha256": "bc1112eb6309f6ddf7d384ab67b10b10288b16b3370542170faf5a1839e6bcef"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/tests/test_j3.py",
+  "sha256": "72c835e37277c13904a7c39a4fc4d57f85b4798f0ec381be9cdf1069d4237dd0"
+ },
+ {
+  "path": "/workspace/jarvis/jarvis3_smarter/web_server.py",
+  "sha256": "d416452dc830d76f2548a45326dd1c35ac2cb58bc46f14aa4c69f518e0051efa"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/FREEZE.md",
+  "sha256": "3d0142b5bcc9e20aac21033c987572f9e99b9135579e1095717a84857d6c0748"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/NEURON3_DESIGN.md",
+  "sha256": "6db778445ed6981bd75e9c391d6274af17d806b51e0d8a0fe08da8bfdb2bfc3e"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/PREREG.md",
+  "sha256": "a058c7a124120ad7f08a41dc90cc49c51816a8edcb7ce3c650d0983cab5d9d39"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/RESULTS.md",
+  "sha256": "1f49285deb315a75f47dda71b6d5519cb8683a7b0b72128715abda0121605205"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/frozen/FREEZE.json",
+  "sha256": "f69893154322fd383e3cdc09e931c5446df696aa0210160ea0ac363e07f36159"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/frozen/FREEZE.md",
+  "sha256": "3d0142b5bcc9e20aac21033c987572f9e99b9135579e1095717a84857d6c0748"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/frozen/neuron1_v1/PREREG.md",
+  "sha256": "a058c7a124120ad7f08a41dc90cc49c51816a8edcb7ce3c650d0983cab5d9d39"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/frozen/neuron1_v1/RESULTS.md",
+  "sha256": "1f49285deb315a75f47dda71b6d5519cb8683a7b0b72128715abda0121605205"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/frozen/neuron2_v1/PREREG.md",
+  "sha256": "aafb36750543e6aea2aaee90a97e74b9085480345a80d42e8b97deeee255c842"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/frozen/neuron2_v1/RESULTS.md",
+  "sha256": "d1a5d466ed35783c9d32ca3a080de17fd4a1db445cc2875bb12c9d62a0a9045e"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron10_qreason/BUDGET.md",
+  "sha256": "21dbbf35b675d513e1e8dac2014c05d01e2a7d97dd00f26e6a65159150773baa"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron10_qreason/PREREG_DRAFT.md",
+  "sha256": "da535f697b31cf99be5492265db61d2b7fb830ff1e7999e2acee0dbb1f0cc465"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron10_qreason/RESEARCH.md",
+  "sha256": "7dd8985b034ce40871052d45c0ccb45d9ac61b07e0c1744a338ce9dd0a315772"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/AMENDMENT-01.md",
+  "sha256": "e7bb6f22bac65df79da5e2b563329b6fcaebfb87c4cbb71c2f3019b4583ad36f"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/AMENDMENT-02.md",
+  "sha256": "a36e0416a7f67d8d8bd12a8fa1adf2c94cc973ef56fe9509dc9a759e7432f154"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/PREREG.md",
+  "sha256": "bf214707ca36b6167ccaac40ac75f66c05a672a7ef3275d3ba88ab48e1518b8e"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/RESEARCH.md",
+  "sha256": "9d6a15598c24b0f69157ff604c6eaa4ee35cd833ed0d0435f2be2e30efdf93a0"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/RESULTS.md",
+  "sha256": "01247eb40dda47c5c1a28d7362ee626aa1c343f4138c8360155ad73681487687"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/adapters/__init__.py",
+  "sha256": "dcf37bfeda2f345cfeacb5c76f9b155cd8aaf464d95c30b0dad0a9211b986f67"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/adapters/cad_hybrid.py",
+  "sha256": "725e46ff1cb248c0f3f3e1b83996afd69e1f7b8c78ba938f0c7f6cb023c7a0c0"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/adapters/n7_hsr.py",
+  "sha256": "a7196087bc812714aa73fe01fabbde7d12b60f63ae31eb04ad51e82ed986e1db"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/engine/__init__.py",
+  "sha256": "033861effdf6705f0c1412bbd47a176274667f7e9059a2cbf40e94a6af565791"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/engine/context.py",
+  "sha256": "8474ef9080ea90726668791e98f00db9f79fda390760859b0a4b43e910475ce2"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/engine/handoff.py",
+  "sha256": "a4b03abe407e8d56677f76bf4c7efd07acb0228488717b319b3a25161acfde48"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/engine/intent.py",
+  "sha256": "2033bf967714e8df7094b28d127734218e0b3d811a266f864dfc86e6f227b1fe"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/engine/mapper.py",
+  "sha256": "005a322c96ece3413cc7c4f9bee1cc73cbf6b9b9a1ac784cdeda2f9d5573688d"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/engine/normalize.py",
+  "sha256": "fe1554d2a6da103bafe9ebf4c53409f77c6c3eeb630eb45c03040f7efbf56c7b"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/engine/pipeline.py",
+  "sha256": "e97ea31095835e8b58623702cb48fdfe4af3bcc6c19f9919ece244bc99c61a4a"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/engine/planner.py",
+  "sha256": "942f7b4e4d712cc9f2b9ca4dcdcbd4033138fece2ffddeb708e01f7afcba3cb6"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/engine/schema.py",
+  "sha256": "8e556e390dd7924f245e95e33e375c9c29b2e68cbff8d030a618cef73bad2153"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/engine/situation.py",
+  "sha256": "94cd2a77f702bd34b49206a643855729fe1dd1d21d32b49441f6b272fb02dda0"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/engine/validate.py",
+  "sha256": "50d17f91060fc25262e1f291bd356c36192b0253d2f6826d9d26148c821d58ef"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/fixtures/schema_example.json",
+  "sha256": "c916de9e160a4928517649b2ba19ba2a5171cf55cdd0db35d25b40550093777a"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/frozen_manifest.json",
+  "sha256": "b3650f01eebc5c99c77c91157bc325528f3dce558147dda2c13d20e53e37d8fc"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/gold/REVIEW_BRIEF.md",
+  "sha256": "9fa731cefe1427e6e9a57c2660262462f78ba87578e2ca568001c1523d7f5ebc"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/gold/REVIEW_BRIEF_AMENDMENT01.md",
+  "sha256": "6f28641935576eb14626a36ada049403c0792ddbb101a1950e6751cebfcf54ee"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/gold/REVIEW_BRIEF_AMENDMENT02.md",
+  "sha256": "b0d016db6c16021c15fba63b1d08363971c92b8935da6608fea53adf5b0ef67b"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/gold/gold_review.json",
+  "sha256": "4ebfde5220973c64e8d26c943fba390313877e9f11ed07d26979615ac7889fa8"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/gold/gold_review_amendment01.json",
+  "sha256": "8cc17962be6f54aae89adc44f11e0b503a6574a690945134646eec286a71b0f4"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/gold/gold_review_amendment02.json",
+  "sha256": "b292a4ff4fa9825e56ee4eb47d6748f8a12af489c2b7a086efa1b2c94ff575db"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/gold/gold_review_complete.json",
+  "sha256": "579c6ff4c4ff06e083519c9c63ee2fbefdb606e7943790902d3bfdacb1ff0a2c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/gold/license_ledger.json",
+  "sha256": "cea689d67f6794b96bafc579572798687c94e13a7221f3c78718c732812d6a27"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/gold/meta.json",
+  "sha256": "01d944241480f9c52aedd487f4a26bbe0bcdb4fdb7e9af2e9d420f983d71c09c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/gold/replacement_u043.json",
+  "sha256": "263a56ca2604909f2bdbddfcc6e413114d3c066fbd3c1b2daddd3e4284b505f3"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/gold/replacements_u041_u042.json",
+  "sha256": "2888f58184a941c56347df1f5eba1b490e0d54f02fa29274df9f20441f449d7d"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/gold/reviewed_meta.json",
+  "sha256": "6dacb0bc104917a3b888302e9c9ceff31902abc840ff49373dca09d514adf32d"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/gold/reviewed_meta_amended.json",
+  "sha256": "e6d3c61491db724afeccb8e5b6a7bf4c1a16ce42d0c3580b91a4fc592707fadb"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/gold/reviewed_situations.json",
+  "sha256": "6a720158605d6e12edfecfe271d5fa328d8114ef7d14f348c0897c5e9d5a380d"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/gold/reviewed_situations_amended.json",
+  "sha256": "ed0a8882f8dc5147de88b7f3e40f659e8bcdbe36940e97dce9d7915ec1f63430"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/gold/reviewed_utterances.jsonl",
+  "sha256": "b4d1a9ae410a84a809dd4885f405d7ca8c99e8fb846119762f77347de19249a2"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/gold/reviewed_utterances_amended.jsonl",
+  "sha256": "d7640a2ceb6853ed3f13c0da3d18c900839c86a88025ce4f658a2b4574a252e3"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/gold/situations.json",
+  "sha256": "1acd36a083058b35673f758d19a5b4ea956e0282405399957e5e07f8b03e644f"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/gold/utterances.jsonl",
+  "sha256": "2bf2088cae0ba34d5c6f966d2567d6f9694a09920ebf240031493f5e5c0383be"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/hashes_after/neuron4.json",
+  "sha256": "d0988eb78f378eb5c3d02be165a99192b3783a01727cc4cf3644860c8952d8b8"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/hashes_after/neuron7_compositional.json",
+  "sha256": "59a8d978e04227bf5ce6139a90543233af1cbac65b6e41d456c3e51c9dc8f375"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/hashes_after/neuron8_callosum.json",
+  "sha256": "9cad6a7c655ad071d98a82c641ea653b3e98ba02b91f43bc435290c703536b0f"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/hashes_before/neuron4.json",
+  "sha256": "d0988eb78f378eb5c3d02be165a99192b3783a01727cc4cf3644860c8952d8b8"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/hashes_before/neuron7_compositional.json",
+  "sha256": "59a8d978e04227bf5ce6139a90543233af1cbac65b6e41d456c3e51c9dc8f375"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/hashes_before/neuron8_callosum.json",
+  "sha256": "9cad6a7c655ad071d98a82c641ea653b3e98ba02b91f43bc435290c703536b0f"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/prereg_lock.json",
+  "sha256": "3ad8a6e8165ec93cac3cfaab5620b215bea1c830311e35d7704346e68ca55790"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/scoring/__init__.py",
+  "sha256": "816da19cb01ddb761fff4594d9b24bc1240eed6be3e3f4f26e3ba7fd7b1936f0"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/scoring/interpretation.py",
+  "sha256": "95490a6ac5855588f748035e15ccdc121298807a82ff7a1131bf4fd64abb2b04"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/scoring/metrics.py",
+  "sha256": "0822c50f69f96fdccb16ce4d31d5bbe4a9f1fb76f862b6863f2cc138b0a833e6"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/scoring/normalize_score.py",
+  "sha256": "04fc703fcb95f149086f28638758ee56ee94398f2bb3e7b08e458abe0fe073a1"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/scoring/paraphrase.py",
+  "sha256": "f5462bfd852b40f561519b3aedb7ab1e09e7329c8d61fdaa93471f061668b046"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/scoring/stats.py",
+  "sha256": "8761b571bbda8b684d152200b74406c3563dc9ceb5cf9c9c334e20985026b8ed"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/scoring/winrule.py",
+  "sha256": "2167da1c98d451bf8f6a4d4f837d0adea340e3e465a412a46fd33467342a7d8f"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/settings.json",
+  "sha256": "7aaf6a9001beb5272eb8968a5088ab13f66b549e0739550fd9cbd2d315c92fe1"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron11_understanding/summary.json",
+  "sha256": "28e22772776419a17b99f4378f3f20d2b4be5f0f65e41292d3e22c627501a840"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron12_acquisition/INTERFACES.md",
+  "sha256": "402b750843d656c4e32f46f9f0e2f6f81b7c75377d9c5a956c69f27da2282be0"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron12_acquisition/RESULTS.md",
+  "sha256": "d4d3cbdf7017cc0fd2cacb2f44f4773328c774013dea87511e27e237c37fd786"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron12_acquisition/chat.py",
+  "sha256": "390de875e636b3e4a7a4620ea7d65da3e75ffe164e0e04ee0c27a3420240f4db"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron12_acquisition/eval/make_eval.py",
+  "sha256": "54fe1c3bc878b4c84dfd34561a30d759e0a8ee011ab533724b85a386eff95eb5"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron12_acquisition/eval/n12_eval.jsonl",
+  "sha256": "91f77085f12353a23f806bb4d6eb5afb8b2279c81710573d10bd51986433b9f3"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron12_acquisition/n12/__init__.py",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron12_acquisition/n12/acts.py",
+  "sha256": "f8aaa048b5487c7f035dcdbb3ce3bd27ee053b132f6eae23e681a11b53999f1c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron12_acquisition/n12/adapters.py",
+  "sha256": "803b46e41c7470a993f66b4cb81966dc77f18cd23f8ceb75fd41b67c7b76398e"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron12_acquisition/n12/extract.py",
+  "sha256": "dce5fba852b69e135cfd3c6eb071a5c5335c6d64cf10ad0cc9a3f1393744c1e2"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron12_acquisition/n12/live.py",
+  "sha256": "25ad4ed28a10579d644c09e8d70a30dc3019c215d1f6ed0ae8545e289c36be8c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron12_acquisition/n12/store.py",
+  "sha256": "840e56876519814925180ae5e1c0364e8cca59117834920e7c526d3e87850181"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron12_acquisition/tests/test_n12.py",
+  "sha256": "0e142f0d0415bf7be1445cc4a7e114cb18b43e6ffd8730f6ab14f5b5f2e7d810"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron12_acquisition/web_server.py",
+  "sha256": "11873318003b7bd9c63f289174eea3ff3f72eda99b1ec2606af0aa6d1bbdb47a"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron2/PREREG.md",
+  "sha256": "aafb36750543e6aea2aaee90a97e74b9085480345a80d42e8b97deeee255c842"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron2/RESULTS.md",
+  "sha256": "d1a5d466ed35783c9d32ca3a080de17fd4a1db445cc2875bb12c9d62a0a9045e"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron2_audit/AUDIT.md",
+  "sha256": "06e1edc3b915c8e0f0a6ff28bfa39524f2de447b41ca651e94e7e8e22d361720"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron2_audit/DIFF_NOTES.md",
+  "sha256": "805e05e9e1a7c1af6c1e702c6f400872074b6d208be776e00bc120dbdc471f02"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron2_audit/NEURON3_DESIGN.md",
+  "sha256": "6db778445ed6981bd75e9c391d6274af17d806b51e0d8a0fe08da8bfdb2bfc3e"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron2_audit/PREREG.md",
+  "sha256": "aafb36750543e6aea2aaee90a97e74b9085480345a80d42e8b97deeee255c842"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron2_audit/analyze_audit.py",
+  "sha256": "779b04cc2198663de95120e6eb919eb206b1dfa26040da89b7a32efc95eccacd"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron3/HASHES_AT_PREREG.txt",
+  "sha256": "b05ac7150c28ce2711db038a3a05160dd8d3156bce0e1e2b345f3ebb02f3f5d7"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron3/PREREG.md",
+  "sha256": "8bdfbb146c8573921d70e9fe7f5b9d1af49f12e978fb3561083eb1784982d6e6"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron3/RESULTS.md",
+  "sha256": "cfcffb1e4e2c294c0787f7af8d89d28a4941dc6fc5362d2981f142aa6f55acea"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron3/analyze_neuron3.py",
+  "sha256": "9927f4b6669caa7d968c205e027127de56940628ad5e8c54c1fec3d6613a334d"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4/HASHES_FROZEN.txt",
+  "sha256": "e353fee67902a4399f41b227784c34e17c6282221136b445c4995e53db812ba2"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4/HASH_run_neuron4_at_launch.txt",
+  "sha256": "5b9d73e2b8de5221ff444f6d3ea84356b3410a2f01a484697d126159da2a63db"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4/PREREG.md",
+  "sha256": "d40fa204c5ba449139e8168a88b34377224835ccf5474ea11a700a54bbc46f44"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4/PREREG_AMENDMENTS.md",
+  "sha256": "3e0b2d06a51083c288bb8ebb78b420fd79a2a25a7654d5d4c2efce5bc82152aa"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4/RESULTS.md",
+  "sha256": "387dc5d4733a93f06abeadbffe0c712b8ddd487ce480536a2a44309bb6bb2157"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4/analyze_neuron4.py",
+  "sha256": "ecc7316fd9665ad3d6b23776c1c0252806b2640de61ae22dfa909f32f5b544cc"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4/n3lib.py",
+  "sha256": "2a392b927bdb4c50b1bb8e81d4ff26f1a9eb908a59c215ba20514f7ff41a0aa7"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4/smoke/results_seed0_smoke/classifier.json",
+  "sha256": "eddc03f59a7fa8f4e7457b149a6d7ad18b7bca01a1e9254b7a83ac5c3ec4cd29"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4/smoke/results_seed0_smoke/corpus_meta.json",
+  "sha256": "1bb0e56b8bc7823781a0a3b365a67417e567865bd0a1ae3d4bb77a7985b9e571"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4/smoke/results_seed0_smoke/per_question.jsonl",
+  "sha256": "fd569e0cdeac2898e83a14b604624092d3a6afcf061cc36b52fab75f73a3ddde"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4/smoke/results_seed0_smoke/storage.json",
+  "sha256": "a2bdccc7297c0ac55fbcc6f243b9fcb9bda7ccb61c9443c6bb6b051231dce0f7"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4/smoke/results_seed0_smoke/system_file_reads.json",
+  "sha256": "c2339c261233a7db27a21b6aef68e4a7f8da522027c23cc6e776f32f56b45208"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4/step1/coverage_n3.py",
+  "sha256": "48e09076f906abe5cc2fb8bce1615138b46dc4f3812f6d031ba12f330fd9abec"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4/step1/n3_coverage.json",
+  "sha256": "fa785fd28673d7b093a0fcc387167f5dcf3d18395c880184f4803a3e41a4eaf2"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4/step1/n3_coverage.txt",
+  "sha256": "beba14d4d044aac438dd510119c0ef5c03aa0ad555bcf6f956c79db459c5a435"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/NOTES.md",
+  "sha256": "546eb60d3ab571c5eddc7375339f16f070a3722c26319d5dbf38b860f1b2d4f3"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/corpus_copy_meta.json",
+  "sha256": "bacb4662b2fecb45f7fb8b20fe002804a5d6500728ccdac91c13a2c58133bcbe"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/corpus_paths_excluded_ib.txt",
+  "sha256": "c9c14bb2911759edb3e8dc3d1020cfec12814c234abff6b412e926957d622e5f"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/corpus_paths_included.txt",
+  "sha256": "90efec301dc36fa11dc5bdc591d05c1729fa78db8716c6da07f585c428f3241d"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/code/HASHES_FROZEN.txt",
+  "sha256": "a419cfd9d9e46396f3e1993c9bec4c57fab3f359911cb7756bc457155d7ca097"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/code/HASH_run_neuron4_at_launch.txt",
+  "sha256": "5b9d73e2b8de5221ff444f6d3ea84356b3410a2f01a484697d126159da2a63db"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/code/PREREG.md",
+  "sha256": "d40fa204c5ba449139e8168a88b34377224835ccf5474ea11a700a54bbc46f44"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/code/PREREG_AMENDMENTS.md",
+  "sha256": "3e0b2d06a51083c288bb8ebb78b420fd79a2a25a7654d5d4c2efce5bc82152aa"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/code/n3lib.py",
+  "sha256": "2a392b927bdb4c50b1bb8e81d4ff26f1a9eb908a59c215ba20514f7ff41a0aa7"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/dataset-metadata.json",
+  "sha256": "5300775372bf16248e3e9bb0c1538ad2a3d1b08e72de7114d7025dff8e8a923b"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/kernel.py",
+  "sha256": "2125661d901c060d98c36adda32fdf43c9d4187d642e828ba8fb55043f2571e2"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/Jarvis-2v/BENCHMARK_REPORT.md",
+  "sha256": "deaf9bd4c9f2d78d45ff846b8ec89926c79d5e84a29c642ff619c0cb264987a0"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/Jarvis-2v/BREAKTHROUGH_README.md",
+  "sha256": "9e81c9ad8d5a7ad174fcb4d4654661729f43a8da5970809b2a1836fec36f8bf7"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/Jarvis-2v/CLAUDE.md",
+  "sha256": "791e1484c90130b9ea732fcb722a40d79a106a999ba36b0a084b319c0daaed04"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/Jarvis-2v/FILES_EXPLAINED.md",
+  "sha256": "1d2dfc5157a99cb86a53f59208dee28200ba3c0d3beb07f50dbfea59aa3d61e3"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/Jarvis-2v/README.md",
+  "sha256": "fd79aaf5500a9bfa14281eec845fd2dd321f7f780e0b709842f4060947daf31e"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/Jarvis-2v/TODO.md",
+  "sha256": "f7c21b330266a27fbdeeb643edc70aea31f38ec937aa3ce22ba195c169bf03b0"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/aee/PREREG.md",
+  "sha256": "1278f4c7373d88e9ee476cedfaacb52b73927d17e68227bc73a54c30a4d364fc"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/aee/README.md",
+  "sha256": "d053eda15f73a817e9f64ddef6ca4068b17a1c9b5cdcd059184032d511e3dc6a"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/aee/RESULTS.md",
+  "sha256": "524762aa3ed54b7a87cafaef989784081865b23b5e532a7f5a7dc3d7d0f2b729"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/BUILD_COMPLETE.md",
+  "sha256": "8dde3dc07dda5edf93e572486e86148df0701d70e99c82472ef1c37c67e22be8"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/CROSS_PLATFORM_BUILD.md",
+  "sha256": "86e82fd0943ce84d60f7da64b31f0968ec5fade73913823f4359a8a1e13ffdc5"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/DEPLOY_NOW.md",
+  "sha256": "2261f67366653410c3d6d36428a62bed620ec25329c2404c9cd34f7c9d7da60c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/DESKTOP_APP_GUIDE.md",
+  "sha256": "aa493785c453c35750823bfc2aa0ae25d9f7c3603c2c34f829b4ded6eed98458"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/ELECTRON_PLAN.md",
+  "sha256": "9471a246347a6d34b7037f54ab89bc3a485ca8e104fe1ddc1ae1fb300a6a15af"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/ELECTRON_PROGRESS.md",
+  "sha256": "02bac1168ca77f80750dc13db918dec9aa8261a9998865f1a6955d5b52a128d1"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/ELECTRON_STATUS.md",
+  "sha256": "e3d825708e7cd92cd684e8b72e1398b09b0b670e2086f8064c088cad4a2e5fb7"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/FINAL_STATUS.md",
+  "sha256": "a71a707c3074436e270651b1d7a20159112eda99a44038148eb206fce65fc105"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/IMPLEMENTATION_SUMMARY.md",
+  "sha256": "8d30b942dd45f4351fc698021b764b2968c661909f216ad47738a4ac898800a6"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/QUICK_START.md",
+  "sha256": "39d11e94e1b3b8558a871e3c7ed4e56f2587044d4c71bbeb8c30d5f7cd53cbca"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/README.md",
+  "sha256": "f7cd8168e5cfe0fad274e752d4dd427f7bf0534d5c4aaefe5d7ad6c3d5ae8e60"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/STANDALONE_BUILD.md",
+  "sha256": "194b3a08193e8facdd49b5e620767535a288cdbeeadceb47b49ed699442f1006"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/USER_GUIDE.md",
+  "sha256": "83aff8210f928150ca570351948dd0ab125074bf46258189c099ae3f1a5f68f2"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/WINDOWS_BUILD.md",
+  "sha256": "630dfa3375ace9525414041a42aecdd1f3f5f283f8bfe4c1af6aee96cfee6bb8"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/skills/ASR/SKILL.md",
+  "sha256": "9e97868c584e959fe0742dab24bae5a07a63da3a95161dfe759f3975ec8a7abc"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/skills/LLM/SKILL.md",
+  "sha256": "4759d1257c251803f954235d56d691ee280d34607b87eb044ffcd2645f53a4dc"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/skills/TTS/SKILL.md",
+  "sha256": "13b3ef93bb638277efe189139c959bbfa2a928613287b5a3c2ac987fc757870a"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/skills/VLM/SKILL.md",
+  "sha256": "6bebf22f97337a402a6cb02815fde829298f528f07991223719d9944f9500c82"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/skills/canvas-design/SKILL.md",
+  "sha256": "a1f288079624402f30682753c1d43920b6664785698d21d3e7aa197450a6448b"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/skills/docx/SKILL.md",
+  "sha256": "0bd90681fcab2e282025ee14acf508b60bbd6c41ac6c3bf83c0dc14d52c37933"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/skills/docx/docx-js.md",
+  "sha256": "83b4a2f88d058a10509fbc0b3b12b6933c407805f4d4afc955cd3fb939c16428"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/skills/docx/ooxml.md",
+  "sha256": "a16f922797eeaa3670ea31c1e49d15b799613d03f39445c857a5dd3221aa3597"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/skills/frontend-design/OPTIMIZATION_SUMMARY.md",
+  "sha256": "829204c9360c8024d298a1d7a6223a265bdcb6653db816ef9ea11807bf1718e8"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/skills/frontend-design/README.md",
+  "sha256": "ab521aa78232be3f491b4ba2b8a7d90800d911498cc221330fae9fe87546795d"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/skills/frontend-design/SKILL.md",
+  "sha256": "b45c4a9ec8e1bef0d7bf5306615df65fe18cb7814cd5ccf14d0d8647dcc83ba3"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/skills/image-generation/SKILL.md",
+  "sha256": "eeb64a859c4feb8273eb9a182de7db974e035aa08fb6d7fbfb95164b8589795b"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/skills/pdf/SKILL.md",
+  "sha256": "38d8559d4899602f82f3560052132aa0c40cfca80203037729756bdb4fb8e0cb"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/skills/pdf/forms.md",
+  "sha256": "0ab10e9095deb1c1f9f79eb04254589f55c1d16e095cb53191e03f9fc3184449"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/skills/pdf/reference.md",
+  "sha256": "03a5f964f8abecbbe156f363356e927e864d7ee964f1012c84ee1bfc8acbeb95"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/skills/pptx/SKILL.md",
+  "sha256": "b6f25545bfb358739f1532f793458b5dbc87ee009933cb7c306b2d951ab6617f"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/skills/pptx/html2pptx.md",
+  "sha256": "f08ed7580969b796d9cd5ade93e2cdee981dcaf13cc5eb12e8d4a3700c2d6047"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/skills/pptx/ooxml.md",
+  "sha256": "09868e9f1786765421ecf3f0f49c77006738efda82a76df43ed87f7a9bfe2467"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/skills/video-generation/SKILL.md",
+  "sha256": "509c5b066698a7e908a1c81d5d3e9c3b1309c94cb7790611dc729acb121a86ca"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/skills/web-reader/SKILL.md",
+  "sha256": "3b4f2543a5d1f1a4e2ee88e1bd6e40ceb3a86e33640898ecf627095d151d3e41"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/skills/web-search/SKILL.md",
+  "sha256": "37c0a9a90b1fe756aaac3908bb5b4770061f2219e284990b08e145714677bbff"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/skills/xlsx/SKILL.md",
+  "sha256": "020ccdb5932257b66c638ec1157ea248d57fa52c8c01f1f68b559b5970c7df35"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/bookish-umbrella/worklog.md",
+  "sha256": "b6620884ccfdb599c31cffd7f9c777840801dd198b8f75d5b58b28e0c92b5a98"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/brain_qa/PLUG_IN.md",
+  "sha256": "8e00192c580235b6627f4eed84a284f9a287358e91edac9c12c4ed6e5ed050a7"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/brain_qa/README.md",
+  "sha256": "5bf0d62155cba3fc8b2e65c7a9dc44b03454ecc014657e6b6e933a8d1d5f2e6e"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/brain_qa/corpus/regions__celegans__SOURCES.md",
+  "sha256": "a0f6ea20b583cb673f70d689842062ffb136bee8701c6991c3c998e4beca1ed9"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/brain_qa/corpus/regions__ei_cross_species__SOURCES.md",
+  "sha256": "9a6ad3015533cf39f848afa79305d30778a2790b3fb21b9ccc7c620de3954556"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/brain_qa/corpus/regions__finch__SOURCES.md",
+  "sha256": "c09bb731ec9539fb124093311a7802c0f81f0b45f10864ab2bd5f1e6e11b56e8"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/brain_qa/corpus/regions__frankenstein__PREREGISTRATION_frankenstein.md",
+  "sha256": "cc0567d18efd76b17563003625a096bfb7d7d70607c07b15b52c03cad0fe811c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/brain_qa/corpus/regions__macaque__SOURCES.md",
+  "sha256": "4d0ed2c7aa93cd2910dd8edceace7ec4adc0a83be0ab165c2f7372d3b5e9c403"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/brain_qa/corpus/regions__zebrafish__SOURCES.md",
+  "sha256": "780b3841ffb2d8cd3b1af265c4115914630eca4e809f51fbd54864bd0e6e7aaf"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/BRANCH_README.md",
+  "sha256": "a6a43477b6f990ae19a899466f36b682a5d94ab269ee9e0aa7de2c5eb9322eb6"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/CANCER_HYPOTHESIS_COMPLETE.md",
+  "sha256": "c7a39cfffbccbdf2e8882faf66fe93ed60f5a88badf88aae7e4636cefd9c6d0c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/CANCER_HYPOTHESIS_COMPLETION_SUMMARY.md",
+  "sha256": "e1ea3f03d30da5d04a7f038ae4ba24abbffcf36c6dc94a23a2503566d091d4d7"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/CANCER_HYPOTHESIS_SYSTEM_README.md",
+  "sha256": "850910a987a17c257538aab451172e073451a4e258e9e1c1a3d6b3eb0511d283"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/CHECKPOINT_SUMMARY.md",
+  "sha256": "007be64f30fd2144e8c9ed8bf21e411fd9bb95ec70f608054fde1275ca1c307c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/COMPLETION_SUMMARY.md",
+  "sha256": "fbab333c26580ece81ab3deb5ef96a8a3be5ed50dc61f93615ca930d7d16e4d3"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/DB_LAYER.md",
+  "sha256": "0b66f012a1127d925eb355cf6060286066cc83ac4fdfa63a093837c45869aaf5"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/DEPLOYMENT.md",
+  "sha256": "4ba4ebcc61d620e74711754b06d1e2ace478c1b1395015e8c62a6a1c325fe215"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/DEPLOYMENT_CHECKLIST.md",
+  "sha256": "14c7809bdea408b6ef528b48776371317e058a64e903e1839cfe15be925b5c11"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/DEPLOYMENT_GUIDE.md",
+  "sha256": "322a581f586f0bf42571e0067fc62a63e5c12854d1a02f6363239bf789f4866b"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/DEPLOYMENT_HF_SPACES.md",
+  "sha256": "14cfa2b2c75222d36b78b3009d429533e9aed4ef527238d8c578ba88359f853e"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/DEPLOYMENT_SUMMARY.md",
+  "sha256": "e5701d5325a716bf00fe665c38358c1080a9e4fa85e5b6e3f888b46f88b9157d"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/DEPLOY_NOW.md",
+  "sha256": "3a9a01a1d906285b2c1f8a829b5ca77225fed43032f3c46b500b1281bde40c76"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/FILES_AND_FEATURES.md",
+  "sha256": "ea745e1839ef725f6a21c0a426aeb77085b30eb62b5b15353b4d34d2e30e121c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/GETTING_STARTED.md",
+  "sha256": "f73d418a9be924ca252cd40ab3d3509ba3b64d096416d3a1d93b5833dc73c4ba"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/GRADIO_DEMO_SUMMARY.md",
+  "sha256": "3caed2f0c954f48e7a20aeaba75744cce866d191f3a2ee43db46722f8838e523"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/HF_DEPLOYMENT_COMPLETE.md",
+  "sha256": "8cd63a907b36ad22c5bbb559bb8957f6926f49799974e8360ec572e58e4796c8"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/HF_DEPLOY_STEPS.md",
+  "sha256": "893913f3228e11bce46b8dd48f0a75832a1f8cad6aa1bf04ca59b55049fa8497"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/HF_READY_SUMMARY.md",
+  "sha256": "e698f585df84e77495515ade784574bb5793175d102a41d7b51e29da1a3bd8ad"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/HF_UPLOAD_CHECKLIST.md",
+  "sha256": "d7e3da6fb5423a8339fe4f59b0a1f945014302df3874d65cd62782edbb11d3e9"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/HUGGINGFACE_QUICKSTART.md",
+  "sha256": "e602e930aee7da14c7820c5e16ae2e1c1360b7711b0d2b4e16983941713802d7"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/IMPLEMENTATION_SUMMARY.md",
+  "sha256": "5ee95018e10d5fbe680b40ea61d0f477371d17c004dcab78e969684b84b699ac"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/INSTALL_GUIDE.md",
+  "sha256": "6176c0f4f397e9ab4c54ce4cba5803631c59f775ae3aea8c77a9b167a1cb4ea9"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/JARVIS_DEPLOYMENT_GUIDE.md",
+  "sha256": "6134eb7cbb419708b8bbe8c7b928ca41b15ff24982e6b65ec02db29f01ac74a8"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/JARVIS_HISTORICAL_TRAINING_COMPLETE.md",
+  "sha256": "455322f1e1d935de0838f50508e2cd9dae30e9c767c6778cff60579e4ec905f7"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/JARVIS_LAUNCH.md",
+  "sha256": "5aff36a85208e724d21ad7981b4d77adefaa7620c0ef6fde41dc3e095f26f6c8"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/JARVIS_READY.md",
+  "sha256": "e76aecf128dcd3f776023aa13b65d54a27cce51532249894f19657a89279b24a"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/JARVIS_V1_MISSION_COMPLETE.md",
+  "sha256": "b3a7e1a9542215da1ceb1f6678217bb6ed8f61ca90b77a03a97b798a46c9d718"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/JARVIS_V1_RELEASE_PACKAGE.md",
+  "sha256": "97f0140f0d32f6c4571970f0109815a3dccb1d30d697a518b246f4d7b23ad498"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/MISSION_COMPLETE.md",
+  "sha256": "3ac197eaca87f9f94074162904bfae948d61c1f8026cc5c6615a6a79fb96ec5a"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/MISSION_COMPLETE_QUANTUM_LLM.md",
+  "sha256": "b93b3bfab0249f5828f1bee6055ccbf634f7137c4c0910e79d2088cf018cedd0"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/MULTIVERSAL_COMPUTING_README.md",
+  "sha256": "2c252a9fba969f93f4b395b4c0b011a07090594fed058617518c154b877709c4"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/MULTIVERSAL_PROTEIN_FOLDING.md",
+  "sha256": "b33aba5c63cc2d7d79c1200aeff62a54ca4b5ea98588c1b7148c8336de7b11b6"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/New folder/ARKALOCHORI_AXE.md",
+  "sha256": "1ccf58a02828541c1594a72cae5711a099269ea0a2f482ce1a978833808415d1"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/New folder/CLASSICAL_QUANTUM_COMPARISON.md",
+  "sha256": "305d23abd1ff02098885676ab937bc6cee225d0ee7ecc6fbc957fa4a052dd465"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/New folder/CORPUS.md",
+  "sha256": "aec5f3603425b65cb2cffc135204163be3f07c7d0a95b4b70ddcc7d3e4bdaf1f"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/New folder/EXACT_SIMULATION_ANALYSIS.md",
+  "sha256": "02285ccf5325ce15f1d83cf3c1b9ef7e8d0f3dc987fbcbb72aaf7d14c35587b0"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/New folder/EXP-GHOST-002_ARTIFACT_MANIFEST.md",
+  "sha256": "39e7e82ba49cab88c06b3fe7f07ee18cc8d6a009eea0e58ca40f4f793f1396a4"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/New folder/LINEA_ENGINE_REPORT.md",
+  "sha256": "898ffc3192079c038f650061a37572e4831f7f6c659aaaeab6e6bc0b0301eaa5"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/New folder/NITROGENASE_QUDIT_REPORT (1).md",
+  "sha256": "3ef8c46db99644f795200ee301801c0ba6f08668fd52b1a4e870329c32ab7f09"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/New folder/QLM_FRAMEWORK.md",
+  "sha256": "fb264d1013ccd32237341921f593f7ff7bcab0a9f5f9a46d3e3d4635f75e2bd0"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/New folder/QUANTUM_HYDROGEN_BOND_DISCOVERY.md",
+  "sha256": "ff78ec017f49649cb0a259d5978d004e608a83a3aa8ad5ce1095543f5a8da66f"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/New folder/QUANTUM_IMPLEMENTATION_SUMMARY.md",
+  "sha256": "23b6f5bbdd42cd435e3b419fb096636fcae7e091145ce8b5944687d32c6798c0"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/New folder/TRANSLATION_PASS.md",
+  "sha256": "16c4c03611292f7ab748e128fe57a05d2055581ee64edf4df738eebfa7a4d98c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/New folder/VIRTUAL_CANCER_CELL_SIMULATOR_README (1).md",
+  "sha256": "43cbf4d3a677ff618999a944a940f5d5bc6011a52a5b74763a1bf9dbfef74650"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/New folder/scientific_framing.md",
+  "sha256": "39fb19bf5e91e043900a0b428533de9c4b5421535ff564231c4fb43da8fae366"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/New folder/specification.md",
+  "sha256": "41a60d4611ad040b353d782fa51c05e17e68c280e202d75f10fcdb80dd0d0650"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/OLLAMA_COMPLETE.md",
+  "sha256": "49c1131f1c1b7989db41f2c7471ee07605fa5499101b3ba4b46dbe0f141303cb"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/OLLAMA_COMPLETE_GUIDE.md",
+  "sha256": "6c3521bbaee67d026bc98caadf92e47b789d73d5a60095f30742138c22a47db4"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/OLLAMA_IMPROVEMENTS_SUMMARY.md",
+  "sha256": "0a8ab65ddcd4bb1d1ffbbe06487a3c814d7e96474f6095f4d24b44b613f66cc8"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/OLLAMA_INSTALL.md",
+  "sha256": "e1273c2af86b633afcec4e9fa9d5725a65c2c8b1a2148165d0b18c6a54b72ce1"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/OLLAMA_SETUP_README.md",
+  "sha256": "a7f0416355da85b7b7e8ef6b4639c18df6a681d86a19254b7dceeb26e9d2b9e4"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/QUANTUM_LLM_COMPLETE.md",
+  "sha256": "6e98470fc5d19d38cedbd0ecad4a58a4c7119fd33d76a0a3534c61f3b9b57dd6"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/QUANTUM_LLM_COMPLETE_GUIDE.md",
+  "sha256": "44b7b7f00eb9daa1639aff95265b829765f676026f53d52cf0b84087e4191a14"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/QUICKSTART_LOCAL_AI.md",
+  "sha256": "69fa75a4caab4c7f5daf6de8cb340875574c13628f81eb5396ae2c811ae20d22"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/QUICKSTART_VERCEL.md",
+  "sha256": "eef74f7a7170c3d66fc22d44efa4cf2b71bc5d2f65aff84a422926f42de78ecd"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/QUICK_REFERENCE.md",
+  "sha256": "fa495e0fead8fce4b4a304a46720ae40e6f76514843b30335ffe74a86eae2126"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/QUICK_START_HISTORICAL_JARVIS.md",
+  "sha256": "802c820c1c895a94e1d89a2a0f5e3ae0373b28524b94b820a77620bcfdcc80ef"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/QVGPU_SWARM_README.md",
+  "sha256": "67cdda515fd17ac4e79dc2c4dd934a2470487bdc3dd7d3f0129be65fbbcab9e3"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/QVGPU_SWARM_SUMMARY.md",
+  "sha256": "20ef62ea3e4e3fd1ff30fd48dfdc22a311f75711b4dffcbe9e12f0fa2099a7fe"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/README.md",
+  "sha256": "5779109bbdaf3af1ae71e9a1f1c596b68fc24a9b2459a7f0caa4eddb2ae0dad6"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/README_DEPLOYMENT.md",
+  "sha256": "dc4dd318795e6e90135f2da062fc44f110294c72b157e5026fa8ab12f4fdb391"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/README_EASY_RUN.md",
+  "sha256": "edffa187a59d6257d182de47167333454af9dd202b2e03e36dc97d9a80a26c9d"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/README_GGUF.md",
+  "sha256": "7b61dad36a37889841de889cd3619dfeccacd5f40d6c51b7054abe02878215a8"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/README_HF.md",
+  "sha256": "a39ce32b9f61f3587cf7bcc50f0b6bcf033d6a3c0f37cbf8807ad9e9b0772de5"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/README_JARVIS_HISTORICAL_TRAINING.md",
+  "sha256": "a65fd50d7323fe0ec508adb4cf586f2ef1f701f21cb63e64fdd4c0d60d64c675"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/README_JARVIS_V1_DEPLOYMENT.md",
+  "sha256": "95741393faf7e11fd7b37c9b2d7fb0ebd689a6558d826201b4433742b5e48a28"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/README_QUANTUM_LLM.md",
+  "sha256": "b0c5994aea5a454f113a0c3ccf3a7411156957875ec8a4d2ea8db86f5206742d"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/README_QUANTUM_LLM_TRAINING.md",
+  "sha256": "610695572ded48595305d42ab8362f84797d20f32ad928c66d7fd0021126a8eb"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/README_SPACES.md",
+  "sha256": "0ac7e3f5c09e9a84f74cd9e75d9da0ec8c8f2239e1289ab67a89dc3d8d417a78"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/README_TCL.md",
+  "sha256": "06d01f9b2bd967e5e9a2871c7423622180097547681c54d213ab2f7ce5280efe"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/READY_TO_DEPLOY_GUIDE.md",
+  "sha256": "3a114e3f224efceec889934725a7c0a86778d33af7270d09a9848be103507d92"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/REDEPLOY_JARVIS.md",
+  "sha256": "c68ea0aeb28f3d75aee529cdc87f1626ec375c2fb68a2084db14bd31449ef78c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/START_HERE.md",
+  "sha256": "13108f0670e0d0791228728e18f8951838ff0c40d476f4cc5dad923cdc4a7622"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/SUMMARY.md",
+  "sha256": "445f15870d2c563659d8080b7270d93d3cea6348c967f1898029bf2c8b75ec37"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/TASK_COMPLETION.md",
+  "sha256": "259c98731eaf48e62d2a3dcb18368c00c7e3961831cae30f1896021e424715d0"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/TASK_COMPLETION_SUMMARY.md",
+  "sha256": "b4701a949ec670c0631ce638c83d24ad8c731908ecad0e4b3eb8671d9a19d700"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/TCL_IMPLEMENTATION_COMPLETE.md",
+  "sha256": "20aaac9b8e48a65c1f13345ea41c7129b42b0a5e72d104216a17c06c3333bfdf"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/VERCEL_DEPLOYMENT.md",
+  "sha256": "7787e98564dfc8d1e85a901422297b453a06057f25901ec2e2cfd0e591b31a33"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/WORLD_BREAKING_PIPELINE_COMPLETE.md",
+  "sha256": "bea9d60729d8e729023f5bac5d59cbbdca14202289f2cba9cdc3af2829d42105"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/cortana-shell/ASSETS.md",
+  "sha256": "bc98868e3dd16bc92a52f964dd1aac409e5f8b835c8f3ee25314493c037bf9a3"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/cortana-shell/CHANGELOG.md",
+  "sha256": "cbb4b6917046b46b4e2b29057fa923835edc98b6dc69de316b0b964e866f8815"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/cortana-shell/INTEGRATION.md",
+  "sha256": "b6607d74f86e6f6f541c53b0d8ae5abf714637bb81c9fc37bb31661d862395ad"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/cortana-shell/QUICKSTART.md",
+  "sha256": "c8eb14550bea7c6449e2e91b6e88fe6d16bf7e71eec29d7aed799dd76926b7d7"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/cortana-shell/README.md",
+  "sha256": "e0290522cb7ec1ab7c60e77f85810c94d9d6a4179637483bf14cd6a5e3d26932"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/cortana-shell/SETUP.md",
+  "sha256": "31df54cbd46e20d6d3e999cc0679b58cede167f4868b3c60c91f8386c122e967"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/cortana-shell/SUMMARY.md",
+  "sha256": "a531c304b10eb831e01c1f254a4a59ea7ad315da854e5108b9e812a6ee60da95"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/DURABILITY_SWEEP.md",
+  "sha256": "9e139cafa49502d20f9bbfe921b1dd2cf6fe9665cedf97fc053d4f3c6eb07e8b"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/IMPLEMENTATION_SUMMARY.md",
+  "sha256": "82696cba338a7f8374182f4e52169b4350d46fbec1bb937637ff5c7976d8d9fc"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/PROOF_OF_QUANTUM_SIMULATION.md",
+  "sha256": "6eb8f7aaad37bd8f50fe2a6da9e142a70e56c2b08b1042a9363083ab4e01364c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/RELEASE_NOTES.md",
+  "sha256": "d8f725db8fa63c4659c038273ec591f01258c34333535929ace957bcd395616b"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/REPRODUCE.md",
+  "sha256": "c6b3f457dae9350cc40f960d04dd05c0cc626aab863bc7fd9dbfad742e024b24"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/architecture.md",
+  "sha256": "174db17e9968763c25150ce7599e64f66a25bafa6c30d3b5532017b5b1d77002"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/artifacts/INDEX.md",
+  "sha256": "3ff5923726e8c40e2f82635878bd4707a090afa03416b217191da9d9e83ddfae"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/artifacts/anyon/ANYON_BRAID_EXPERIMENT.md",
+  "sha256": "b9af03b10a2e1d79f6886a9ca832463f243448770b851aac0b968be2f1254e7c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/artifacts/braid_vs_gd/BRAID_VS_GD_BENCHMARK.md",
+  "sha256": "a400370981c48277ad34ce046ca5d90037040c85585226933ee1f16cc45cee0e"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/artifacts/branding_voice/REPLACEMENT_MAP.md",
+  "sha256": "1f926ada5e68f5c63688dbbf4e8efed358a87e5998e06e390f95e0a45840bae2"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/artifacts/branding_voice/assets_original/MANIFEST.md",
+  "sha256": "de5fe445df30483d4272f931e4f3b67e6eec041729d60e100f5324c1aa129b87"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/artifacts/compliance/GOVERNANCE_GATE_BIO_QUANTUM.md",
+  "sha256": "149c01f1dfdc57bd436240f393263af81160c64dd33b77e5adc459bf5365db3c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/artifacts/compliance/ORIGINALITY_AUDIT.md",
+  "sha256": "3195d55a60fadc85188f643f7961381fae1250188e6692aea6a9181d06ffbaeb"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/artifacts/factcheck/FACTCHECK.md",
+  "sha256": "c7a296b716ea83e789571faea9f13f80ee7cd9e536c12a2045614aece9319713"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/artifacts/indus/INDUS_H1H4_CROSSVALIDATE.md",
+  "sha256": "08c7aaa91666944047f2f4bef446865e95e0fc62d6c303f662729e6b04066c98"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/artifacts/jarvis/INDEX.md",
+  "sha256": "703c5a51e91cedef206645297dc062d85280546f69367a8d34b5578c92bb18ec"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/artifacts/jarvis/nitrogenase/DATA_FIX.md",
+  "sha256": "9a48848bfd1c4fe8f2849d08cfc914b90b4aff9afba2ab366e99b520154aa93f"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/artifacts/jarvis/nitrogenase/NITROGENASE_QUDIT_REPORT.md",
+  "sha256": "6b59c1ac22859267dfaf51a552c3adca9cbd13cac92eff567f6691049a0640d5"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/artifacts/jarvis/qml/QLM_FRAMEWORK.md",
+  "sha256": "883992b125b4551f02d1a3e7b053391c2850d41a28a393f4df27f5b5966d5f78"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/artifacts/jarvis/qml/QLM_ROUND2.md",
+  "sha256": "626d103a6e80ae5009d8f2417e27c151d6fe5135b971947ff61d752d72d6e629"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/artifacts/jarvis/resonance/RESONANCE_FIX.md",
+  "sha256": "dd69821d371c0b320b09a515285ff89cf2bef074151cea97e9c639908eca237e"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/artifacts/jarvis/seedopt/SEED_OPTIMIZER.md",
+  "sha256": "e8d35fe20e0377008610ab17aefe19b5ed5e6b33aa0843335b68e9f75dc7a8b1"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/artifacts/jarvis/trainer/TRAINER_REPORT.md",
+  "sha256": "7c705ca5cc734c574284be1caa9a66b151d900705aeeaf8e20f9cdf0212e2997"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/artifacts/legal/GOVERNANCE_GATE.md",
+  "sha256": "a9e7e4aeaf842c10fd14a6dabd311c3009ce1e490a524fc6185d4666085977c1"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/artifacts/legal/LEGACY_DEPENDENCIES_NOTE.md",
+  "sha256": "ca2e556ef597372a09390fadf22c279464703e91a62b3ef9b8b184f08c610691"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/artifacts/nitrogenase_qudit/nitrogenase_seed_hygiene_verdict.md",
+  "sha256": "1bc33e0f9b021cfe3a9f7cbeccf9eb67ecff497bd966e9dde4a1e260d03b27aa"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/artifacts/original_assets/ORIGINALITY_MANIFEST.md",
+  "sha256": "e42d698ff85a704e1a68f0a8d3e8ea198d1158e81ab3d4134018edf22035c2c0"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/artifacts/quantum_likeness/QUANTUM_LIKENESS.md",
+  "sha256": "6bd95bbbbff51c310269d955939c0678b496324403346706a8377311a442551a"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/artifacts/quantum_likeness/QUDIT_LHV_REPORT.md",
+  "sha256": "8a600d3b0f9c8838fe5c4371fa5672503fd8deb2a3d5ee7e87ae94eade6639d2"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/artifacts/showoff/SHOWOFF_SUMMARY.md",
+  "sha256": "a6a656aefa016c9ea37637cbd7a616f19485b28469c82b24200fe17bc389ab32"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/checkpoint-2026-08-24/MANIFEST.md",
+  "sha256": "66b0f33ba85fd47c2bbc714375d4a5af61b8936af1c8e1e9c7c6051217ec3af2"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/checkpoint-2026-08-24/NITROGENASE_QUANTUM_SIMULATION_REPORT.md",
+  "sha256": "cf211113f310f707e73069dfa919162166d0f2b6b956a872f12ddb00d2fad2d5"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/checkpoint-2026-08-24/theoretical/WORKFLOW.md",
+  "sha256": "efe275e67081e10c3ad21be84e4bf9158681dfb5c160a7d7efd3ae278b78396b"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/checkpoint-2026-08-24/theoretical/zk_healing_exclusion_logic.md",
+  "sha256": "fe5c69e15177e3527f3ed7f7ea575e899b6b141995875957af23bcc2d659a73e"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/ghost_in_the_machine_experiment.md",
+  "sha256": "c5d9b1e345a8b1795301913e1a697d7e91428a8f1a57d43d583d760ce6873dc6"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/negative_information_experiment.md",
+  "sha256": "33a295eb6306bdeb8448f11a47dc1dcf3d389e7bb711aee80fb0b5d9a45c652f"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/resonance_fix/F0_SPECTRAL_RADIUS_UNIFICATION.md",
+  "sha256": "3eaa6cdcdce03c4e2a91254a341310288009d55195e696b53084e41c5a8f876d"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/team/WORKFLOW.md",
+  "sha256": "6a2624868f3b956e9be848da7041738adac8ea73c7a7a84772e0c7363cb59b0e"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/validation/BLIND_PREDICTION.md",
+  "sha256": "6175e16028be8faf7b6c9d6eaf6d95cf071d9039af8f5497824ac2b12f1e7f74"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/validation/ERROR_BOUND_PROOF.md",
+  "sha256": "ed141e36d3d4f7bdcb7868b8a85697b21b453ea62777ace855297b9d472c22d2"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/validation/VALIDATION_BENCHMARK.md",
+  "sha256": "1e60730b569cc81ef7c72bb102fb5de4760cf526d97e3f66d8ba8497907905bb"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/docs/validation/blind_reference_citations.md",
+  "sha256": "9a8b6729030a691df3e48716ee412faf190c80fbf2e3284c3d9aacc9fb0c3391"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/jarvis_quantum_ai_hf_ready/DEPLOYMENT_SUMMARY.md",
+  "sha256": "912e19e7e871cd0f85124c585a971dc2d306e63565eae9cf11c0a5ccd9229855"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/jarvis_quantum_ai_hf_ready/README.md",
+  "sha256": "edb7cd8ca43976948373abd7cd7596da7c48849f26cfaab9166f61cdec11ed6f"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/jarvis_quantum_ai_hf_ready/README_HF_SPACES.md",
+  "sha256": "460b6e908329dcc0c5f745301dd8d8538f18c7b62a9acc42ee9714ccd181f16c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/jarvis_quantum_ai_hf_ready/README_QUANTUM_LLM.md",
+  "sha256": "ad664c596948c9f2c2ae09d5ced1ea183c133c3d68e0c111bb53d8668482e482"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/jarvis_quantum_ai_hf_ready/README_SUCCESS.md",
+  "sha256": "eb8163faaf4e1d1c1ba0e1723b7ca214aef42943f368c5d1d4b51acc2e0253c0"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/jarvis_v1_oracle/huggingface_export/README.md",
+  "sha256": "f10aa570bd47e0d195b8706aa62696193a201b81e69cf8d6a732e2f3b7a66e37"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/ollama-jarvis-setup/COMPLETE_PACKAGE_SUMMARY.md",
+  "sha256": "0d3843643c3181c2f247cb95338c33b3f36556bfcf6d3c37c2a45101f26f1279"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/ollama-jarvis-setup/INDEX.md",
+  "sha256": "191687fcc066c10b419092824b42b9d8f1a45841a65777ff0e43bc1bcfd6b2ab"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/ollama-jarvis-setup/QUICK_START.md",
+  "sha256": "75dc81c31f1bab807c13eaa7a21808c3a48e0e8cc7aacf9daddfc397760dc6f3"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/ollama-jarvis-setup/README.md",
+  "sha256": "8c67f7c7fc809e9051dd638e52867479c998c9964c9742ec108c203bae72a873"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/ollama-jarvis-setup/START_HERE.md",
+  "sha256": "a4e67a2d0d99b3ed43c1856702e86c30d027b6f2f4c02f1b9927fff83638a319"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/ollama-jarvis-setup/TECHNICAL_DETAILS.md",
+  "sha256": "d9e93af43722ffe398d3d8015519ac318a2ca6293256dee732140bb134fa89a3"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/ollama-jarvis-setup/VERIFICATION.md",
+  "sha256": "7caafb2cbdef9d325769e11357bf6b68504b3f6d910e766894d4a0b43fb23b6d"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/ollama-jarvis-setup/\u2705_COMPLETE_CHECKLIST.md",
+  "sha256": "ec28f033553978360ba8eeaf2df677dbbcb3a41033868d09aad7b0c6cc7bbc1b"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/ollama-jarvis-setup/\ud83c\udfaf_START_HERE.md",
+  "sha256": "610ee456693a09cd7e40e294b89a737c94940f516fcf8b6dbad2efc51b6f5bdc"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/ollama-jarvis-setup/\ud83c\udfaf_VISUAL_SETUP_GUIDE.md",
+  "sha256": "7c7fd50f86c7df1c51d32d54f9c45f778a3ba1a2856aa9160a233b0a4f3e9dca"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/ollama-jarvis-setup/\ud83d\udcd6_MANUAL_INSTALLATION.md",
+  "sha256": "0f9d2dbc1e9a94a07baaa8daf66c1bbe56bf98b3fbb49d189adbc5631c1c0dc5"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/ollama-jarvis-setup/\ud83d\udd27_TROUBLESHOOTING.md",
+  "sha256": "f11ba9dbf34959d0d7dcbef2d3646c4e5161cd6ce7223308177ec5880d8f2246"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/ollama-jarvis-setup/\ud83d\ude80_OLLAMA_JARVIS_MASTER_GUIDE.md",
+  "sha256": "568f86c7922449d360b0847151c8262dbac81b8f27ee78bf4877c08b6785f44a"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/quantacap/CHANGELOG.md",
+  "sha256": "48e7c511f82f489d48df4419ea0a2efd7eb4bf3d6ec801775db50e49f662c6ed"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/quantacap/docs/experiment_results.md",
+  "sha256": "760af924c5cd079a310d78142ddd7a853269658f69b92298e5a4fb73d1419cbe"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/site/SITE.md",
+  "sha256": "409107851f36b19ec45bd3164cef2703fd2825ea2cde1836e6e2f72e3f87a6e9"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/variational_optimizer/README.md",
+  "sha256": "5fda5da24871be3417c40fd1460ec18f2a529fb8e76b02c1d5a71b22512c43f4"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/\ud83c\udfaf_OLLAMA_QUICKSTART.md",
+  "sha256": "4ed80ff1e93cabbfd193c5fefd41e591cae77dbdbeb68f5fc29fc08b86e38a56"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/\ud83d\udccd_OLLAMA_START_HERE.md",
+  "sha256": "78093e93132ad31275062ce3edc3b5bddb9e4b60a6df2f8bdb73bcbd740dc71c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/\ud83d\udccd_START_HERE_FOR_OLLAMA.md",
+  "sha256": "ae075382ed0ba885a7b87077007d4c44999e516d792abe214c7c428f413e2cb0"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/\ud83d\udcda_OLLAMA_MASTER_INDEX.md",
+  "sha256": "5d6b667fc25d7a471036afe3b1167369cab7a503d466609ec7b0c7b5b23d9618"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot/\ud83d\ude80_OLLAMA_README.md",
+  "sha256": "da5b3f35025c47d3c4b4055e6820414357aab976be40973f9ee87a8ebb8634b0"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot-site-src/docs/artifacts/original_assets/REPLACEMENT_MAP.md",
+  "sha256": "b57250e27d2a17ac7ab4e106dc2ce56e0809e904fb97fce8216f45784b275297"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot-site-src/docs/artifacts/original_assets/assets_original/MANIFEST.md",
+  "sha256": "d57c24fc2c48fcf9f27a98ef69da88a8f6dbf0cada454afa980760a3e2861fee"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot-site-src/docs/validation/BLIND_PREDICTION_2.md",
+  "sha256": "94a61ade07c2ee82863c5a1045c014f0a9557014d704aeefb28db7d4aaa2a2b3"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot-site-src/docs/validation/tn_capstone/TN_CAPSTONE_REPORT.md",
+  "sha256": "66fad10875605444a3ea2f992ebfb1d2ed26d217d4231abaa3bace5cc6680faf"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_newest/README.md",
+  "sha256": "952c4929bbe277a8d7e27f749681bfbcb9733faa847203f532cef601d3920b30"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_newest/docs/RELEASE_NOTES.md",
+  "sha256": "1b4c65756db9f5faacd1e23765ef5e2a8ce0cb749133f20b857b867a19f69ff0"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_newest/docs/REPRODUCE.md",
+  "sha256": "fc951e0d225f2c144912acfacacf7cc524f72c4b651de516aa574eb61fd6483c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/ENGINE_V3_PLAN.md",
+  "sha256": "efd3a7196d60bc50ff2129e2b78c1a4ea064c4f38e86340f72fbfab9af4848dd"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/README.md",
+  "sha256": "eab9ad92f8a255c77c7d920a69b28b08eb508ffd810f855ba2b9a1366e806d05"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/SPEEDUP2.md",
+  "sha256": "5be33acb6273a462426bb1f0d0b91c4865f85253f7105d9ed5da3b24fa3a27ad"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/connectomes/human/NOTES_callosum_data.md",
+  "sha256": "89025440108f9543c0ab2b699114275ee89987dcf052545796500049cabe69a7"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/connectomes/human/README.md",
+  "sha256": "bb45cc0166ff3a15e2c920b3271c76495caf6bc2adab3a22eee543c85bb9a107"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/connectomes/human/WHAT_THE_SCANS_CONTAIN.md",
+  "sha256": "8b0f547249739c1945610919d3c4aaa63e85dff73629e7102741d649ae23c28f"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/dtm/data/DATA_LICENSE.md",
+  "sha256": "9ef02a10dc859e8e5d9190c63c2e89ab34fecf571e22db3fc5f1dab120bd2965"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/engine2/BENCH.md",
+  "sha256": "f94a9a4bea740c6f09df9b88b9ccb557f50890d55e4dcaa0bb426b30b154d61b"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/engine2/README.md",
+  "sha256": "fdc7e3747a19346b20b082dd8a7a0b6611f18053d2e8ce4b2845e7e3c0429fc1"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/engine_v3/BENCH.md",
+  "sha256": "8a92206a18976a901bc97e75252bf806c8eef3899cb8ec933103ca05a3777545"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/engine_v3/README.md",
+  "sha256": "ea21dd3f5c33d177b7cfa06efb213385b9d0df9db3fd518dc83eec47587aa165"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/figs/README.md",
+  "sha256": "3eb18b45eb81ec25418452a09d0346dd2d95ec871b30a963cbea0597680b1dec"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/hypothalamus/RESEARCH.md",
+  "sha256": "a5d2a0f84ff156ba780e57f0d6ceeb5a7365e171fccee993f9a70b3d3de36fab"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/jarvis_chat_rag/README.md",
+  "sha256": "8669c271a772bb2d48304539bbbf067c095f1b09007d986aece3d641a10a2bd4"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/jarvis_chat_rag/RESEARCH_NO_TRAINING.md",
+  "sha256": "c53655ba105da6419c1274e5636b46d300be9be5573ad38d49d3054ac4ff8fe0"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/regions/CALLOSUM_RESEARCH.md",
+  "sha256": "178a613f06a9e52e476af5083a784271d00ad764e62031d5a16fb5679a0ee9fc"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/regions/CALLOSUM_RESEARCH_2.md",
+  "sha256": "a54d9ea0bbb7ef5e6194d5e5d8e8daa740432758cee4e1994c76283adf287567"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/regions/SYNAPSE_RESEARCH.md",
+  "sha256": "a99a9b9c78d55fddc843d8bb448fc8662dfec683e5f60f3230696e03f57ec7b3"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/regions/WHAT_THE_SCANS_CONTAIN.md",
+  "sha256": "0d335ed9e124b54b97ad1fd92fedc0332ac9320157aff863f0c09e72f73c633b"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/regions/callosum_scaled/README.md",
+  "sha256": "07ed25f5674b8b03d937d4059c2710c9db1fe756f0bbd3fcd91d59861e6881e6"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/regions/data_survey/EBRAINS_IBC.md",
+  "sha256": "8e077a7ac4d499cce7e3a46478734bcdbf9ece8b1de9765923bce9bb86af0df9"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/regions/empn/DIAGNOSIS_organ_harm.md",
+  "sha256": "ca5eb6adf9a3025de5119a7774d70f0d67653d8f0ba5a147b790082e1f3f3902"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/regions/human_wholebrain/FIX_NOTES.md",
+  "sha256": "a321003178e3afbba7c5e2f367f25ec221bb84715b03a58b97f9474f2e0be6b8"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/regions/human_wholebrain/README.md",
+  "sha256": "a4478ffc02a910481ac2ffdd60f90bbb974e736b91fb0b04887c45519eaf0987"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/regions/hybrid_octo/README.md",
+  "sha256": "a91b5a77c895c5c79a8694bb3a5b65f9bd7adeab8efd325ef98e323a482778c7"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/regions/integration_research/RESEARCH.md",
+  "sha256": "33cd2ea52a74ec8b1899dc65d08d9aa5effbe456b9f0ca9c1dae73cde62c1e34"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/regions/neuromod_real/README.md",
+  "sha256": "3042b008ae67132a8f35c3ea60092b49035a682e53b0db2cd9c47f5c4ed54f9a"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/regions/oscillation_gating/README.md",
+  "sha256": "b247ba56b758375b8029e30735b6aa297b379f8add7e521c31e4c367b3be1179"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/regions/realistic_callosum/README.md",
+  "sha256": "d04f3e7bd4f87a76e619da2e2bf9147f2a3233f9bb8631b639e597a99119568d"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/regions/xor_rep/README.md",
+  "sha256": "ffc9a3c17ff5513c10df02ee219a8d8aba774d121baadbc8420c614f783f297a"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/brain_experiments/sbqa/README.md",
+  "sha256": "021fe78e875700a2a34d41cf76592ecb4eb79429e230761be13e95c6bfd49e97"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/docs/QUANTUM_AI_TRAINING_IDEAS.md",
+  "sha256": "e4cb2c2f467fab9397c6732d2d654d95184a654c5bb10bb098fde9b0ac34c247"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/docs/artifacts/trifecta/INDUS_STRUCTURE_PROBE.md",
+  "sha256": "99845de55610c788e69909a45d9a88d33eb3ecc8be22df1fc773b6a859d5e98a"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/docs/artifacts/trifecta/LINEARA_STRUCTURE_PROBE.md",
+  "sha256": "3995dd1fc40f81903f7be2494123cd6c1a4570cd663533e7e65385bdc9e4a660"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/docs/artifacts/trifecta/TRIFECTA_STRUCTURE_PROBE.md",
+  "sha256": "0adb040daf87832747a745d4e8149daf0b7347d711c65ee8d2a6790ff736b58c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/docs/artifacts/trifecta/VOYNICH_STRUCTURE_PROBE.md",
+  "sha256": "ea3253e3725f1ac70c97a3b710f76fc46aa869f6816396fec7d1dff2bba0452a"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/docs/external_data/flywire/README.md",
+  "sha256": "eca343ad23edfc084b110f07ca226a494444b1f50e68f9adaf8ffca98dac9af2"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/docs/external_data/flywire/REPORT.md",
+  "sha256": "254ccbb6b6ac0305b0250abe9ee4aa26537038ec3e9e91e5e940c174d2317739"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/quantacap/docs/YZ_PRIMITIVE_PAPER.md",
+  "sha256": "ddfd7e45c38b5b5dfec2509b5847c8c73d2e5ca30481b7335c6a79f5180aa8b2"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/chatbot_upload/quantacap/docs/YZ_PRIMITIVE_RESEARCH.md",
+  "sha256": "050556dee82fc925e4de32b77d8cf097dd355432e14bd25ec649364a9cdf3e1b"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/PREREG.md",
+  "sha256": "1ec04d507e72aaf6656bbc18191517abe8663def71db78b6e023848e15b98056"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/RESULTS.md",
+  "sha256": "dbf01091aee121a8185a1179b39f4725c7d2cea22b7ede483639aefa9819d204"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/EXPERIMENT_RESULTS.md",
+  "sha256": "0285a4228a59a2d193d90afaaa098074749056f2e8d621fac9176e291b0c6284"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/ANALYSIS_cross_species.md",
+  "sha256": "05714f1f2d43c11335bdb769c4ba371f3c7adc161ea19c7aa98eedef6d05ec5a"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/PREREGISTRATION.md",
+  "sha256": "2116751c19333619348ae67e82e126500ff58df3ac2748a2fe53d6b81f3e68bc"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/PREREGISTRATION_2.md",
+  "sha256": "edb97a38157803d70ecf327c0fac673d155c71563401e54fe4a353b97d77a3df"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/PREREGISTRATION_3.md",
+  "sha256": "2eae09e6ee8977fc3e0d9458bb40ed0f2fdbd1c6e9f46a2612f9724721c7a0e9"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/RESULTS.md",
+  "sha256": "93e4c24886ee9a170a8ad6f08e7627b9e5384d0dcb2e41afd0bfbc60809ad745"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/compress/PREREGISTRATION_compress.md",
+  "sha256": "0d75d32df697af468e672679cbb0931f6ab3333c9ef9f1d61da5f5d4196fd40b"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/compress/PREREGISTRATION_sag.md",
+  "sha256": "529df5649682b3cffb5de73a20f4d2431709bee662104e2a2f348ec7cfbf8b3c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/compress/RESULTS_compress.md",
+  "sha256": "8f352033beced71e2db7f189caf730dac4295370d14cd389f229e2755e79634f"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/compress/RESULTS_sag.md",
+  "sha256": "e902d64044726d4fab5444b0054bb641acd335cddc55729c1fc3b98ddf4e4e7d"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/dtm/PREREG_DTM.md",
+  "sha256": "32a25da44eca5dfeb6b0f795005d202e7d64914b6666a0fab173ca9b11f9b4ed"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/dtm/RESULTS.md",
+  "sha256": "888cc12cb76ba4b0957182554d4e314a4523284d09b967a7d0507adfb989ee66"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/engine_v3/PREREG_v3_features.md",
+  "sha256": "7548086343ce6742dfca5b37b957c404a2da634d8e2ebc1009499dc87641cd43"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/engine_v3/RESULTS.md",
+  "sha256": "6d12bdb052b7b620c3d467a897b6ce1ea31f49539167e1e31ad558e301abe6cc"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/jarvis_yzg_router/PREREG.md",
+  "sha256": "482113f495663f24f24f2228267bf864fa9a84033a2f3f2bc82438cb475e2653"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/jarvis_yzg_router/RESULTS.md",
+  "sha256": "2f8170ae13d81c4b6206d68d54496038f1369cc409629c5705dbe2fdbccb8d59"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/PREREGISTRATION_regions.md",
+  "sha256": "ef8ac53023d284d94deab9741498c4b2b2fa32bebde7fe3b5a9c39d180b69734"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/RESULTS_regions.md",
+  "sha256": "8bcfdfb4fa3f72eee219c2410e2b7f4d97af779f7f76b14526824889d50954aa"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/RESULTS_roles.md",
+  "sha256": "6f3f2d330084b2ec121f30f84d630628e08300c03767cbba92c612e229ee1484"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/aetherlink/PREREGISTRATION_aetherlink.md",
+  "sha256": "cb057408acef22b4606db1cac8bc5b34e94b56579c9703c12aa1303423d321d6"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/aetherlink/RESULTS_aetherlink.md",
+  "sha256": "858912968e41e3ce4d8dfbb6f74ad4121ad360fa8edb0f7dbf76a1c03f324332"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/best_fly/PREREGISTRATION_best_fly.md",
+  "sha256": "fabe0d55b02bb84fa6c1d05fcb7d509c16b59ac12f3e0f9f0fa26816eb24e45a"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/best_fly/RESULTS_best_fly.md",
+  "sha256": "b84a559fe6cac3bdc8b1a3c016965a90a2fcc81034b69261075048c9e7e59288"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/callosum_scaled/PREREG_callosum_scaled.md",
+  "sha256": "cd132309a9e76c968c9769f72629fce761ff82603cba981a4dfbf412a9625b36"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/celegans/PREREGISTRATION_celegans.md",
+  "sha256": "85d2f79a4416f727b095c1aee89903056b89530c83af81432cacfbafb63d8d9d"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/celegans/RESULTS_celegans.md",
+  "sha256": "4870c1dd518fa8162e84da86007524c61eefdcbe628772562afdd058df32e8eb"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/compass/PREREGISTRATION_compass.md",
+  "sha256": "d8de1f090843be50f225a3fc9a22c04ad6867308d70e2a2c3bc02b3016352191"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/compass/RESULTS_compass.md",
+  "sha256": "0c6e720e25e14ffeeee9a95f72b7082bcc653744c411e0f0c9b5cee910fd2ce7"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/designed_brain/PREREG_designed_brain.md",
+  "sha256": "909607f1ba72ab48b2023d0274cdb69ac488ee6393d95ff5700eb0fff21460e8"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/designed_brain/RESULTS_designed_brain.md",
+  "sha256": "605fbdf864b5afa01d5fbc30b808cf1431b161b00125285715a4410952ad63f6"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/ei_cross_species/PREREG_ei_cross_species.md",
+  "sha256": "44cc2abdc717ce255c3ccc63cf6906c339afe6fb64d6a414000bd2ad234c2bb1"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/empn/PREREGISTRATION_empn.md",
+  "sha256": "4891b0319144acce498ef0272fe12cac2622ca1a8fa4fdfd18ca8c023b35206e"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/empn/PREREGISTRATION_empn_v2.md",
+  "sha256": "d9adc4dee5e9ff32c44dc6d7523558c52acbcc68159e6a756d961ddaab606356"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/empn/PREREGISTRATION_empn_v2_organ_fix.md",
+  "sha256": "2bf2f075120d87c32393d729f83507b625e499e3a92532509cf284c2263afd92"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/empn/RESULTS_empn.md",
+  "sha256": "d0a3c36d1b7edf1a36e3b83026438998a74170884ef6789dc65434cef360bb2d"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/empn/RESULTS_empn_v2.md",
+  "sha256": "9a82cf0eaf4443fe0018a743827e8ca623aab54a32ff53e63403d61a0523803d"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/empn/RESULTS_empn_v2b.md",
+  "sha256": "b08a1e52ba7cac236c41ec3832277375d0d0e2c6ba71227fb62e4e7c3dd9640c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/fewshot_delay/PREREGISTRATION_fewshot_delay.md",
+  "sha256": "a6d48ff358128a7792ce5d752eff5a8edb297d66fa088840e040a525b1c8f625"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/fewshot_delay/RESULTS_fewshot_delay.md",
+  "sha256": "bf3c460542e767a147438de633880ae24fc7dbc37b02b81945ac8146eebe5c49"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/finch/PREREGISTRATION_finch.md",
+  "sha256": "c365eb2ef0561b62456b2bcbf304a44d511c9a0290b491a884568c1090c1ca6f"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/finch/RESULTS_finch.md",
+  "sha256": "3ac6b101c9f56f55f5edd282c9064d1ae6c3404a7536c9943b1c583bd2e0a5c6"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/frankenstein/PREREGISTRATION_frankenstein.md",
+  "sha256": "64301ae6c4afc547b9393877911d00ace3d82cf8c9680ea4893bc6a0b980074f"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/frankenstein/RESULTS_frankenstein.md",
+  "sha256": "239d0fef745c73c9a631de20c7e449645b390973df4182743d4393eb8a73221c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/gated_team/PREREG_gated_team.md",
+  "sha256": "4db505a5788ba475279820701d413a57b79bec1a8c24c9c97793f8e64fe45ac2"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/gated_team/RESULTS_gated_team.md",
+  "sha256": "0c8075d0975c68f54a2bde37fd694a8c49de3d503434cef8a8be199c17c6e4d0"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/hippo/PREREGISTRATION_hippo.md",
+  "sha256": "68147d7ec2ed652405118bd5e0e3d962d0380bfa77baca36a9e4e673963615b5"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/hippo/RESULTS_hippo.md",
+  "sha256": "66cae1aa23a90019f9cc7e8397d6ef80ccec66a5c968b27a2966cb1aa12f0f9f"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/hippo_plastic/PREREGISTRATION_hippo_plastic.md",
+  "sha256": "3c824662e287d25d9b5d3577976faedded5c80b08c0d044352e30d95b41c0fe9"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/hippo_plastic/RESULTS_hippo_plastic.md",
+  "sha256": "630c35d40eb80e3703869df1e7d0f15a25c54f6c354dfa705f0c7ff9711880c0"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/human_wholebrain/PREREG_human_wholebrain.md",
+  "sha256": "437901da13e52b020a2c6977af9f103ba516cf8ddc2c6a6065b1171af6360bce"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/human_wholebrain/RESULTS.md",
+  "sha256": "66dda57a2cb3d161e505996d2de70006e9e93bd40d8eef77508aca6b4dfb935c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/human_wholebrain/RESULTS_NARMA_ADDENDUM.md",
+  "sha256": "8c2b443a13d1f17c8a3f077975c8dbfaf5fc67eae45b1749a1656b3b35830130"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/human_wholebrain/RESULTS_v1.md",
+  "sha256": "f4c0aab44b9197ab35b9bd6602762c6312ac0e88796559b30d7e81b41bd189ec"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/hybrid/PREREGISTRATION_hybrid.md",
+  "sha256": "1aaa142499b888dc520831b11fa98b36b6de36b868048cfd45fabc266d47a57e"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/hybrid/RESULTS_hybrid.md",
+  "sha256": "c2d43cac75c34c4f4ae5c373f1d7278faf990684680caa6c891b8cb9999077ab"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/hybrid_human/PREREGISTRATION_hybrid_human.md",
+  "sha256": "d89aa32fb46fee107e5c1d290d99bb26251e765f25418b62482625bc36bf7224"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/macaque/PREREG_macaque.md",
+  "sha256": "c14acfcd8331ab569fe6dc6138f51628478a7151203ff20b3113cf55d44f5ee6"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/macaque/RESULTS_macaque.md",
+  "sha256": "b69007500bfeedc2f08e536a7f7fca873479dcd73d66ba985d1afb499ab81576"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/mature/PREREGISTRATION_mature.md",
+  "sha256": "a6e25c3fbded8e225292fb90c1350c5512230259b48b0f79e3e43437814a946a"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/mature/RESULTS_mature.md",
+  "sha256": "8fd328d2a03d34d59fcaac4a39aafe89ead8051778db560929ea6c1766299d29"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/mega_franken/PREREGISTRATION_mega_franken.md",
+  "sha256": "64313fbdeebd4a1e1bbe35c1319491749cb00a3f4e3afb9ad7b170128e53b208"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/mega_franken/RESULTS_mega_franken.md",
+  "sha256": "bd6d016dbfdf6381276320c2e191419f4e586c15f4094f8b4b34d38a61090168"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/myelin/PREREGISTRATION_myelin.md",
+  "sha256": "a40c11e66fdb65271d35a4335d74746d7e643a6e74e8d6fa0390cdb7fe46fe56"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/myelin/RESULTS_myelin.md",
+  "sha256": "d91864955a64b49362b3d089bd497e782e44f67173fe4d8f7d7e6f4580a26d5f"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/myelin_mechanism/PREREG_myelin_mechanism.md",
+  "sha256": "e20fa8fb177b8d5903b18a204b61a63d18fd640fc3ceba9c9e8b703c7d779f12"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/myelin_mechanism/RESULTS_myelin_mechanism.md",
+  "sha256": "f680a5f2101659214a97781ae5d77dc4fb897ee0cc94afd95772220f34ead2e4"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/myelin_real/PREREGISTRATION_myelin_real.md",
+  "sha256": "14100ce62ff15a37d37106b4d43d3dd4fa7ac20a7ffd2e15883764ef65dd2597"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/myelin_real/RESULTS_myelin_real.md",
+  "sha256": "b4ce6c90f8e616217af994d624eeb47016981f0db354c117ea81211a9aae6b1c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/myelin_real_rep/PREREGISTRATION_myelin_real_rep.md",
+  "sha256": "195862f7eaadebc2e5222f9bca7a97749adff520ff9b26fe5eb94f3d8616d947"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/myelin_real_rep/RESULTS_myelin_real_rep.md",
+  "sha256": "9a1c634464df30ca1f1d64539bf892c7b768c999dc74a32f2fed10a1b11df525"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/neuromod_real/PREREG_neuromod_real.md",
+  "sha256": "e606c2b0cebf8067224a3d8c559a6adf31efccd5b74ebc9d4447cfd2deb2b5bd"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/neuromod_real/RESULTS_neuromod_real.md",
+  "sha256": "43e59ab87b109924574aae1f14b2a5834717e4285eb87c8a154648024646ef06"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/oscillation_gating/PREREG_oscillation_gating.md",
+  "sha256": "13c13ac2f20dfb82fbc8b28e9b56b698475441543f60482485cdb47df2918d44"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/oscillation_gating/RESULTS.md",
+  "sha256": "e30c6489ebd15de17fd939ee39cf3498b824efd8da6946e5745f3dcdfcb84d37"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/oscillation_gating/RESULTS_FLY_FOLLOWUP.md",
+  "sha256": "5d3904767fe5ff3022d0b00aaa589dbc95e59a422da56d90e3c2345fc7e90c0b"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/plasticity/PREREGISTRATION_plasticity.md",
+  "sha256": "b409a284f51e019e6bc730a768c4970994e040240f55507551330b12ada923af"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/plasticity/RESULTS_plasticity.md",
+  "sha256": "ba0298cb6ff296f50c3fef8cad15937dea3558215e59ad8383968dee4178e22c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/realistic_callosum/PREREG_realistic_callosum.md",
+  "sha256": "0f6c117b5125367cfae4fe7343b8692f9874113933c2b62520fc3c2893f90909"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/realistic_callosum/RESULTS.md",
+  "sha256": "c5215acc6a3faedd46700c6e0edb6c0f1cc2773014c1891796773e9248008126"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/roles/PREREGISTRATION_roles.md",
+  "sha256": "bfc2e265fad8ddb72c0da746966a903cb2131f6d535e62960e754bfe0263d276"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/team_franken/PREREG_team_franken.md",
+  "sha256": "3187bb9de1a9ecef2bbd01af02e8472920e0716df907eff78466840270b5a254"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/team_franken/RESULTS_team_franken.md",
+  "sha256": "d8f7fdd52279209e1a784293f4c899aefee4406de9474d4e717a35049df8f6cc"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/thinking/PREREGISTRATION_thinking.md",
+  "sha256": "9f9ff817cb6620d3e8ea5215e799d661a25202eb52dba016b6be4057753d6113"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/thinking/RESULTS_thinking.md",
+  "sha256": "c218dbf9008fc288885b5811e7390140638f5d118f5cf1e3e0c77c24e5d3dfa5"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/trained_bridges/PREREGISTRATION_trained_bridges.md",
+  "sha256": "348f45666ac1d6f2be59a23ca23b41a11505c812599df36e082c875079fba89e"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/trained_bridges/RESULTS_trained_bridges.md",
+  "sha256": "bbba3c077f809fc8788d4d05c903ba57d960e67a840e2820c0cbaafb2141e5ae"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/xor_cx/PREREG_xor_cx.md",
+  "sha256": "666b9e5fa9335b924725fd5f036a84ff3481ae605edc1fde621115080d34ad30"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/xor_cx/RESULTS_xor_cx.md",
+  "sha256": "42bc93d8f2cc1571b723d6a4b367580b255f69bf1da3ba3249967947662434b3"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/xor_rep/PREREG_xor_rep.md",
+  "sha256": "86a24021d7a7e13529711f6f685acb46f317bbb554ef25cdb0de928777af4915"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/xor_rep/RESULTS_xor_rep.md",
+  "sha256": "d5576388815d9d62b540153af3e055d167f571cdc175e71159fdca1cc31b83e1"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/zebrafish/PREREGISTRATION_zebrafish.md",
+  "sha256": "9482568a228a64de043a5bd9194bc2a22c56e4af96d560f496030ce9345ff6ff"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/regions/zebrafish/RESULTS_zebrafish.md",
+  "sha256": "0284b966234ba88dd615623de519286750b160b84f23f0a8f0ea6442656bec02"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/sbqa/PREREG_SBQA.md",
+  "sha256": "bbedec3fa21557f0dd54a09eae54de35e815f032d41915e58fae027baa7ede91"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/brain_experiments/sbqa/RESULTS.md",
+  "sha256": "ad03059da4eaa6eefbd7c5e04969d98cd60702b51493353a0c0194d694b183ab"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/docs/artifacts/original_assets/PROVENANCE.md",
+  "sha256": "c833cef59081c1c7e239919a3cb4563424b77663548cce99a562617cea8d742f"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/fbsc_tests/repo/docs/external_data/flywire/PREREGISTRATION.md",
+  "sha256": "9c1eaa3fe5d68644b8f5cb70d5b0dba97808620b37036c64e76cdbb1dff6a52a"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/flybrain/regions/bio_wired_net/PREREG_bio_wired_net.md",
+  "sha256": "cb04de0a9b6e5066d9f31e0f92f07dd3d59ad6833d95cd15abeeb5f5d4a407ce"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/flybrain/regions/bio_wired_net/RESULTS.md",
+  "sha256": "eb6a35d181b3232fd29695e8318d9c11c7d1baf317b6d89b021262fe5ffd8087"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/flybrain/regions/brain_qa/RESULTS_brain_qa.md",
+  "sha256": "c68a2ec6b5a8d51800445960090f2c51fc5048a581e2d9e50919e6660af724cf"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/flybrain/regions/brain_qa/corpus/regions__aetherlink__RESULTS_aetherlink.md",
+  "sha256": "24fd0844761fd330ce2f3c498f011e984fb1375cad1296cb1161029ad97885d1"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/flybrain/regions/brain_qa/corpus/regions__myelin__RESULTS_myelin.md",
+  "sha256": "bba919cb1535e7d1f68c541e492a71c36e97c42ed69977ca335439b86114c2b6"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/flybrain/regions/brain_qa/corpus/regions__plasticity__RESULTS_plasticity.md",
+  "sha256": "279fd144ff804ff2abb9f42c6adfde02c5f3bfefbffeaae29aeb2703e2cd97cb"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/flybrain/regions/brain_qa/corpus/regions__robust__RESULTS_robust.md",
+  "sha256": "56c78381c4037a5866f6aaa13628e6b6672fa737696632ebab15783e0c87e3a4"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/flybrain/regions/brain_qa/corpus/regions__thinking__RESULTS_thinking.md",
+  "sha256": "9b905370199abd8648a34edfea9b6bdede44dbd4ad8c9da14dd4171c40419df0"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/flybrain/regions/robust/PREREGISTRATION_robust.md",
+  "sha256": "a2d9f7a1d93137d5b8d9a968daf8eb178dbdafa795cd763ab24ed93e2f131c68"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/flybrain/sbqa/RESULTS.md",
+  "sha256": "f581dd641d03751c7d335f588c0ac0bc1b8e4f20fa481ed42f083220c00cfbf1"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/ibmq/RESULTS.md",
+  "sha256": "64d6e3df30147491c1c38dc8343ac74bff98f6c9ee2d59b08528b9977c136e4d"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/ibmq/autocarto/PREREG.md",
+  "sha256": "882bb38103f8d1a629165e3653c0f445a7e41781ee1e7b0ae9de0b4ce3a7e7d5"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/ibmq/autocarto/RESULTS.md",
+  "sha256": "a1b44cfcafb560a88849f61d2569f9c97cc54950c64a6697be580ecbce448c14"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/ibmq/eureka/PREREG.md",
+  "sha256": "0dd89a3f3de387f3ec5aebc752b54021f30777574f40c7e2ca9d4eb023029de9"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/ibmq/eureka/RESULTS.md",
+  "sha256": "a23cbff538cfe7bcf92e51efcc444f22e5623bee67178a786d83df36655d87f1"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/ibmq/eureka/audit/RECONCILIATION.md",
+  "sha256": "638d872566985b4689fb2c90c60f35cbe869bc61d346440d6d7afc70206522b8"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/ibmq/nitrogenase_honest/HONEST_REPORT.md",
+  "sha256": "5b38bc7b3ecd7f094caa58ec6782effef6af5da432a9fb05bfa64a18c5578600"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/ibmq/nitrogenase_honest/job2_qpu_candidates/JOB2_RESULTS.md",
+  "sha256": "699bd3c1d097f49254d5cb16a3945e07cd7efc62d8ead6aeeff1c3582fcc9bbd"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/ibmq/nitrogenase_honest/job2_qpu_candidates/PREREG.md",
+  "sha256": "0eb32857a358facd5834def8d1beb1871cf65e0f979e0d6599304e88ee269f03"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/ibmq/qce_v1/PREREG.md",
+  "sha256": "d1950544f1391c0f02c23afd0e1041ca126e9711f36be2efb75d673e1a13a1d0"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/ibmq/qce_v1/RESULTS.md",
+  "sha256": "56481c3983edf0b5c997a4355816790fd74cee7feb6456e40c957ed1bfd9a557"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/ibmq/qdr/PREREG.md",
+  "sha256": "5839802c175b5486b0bf33c53c849fb2ba135744166897437b89122d4bbd84fe"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/ibmq/qdr/RESULTS.md",
+  "sha256": "f9297807a8414376c75d714e6119685c5b0b715a77d4c68c02b5b8f03557ca1f"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/ibmq/qec_map/PREREG.md",
+  "sha256": "475925e6da644eb6a7f0094be119e7d19e7a075ec3328e6e61043977ecad8a15"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/ibmq/qec_map/RESULTS.md",
+  "sha256": "58411410624dd50112d81e72c0396c4b52e6c2e1308fb9cecfac09e3dce77b9a"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/ibmq/qec_map/RESULTS_v1_superseded.md",
+  "sha256": "2535a315326ae2d9cd080091b401f9d8aba35e5b595a638a3179bb98a6349a7c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/ibmq/qec_map/audit/PROVENANCE.md",
+  "sha256": "a93cf8402ee8f1310ad64e3babfd748addb0d0f945e1462c8ea1a92ea8f2cf4e"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/jarvis/tutor/PREREG.md",
+  "sha256": "f14ece73a7dac8cffc534183a9beca7f50487177ffed4cc65ae5e595eb9aed04"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/jarvis/tutor/RESULTS.md",
+  "sha256": "f8e701d10a1dd1cc9d3ec19314bf8cd72f522701d3a519330b3c27e886f4ad21"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/jarvis/yzg_router/RESULTS.md",
+  "sha256": "7d6df8943e12fada8272bbd791514c8ea5be94c20423df4f6c9355b5aaaabbe9"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/jarvis_kaggle/__init__.py",
+  "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/jarvis_kaggle/model/__init__.py",
+  "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/jarvis_kaggle/model/memory_rag.py",
+  "sha256": "a31655ad41cb9a7bb64acbfbdf18cc998d6af7565d4f6089df69919da19ee602"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/jarvis_model/README.md",
+  "sha256": "9da29869aeb5fc4b4e36f9e8c0ba153dc6151882d0082acad44d91d2c60783e1"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/jarvis_model/knowledge/cyber_ai/MANIFEST.md",
+  "sha256": "f2937d9b650f4dbf2855f538d48cda0eab82027fbd0bca98cddceed1631e9980"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/jarvis_model/knowledge/cyber_ai/adapters/README.md",
+  "sha256": "b7b1f3b59ca5edfb28b9cf9ee38237ebc15b5afe406ce18123c1fd27844c43c8"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/jarvis_model/knowledge/history/MANIFEST.md",
+  "sha256": "b4fbb3b828c31f4cca2ceb792968794fcfdc83bb627c567cbcbee026fc6ea4c5"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/jarvis_model/knowledge/history/adapters/README.md",
+  "sha256": "da4a6d077b370a662666a90df7e320e0756b0545acfefb7d7b38ca4c727f587e"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/jarvis_model/knowledge/literature/MANIFEST.md",
+  "sha256": "d101f842a62d7f73d48e5cdeda914551e3e26ae17e45291c2456b73bf65e2962"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/jarvis_model/knowledge/literature/adapters/README.md",
+  "sha256": "d63e97063d43d2f9cfb3db783693ebc1cb60d6e0cb309dcf5176e9963c9f79a7"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/v/lib/python3.13/site-packages/nltk-3.10.4.dist-info/licenses/AUTHORS.md",
+  "sha256": "94f8667897c737fb3c078df3c4bb81d78f68d34a5441588fd4e1c19ffc457af3"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/v/lib/python3.13/site-packages/nltk-3.10.4.dist-info/licenses/README.md",
+  "sha256": "53dfc73d06be2e5a9397aaa611d3bcf278f353e451a7656be9c6bbdb7806a181"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/v/lib/python3.13/site-packages/numpy/random/LICENSE.md",
+  "sha256": "103166b62b80443afb9eb3488e052ea06be0cff566b908f199e561fde49af19f"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/v/lib/python3.13/site-packages/numpy-2.5.4.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+  "sha256": "211e7d737d6179a08f791ebb0a99897ce7cd2457410c542876d125576edfe910"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/v/lib/python3.13/site-packages/numpy-2.5.4.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+  "sha256": "a85ca13fdf90160b64a0698215868c13b74d835ad0a4e2ba44713b8c5058a056"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/v/lib/python3.13/site-packages/numpy-2.5.4.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+  "sha256": "469778be8f33d54e1bcaab28c281cc472916d2d273f835e55bc487d30503face"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/v/lib/python3.13/site-packages/numpy-2.5.4.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+  "sha256": "0e111337b25494a773106695f0e799f642b8567aaacca4f116a74a8177179156"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/v/lib/python3.13/site-packages/numpy-2.5.4.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+  "sha256": "e7d4f4fb20358f314210a892ae17351e04993813646f697ec387385ca2a36918"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/v/lib/python3.13/site-packages/numpy-2.5.4.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+  "sha256": "6f5828a57223d4cc7f8ea505a2623e7b978b242752c1515e355f46ba2cec1800"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/v/lib/python3.13/site-packages/numpy-2.5.4.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+  "sha256": "9d4098846018319cd68e228ee6220361787f73bccbf00237a85e4fc9621b998f"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/v/lib/python3.13/site-packages/numpy-2.5.4.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+  "sha256": "268b0ca06759d31ea3ca68dd35f20e877916e927b1c2a835e4592a3c4354b1f9"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/dataset/workspace/v/lib/python3.13/site-packages/scipy/fft/_duccfft/LICENSE.md",
+  "sha256": "c254b2b5fd30ae3c89d36ba061730563b9760fca04f1b746a1b2c3157da2c789"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/file_list.txt",
+  "sha256": "24460a1043b94cebfd41d67e377e246ec267fc10490ab534d74bff8741901629"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_kaggle/secret_scan.txt",
+  "sha256": "4e22328c808ad62687c967548fa1dc3d8a9d3d86acc42336b80ca12392777213"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_qpu/HARDWARE_PLAN.md",
+  "sha256": "58aa5254d4978bc04d937784bb60709de18899fae1d3e91485f46c52bcafeec1"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_qpu/PREREG.md",
+  "sha256": "054e6e08e5a1eb49311dab005fe74ba0261fc39a0c143d1f4387d1201867d6a1"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_qpu/RESULTS.md",
+  "sha256": "411b9b1f3d7a16eb3206a68b13e2dc49266f777bbd756b0f51ff44f33960c9c5"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_qpu/generate_problem.py",
+  "sha256": "0eff0c47c14c9ba3af82d138b2e14e4b6bb7616222fd569aad8095df53e8897e"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_qpu/problems/instance_neuron_3_e_n16_s20261105.json",
+  "sha256": "2b38b6f4f6b3c039322c42bdb70846f9b4bfb9f054d46fa816886adac342b273"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_qpu/problems/meta_neuron_3_e_n16_s20261105.json",
+  "sha256": "f0f8d8882223671002dee5d1248358cca7169187fbc979b1cfb1f4dacd81deb4"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_qpu/qaoa_ideal.py",
+  "sha256": "d57f294c7774c052c3e2a5dbb98d9cd9d88fc068daee390d4f8a5e135408e8f2"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron4_qpu/solvers_classical.py",
+  "sha256": "85bdda267d7cbcc90b4b6148f01215591dab10118c1947e6b0ddf1d05a04de93"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron5/HASHES.txt",
+  "sha256": "1713f52f1918b8544d382ca19f73b66a159cd88cbd0e192a693c59eefef0951a"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron5/PREREG.md",
+  "sha256": "9d678e0e2caec6d8f00a56a8b51c5ecd56a4050d4cc2c63bbf37201cb7a44eb7"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron5/RESULTS.md",
+  "sha256": "d1b257014e879f92c0673271ae93afb26a712ef0d1f217692bfc13dcd9cec94d"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron5/analyze_neuron5.py",
+  "sha256": "9485829d1df6ad89a3312e09f6273d25e973d8cd6b4278673ea836e88bc24e34"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron6/CONTROL_FREEZE_MANIFEST.md",
+  "sha256": "819bdcc182d1713325e4fd892b8a1de216fb049210aae5cca95af7ef200f7fe8"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron6/DESIGN_HASHES.txt",
+  "sha256": "1acda7faad6f017728b10b6a70bf8a77c1ef3e77285c8849f8cac8fcae4f0555"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron6/PREREG_DRAFT.md",
+  "sha256": "727d6c5b1b8494a5016aa62190e184fe6f4631f9e81e317a421e60a003a12d9c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron6/audit/AUDIT_HASHES.txt",
+  "sha256": "9b05c438a169423142bea8600a767fb65c70d3df5565cc8855a9d6dfda3e498c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron6/audit/audit_n4_errors.py",
+  "sha256": "0afd6f6042efe75701df76082972f5e0115ff59803a37f183c3f9b20d1ea22ed"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron6/audit/n4_error_audit.json",
+  "sha256": "be5a41d7fc9bce1e364581a63fedcb136f43006954ecca37c93b03a0de084e78"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron6/review_packet/README.md",
+  "sha256": "b09f194af866ce481ab3427fab4a5f64cc00b847ab9e8305941ac922a66366bf"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron6/review_packet/annotation_log.jsonl",
+  "sha256": "dc4677230141697e823f3af076c872349bdff3a820b2ceaff467669c6ed29aa4"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron6/review_packet/item_schema.json",
+  "sha256": "99aadde753cff1a12bd533e1898eb67adf13adb0e464d43dbef3d307f2f23702"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron7_compositional/PREREG.md",
+  "sha256": "c452e95f60b6d5f0b9c04829dc53cced5274ee98c570fccf3dbede284f6423b4"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron7_compositional/PREREG_AMENDMENT_1.md",
+  "sha256": "32d93cdda0450b840e1b781d06748bea2c02f7bce87eab67963291c0015acbdb"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron7_compositional/RESEARCH.md",
+  "sha256": "b4beba3c74b965bf2447a7b22fb505a2bd6c9e1a1e63d759da2b1ed344bf0e07"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron7_compositional/RESULTS.md",
+  "sha256": "27ea2d2e91c132f2e2773346069ccbd839dee838ba38eb6d8365588b1bc90630"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron7_compositional/cards.json",
+  "sha256": "92306295cd704945e523904da0c72386fcac089617494dd25a834893e2654148"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron7_compositional/dataset_audit.json",
+  "sha256": "776435c4e8ceea51c17d0325e0bed38e62b3487c2d3ac25f77bb21e619fcfddc"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron7_compositional/default_hashes_before.json",
+  "sha256": "8aebfc1ec14091af15f5bc4c4ca041743af516e8cbfcfb85d8844fb0907673d2"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron7_compositional/facts.json",
+  "sha256": "8269d63297cb33d7f8a33c89c77f076a9189bec020f3137790983260714a87c5"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron7_compositional/frozen_manifest.json",
+  "sha256": "da10fad65ccc0720204bd05407a2f3928118fd87e259ad0d13c3f97ab6d10ef1"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron7_compositional/invalidated_runs/20261106_080806_EST/RESULTS.md",
+  "sha256": "672dcaf166b8c69db455c0c9b56fc6e85f54f5589ab0159dd0bdd96376c1dceb"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron7_compositional/invalidated_runs/20261106_080806_EST/RESULTS_ROOT_copy.md",
+  "sha256": "672dcaf166b8c69db455c0c9b56fc6e85f54f5589ab0159dd0bdd96376c1dceb"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron7_compositional/invalidated_runs/20261106_080806_EST/per_question.jsonl",
+  "sha256": "627c6bd8d6f3a6761c9302e217e52bc844d96a32f0c00c0eebe1c50016e6c7d7"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron7_compositional/invalidated_runs/20261106_080806_EST/summary.json",
+  "sha256": "250d95b78275e3e3b5082a754d28bf2a960804e0be6b607f8eab55c9abc6e606"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron7_compositional/invalidated_runs/20261106_080806_EST/summary_ROOT_copy.json",
+  "sha256": "250d95b78275e3e3b5082a754d28bf2a960804e0be6b607f8eab55c9abc6e606"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron7_compositional/make_dataset.py",
+  "sha256": "d8bca6e1c1c8797476a041e86acb27af4c0b25f392ef6db025af44f1336c78c1"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron7_compositional/neuron4_hashes_after.json",
+  "sha256": "83ca0c68bd43a4df5157e6e576856ddd29e4efd205244abf46cfb5d4c20b26f2"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron7_compositional/neuron4_hashes_before.json",
+  "sha256": "83ca0c68bd43a4df5157e6e576856ddd29e4efd205244abf46cfb5d4c20b26f2"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron7_compositional/prereg_lock.json",
+  "sha256": "be427403ecea2d197074174cb6122c01e8e0e3a157eecb9f15b6192759031f7e"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron7_compositional/questions.json",
+  "sha256": "f35c872b2658f47cc3536431f048b8722c26aed75d6e686472aa3b3aa498822b"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron7_compositional/settings.json",
+  "sha256": "a8620833a32f127441133f3cd958a0ff81249c833e20724403880fc77dc36489"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron7_compositional/source_manifest.json",
+  "sha256": "e118b562a1f3040ba1f45ec5fc8a42fd12401b2646ddf6a6369242288442e96c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron7_compositional/summary.json",
+  "sha256": "e9b9ea31cd3291aa131d48863afd970ba93800dee79b63f79de6a6faab96e726"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron7_compositional/system.py",
+  "sha256": "d0e48b03196811c020d8fbd9493b2ab7f629fa56d8a17fb7f552f06c32f46f6e"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron8_callosum/PREREG.md",
+  "sha256": "9c82c8376de312611082dea86a1517040c71ce7d741483b84049d1f9c8ecf93d"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron8_callosum/RESEARCH.md",
+  "sha256": "920813a4af7d0f58ad638a2c6469ccc4037bdc6c6ba1914907d5b15f0feb2277"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron8_callosum/RESULTS.md",
+  "sha256": "e400fb45318ef5550efa40eb6e8f70434931e42c05ee0c4dff130c2280867a7f"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron8_callosum/build_dataset.py",
+  "sha256": "ad05006e298bad21f05029fffe99737846661e7ebdf601db999779e8348eecd4"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron8_callosum/cards.json",
+  "sha256": "92306295cd704945e523904da0c72386fcac089617494dd25a834893e2654148"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron8_callosum/dataset_audit.json",
+  "sha256": "451e81400c7fd25051b1cc244040f57dd414cac46f989082b2af7b202f2ab764"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron8_callosum/facts.json",
+  "sha256": "8269d63297cb33d7f8a33c89c77f076a9189bec020f3137790983260714a87c5"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron8_callosum/frozen_manifest.json",
+  "sha256": "8090c1d4ae9209dce9824afd3908943c3dd640072ae5a3198791fb01d80023dd"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron8_callosum/n7_hsr_frozen.py",
+  "sha256": "d0e48b03196811c020d8fbd9493b2ab7f629fa56d8a17fb7f552f06c32f46f6e"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron8_callosum/neuron4_hashes_after.json",
+  "sha256": "c85453fe6e2a57cf732de8d4136417dc398ceb8240ff104b9ed31cee95d13598"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron8_callosum/neuron4_hashes_before.json",
+  "sha256": "c85453fe6e2a57cf732de8d4136417dc398ceb8240ff104b9ed31cee95d13598"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron8_callosum/neuron7_compositional_hashes_after.json",
+  "sha256": "b794f0905f673ddccfdd56d1a40497f66c5a5ebea3434f5d071147e34a735cb4"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron8_callosum/neuron7_compositional_hashes_before.json",
+  "sha256": "b794f0905f673ddccfdd56d1a40497f66c5a5ebea3434f5d071147e34a735cb4"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron8_callosum/partition.json",
+  "sha256": "cdc326605b727af56e737f4d2896e117ca6bbc4c6d8147ee98e60c63ea16cd06"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron8_callosum/postrun_audit.json",
+  "sha256": "927d052cad11d9e0c0ca5ecf8653c8af884939cdea79f97a3a372d1103120337"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron8_callosum/predictions.json",
+  "sha256": "6ae52878accceb41cdb345734b96e66299d8e1da39d31c18a24021c2d5defd8f"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron8_callosum/prereg_lock.json",
+  "sha256": "0e95ec84cb93a9f0f73def426f012221bf497386c28e7c7beed6eb755219fae6"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron8_callosum/questions.json",
+  "sha256": "545f855b21f0cfaf0d2a019952a658c7720efb18602eed81b768baeec2b10fa1"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron8_callosum/settings.json",
+  "sha256": "154f71e21d2e383082145d301e1272c3c7f85ca40dd4d360fa9e5a0ab3797b00"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron8_callosum/summary.json",
+  "sha256": "2ffc0d61b081e5642cbac0a196819fdbeaa410b14307a53fe3b183873352ba3f"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron8_callosum/system.py",
+  "sha256": "5bcdef0b4fd3d8fbda724739a35ec9375344e1c2a323045e7611257450603192"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron_qk1/DESIGN_HASHES.txt",
+  "sha256": "301d2a913bae47979c0582943db64fee884b31d81ac3e98c26f043d63d3ef0e8"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron_qk1/PREREG_DRAFT.md",
+  "sha256": "bf7104394dc31fc06f6855f6f7a41d5e4c690f920d97301ee1d66ca05bccdc5a"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron_qk1/qk1/__init__.py",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron_qk1/qk1/cost.py",
+  "sha256": "02b3a3367bc7c0f22789669b46ee6d920c5b6d5424aa721fccefe5410fdb385b"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron_qk1/qk1/features.py",
+  "sha256": "033cbde8a187faab9d495173d466a762dbb1705ef00f2b298a12711516fc273e"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron_qk1/qk1/hardware_dryrun.py",
+  "sha256": "937ec6fb55cd8c3b34bdc625173c518582e39d53bcff954979350d815d03667d"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron_qk1/qk1/kernels.py",
+  "sha256": "32a1367384230b5d1dd8ab2232efeab9b78d4eb55a43ceb6ee60334648ea2de3"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron_qk1/qk1/pipeline.py",
+  "sha256": "ab949a3de28bbb215f58bcfd5461ee178e76d0b9cd6615275f78391e82d6b893"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/neuron_qk1/tests/test_synthetic.py",
+  "sha256": "b6314f7cf66165419b51881fc8e8091c69ec0c1a931a86a6ebcd9bc683e3ed86"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/qms/AUDIT_neuron4_qpu_pilot.md",
+  "sha256": "f7e30c951c4785a0a2982eba17278219533df2746f70f5ab9c1f4f95bb0ad8f5"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/qms/HASHES.txt",
+  "sha256": "468cc19d4690b91e82aae04217e13cbacd261b9090bdca84f49455eed3e38d9a"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/qms/PREREG.md",
+  "sha256": "0d47e157f3c5f8736489a279f3c0b2113a4b8ed7ec33fdb3d863d073970d5086"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/qms/RESULTS.md",
+  "sha256": "ca84886a6989d84c07d2a83b4698b597d8cdace229648a9e7d5b64bcb54cf7e8"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/qms/analyze_qms.py",
+  "sha256": "3b38fce68257ce34f9a57218cf521537d4b3728ac9fa6391ea291484833acdc8"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/reason/IMPLEMENTATION.md",
+  "sha256": "9319a42a3d4e229da31a42b56159ec4a07cf26c64af5eeee6a2105d3827e8b57"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/reason/PREREG.md",
+  "sha256": "288e3eff908982f05bd59951f3041ef997cb7690ce61c87837b74e2888428e53"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/reason/RESEARCH.md",
+  "sha256": "cac9f5bb013238fe82abc913c2a1c2d4066a14fd2c48b48275a1670cf36ab8b4"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/reason/RESULTS.md",
+  "sha256": "ad16ccc85d108eed2a1398542621f73cc27ca2ddee26db89a101f8539a9414d7"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/reason/cards.json",
+  "sha256": "92306295cd704945e523904da0c72386fcac089617494dd25a834893e2654148"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/reason/dataset_audit.json",
+  "sha256": "4116a47674e55504cab276ba5847cabcac0f0d295cd68c762220819e094e09ad"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/reason/facts.json",
+  "sha256": "2cf78475819f280ba36aac199a9aed3586cd70e61e6aeaf1a5b95ed5963f0eff"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/reason/frozen_manifest.json",
+  "sha256": "ebae625d08fb560fea8e7fa9e6ee9940115516bbe83ee7b3c127a5d62e10d180"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/reason/make_questions.py",
+  "sha256": "48f7c5e0c59e1761c22512b7118fabf746c36ece3defb242989c109a5f104895"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/reason/neuron4_hashes_after.json",
+  "sha256": "83ca0c68bd43a4df5157e6e576856ddd29e4efd205244abf46cfb5d4c20b26f2"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/reason/neuron4_hashes_before.json",
+  "sha256": "83ca0c68bd43a4df5157e6e576856ddd29e4efd205244abf46cfb5d4c20b26f2"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/reason/prepare.py",
+  "sha256": "f3db588997da13df8cd73fcc51859bbe82fcafb5a784bcbd35c615764a48453a"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/reason/prereg_lock.json",
+  "sha256": "256e3afcabafbdaa6ae14bbd66c58c32ff89f99b4f77916599caf47d2ad0757b"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/reason/questions.json",
+  "sha256": "ccb147022ae928a3c33946185611e9d378069bf22e77be01afd102d8172b4ea0"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/reason/settings.json",
+  "sha256": "61ef96bb53658500661337227fd48546b90195d4e6eaf552a20256e01cf4a711"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/reason/source_manifest.json",
+  "sha256": "e118b562a1f3040ba1f45ec5fc8a42fd12401b2646ddf6a6369242288442e96c"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/reason/status_before_run/RESULTS.md",
+  "sha256": "b024b731058173bc42aa764463bc09807ee453e9427c1f42381834e1af111fd9"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/reason/status_before_run/neuron4_hashes_after.json",
+  "sha256": "83ca0c68bd43a4df5157e6e576856ddd29e4efd205244abf46cfb5d4c20b26f2"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/reason/status_before_run/summary.json",
+  "sha256": "141ef280ec5f0d2cc987c36b33e81e3ce7c250208c58f52583767dd37b3b9490"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/reason/summary.json",
+  "sha256": "b7ea86b3a5f9460fc3e368604d9d15267a448543057df3925ef4796fba05e9bc"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/reason/system.py",
+  "sha256": "79b5647a344dbd989aec67cf11fb283d951f89e80f11c1389e6c5adc1c3995d8"
+ },
+ {
+  "path": "/workspace/jarvis/neuron/reason/test_system.py",
+  "sha256": "171b22046fb25f7baddf8ccd718282aef86ab3e458dab1782746aa0267d67cdf"
+ }
+]

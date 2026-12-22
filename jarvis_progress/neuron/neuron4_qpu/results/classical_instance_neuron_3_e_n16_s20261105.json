@@ -1,0 +1,120 @@
+{
+  "instance": "problems/instance_neuron_3_e_n16_s20261105.json",
+  "pilot": "NEURON-3-E",
+  "n": 16,
+  "solvers": {
+    "brute_force": {
+      "bitstring": "1100111100001111",
+      "qubo_Q": -16.0,
+      "n_eval": 65536,
+      "wall_s": 0.26059412956237793,
+      "metrics": {
+        "objective_score": 16.0,
+        "qubo_Q": -16.0,
+        "boundary_accuracy": 1.0,
+        "confident_wrong_rate": 0.030303030303030304,
+        "coverage": 0.5689655172413793,
+        "storage_cost_bytes": 29259,
+        "eval_detail": {
+          "coverage": 0.5689655172413793,
+          "confident_wrong_rate": 0.030303030303030304,
+          "n_eval": 58,
+          "n_answered": 33,
+          "n_wrong": 1,
+          "n_abstain": 25,
+          "note": "pilot proxy using E_boundary reference outcomes + mask safety adjustments"
+        },
+        "bitstring": "1100111100001111",
+        "n_kept": 10
+      }
+    },
+    "simulated_annealing": {
+      "bitstring": "1100111100001111",
+      "qubo_Q": -16.0,
+      "n_eval": 40960,
+      "budget": 40960,
+      "wall_s": 0.23420214653015137,
+      "metrics": {
+        "objective_score": 16.0,
+        "qubo_Q": -16.0,
+        "boundary_accuracy": 1.0,
+        "confident_wrong_rate": 0.030303030303030304,
+        "coverage": 0.5689655172413793,
+        "storage_cost_bytes": 29259,
+        "eval_detail": {
+          "coverage": 0.5689655172413793,
+          "confident_wrong_rate": 0.030303030303030304,
+          "n_eval": 58,
+          "n_answered": 33,
+          "n_wrong": 1,
+          "n_abstain": 25,
+          "note": "pilot proxy using E_boundary reference outcomes + mask safety adjustments"
+        },
+        "bitstring": "1100111100001111",
+        "n_kept": 10
+      }
+    },
+    "greedy_local": {
+      "bitstring": "1100111100001111",
+      "qubo_Q": -16.0,
+      "n_eval": 66,
+      "details": [
+        {
+          "start_sum": 16,
+          "Q": -16.0,
+          "bitstring": "1100111100001111"
+        },
+        {
+          "start_sum": 0,
+          "Q": -16.0,
+          "bitstring": "1100111100001111"
+        }
+      ],
+      "wall_s": 0.00025010108947753906,
+      "metrics": {
+        "objective_score": 16.0,
+        "qubo_Q": -16.0,
+        "boundary_accuracy": 1.0,
+        "confident_wrong_rate": 0.030303030303030304,
+        "coverage": 0.5689655172413793,
+        "storage_cost_bytes": 29259,
+        "eval_detail": {
+          "coverage": 0.5689655172413793,
+          "confident_wrong_rate": 0.030303030303030304,
+          "n_eval": 58,
+          "n_answered": 33,
+          "n_wrong": 1,
+          "n_abstain": 25,
+          "note": "pilot proxy using E_boundary reference outcomes + mask safety adjustments"
+        },
+        "bitstring": "1100111100001111",
+        "n_kept": 10
+      }
+    },
+    "random": {
+      "bitstring": "0101111101001111",
+      "qubo_Q": -12.95,
+      "n_eval": 1000,
+      "wall_s": 0.006152153015136719,
+      "metrics": {
+        "objective_score": 12.95,
+        "qubo_Q": -12.95,
+        "boundary_accuracy": 0.8125,
+        "confident_wrong_rate": 0.030303030303030304,
+        "coverage": 0.5689655172413793,
+        "storage_cost_bytes": 29301,
+        "eval_detail": {
+          "coverage": 0.5689655172413793,
+          "confident_wrong_rate": 0.030303030303030304,
+          "n_eval": 58,
+          "n_answered": 33,
+          "n_wrong": 1,
+          "n_abstain": 25,
+          "note": "pilot proxy using E_boundary reference outcomes + mask safety adjustments"
+        },
+        "bitstring": "0101111101001111",
+        "n_kept": 11
+      }
+    }
+  }
+}

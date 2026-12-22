@@ -1,0 +1,27 @@
+{
+  "steps": 14681,
+  "eval_loss": 3.2095414638519286,
+  "eval_ppl": 24.767726722407765,
+  "n_params": 319121408,
+  "attn": "plain",
+  "arch": {
+    "d_model": 1024,
+    "n_layers": 24,
+    "n_heads": 16,
+    "d_ff": 4096,
+    "max_seq_len": 512
+  },
+  "device": "cuda",
+  "amp": true,
+  "elapsed_sec": 28807.390566587448,
+  "checkpoint": "/kaggle/working/step_14681.pt",
+  "best_eval_loss": 3.2063471913337707,
+  "best_checkpoint": "/kaggle/working/best.pt",
+  "early_stopped": false,
+  "samples": {
+    "what's up": "what's updates, and you'll take a closer look at the differences between the two.\n\"This research was supported by the Food and Agricultural Research Institute of the American Indians and by the Food and Agricultural",
+    "who wrote Dracula?": "who wrote Dracula? To me, my mother, who was a very powerful, had nothing else to worry about. But when you say, \u201cI love you\u201d (I can't do it as yourself).\nAnd now, if you talk to us",
+    "hi, who are you?": "hi, who are you? Well, you shouldn\u2019t worry about the government and what happens in your business. It doesn\u2019t matter what kind of data you want to find.\nMany of these other companies have their own operating systems. They are not"
+  },
+  "note": "Classical simulation; quantum attn is math on GPU/CPU, not quantum hardware."
+}

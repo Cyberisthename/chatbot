@@ -1,0 +1,3 @@
+# JARVIS-7 sources and limits
+No training, pretrained weights, API LLM, or generated training targets added. New dialogue and opinion behavior is explicitly authored rule policy, not a learned model or claims of human experience. Opinion reasons use transparent authored values; sourced background is separate and does not prove a preference superior. Facts and user-taught beliefs are separate.
+Inherited source records: /workspace/jarvis/jarvis5_context/data/SOURCES.md, /workspace/jarvis/jarvis4_world/knowledge/SOURCES.md, /workspace/jarvis/jarvis4_world/library_hookup/knowledge/SOURCES.md. Inherited noncommercial J3 data remains frozen and is not relabelled.

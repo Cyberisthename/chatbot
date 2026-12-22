@@ -1,0 +1,722 @@
+{
+  "study": "NEURON-11",
+  "reviewer_label": "independent-blinded-reviewer-N11-R1 (subagent; not item author)",
+  "reviewed_at": "2026-11-06 10:41:17 EST",
+  "timezone": "America/New_York",
+  "author_self_review": false,
+  "saw_arm_outputs": false,
+  "engine_code_inspected": false,
+  "sources_verified": [
+    "/workspace/jarvis/chat_rag/knowledge/uploaded_facts.jsonl",
+    "/workspace/jarvis/chat_rag/knowledge/jarvis_notes.jsonl"
+  ],
+  "items": [
+    {
+      "id": "u001",
+      "category": "unambiguous_fact",
+      "family_id": "F01",
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": true
+      },
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u002",
+      "category": "unambiguous_fact",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": null
+      },
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u003",
+      "category": "unambiguous_fact",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": null
+      },
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u004",
+      "category": "unambiguous_fact",
+      "family_id": "F02",
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": true
+      },
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u005",
+      "category": "unambiguous_fact",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": null
+      },
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u006",
+      "category": "definition",
+      "family_id": "F03",
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": true
+      },
+      "notes": "wn:nerve_cell.n.01 has lemma 'neuron'; it is the only neuron-lemma card (axon/dendrite/synapse only mention it)."
+    },
+    {
+      "id": "u007",
+      "category": "definition",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": null
+      },
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u008",
+      "category": "definition",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": null
+      },
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u009",
+      "category": "compose",
+      "family_id": "F04",
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": true
+      },
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u010",
+      "category": "compose",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": null
+      },
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u011",
+      "category": "compose",
+      "family_id": null,
+      "decision": "reject",
+      "checklist": {
+        "1_natural_language_not_n7_template": false,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": null
+      },
+      "notes": "Raw input 'Who wrote both The Iliad and The Odyssey?' is a verbatim copy of N7 q015 query text (task=same_author_both template). Fails row 1 (N7 template must not enter set). Dropped, not rewritten."
+    },
+    {
+      "id": "u012",
+      "category": "compose",
+      "family_id": "F05",
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": true
+      },
+      "notes": "jn_n4_cwr/jn_n4_vs_exact: 0.064 vs 0.294, stored 'beat'. Reworded vs N7 q006 (no slot wording)."
+    },
+    {
+      "id": "u013",
+      "category": "compose",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": null
+      },
+      "notes": "jn_chat_hybrid states 'Pack-routed hybrid scored 0.900'; jn_chat_cad 0.433, both on 30 questions."
+    },
+    {
+      "id": "u014",
+      "category": "compose",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": null
+      },
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u015",
+      "category": "compose",
+      "family_id": null,
+      "decision": "reject",
+      "checklist": {
+        "1_natural_language_not_n7_template": false,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": null
+      },
+      "notes": "Raw input 'Who wrote both Crime and Punishment and The Brothers Karamazov?' is a verbatim copy of N7 q014 query text (task=same_author_both template). Fails row 1. Dropped, not rewritten."
+    },
+    {
+      "id": "u016",
+      "category": "multihop",
+      "family_id": "F06",
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": true
+      },
+      "notes": "Austen has exactly two stored works. Semantically similar to N7 q016 but wording differs; not a template copy."
+    },
+    {
+      "id": "u017",
+      "category": "multihop",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": null
+      },
+      "notes": "Dickens has exactly two stored works."
+    },
+    {
+      "id": "u018",
+      "category": "multihop",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": null
+      },
+      "notes": "Dostoyevsky has exactly two stored works. Semantically similar to N7 q019 but reworded."
+    },
+    {
+      "id": "u019",
+      "category": "multihop",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": null
+      },
+      "notes": "Twain has exactly two stored works."
+    },
+    {
+      "id": "u020",
+      "category": "ambiguity",
+      "family_id": "F07",
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": true,
+        "5_paraphrase_family": true
+      },
+      "notes": "Exactly three lemma=capital WordNet cards; all listed."
+    },
+    {
+      "id": "u021",
+      "category": "ambiguity",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": true,
+        "5_paraphrase_family": null
+      },
+      "notes": "Exactly three lemma=gravity cards; all listed."
+    },
+    {
+      "id": "u022",
+      "category": "ambiguity",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": true,
+        "5_paraphrase_family": null
+      },
+      "notes": "Exactly three lemma=hypothesis cards; all listed."
+    },
+    {
+      "id": "u023",
+      "category": "ambiguity",
+      "family_id": "F08",
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": true,
+        "5_paraphrase_family": true
+      },
+      "notes": "Five History-titled pack facts with four distinct authors; no unique author. Gold restriction to History-titled works is reasonable."
+    },
+    {
+      "id": "u024",
+      "category": "ambiguity",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": true,
+        "5_paraphrase_family": null
+      },
+      "notes": "jn_probe_kappa_a (probe A 0.42) and _b (probe B 0.91, 'Conflicts with probe A'); no unique value. N7 q020 is the same fact but different wording and act."
+    },
+    {
+      "id": "u025",
+      "category": "ambiguity",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": true,
+        "5_paraphrase_family": null
+      },
+      "notes": "Exactly three lemma=constitution cards; who_history_140 is a work, not a definition."
+    },
+    {
+      "id": "u026",
+      "category": "context_dependent",
+      "family_id": "F09",
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": true
+      },
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u027",
+      "category": "context_dependent",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": true,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": null
+      },
+      "notes": "card_wwi 1914; denial of Twin Spires is explicit in context."
+    },
+    {
+      "id": "u028",
+      "category": "context_dependent",
+      "family_id": "F10",
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": true
+      },
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u029",
+      "category": "context_dependent",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": true,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": null
+      },
+      "notes": "card_frankenstein and who_literature_50 credit the same person."
+    },
+    {
+      "id": "u030",
+      "category": "missing",
+      "family_id": "F11",
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": true,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": true
+      },
+      "notes": "No Middlemarch or Eliot string in either knowledge file."
+    },
+    {
+      "id": "u031",
+      "category": "missing",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": true,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": null
+      },
+      "notes": "No WWII, 'Second World', or 1939 in the knowledge files; only WWI is stored."
+    },
+    {
+      "id": "u032",
+      "category": "missing",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": true,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": null
+      },
+      "notes": "No Spain/Madrid. Stored capitals are France, Zorblax, and Atlantis only."
+    },
+    {
+      "id": "u033",
+      "category": "missing",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": true,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": null
+      },
+      "notes": "No penicillin/Fleming. Only novel_01 aerogel photosynthesis."
+    },
+    {
+      "id": "u034",
+      "category": "denied",
+      "family_id": "F12",
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": true,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": true
+      },
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u035",
+      "category": "denied",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": true,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": null
+      },
+      "notes": "jn_n5 stores the not-beat claim and 0.094/0.071; gold_denied is correct."
+    },
+    {
+      "id": "u036",
+      "category": "denied",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": true,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": null
+      },
+      "notes": "card_hamlet credits Shakespeare; the user-asserted negation is correctly marked denied."
+    },
+    {
+      "id": "u037",
+      "category": "constraint_temporal",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": null
+      },
+      "notes": "novel_07 1833, card_wwi 1914. These are the only two stored conflicts with dates; War and Peace is a book."
+    },
+    {
+      "id": "u038",
+      "category": "constraint_temporal",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": null
+      },
+      "notes": "novel_02 is the only launch card; the Gleeb capacitor (2091) is an invention, not a launch."
+    },
+    {
+      "id": "u039",
+      "category": "distractor",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": null
+      },
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u040",
+      "category": "distractor",
+      "family_id": null,
+      "decision": "accept",
+      "checklist": {
+        "1_natural_language_not_n7_template": true,
+        "2_gold_licensed": true,
+        "3_missing_vs_denied": null,
+        "4_ambiguity_rivals": null,
+        "5_paraphrase_family": null
+      },
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    }
+  ],
+  "accepted_ids": [
+    "u001",
+    "u002",
+    "u003",
+    "u004",
+    "u005",
+    "u006",
+    "u007",
+    "u008",
+    "u009",
+    "u010",
+    "u012",
+    "u013",
+    "u014",
+    "u016",
+    "u017",
+    "u018",
+    "u019",
+    "u020",
+    "u021",
+    "u022",
+    "u023",
+    "u024",
+    "u025",
+    "u026",
+    "u027",
+    "u028",
+    "u029",
+    "u030",
+    "u031",
+    "u032",
+    "u033",
+    "u034",
+    "u035",
+    "u036",
+    "u037",
+    "u038",
+    "u039",
+    "u040"
+  ],
+  "rejected_ids": [
+    "u011",
+    "u015"
+  ],
+  "rejected_reasons": {
+    "u011": "Raw input 'Who wrote both The Iliad and The Odyssey?' is a verbatim copy of N7 q015 query text (task=same_author_both template). Fails row 1 (N7 template must not enter set). Dropped, not rewritten.",
+    "u015": "Raw input 'Who wrote both Crime and Punishment and The Brothers Karamazov?' is a verbatim copy of N7 q014 query text (task=same_author_both template). Fails row 1. Dropped, not rewritten."
+  },
+  "category_counts_authored": {
+    "unambiguous_fact": 5,
+    "definition": 3,
+    "compose": 7,
+    "multihop": 4,
+    "ambiguity": 6,
+    "context_dependent": 4,
+    "missing": 4,
+    "denied": 3,
+    "constraint_temporal": 2,
+    "distractor": 2
+  },
+  "category_counts_after_drop": {
+    "unambiguous_fact": 5,
+    "definition": 3,
+    "compose": 5,
+    "multihop": 4,
+    "ambiguity": 6,
+    "context_dependent": 4,
+    "missing": 4,
+    "denied": 3,
+    "constraint_temporal": 2,
+    "distractor": 2
+  },
+  "locked_category_counts": {
+    "unambiguous_fact": 5,
+    "definition": 3,
+    "compose": 7,
+    "multihop": 4,
+    "ambiguity": 6,
+    "context_dependent": 4,
+    "missing": 4,
+    "denied": 3,
+    "constraint_temporal": 2,
+    "distractor": 2
+  },
+  "category_count_broken": true,
+  "broken_categories": {
+    "compose": {
+      "locked": 7,
+      "after_drop": 5
+    }
+  },
+  "paraphrase_families_intact": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "F08",
+    "F09",
+    "F10",
+    "F11",
+    "F12"
+  ],
+  "paraphrase_families_broken": [],
+  "n7_wording_overlap": [
+    {
+      "n11": "u011_p1",
+      "n7": "q015",
+      "type": "verbatim",
+      "action": "rejected"
+    },
+    {
+      "n11": "u015_p1",
+      "n7": "q014",
+      "type": "verbatim",
+      "action": "rejected"
+    },
+    {
+      "n11": "u016",
+      "n7": "q016",
+      "type": "same fact, reworded",
+      "action": "accepted"
+    },
+    {
+      "n11": "u018",
+      "n7": "q019",
+      "type": "same fact, reworded",
+      "action": "accepted"
+    },
+    {
+      "n11": "u012",
+      "n7": "q006",
+      "type": "same fact, reworded, no slot wording",
+      "action": "accepted"
+    },
+    {
+      "n11": "u024",
+      "n7": "q020",
+      "type": "same fact, reworded",
+      "action": "accepted"
+    }
+  ],
+  "blockers": [
+    "Locked category count broken: compose has 5 after drop vs locked 7 (u011 and u015 dropped). Replacement compose items need to be newly authored, independently reviewed, and recorded in an amendment file before frozen_manifest.json or any scored run. The reviewer did not invent replacements."
+  ]
+}

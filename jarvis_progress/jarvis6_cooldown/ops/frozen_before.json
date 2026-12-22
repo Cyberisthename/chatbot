@@ -1,0 +1,282 @@
+[
+  {
+    "path": "/workspace/jarvis/jarvis5_context/eval/run_once.py",
+    "sha256": "2388571f509a28a0c7a4d16d97899b17961268c9571371a737022cd5cb2a2111"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis5_context/eval/score.py",
+    "sha256": "ed7b88f0276ab0df502972713421b83adea4a5550f8e4a4e1dfc416d971b757d"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis5_context/j5/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis5_context/j5/acts.py",
+    "sha256": "2d563a8a21e811366888b2e09a86eedc9afc68db08d6544e955e26f6aea5f24e"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis5_context/j5/core.py",
+    "sha256": "f7b3d3efdbf4c2a87776dbda58bd3fe621ea927e6885822bd49500137e7b9be0"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis5_context/j5/model.py",
+    "sha256": "b3fc8196da79aecd356ef5f4e0acfba453c937db9517a08471a0c85214551f31"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis5_context/ops/deploy_if_pass.py",
+    "sha256": "cc172e4d52a22fb4077ef33f568d88016fae20c6865c45fb48a4745204af6aec"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis5_context/ops/rollback_to_j4.py",
+    "sha256": "7370d161ba49ee2f057aa23af792c56d98d63151b3382980fb6105037794fdfc"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis5_context/tests/context_http.py",
+    "sha256": "54d6191a4953216bb1d6fc044971ed49f78566bc1d13136f362d73fa06fca343"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis5_context/tests/dev.py",
+    "sha256": "d6b8411a6cc0c7f3d268ad5b193b19b122ddebfd51f98f3e09b4f289a7c0a2fd"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis5_context/tests/regression_http.py",
+    "sha256": "2964abe6b5f3551588f3b0014a70c562be7a3326213873d4b7c32131de4e7ed4"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis5_context/train_intent.py",
+    "sha256": "2983fea60db4772e47bbe9b5564bd63bab01ced053b7aa8a17cf7e6422c3efc8"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis5_context/web_server.py",
+    "sha256": "3b2ed5e38a5df8c914781e83a45e75147865253b5648e506a0f5ca10c8207694"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis4_world/download_sources.py",
+    "sha256": "d00206134608827751efb2712429413fc74d76f8fcf6f8b2a5e27024242c6dbd"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis4_world/eval/run_eval.py",
+    "sha256": "36954afcbc87c4f9c2a8c4e5e7999b658eadc6dfcf27466758760fc0214d034a"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis4_world/ingest_library.py",
+    "sha256": "595aab313128f75f9b32885397c9b73099a158df07f683960efe128e0f52a987"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis4_world/j4/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis4_world/j4/core.py",
+    "sha256": "b405157e619120398b9be239231ea4c3d69e2afdbd5ffcdaa37c63f27ad05820"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis4_world/j4/library.py",
+    "sha256": "227ac35637b085669684490300f81a9fa9c96dcfd8305c68c80445bc039b5cae"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis4_world/j4/opinions.py",
+    "sha256": "dd0c98e377c5a7e81489818e593737e337727192cf9457ef92892ae3751af435"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis4_world/j4/tutor.py",
+    "sha256": "0bb71e9220e21d2c2dc70967b049a55e2526f284ccef1eeea1927f693c6539c4"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis4_world/j4/understanding.py",
+    "sha256": "8d16bd19dd9a73a831829f98a66b7b9f6b8507748a62eaa17173ac3f178c1c05"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis4_world/knowledge/build_targeted.py",
+    "sha256": "f4357ba36d738370844263978f3022a67af94b5512bc41edcc9a9c1957130094"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis4_world/library_hookup/build_library.py",
+    "sha256": "d76db861451891409a9233559afcabcae977e7de7abee1674ac48ee77f15ad5d"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis4_world/library_hookup/eval/run_once.py",
+    "sha256": "f5cb226bc121828122d8cf48b31ff4f6b720e40dd46a5fd0a35367ee8c433065"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis4_world/library_hookup/eval/score.py",
+    "sha256": "754e5eadb5e4b392018b8fa93ca81fd247f8cee51876211d2bb5c3f9a5aa3551"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis4_world/library_hookup/hook/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis4_world/library_hookup/hook/core.py",
+    "sha256": "0c2f1bd4d89d20280a5f07691dc71ef4358a2e92df93234fac124e638113eed8"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis4_world/library_hookup/hook/retrieval.py",
+    "sha256": "9d74c78a672dfb5a75bf26e3291bc5cbb05adad8b73c2959b1920203b0f376a3"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis4_world/library_hookup/ops/deploy_if_pass.py",
+    "sha256": "b558996a11e519e8be22b386e4df2c0d444c1c6f2622001ff7d001d8ea275eb9"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis4_world/library_hookup/ops/rollback_to_understanding.py",
+    "sha256": "4b4f89ab23c61a6b1c7aa5cdd02edb71364aeaf8092695f0be5765af055e657d"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis4_world/library_hookup/resolve_wikidata.py",
+    "sha256": "640f5cbf8a23d94f1967bda01b92578fb7c378d9311fcae286f9cbfa7c698b1b"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis4_world/library_hookup/tests/dev.py",
+    "sha256": "fd834d7052754d2ef1b1f06f481e1dd4d10501fd26e403dfe3d58548f7d7f299"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis4_world/library_hookup/web_server.py",
+    "sha256": "dbfd2387989ffb98966e19c5ba95b27a99df51c62e4325fe458b4e6f0e729383"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis4_world/tests/regression_http.py",
+    "sha256": "371a3d3de5a95456de1d35daf93cf1bc109863acdf14773e641be8a140e2e8f9"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis4_world/tests/test_j4.py",
+    "sha256": "bd10da821d15d6f2eebb7f21b96dd2335864ddf9c044b86cbcc7929b58171666"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis4_world/web_server.py",
+    "sha256": "b18ed2072c01d7beec754790352449dfaa37974e32c217837c23f81a5017a56d"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis3_smarter/dev_smoke.py",
+    "sha256": "0aed3a7d8019c5de47dedcc75ac1e84f32c421ab3bfe3d048e39309d460657ae"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis3_smarter/eval/build_eval.py",
+    "sha256": "a89004380fc891309ae1fabbed12aa3f755d1594935f2fe2b92c2e1ee3216859"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis3_smarter/eval/run_eval.py",
+    "sha256": "3cb3df59b4cbfbd83be9174d9bff2c4aa4bc93c6b328780f2d05277ac2e74ff7"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis3_smarter/j3/__init__.py",
+    "sha256": "9bb24fe91aab06ed3914b2d23548c5fc9008c24c2ed09abb119448645df8babc"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis3_smarter/j3/core.py",
+    "sha256": "0f9673e1cbf256f4aa833b3063d3e2db20d58731e2428bdffda1a41221e68b4c"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis3_smarter/j3/dialogue.py",
+    "sha256": "4b912a2787cd6e38b89d247bd71950eaa63445df91ec124e5d5cffc0f0feca2e"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis3_smarter/j3/knowledge.py",
+    "sha256": "5d98d2019bee0c89bc875f6551322d9503a48b79359190a41021886185a2112e"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis3_smarter/j3/math_engine.py",
+    "sha256": "92bfd83a32854bda3666be6ea24651a007ae2e67096ced31125846bb7d660a22"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis3_smarter/j3/opinions.py",
+    "sha256": "2b5c844ce17530a509579fb01ce95ce8518715754daad1ed4c9218153c857324"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis3_smarter/j3/style.py",
+    "sha256": "73f0e9eac9278be8b8ec18a877de8685225f0bad224590e7e6ef5f7eff9f5908"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis3_smarter/knowledge/acquire.py",
+    "sha256": "d0012ffddc5364800cd0c6e6f2a92be036c0d665b4ad8801b56561143466f052"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis3_smarter/knowledge/build_bank.py",
+    "sha256": "d8e216c358f37237e26005617f55946069d54e5f9fb4cc2fae77124259d373b8"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis3_smarter/tests/test_j3.py",
+    "sha256": "72c835e37277c13904a7c39a4fc4d57f85b4798f0ec381be9cdf1069d4237dd0"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis3_smarter/web_server.py",
+    "sha256": "d416452dc830d76f2548a45326dd1c35ac2cb58bc46f14aa4c69f518e0051efa"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis1_integration/chat.py",
+    "sha256": "0538eeeb935dee3a1581519c6b702c51ce5ca4554ea481569c6ddc493ba9ca91"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis1_integration/eval/make_heldout.py",
+    "sha256": "db60ed9495686c50435a5cf4647e158cd28372baf6f2cebae55fcb4cfd01e506"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis1_integration/eval/make_questions.py",
+    "sha256": "51785571b78d020a2885a418c90fec37570e99a133ac2ee8271672ec603a993c"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis1_integration/eval/module_checks.py",
+    "sha256": "7dc5e856fc198e652534b46d0f3d5111ae3dc894184a34792c8c1b0791ad9556"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis1_integration/eval/run_eval.py",
+    "sha256": "108f8959a3d7b0cfa71625d7701b85f57b57c06b5183df2bcc34975987b7a6ec"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis1_integration/jarvis1/__init__.py",
+    "sha256": "53d6dfcce9cddfc915bcfea7a6706ef8179b5861c438f5d2a7593842686295c0"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis1_integration/jarvis1/frontend.py",
+    "sha256": "a5ea63f6bed3d0411adbb87ac4c1d40e02c5c4092a3c255970630b2a9d51c256"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis1_integration/jarvis1/modules.py",
+    "sha256": "8cb558d50b156b53bba934c0edbf422830fa950194df663211a61df48d0550e7"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis1_integration/jarvis1/orchestrator.py",
+    "sha256": "787c42150169d3313701d81471faeca8e3ca795ed867a5cf8b299a8fa03a5af7"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis1_integration/jarvis1/state.py",
+    "sha256": "940041df352499901d88699f754f59a0f12bc8fe0851e2f5f6e2437305fe227d"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis1_integration/tests/test_integration.py",
+    "sha256": "569394a90b49f9957163627afdbdd63e37f2896140b309fbbeb80389db5fb1f4"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis1_integration/web_server.py",
+    "sha256": "0faea791e0eaa7dee3d7af9d5ef86d1be20268b0af75a31827c6138db2abbbe7"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis5_context/models/context_intent.joblib",
+    "sha256": "8b3c357a8c38bda90363c9f982ef42f7e0b0e2937a348a61a332ac295420e7dd"
+  },
+  {
+    "path": "/workspace/jarvis_kaggle/model/transformer.py",
+    "sha256": "5819b3324e9d1626ca539d5983ef103adfe42092c0e685c33b75f64678b4d919"
+  },
+  {
+    "path": "/workspace/jarvis_kaggle/model/attention.py",
+    "sha256": "3ca6e254d3ebfce597cd8f36c61d054c0129ac199afb92498e4596ca58a8b6d1"
+  },
+  {
+    "path": "/workspace/jarvis_kaggle/model/bpe_tokenizer.py",
+    "sha256": "8b78fd7b03d54a4a246ce1d2eff9c47e74bdc9cfde0f2733c522d139b4c3361d"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis6_ownvoice/web_server.py",
+    "sha256": "f77c9689ae7aa52161e99f1d11ff97e600b92f03024312aa4f7ec09015ba0055"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis6_ownvoice/worker.py",
+    "sha256": "2289bd01463421185fb0514f51401070d141522826f1520dead747eabc276da6"
+  },
+  {
+    "path": "/workspace/jarvis/jarvis6_ownvoice/guard.py",
+    "sha256": "c4c8d27590bb5224c227ddeda101d2cb09c8d8bec7163ee3bd1fad6687d94e9a"
+  }
+]

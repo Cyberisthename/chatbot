@@ -1,0 +1,35 @@
+load N4 failed
+Traceback (most recent call last):
+  File "/workspace/jarvis/jarvis1_integration/jarvis1/orchestrator.py", line 94, in load
+    return fn()
+  File "/workspace/jarvis/jarvis1_integration/jarvis1/modules.py", line 64, in __init__
+    from shadow_eauto import ShadowEAuto
+  File "/workspace/jarvis/chat_rag/shadow_eauto.py", line 33, in <module>
+    import run_neuron4 as N4  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/jarvis/neuron/neuron4/run_neuron4.py", line 9, in <module>
+    import n3lib as N
+  File "/workspace/jarvis/neuron/neuron4/n3lib.py", line 11, in <module>
+    from model.memory_rag import tokenize
+  File "/workspace/jarvis_kaggle/model/__init__.py", line 1, in <module>
+    from .transformer import JarvisTransformer, PRESETS, count_parameters
+  File "/workspace/jarvis_kaggle/model/transformer.py", line 7, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+load BM25 failed
+Traceback (most recent call last):
+  File "/workspace/jarvis/jarvis1_integration/jarvis1/orchestrator.py", line 94, in load
+    return fn()
+  File "/workspace/jarvis/jarvis1_integration/jarvis1/modules.py", line 78, in __init__
+    from chat import build_retriever
+  File "/workspace/jarvis/chat_rag/chat.py", line 37, in <module>
+    from answer_modes import MODE_ALIASES, CANONICAL_MODES, answer_one_mode, normalize_mode  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/jarvis/chat_rag/answer_modes.py", line 10, in <module>
+    from decode_extras import (
+    ...<5 lines>...
+    )
+  File "/workspace/jarvis/chat_rag/decode_extras.py", line 11, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
+READY J5 ownvoice wrapper port=8099 build=d3d36da5fe2ce9fe

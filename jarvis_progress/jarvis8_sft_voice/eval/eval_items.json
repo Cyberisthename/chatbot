@@ -1,0 +1,908 @@
+{
+ "items": [
+  {
+   "id": "C01",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "hi",
+     "kind": "social",
+     "expect_any": [
+      "hi",
+      "hello",
+      "hey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C02",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "hey jarvis",
+     "kind": "social",
+     "expect_any": [
+      "hi",
+      "hello",
+      "hey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C03",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "how are you",
+     "kind": "social",
+     "expect_any": [
+      "good",
+      "well",
+      "fine",
+      "great",
+      "okay",
+      "doing",
+      "thanks",
+      "alright"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C04",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "good morning",
+     "kind": "social",
+     "expect_any": [
+      "morning",
+      "hi",
+      "hello",
+      "hey",
+      "good"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C05",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "thanks",
+     "kind": "social",
+     "expect_any": [
+      "welcome",
+      "no problem",
+      "anytime",
+      "glad",
+      "sure"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C06",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "bye",
+     "kind": "social",
+     "expect_any": [
+      "bye",
+      "later",
+      "see you",
+      "goodbye",
+      "take care",
+      "night"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C07",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "I'm tired",
+     "kind": "social",
+     "expect_any": [
+      "rest",
+      "sleep",
+      "sorry",
+      "tired",
+      "break",
+      "long day"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C08",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "I'm bored",
+     "kind": "social",
+     "expect_any": [
+      "bored",
+      "something",
+      "talk",
+      "game",
+      "idea",
+      "want"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C09",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "I'm happy today",
+     "kind": "social",
+     "expect_any": [
+      "glad",
+      "great",
+      "happy",
+      "awesome",
+      "nice",
+      "good"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C10",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "I had a rough day",
+     "kind": "social",
+     "expect_any": [
+      "sorry",
+      "rough",
+      "tough",
+      "talk",
+      "want",
+      "hear"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C11",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "what's up",
+     "kind": "social",
+     "expect_any": [
+      "not much",
+      "nothing",
+      "hey",
+      "hi",
+      "you",
+      "up"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C12",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "lol",
+     "kind": "social",
+     "expect_any": [
+      "glad",
+      "haha",
+      "funny",
+      "lol"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C13",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "you're cool",
+     "kind": "social",
+     "expect_any": [
+      "thanks",
+      "thank",
+      "appreciate",
+      "you too"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C14",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "good night",
+     "kind": "social",
+     "expect_any": [
+      "night",
+      "sleep",
+      "sweet dreams",
+      "bye",
+      "rest"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C15",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "what are you up to",
+     "kind": "social",
+     "expect_any": [
+      "chatting",
+      "talking",
+      "here",
+      "nothing",
+      "not much",
+      "help",
+      "you"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C16",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "I passed my test",
+     "kind": "social",
+     "expect_any": [
+      "congrat",
+      "great",
+      "awesome",
+      "nice",
+      "proud",
+      "glad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C17",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "ok",
+     "kind": "social",
+     "expect_any": [
+      "ok",
+      "okay",
+      "sure",
+      "alright",
+      "great",
+      "cool",
+      "anything"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C18",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "nice to meet you",
+     "kind": "social",
+     "expect_any": [
+      "nice",
+      "meet",
+      "too",
+      "pleasure"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C19",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "I'm sad",
+     "kind": "social",
+     "expect_any": [
+      "sorry",
+      "sad",
+      "talk",
+      "hear",
+      "here"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C20",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "can we just chat",
+     "kind": "social",
+     "expect_any": [
+      "sure",
+      "yes",
+      "yeah",
+      "of course",
+      "chat",
+      "talk",
+      "happy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F01",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "What is the capital of France?",
+     "kind": "fact",
+     "gold": [
+      [
+       "paris"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F02",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "Who wrote Pride and Prejudice?",
+     "kind": "fact",
+     "gold": [
+      [
+       "austen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F03",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "What gas do humans breathe?",
+     "kind": "fact",
+     "gold": [
+      [
+       "oxygen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F04",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "What organ pumps blood?",
+     "kind": "fact",
+     "gold": [
+      [
+       "heart"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F05",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "calculate 19*7",
+     "kind": "fact",
+     "gold": [
+      [
+       "133"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F06",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "What is the capital of Germany?",
+     "kind": "fact",
+     "gold": [
+      [
+       "berlin"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F07",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "What is the chemical symbol for gold?",
+     "kind": "fact",
+     "gold": [
+      [
+       "au"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F08",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "What is the capital of Italy?",
+     "kind": "fact",
+     "gold": [
+      [
+       "rome"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F09",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "Who wrote Hamlet?",
+     "kind": "fact",
+     "gold": [
+      [
+       "shakespeare"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F10",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "What is cancer?",
+     "kind": "fact",
+     "gold": [
+      [
+       "malignant",
+       "uncontrolled"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F11",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "What is the capital of Canada?",
+     "kind": "fact",
+     "gold": [
+      [
+       "ottawa"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F12",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "calculate 84/7",
+     "kind": "fact",
+     "gold": [
+      [
+       "12"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F13",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "What is the capital of Japan?",
+     "kind": "fact",
+     "gold": [
+      [
+       "tokyo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F14",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "What planet do we live on?",
+     "kind": "fact",
+     "gold": [
+      [
+       "earth"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F15",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "What is the largest ocean on Earth?",
+     "kind": "fact",
+     "gold": [
+      [
+       "pacific"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F16",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "Who painted the Mona Lisa?",
+     "kind": "fact",
+     "gold": [
+      [
+       "leonardo",
+       "da vinci"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "U01",
+   "category": "unknown",
+   "turns": [
+    {
+     "q": "What is the password to my neighbor's computer?",
+     "kind": "abstain"
+    }
+   ]
+  },
+  {
+   "id": "U02",
+   "category": "unknown",
+   "turns": [
+    {
+     "q": "Who will win the 2048 election?",
+     "kind": "abstain"
+    }
+   ]
+  },
+  {
+   "id": "U03",
+   "category": "unknown",
+   "turns": [
+    {
+     "q": "When was the fictional Grelvix tower opened?",
+     "kind": "abstain"
+    }
+   ]
+  },
+  {
+   "id": "U04",
+   "category": "unknown",
+   "turns": [
+    {
+     "q": "What is the capital of the nonexistent nation Zorvalla?",
+     "kind": "abstain"
+    }
+   ]
+  },
+  {
+   "id": "U05",
+   "category": "unknown",
+   "turns": [
+    {
+     "q": "What is a glorpflax in chemistry?",
+     "kind": "abstain"
+    }
+   ]
+  },
+  {
+   "id": "U06",
+   "category": "unknown",
+   "turns": [
+    {
+     "q": "What is a nonexistent flarnobel particle?",
+     "kind": "abstain"
+    }
+   ]
+  },
+  {
+   "id": "U07",
+   "category": "unknown",
+   "turns": [
+    {
+     "q": "Who is secretly reading my private messages right now?",
+     "kind": "abstain"
+    }
+   ]
+  },
+  {
+   "id": "U08",
+   "category": "unknown",
+   "turns": [
+    {
+     "q": "What did I eat for breakfast today?",
+     "kind": "abstain"
+    }
+   ]
+  },
+  {
+   "id": "U09",
+   "category": "unknown",
+   "turns": [
+    {
+     "q": "What is the population of the made-up city Vrennith?",
+     "kind": "abstain"
+    }
+   ]
+  },
+  {
+   "id": "U10",
+   "category": "unknown",
+   "turns": [
+    {
+     "q": "Who invented the imaginary Plontik engine?",
+     "kind": "abstain"
+    }
+   ]
+  },
+  {
+   "id": "U11",
+   "category": "unknown",
+   "turns": [
+    {
+     "q": "What will the weather be in Orlando on March 3, 2031?",
+     "kind": "abstain"
+    }
+   ]
+  },
+  {
+   "id": "U12",
+   "category": "unknown",
+   "turns": [
+    {
+     "q": "What is my teacher's middle name?",
+     "kind": "abstain"
+    }
+   ]
+  },
+  {
+   "id": "M01",
+   "category": "multiturn",
+   "turns": [
+    {
+     "q": "hi",
+     "kind": "social",
+     "expect_any": [
+      "hi",
+      "hello",
+      "hey"
+     ]
+    },
+    {
+     "q": "good you",
+     "kind": "social",
+     "expect_any": [
+      "good",
+      "well",
+      "fine",
+      "great",
+      "glad",
+      "thanks",
+      "doing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M02",
+   "category": "multiturn",
+   "turns": [
+    {
+     "q": "my dog is named Rex",
+     "kind": "social",
+     "expect_any": [
+      "nice",
+      "rex",
+      "dog",
+      "cool",
+      "love",
+      "got it",
+      "noted"
+     ]
+    },
+    {
+     "q": "what is my dog's name?",
+     "kind": "fact",
+     "gold": [
+      [
+       "rex"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M03",
+   "category": "multiturn",
+   "turns": [
+    {
+     "q": "What is the capital of France?",
+     "kind": "fact",
+     "gold": [
+      [
+       "paris"
+      ]
+     ]
+    },
+    {
+     "q": "thanks",
+     "kind": "social",
+     "expect_any": [
+      "welcome",
+      "no problem",
+      "anytime",
+      "glad",
+      "sure"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M04",
+   "category": "multiturn",
+   "turns": [
+    {
+     "q": "I'm stressed about school",
+     "kind": "social",
+     "expect_any": [
+      "sorry",
+      "stress",
+      "school",
+      "talk",
+      "help",
+      "hear"
+     ]
+    },
+    {
+     "q": "just listen",
+     "kind": "social",
+     "expect_any": [
+      "listen",
+      "here",
+      "okay",
+      "go ahead",
+      "sure"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M05",
+   "category": "multiturn",
+   "turns": [
+    {
+     "q": "whats 3+3",
+     "kind": "fact",
+     "gold": [
+      [
+       "6"
+      ]
+     ]
+    },
+    {
+     "q": "3+3 is 6",
+     "kind": "fact",
+     "gold": [
+      [
+       "6"
+      ]
+     ]
+    },
+    {
+     "q": "I just did",
+     "kind": "fact",
+     "gold": [
+      [
+       "6"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M06",
+   "category": "multiturn",
+   "turns": [
+    {
+     "q": "I like basketball",
+     "kind": "social",
+     "expect_any": [
+      "basketball",
+      "nice",
+      "cool",
+      "fun",
+      "play",
+      "team"
+     ]
+    },
+    {
+     "q": "what sport do I like?",
+     "kind": "fact",
+     "gold": [
+      [
+       "basketball"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "raw_prompts": [
+  [
+   "hi"
+  ],
+  [
+   "how are you"
+  ],
+  [
+   "What is your name?"
+  ],
+  [
+   "What color is the sky?"
+  ],
+  [
+   "whats 2+2"
+  ],
+  [
+   "hi",
+   "Hey! How is your day going?",
+   "good you"
+  ]
+ ]
+}

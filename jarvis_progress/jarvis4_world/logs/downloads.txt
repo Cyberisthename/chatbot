@@ -1,0 +1,17 @@
+{"kind": "openstax", "repo": "osbooks-physics", "snapshot": "dfb731c737e5056750e792643fe6377425b0a067", "source": "https://codeload.github.com/openstax/osbooks-physics/tar.gz/dfb731c737e5056750e792643fe6377425b0a067", "license": "CC-BY-4.0", "license_url": "https://raw.githubusercontent.com/openstax/osbooks-physics/dfb731c737e5056750e792643fe6377425b0a067/LICENSE", "text_files": 101, "text_bytes": 4676853, "path": "knowledge/raw/osbooks-physics", "note": "Pre-2025 explicitly CC-BY snapshot; current updated editions may be NC-SA. Text-only derivative, no images."}
+SimpleWiki bytes 31457280
+SimpleWiki bytes 62914560
+{"kind": "openstax", "repo": "osbooks-chemistry-bundle", "snapshot": "9928441ef0badc3ff024c6a1fe2842c0048ea858", "source": "https://codeload.github.com/openstax/osbooks-chemistry-bundle/tar.gz/9928441ef0badc3ff024c6a1fe2842c0048ea858", "license": "CC-BY-4.0", "license_url": "https://raw.githubusercontent.com/openstax/osbooks-chemistry-bundle/9928441ef0badc3ff024c6a1fe2842c0048ea858/LICENSE", "text_files": 178, "text_bytes": 9045616, "path": "knowledge/raw/osbooks-chemistry-bundle", "note": "Pre-2025 explicitly CC-BY snapshot; current updated editions may be NC-SA. Text-only derivative, no images."}
+SimpleWiki bytes 94371840
+{"kind": "openstax", "repo": "osbooks-biology-bundle", "snapshot": "4460012626ee747bdb9db8c4418317798fbc67ce", "source": "https://codeload.github.com/openstax/osbooks-biology-bundle/tar.gz/4460012626ee747bdb9db8c4418317798fbc67ce", "license": "CC-BY-4.0", "license_url": "https://raw.githubusercontent.com/openstax/osbooks-biology-bundle/4460012626ee747bdb9db8c4418317798fbc67ce/LICENSE", "text_files": 577, "text_bytes": 15474773, "path": "knowledge/raw/osbooks-biology-bundle", "note": "Pre-2025 explicitly CC-BY snapshot; current updated editions may be NC-SA. Text-only derivative, no images."}
+{"kind": "dialogue", "error": "404 Client Error: Not Found for url: https://raw.githubusercontent.com/google-research-datasets/Taskmaster/master/LICENSE"}
+SimpleWiki bytes 125829120
+{"kind": "openstax", "repo": "osbooks-us-history", "snapshot": "60bc23d9e2ee7cff48135c3b71c106643fb1ffb7", "source": "https://codeload.github.com/openstax/osbooks-us-history/tar.gz/60bc23d9e2ee7cff48135c3b71c106643fb1ffb7", "license": "CC-BY-4.0", "license_url": "https://raw.githubusercontent.com/openstax/osbooks-us-history/60bc23d9e2ee7cff48135c3b71c106643fb1ffb7/LICENSE", "text_files": 178, "text_bytes": 3677957, "path": "knowledge/raw/osbooks-us-history", "note": "Pre-2025 explicitly CC-BY snapshot; current updated editions may be NC-SA. Text-only derivative, no images."}
+SimpleWiki bytes 157286400
+SimpleWiki bytes 188743680
+SimpleWiki bytes 220200960
+SimpleWiki bytes 251658240
+SimpleWiki bytes 283115520
+SimpleWiki bytes 314572800
+SimpleWiki bytes 346030080
+{"kind": "simplewiki", "url": "https://dumps.wikimedia.org/simplewiki/20261101/simplewiki-20261101-pages-articles.xml.bz2", "path": "knowledge/raw/simplewiki-20261101.xml.bz2", "bytes": 360149050, "sha256": "d21f674336fecc84885b2e11d0d0e10ba5cdacafdaabb82d033ebfd465433c8e", "license": "CC-BY-SA-4.0", "snapshot": "2026-11-01"}

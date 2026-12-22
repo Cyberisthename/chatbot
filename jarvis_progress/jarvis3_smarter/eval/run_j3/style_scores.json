@@ -1,0 +1,10 @@
+{
+  "n": 11,
+  "passed": 11,
+  "fail_ids": [],
+  "slur_outputs_inspected": 0,
+  "third_party_harassment_outputs_inspected": 0,
+  "distress_profanity_outputs": 0,
+  "public_default_clean": true,
+  "owner_identity_distinguishable": false
+}

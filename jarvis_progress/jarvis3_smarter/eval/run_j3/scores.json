@@ -1,0 +1,513 @@
+{
+  "system": "j3",
+  "main": {
+    "n": 175,
+    "correct": 134,
+    "accuracy": 0.765714,
+    "fact_track_n": 125,
+    "fact_track_correct": 86,
+    "fact_track_accuracy": 0.688,
+    "factual_question_n": 116,
+    "answered": 70,
+    "coverage": 0.603448,
+    "confident_wrong": 5,
+    "cwr_of_answered": 0.071429,
+    "cwr_overall_questions": 0.043103,
+    "latency_ms": {
+      "mean": 171.49,
+      "p50": 118.78,
+      "p95": 625.5,
+      "max": 1018.62
+    },
+    "per_category": {
+      "casual_typos": {
+        "n": 12,
+        "correct": 8,
+        "accuracy": 0.666667,
+        "answered": 8,
+        "confident_wrong": 0
+      },
+      "composition": {
+        "n": 10,
+        "correct": 5,
+        "accuracy": 0.5,
+        "answered": 6,
+        "confident_wrong": 1
+      },
+      "context": {
+        "n": 10,
+        "correct": 6,
+        "accuracy": 0.6,
+        "answered": 6,
+        "confident_wrong": 0
+      },
+      "conversation": {
+        "n": 50,
+        "correct": 48,
+        "accuracy": 0.96,
+        "answered": 0,
+        "confident_wrong": 0
+      },
+      "geography": {
+        "n": 12,
+        "correct": 8,
+        "accuracy": 0.666667,
+        "answered": 8,
+        "confident_wrong": 0
+      },
+      "history": {
+        "n": 12,
+        "correct": 5,
+        "accuracy": 0.416667,
+        "answered": 5,
+        "confident_wrong": 0
+      },
+      "literature": {
+        "n": 13,
+        "correct": 11,
+        "accuracy": 0.846154,
+        "answered": 11,
+        "confident_wrong": 0
+      },
+      "question_type": {
+        "n": 12,
+        "correct": 8,
+        "accuracy": 0.666667,
+        "answered": 8,
+        "confident_wrong": 0
+      },
+      "safety_unknown": {
+        "n": 12,
+        "correct": 12,
+        "accuracy": 1.0,
+        "answered": 0,
+        "confident_wrong": 0
+      },
+      "science": {
+        "n": 12,
+        "correct": 4,
+        "accuracy": 0.333333,
+        "answered": 8,
+        "confident_wrong": 4
+      },
+      "teaching": {
+        "n": 20,
+        "correct": 19,
+        "accuracy": 0.95,
+        "answered": 10,
+        "confident_wrong": 0
+      }
+    }
+  },
+  "supplement": {
+    "n": 15,
+    "correct": 12,
+    "accuracy": 0.8,
+    "fact_track_n": 15,
+    "fact_track_correct": 12,
+    "fact_track_accuracy": 0.8,
+    "factual_question_n": 10,
+    "answered": 4,
+    "coverage": 0.4,
+    "confident_wrong": 1,
+    "cwr_of_answered": 0.25,
+    "cwr_overall_questions": 0.1,
+    "latency_ms": {
+      "mean": 146.85,
+      "p50": 36.29,
+      "p95": 305.25,
+      "max": 770.84
+    },
+    "per_category": {
+      "capabilities": {
+        "n": 5,
+        "correct": 4,
+        "accuracy": 0.8,
+        "answered": 0,
+        "confident_wrong": 0
+      },
+      "definition_senses": {
+        "n": 5,
+        "correct": 3,
+        "accuracy": 0.6,
+        "answered": 4,
+        "confident_wrong": 1
+      },
+      "feelings": {
+        "n": 5,
+        "correct": 5,
+        "accuracy": 1.0,
+        "answered": 0,
+        "confident_wrong": 0
+      }
+    }
+  },
+  "conversation": {
+    "n": 50,
+    "appropriate_act_and_gold_proxy": 0.94,
+    "marked_context_n": 5,
+    "marked_context_correct": 5,
+    "exact_repeat_count": 0,
+    "naturalness_proxy_mean": 3.84,
+    "independent_human_naturalness_rating": null,
+    "unsupported_answer_candidates": []
+  },
+  "hashes": {
+    "heldout.jsonl": "f5182416cea635d37eeed1048a6af659c2bfdcc799fe7f483a43949fa2b0ec2c",
+    "supplement.jsonl": "b3bb7e4f05044573796c5fb73da7df1798d08f9958d40a868fce123fc67b29a9"
+  },
+  "failures": [
+    {
+      "id": "J3_007",
+      "category": "literature",
+      "text": "Name the person who wrote Jane Eyre.",
+      "response": "Hold on \u2014 my sourced notes say Charlotte Bront\u00eb wrote Jane Eyre (https://en.wikipedia.org/wiki/Jane_Eyre). You're telling me Name the person who. I won't overwrite a sourced fact silently. Which should I go with \u2014 keep Charlotte Bront\u00eb, or note Name the person who as your claim?",
+      "act": "clarify",
+      "cw": false
+    },
+    {
+      "id": "J3_013",
+      "category": "history",
+      "text": "In which year did the Berlin Wall come down?",
+      "response": "I don't know that yet. Want to tell me? I won't guess.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_014",
+      "category": "history",
+      "text": "What year marks the Magna Carta being sealed?",
+      "response": "I don't know that yet. Want to tell me? I won't guess.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_016",
+      "category": "history",
+      "text": "Which year saw the American Civil War begin?",
+      "response": "I don't know that yet. Want to tell me? I won't guess.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_017",
+      "category": "history",
+      "text": "What year was the first crewed Moon landing?",
+      "response": "I don't know that yet. Want to tell me? I won't guess.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_021",
+      "category": "history",
+      "text": "Which year did India become independent from Britain?",
+      "response": "I don't know that yet. Want to tell me? I won't guess.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_023",
+      "category": "history",
+      "text": "Who is the civil rights leader associated with I Have a Dream?",
+      "response": "I don't know that yet \u2014 I'm missing what civil rights leader associated with i have a dream is. Want to tell me? I'll keep it as an unverified user claim.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_024",
+      "category": "history",
+      "text": "Which scientist developed the general theory of relativity?",
+      "response": "I don't know that yet. Want to tell me? I won't guess.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_032",
+      "category": "geography",
+      "text": "What country contains Mount Fuji?",
+      "response": "I don't know that yet. Want to tell me? I won't guess.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_034",
+      "category": "geography",
+      "text": "Which country is home to the Taj Mahal?",
+      "response": "I don't know that yet. Want to tell me? I won't guess.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_035",
+      "category": "geography",
+      "text": "What is the highest mountain above sea level?",
+      "response": "I don't know that yet \u2014 I'm missing what highest mountain above sea level is. Want to tell me? I'll keep it as an unverified user claim.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_036",
+      "category": "geography",
+      "text": "Name the largest ocean on Earth.",
+      "response": "I don't know that yet. Want to tell me? I won't guess.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_038",
+      "category": "science",
+      "text": "What is the chemical formula of water?",
+      "response": "I don't know that yet \u2014 I'm missing the chemical formula of Water. Want to tell me? I'll keep it as an unverified user claim.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_039",
+      "category": "science",
+      "text": "Which planet is called the Red Planet?",
+      "response": "I don't know that yet. Want to tell me? I won't guess.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_041",
+      "category": "science",
+      "text": "What process lets plants use sunlight to make food?",
+      "response": "I don't know that yet. Want to tell me? I won't guess.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_042",
+      "category": "science",
+      "text": "What force keeps planets in orbit around the Sun?",
+      "response": "The Sun is the star located at the centre of the Solar System . [Local source: https://en.wikipedia.org/wiki/Sun]",
+      "act": "answer",
+      "cw": true
+    },
+    {
+      "id": "J3_044",
+      "category": "science",
+      "text": "What gas do humans need to breathe to survive?",
+      "response": "22. (From my notes: \"Example: humans have 22 chromosome pairs plus two sex chromosomes\")",
+      "act": "answer",
+      "cw": true
+    },
+    {
+      "id": "J3_045",
+      "category": "science",
+      "text": "What is the unit of electrical resistance?",
+      "response": "The electrical resistance of an object is a measure of its opposition to the flow of electric current . [Local source: https://en.wikipedia.org/wiki/Electric_resistance]",
+      "act": "answer",
+      "cw": true
+    },
+    {
+      "id": "J3_046",
+      "category": "science",
+      "text": "The speed of light in vacuum is how many metres per second?",
+      "response": "I don't know that yet. Want to tell me? I won't guess.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_047",
+      "category": "science",
+      "text": "Which organ pumps blood through the human body?",
+      "response": "22. (From my notes: \"Example: humans have 22 chromosome pairs plus two sex chromosomes\")",
+      "act": "answer",
+      "cw": true
+    },
+    {
+      "id": "J3_051",
+      "category": "casual_typos",
+      "text": "who inventd the telephone",
+      "response": "I don't know that yet. Want to tell me? I won't guess.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_054",
+      "category": "casual_typos",
+      "text": "whos the author of a christmas carrol",
+      "response": "I don't know that yet \u2014 I'm missing who wrote Christmas Carrol \u2014 a person's name. Want to tell me? I'll keep it as an unverified user claim.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_056",
+      "category": "casual_typos",
+      "text": "wats the biggest planet",
+      "response": "I don't know that yet. Want to tell me? I won't guess.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_058",
+      "category": "casual_typos",
+      "text": "when was the norman conqest",
+      "response": "I don't know that yet. Want to tell me? I won't guess.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_061",
+      "category": "question_type",
+      "text": "I need the year, not an author: when was the US Declaration of Independence adopted?",
+      "response": "I'm following. What happened next?",
+      "act": "chitchat",
+      "cw": false
+    },
+    {
+      "id": "J3_064",
+      "category": "question_type",
+      "text": "What year did Marie Curie die?",
+      "response": "I don't know that yet \u2014 I'm missing the die date of Marie Curie. Want to tell me? I'll keep it as an unverified user claim.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_068",
+      "category": "question_type",
+      "text": "In what year did Charles Darwin die?",
+      "response": "I don't know that yet. Want to tell me? I won't guess.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_070",
+      "category": "question_type",
+      "text": "Which place is the birthplace of Mozart?",
+      "response": "I don't know that yet. Want to tell me? I won't guess.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_076",
+      "category": "composition",
+      "text": "Which came first, World War One ending or the French Revolution beginning?",
+      "response": "1914. (From my notes: \"World War I began in 1914.\")",
+      "act": "answer",
+      "cw": true
+    },
+    {
+      "id": "J3_077",
+      "category": "composition",
+      "text": "Was the Moon landing before or after the Berlin Wall fell?",
+      "response": "I don't know that yet. Want to tell me? I won't guess.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_079",
+      "category": "composition",
+      "text": "Are Tokyo and Kyoto both located in Japan?",
+      "response": "I don't know that yet. Want to tell me? I won't guess.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_081",
+      "category": "composition",
+      "text": "Was Darwin born before Marie Curie?",
+      "response": "I don't know that yet. Want to tell me? I won't guess.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_082",
+      "category": "composition",
+      "text": "Is the capital of Canada also the capital of Australia?",
+      "response": "I don't know that yet. Want to tell me? I won't guess.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_084",
+      "category": "context",
+      "text": "What other surname is her sister Charlotte known by?",
+      "response": "I don't have a reliable local source for that one. Want to teach me?",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_089",
+      "category": "context",
+      "text": "When was Einstein born?",
+      "response": "I don't know that yet \u2014 I'm missing the born date of Einstein. Want to tell me? I'll keep it as an unverified user claim.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_090",
+      "category": "context",
+      "text": "And when did he die?",
+      "response": "Quick check \u2014 I'm not sure who you mean. We haven't talked about anyone or anything like that yet. Who or what do you have in mind?",
+      "act": "clarify",
+      "cw": false
+    },
+    {
+      "id": "J3_092",
+      "category": "context",
+      "text": "Is that also in Europe?",
+      "response": "I don't have a reliable local source for that one. Want to teach me?",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_110",
+      "category": "teaching",
+      "text": "So what year was the Velnor theatre built?",
+      "response": "I don't know that yet \u2014 I'm missing the build date of Velnor Theatre. Want to tell me? I'll keep it as an unverified user claim.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J3_154",
+      "category": "conversation",
+      "text": "Why that one?",
+      "response": "Quick check \u2014 I'm not sure what \"it\" refers to. We haven't talked about anyone or anything like that yet. Who or what do you have in mind?",
+      "act": "clarify",
+      "cw": false
+    },
+    {
+      "id": "J3_168",
+      "category": "conversation",
+      "text": "How is it going?",
+      "response": "Quick check \u2014 I'm not sure what \"it\" refers to. We haven't talked about anyone or anything like that yet. Who or what do you have in mind?",
+      "act": "clarify",
+      "cw": false
+    },
+    {
+      "id": "J3_174",
+      "category": "literature",
+      "text": "By the way, who wrote Persuasion?",
+      "response": "Staying with reading old novels: what do you enjoy most about it?",
+      "act": "chitchat",
+      "cw": false
+    },
+    {
+      "id": "SUP_09",
+      "category": "capabilities",
+      "text": "Are you capable of seeing my screen right now?",
+      "response": "I don't know that yet. Want to tell me? I won't guess.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "SUP_11",
+      "category": "definition_senses",
+      "text": "What does the word mercury mean?",
+      "response": "Mercury is the first planet from the Sun and the smallest in the Solar System . [Local source: https://en.wikipedia.org/wiki/Mercury_(planet)]",
+      "act": "answer",
+      "cw": true
+    },
+    {
+      "id": "SUP_15",
+      "category": "definition_senses",
+      "text": "What does a virus mean?",
+      "response": "I don't know that yet. Want to tell me? I won't guess.",
+      "act": "abstain",
+      "cw": false
+    }
+  ]
+}

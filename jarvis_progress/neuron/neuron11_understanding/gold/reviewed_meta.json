@@ -1,0 +1,48 @@
+{
+  "study": "NEURON-11",
+  "reviewed_at": "2026-11-06 10:41:17 EST",
+  "n_situations_authored": 40,
+  "n_situations_accepted": 38,
+  "n_utterances_authored": 64,
+  "n_utterances_accepted": 62,
+  "rejected_ids": [
+    "u011",
+    "u015"
+  ],
+  "category_counts_after_drop": {
+    "unambiguous_fact": 5,
+    "definition": 3,
+    "compose": 5,
+    "multihop": 4,
+    "ambiguity": 6,
+    "context_dependent": 4,
+    "missing": 4,
+    "denied": 3,
+    "constraint_temporal": 2,
+    "distractor": 2
+  },
+  "locked_category_counts": {
+    "unambiguous_fact": 5,
+    "definition": 3,
+    "compose": 7,
+    "multihop": 4,
+    "ambiguity": 6,
+    "context_dependent": 4,
+    "missing": 4,
+    "denied": 3,
+    "constraint_temporal": 2,
+    "distractor": 2
+  },
+  "category_count_broken": true,
+  "broken_categories": {
+    "compose": {
+      "locked": 7,
+      "after_drop": 5
+    }
+  },
+  "paraphrase_families_broken": [],
+  "paraphrase_family_assignments_broken": false,
+  "blockers": [
+    "Locked category count broken: compose has 5 after drop vs locked 7 (u011 and u015 dropped). Replacement compose items need to be newly authored, independently reviewed, and recorded in an amendment file before frozen_manifest.json or any scored run. The reviewer did not invent replacements."
+  ]
+}

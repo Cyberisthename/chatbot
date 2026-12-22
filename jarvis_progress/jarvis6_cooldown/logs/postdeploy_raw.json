@@ -1,0 +1,318 @@
+{
+  "passed": true,
+  "checks": 8,
+  "max_wall_seconds": 7.564219601998047,
+  "turns": [
+    {
+      "q": "/raw",
+      "session": "820f9c57a8",
+      "reply": "[raw 319M] Raw base-model mode enabled for this session. Not chat-trained; replies are unverified and may be nonsense. Type /jarvis to return to normal J5.",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "wrapper": "JARVIS-6-ownvoice",
+        "build": "d3d36da5fe2ce9fe",
+        "response_source": "session-control",
+        "latency_ms": 0.0,
+        "own_voice": {
+          "enabled": true,
+          "mode": "raw",
+          "attempted": false,
+          "used": false,
+          "reason": "session_control",
+          "model": "own-medium-319M-step17681"
+        }
+      },
+      "wall_seconds": 0.0015413910005008802
+    },
+    {
+      "q": "hi",
+      "session": "820f9c57a8",
+      "reply": "[raw 319M] hi. 815-768\n- Aufbau, Iraq.; Qaidiah (Jun 23, 1992): \"Coalition of the Turkish people in Syria from the time of the Arab invasion of Palestine\". The Guardian.",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "wrapper": "JARVIS-6-ownvoice",
+        "build": "d3d36da5fe2ce9fe",
+        "response_source": "own-model-raw",
+        "latency_ms": 5468.8,
+        "own_voice": {
+          "enabled": true,
+          "mode": "raw",
+          "attempted": true,
+          "used": true,
+          "model": "own-medium-319M-step17681",
+          "verified": false,
+          "generation_seconds": 5.466,
+          "tokens": 60,
+          "input_tokens": 7,
+          "stop": "max_tokens",
+          "dtype": "bf16",
+          "reason": "raw_unverified"
+        },
+        "warning": "Unverified base continuation. J5 memory, verifier and actions are bypassed; no teaching or actions are performed."
+      },
+      "wall_seconds": 5.471589062999556
+    },
+    {
+      "q": "how are you",
+      "session": "820f9c57a8",
+      "reply": "[raw 319M] how are you going to get your money and your money?\n- Iraq; how are you going to get your money?\n- Iraq;",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "wrapper": "JARVIS-6-ownvoice",
+        "build": "d3d36da5fe2ce9fe",
+        "response_source": "own-model-raw",
+        "latency_ms": 3929.9,
+        "own_voice": {
+          "enabled": true,
+          "mode": "raw",
+          "attempted": true,
+          "used": true,
+          "model": "own-medium-319M-step17681",
+          "verified": false,
+          "generation_seconds": 3.928,
+          "tokens": 33,
+          "input_tokens": 77,
+          "stop": "repetition",
+          "dtype": "bf16",
+          "reason": "raw_unverified"
+        },
+        "warning": "Unverified base continuation. J5 memory, verifier and actions are bypassed; no teaching or actions are performed."
+      },
+      "wall_seconds": 3.932328904997121
+    },
+    {
+      "q": "What is your name?",
+      "session": "820f9c57a8",
+      "reply": "[raw 319M] how are you going to get your money?\n- Center of the International Bankers Bank, the only money that you have, and your money.\n- The Bank of Syria.\n- The Bank of Syria.\n- There is no doubt that the Bank of Syria is the",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "wrapper": "JARVIS-6-ownvoice",
+        "build": "d3d36da5fe2ce9fe",
+        "response_source": "own-model-raw",
+        "latency_ms": 7561.4,
+        "own_voice": {
+          "enabled": true,
+          "mode": "raw",
+          "attempted": true,
+          "used": true,
+          "model": "own-medium-319M-step17681",
+          "verified": false,
+          "generation_seconds": 7.559,
+          "tokens": 60,
+          "input_tokens": 122,
+          "stop": "max_tokens",
+          "dtype": "bf16",
+          "reason": "raw_unverified"
+        },
+        "warning": "Unverified base continuation. J5 memory, verifier and actions are bypassed; no teaching or actions are performed."
+      },
+      "wall_seconds": 7.564219601998047
+    },
+    {
+      "q": "/jarvis",
+      "session": "820f9c57a8",
+      "reply": "Own-model voice off. Normal J5 replies restored for this session.",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "wrapper": "JARVIS-6-ownvoice",
+        "build": "d3d36da5fe2ce9fe",
+        "response_source": "session-control",
+        "latency_ms": 0.0,
+        "own_voice": {
+          "enabled": false,
+          "mode": "off",
+          "attempted": false,
+          "used": false,
+          "reason": "session_control",
+          "model": "own-medium-319M-step17681"
+        }
+      },
+      "wall_seconds": 0.002443591998599004
+    },
+    {
+      "q": "whats 3+3",
+      "session": "820f9c57a8",
+      "reply": "6",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "build": "d3d36da5fe2ce9fe",
+        "wrapper": "JARVIS-6-ownvoice",
+        "j5_build": "648aead50269f4e3",
+        "decision_trace": {
+          "raw": "whats 3+3",
+          "normalized": "what is 3+3",
+          "query": "what is 3+3",
+          "intent": "CALCULATION",
+          "target_slot": "description",
+          "expected_type": "description",
+          "needed": {
+            "event": null,
+            "content_terms": [
+              "3"
+            ]
+          },
+          "question": true,
+          "verification": [],
+          "handler": "CALCULATION",
+          "final_act": "answer",
+          "decided_by": "J3.j4:calculation",
+          "handler_result_verified": true
+        },
+        "context_trace": {
+          "expected_before": {
+            "kind": "NONE",
+            "asked": null,
+            "options": []
+          },
+          "previous_act": "NONE",
+          "normalized": "what is 3+3",
+          "mode": "rules",
+          "route": "protected CALCULATION",
+          "expected_after": {
+            "kind": "NONE",
+            "asked": null,
+            "options": [],
+            "topic": null
+          },
+          "final_act": "answer",
+          "decided_by": "J3.j4:calculation"
+        },
+        "answer_value": "6",
+        "act": "answer",
+        "intent": "j4:calculation",
+        "status": "known",
+        "decided_by": "J3.j4:calculation",
+        "latency_ms": 55.9,
+        "provenance": [
+          {
+            "module": "SymPy / bounded word-problem formula",
+            "input": "what is 3+3",
+            "provenance": "local_computation"
+          }
+        ],
+        "n11_shadow": {
+          "ok": true,
+          "n11_act": "abstain",
+          "n11_answer": null,
+          "live_act": "answer",
+          "act_agree": false,
+          "answer_agree": null,
+          "n11_clarify_target": null,
+          "n11_validator": "handoff_ready",
+          "n11_intents": [
+            "unknown"
+          ],
+          "n11_unknowns": [],
+          "used_for_decision": false,
+          "n11_input": "j2_normalized"
+        },
+        "profanity": false,
+        "opinion_experiment": false,
+        "response_source": "J5",
+        "own_voice": {
+          "enabled": false,
+          "attempted": false,
+          "used": false,
+          "reason": "off",
+          "model": "own-medium-319M-step17681"
+        }
+      },
+      "wall_seconds": 0.05761428299956606
+    },
+    {
+      "q": "hi",
+      "session": "d84a1317e2",
+      "reply": "Hey! How's your day going?",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "build": "d3d36da5fe2ce9fe",
+        "wrapper": "JARVIS-6-ownvoice",
+        "j5_build": "648aead50269f4e3",
+        "decision_trace": {
+          "raw": "hi",
+          "normalized": "hi",
+          "query": "hi",
+          "intent": "SMALLTALK",
+          "target_slot": "description",
+          "expected_type": "description",
+          "needed": {
+            "event": null,
+            "content_terms": [
+              "hi"
+            ]
+          },
+          "question": false,
+          "verification": [],
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:greet",
+          "handler_result_verified": false
+        },
+        "context_trace": {
+          "expected_before": {
+            "kind": "NONE",
+            "asked": null,
+            "options": []
+          },
+          "previous_act": "NONE",
+          "normalized": "hi",
+          "mode": "rules",
+          "rule_act": "GREET",
+          "classifier": null,
+          "selected_act": "GREET",
+          "answered_expected_question": false,
+          "reciprocal": false,
+          "epistemic_class": "conversation_policy",
+          "expected_after": {
+            "kind": "WELLBEING",
+            "asked": "Hey! How's your day going?",
+            "options": [],
+            "topic": null
+          },
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:greet"
+        },
+        "answer_value": null,
+        "act": "chitchat",
+        "intent": "j5:context:greet",
+        "status": "n/a",
+        "decided_by": "J3.j5:context:greet",
+        "latency_ms": 35.7,
+        "provenance": [
+          {
+            "module": "J5.context_policy",
+            "provenance": "conversation_policy",
+            "facts_asserted": false,
+            "expected_before": "NONE"
+          }
+        ],
+        "n11_shadow": {
+          "ok": true,
+          "n11_act": "abstain",
+          "n11_answer": null,
+          "live_act": "chitchat",
+          "act_agree": false,
+          "answer_agree": null,
+          "n11_clarify_target": null,
+          "n11_validator": "handoff_ready",
+          "n11_intents": [
+            "unknown"
+          ],
+          "n11_unknowns": [],
+          "used_for_decision": false,
+          "n11_input": "j2_normalized"
+        },
+        "profanity": false,
+        "opinion_experiment": false,
+        "response_source": "J5",
+        "own_voice": {
+          "enabled": false,
+          "attempted": false,
+          "used": false,
+          "reason": "off",
+          "model": "own-medium-319M-step17681"
+        }
+      },
+      "wall_seconds": 0.03725966099955258
+    }
+  ]
+}

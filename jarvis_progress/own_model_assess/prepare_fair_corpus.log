@@ -1,0 +1,35 @@
+TRAIN_ARRAY bundle uint16 22071297
+TRAIN_ARRAY bundle_medium uint16 195999745
+ACCEPT 1 dlg-5b52b274-74dc-46e0-9a6b-ae5c60d23ed8 332 964
+ACCEPT 2 dlg-4b2e1829-7f80-4372-ba28-321367cc199d 163 517
+ACCEPT 3 dlg-55e24e9d-1d32-4924-846d-ed394dc27418 230 684
+ACCEPT 4 dlg-bd6bf2d4-badf-4a81-93bc-48c730e56b63 334 953
+ACCEPT 5 dlg-89a3c0fc-550a-4b2b-8a6e-038cc8913952 417 1244
+ACCEPT 6 dlg-232cfebe-0274-476f-9f80-c2ef4323f2ee 227 670
+ACCEPT 7 dlg-18136f21-148b-4493-94cf-014a29029a0d 209 620
+ACCEPT 8 dlg-d923ea95-49fd-4fe5-b76f-b78feda56401 296 894
+ACCEPT 9 dlg-14098240-d80b-4767-9502-1ddcf5269635 247 761
+ACCEPT 10 dlg-83d8bbc7-1690-4a04-b455-eb2ee73d1948 238 727
+ACCEPT 11 dlg-c2bace98-d5f0-4d99-9ff3-54d5f7b1706f 563 1664
+ACCEPT 12 dlg-410d3613-a98f-4239-8b5b-a2b613422198 493 1576
+ACCEPT 13 dlg-0dabb09e-21de-4f56-9d9e-508ce71d0c20 316 892
+ACCEPT 14 dlg-e5c22e42-a7f1-435b-aed5-a5f78963c2cf 483 1517
+ACCEPT 15 dlg-74016aad-b2f5-4254-a224-4dd84398f54a 312 950
+ACCEPT 16 dlg-8277cc07-2da6-446c-842b-453b0f2500fc 569 1707
+ACCEPT 17 dlg-35205b57-e882-424e-ad5f-4531d60ec6f1 221 550
+ACCEPT 18 dlg-a12a94e5-944e-4202-9396-42daab8d7ca2 310 818
+ACCEPT 19 dlg-855c830e-eefb-486c-ab44-b14ebce6bb1d 269 866
+ACCEPT 20 dlg-61c5f4a5-6b0a-4f14-9335-f6d0a93e61b6 172 425
+ACCEPT 21 dlg-89b1ae53-bf8d-4cf9-8389-3f53e4e39f38 403 1285
+ACCEPT 22 dlg-4a868a31-989f-4625-b297-af6dedc01178 370 1126
+ACCEPT 23 dlg-bde55003-0124-44d6-bb78-ccd4c13fea6f 303 1026
+ACCEPT 24 dlg-78d7b67d-f45e-456a-9557-e78b2b7a4ff8 310 960
+ACCEPT 25 dlg-5e54ebf3-a9e8-43de-b429-f07b942d33bf 208 642
+ACCEPT 26 dlg-5ca61449-4d2b-4722-becd-64a0bbc0d8e0 245 700
+ACCEPT 27 dlg-ceff4760-5f01-45b9-b31f-f958ab874823 300 933
+ACCEPT 28 dlg-5118cf79-3552-49ac-b838-1267a4b4e32a 207 602
+ACCEPT 29 dlg-e55fecb7-883d-4ae6-aea8-f66263d5fb6e 185 550
+ACCEPT 30 dlg-01b84f27-acff-4977-9304-d31d6eb66661 390 1261
+ACCEPT 31 dlg-d7f24a4e-cfad-45dd-b501-17af8fd4d6a7 434 1347
+ACCEPT 32 dlg-4c1c02e1-1c52-4b7f-b839-9750c2678a7b 407 1249
+DONE {"selection": "sha256 sort of own-model-fair-v1:<conversation_id>, first 32 accepted; first complete utterances within 4096 characters; raw utterances separated by newline; no model-generated content", "source_path": "/workspace/jarvis/own_model_assess/fair_eval_sources/taskmaster1_woz.json", "source_url": "https://raw.githubusercontent.com/google-research-datasets/Taskmaster/master/TM-1-2019/woz-dialogs.json", "source_sha256": "cd3bc4e968487315d412c044d30af2bf0a4b33c3ef8b74c589f1e1fa832bf72f", "license": "CC-BY-4.0", "docs": 32, "tokens": 10163, "utf8_bytes": 30680, "corpus_sha256": "6119550b3841e4272912f4a664a1545e5396e1eb659de38abf8d67e1cda78e10", "tokenizer_sha256": "56eb09d8cb3f92eeac8594cebb2c9c033381728fb7d45f74f0b7e1dcede50492", "training_overlap_check": "four 32-token anchors per document scanned against complete base and medium training token arrays; no exact matches retained; this is a partial exact-overlap check, not proof of zero semantic/near-duplicate contamination", "rejected": [{"id": "dlg-5f3ea03b-5caa-45e9-a480-806a60dbaf4f", "reason": "short or tokenizer not lossless"}, {"id": "dlg-a302d383-786d-4ea0-9ceb-dad960e1a643", "reason": "short or tokenizer not lossless"}], "future_use": "Seal these conversation IDs out of all later SFT and development training. This is an evaluation-only corpus."}

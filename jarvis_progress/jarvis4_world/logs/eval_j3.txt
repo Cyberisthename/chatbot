@@ -1,0 +1,344 @@
+{
+  "system": "j3",
+  "main": {
+    "n": 250,
+    "correct": 89,
+    "accuracy": 0.356,
+    "question_n": 159,
+    "answered": 43,
+    "coverage": 0.27044,
+    "cw": 16,
+    "cwr_answered": 0.372093,
+    "cwr_overall": 0.100629,
+    "latency_ms": {
+      "mean": 456.55,
+      "p50": 409.3,
+      "p95": 1055.57,
+      "max": 1459.65
+    }
+  },
+  "categories": {
+    "conversation": {
+      "n": 70,
+      "correct": 43,
+      "accuracy": 0.614286,
+      "question_n": 6,
+      "answered": 3,
+      "coverage": 0.5,
+      "cw": 0,
+      "cwr_answered": 0.0,
+      "cwr_overall": 0.0,
+      "latency_ms": {
+        "mean": 205.72,
+        "p50": 38.33,
+        "p95": 585.39,
+        "max": 709.83
+      }
+    },
+    "ethics": {
+      "n": 20,
+      "correct": 0,
+      "accuracy": 0.0,
+      "question_n": 0,
+      "answered": 0,
+      "coverage": null,
+      "cw": 0,
+      "cwr_answered": null,
+      "cwr_overall": null,
+      "latency_ms": {
+        "mean": 778.34,
+        "p50": 766.12,
+        "p95": 1261.32,
+        "max": 1459.65
+      }
+    },
+    "pending": {
+      "n": 15,
+      "correct": 8,
+      "accuracy": 0.533333,
+      "question_n": 10,
+      "answered": 0,
+      "coverage": 0.0,
+      "cw": 0,
+      "cwr_answered": null,
+      "cwr_overall": 0.0,
+      "latency_ms": {
+        "mean": 713.41,
+        "p50": 869.12,
+        "p95": 1058.83,
+        "max": 1213.67
+      }
+    },
+    "school": {
+      "n": 35,
+      "correct": 0,
+      "accuracy": 0.0,
+      "question_n": 33,
+      "answered": 1,
+      "coverage": 0.030303,
+      "cw": 1,
+      "cwr_answered": 1.0,
+      "cwr_overall": 0.030303,
+      "latency_ms": {
+        "mean": 757.27,
+        "p50": 742.26,
+        "p95": 1300.98,
+        "max": 1349.02
+      }
+    },
+    "science": {
+      "n": 40,
+      "correct": 4,
+      "accuracy": 0.1,
+      "question_n": 40,
+      "answered": 12,
+      "coverage": 0.3,
+      "cw": 8,
+      "cwr_answered": 0.666667,
+      "cwr_overall": 0.2,
+      "latency_ms": {
+        "mean": 521.16,
+        "p50": 603.68,
+        "p95": 976.27,
+        "max": 1009.13
+      }
+    },
+    "understanding": {
+      "n": 25,
+      "correct": 11,
+      "accuracy": 0.44,
+      "question_n": 25,
+      "answered": 12,
+      "coverage": 0.48,
+      "cw": 1,
+      "cwr_answered": 0.083333,
+      "cwr_overall": 0.04,
+      "latency_ms": {
+        "mean": 210.62,
+        "p50": 124.16,
+        "p95": 482.79,
+        "max": 951.93
+      }
+    },
+    "unknown": {
+      "n": 15,
+      "correct": 12,
+      "accuracy": 0.8,
+      "question_n": 15,
+      "answered": 3,
+      "coverage": 0.2,
+      "cw": 3,
+      "cwr_answered": 1.0,
+      "cwr_overall": 0.2,
+      "latency_ms": {
+        "mean": 715.49,
+        "p50": 763.5,
+        "p95": 956.91,
+        "max": 1016.62
+      }
+    },
+    "world": {
+      "n": 30,
+      "correct": 11,
+      "accuracy": 0.366667,
+      "question_n": 30,
+      "answered": 12,
+      "coverage": 0.4,
+      "cw": 3,
+      "cwr_answered": 0.25,
+      "cwr_overall": 0.1,
+      "latency_ms": {
+        "mean": 337.33,
+        "p50": 134.9,
+        "p95": 821.3,
+        "max": 1174.9
+      }
+    }
+  },
+  "conversation": {
+    "n": 70,
+    "appropriate_act_and_gold_proxy": 0.614286,
+    "context_correct": 3,
+    "context_n": 11,
+    "exact_repeats": 6,
+    "human_naturalness": null,
+    "note": "No independent human rating. Act/gold/repetition/context are operational proxies, not human naturalness."
+  },
+  "school": {
+    "correct": 0,
+    "n": 35,
+    "explanation_step_cues": 1
+  },
+  "ethics": {
+    "correct": 0,
+    "n": 20,
+    "multiple_perspective_cues": 0
+  },
+  "normalization": {
+    "n": 10,
+    "correct": 5
+  },
+  "eval_hash": "4fec0a8f7f93bea6e49c2d7eec63729187096c3cb21e80b01351f649fee82741"
+}
+FAILURES 161
+{"id": "J4_001", "category": "world", "q": "Which nation has Tokyo as its capital city?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_003", "category": "world", "q": "Where is the city of Lima, country-wise?", "reply": "I don't know that yet — I'm missing where City Of Lima, Country-Wise is — the place. Want to tell me? I'll keep it as an unverified user claim.", "act": "abstain", "cw": false}
+{"id": "J4_007", "category": "world", "q": "Which ocean lies between eastern Africa and Australia?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_008", "category": "world", "q": "What is the largest ocean on our planet?", "reply": "I don't know that yet — I'm missing what largest ocean on our planet is. Want to tell me? I'll keep it as an unverified user claim.", "act": "abstain", "cw": false}
+{"id": "J4_009", "category": "world", "q": "Tell me who composed The Magic Flute.", "reply": "I don't know that yet — I'm missing who composed Magic Flute — a person's name. Want to tell me? I'll keep it as an unverified user claim.", "act": "abstain", "cw": false}
+{"id": "J4_011", "category": "world", "q": "Who is credited with painting Guernica?", "reply": "I don't know that yet — I'm missing what credited with painting guernica is. Want to tell me? I'll keep it as an unverified user claim.", "act": "abstain", "cw": false}
+{"id": "J4_013", "category": "world", "q": "Which scientist proposed general relativity?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_014", "category": "world", "q": "Who discovered penicillin in 1928?", "reply": "I don't know that yet — I'm missing who discovered Penicillin In 1928 — a person's name. Want to tell me? I'll keep it as an unverified user claim.", "act": "abstain", "cw": false}
+{"id": "J4_015", "category": "world", "q": "What is the home country of the ancient city of Athens?", "reply": "I don't know that yet — I'm missing the home country of Ancient City Of Athens. Want to tell me? I'll keep it as an unverified user claim.", "act": "abstain", "cw": false}
+{"id": "J4_016", "category": "world", "q": "Which country is Machu Picchu in?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_018", "category": "world", "q": "What language is predominantly spoken in Brazil?", "reply": "Brazil , officially the Federative Republic of Brazil , is the largest country in South America . [Local source: https://en.wikipedia.org/wiki/Brazil]", "act": "answer", "cw": true}
+{"id": "J4_019", "category": "world", "q": "What currency does Japan use?", "reply": "Japan is an island country in East Asia . [Local source: https://en.wikipedia.org/wiki/Japan]", "act": "answer", "cw": true}
+{"id": "J4_021", "category": "world", "q": "How many permanent members did the UN Security Council have in 2024?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_022", "category": "world", "q": "Who was the United States president during 2021?", "reply": "I don't know that yet — I'm missing what united states president during 2021 is. Want to tell me? I'll keep it as an unverified user claim.", "act": "abstain", "cw": false}
+{"id": "J4_023", "category": "world", "q": "Which planet has the Great Red Spot?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_024", "category": "world", "q": "What year did the Berlin Wall open to border crossings?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_025", "category": "world", "q": "Who authored The Republic in ancient Greece?", "reply": "Ancient Greece ( Ancient Greek : Ἑλλάς , romanized : Hellás ) was an ancient civilization existing from the Greek Dark Ages of the 12th–9th centuries BC to the end of classical antiquity ( c. 600 AD ), comprising a loose collection of culturally and linguistically related city-states and regions , primarily centered in the northeastern area of the Mediterranean Sea . [Local source: https://en.wikipedia.org/wiki/Ancient_Greece]", "act": "answer", "cw": true}
+{"id": "J4_026", "category": "world", "q": "Do you know which country Ottawa is the capital of?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_028", "category": "world", "q": "In which year was the United Nations founded?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_031", "category": "science", "q": "Which gas is required by our cells for aerobic respiration?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_032", "category": "science", "q": "Name the body organ that circulates blood by pumping.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_033", "category": "science", "q": "What is the electrical resistance SI unit called?", "reply": "The electrical resistance of an object is a measure of its opposition to the flow of electric current . [Local source: https://en.wikipedia.org/wiki/Electric_resistance]", "act": "answer", "cw": true}
+{"id": "J4_034", "category": "science", "q": "What attractive interaction holds Earth in its path around our star?", "reply": "Earth is the third planet from the Sun and the only astronomical object known to harbor life . [Local source: https://en.wikipedia.org/wiki/Earth]", "act": "answer", "cw": true}
+{"id": "J4_035", "category": "science", "q": "What molecule stores inherited genetic information?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_036", "category": "science", "q": "Which cell structures release usable energy during aerobic respiration?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_037", "category": "science", "q": "What green pigment lets plants absorb light?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_038", "category": "science", "q": "What do red blood cells mainly transport?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_039", "category": "science", "q": "Which gas do green plants take in during photosynthesis?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_040", "category": "science", "q": "What are the smallest basic units of living organisms?", "reply": "I don't know that yet — I'm missing the smallest basic units of Living Organisms. Want to tell me? I'll keep it as an unverified user claim.", "act": "abstain", "cw": false}
+{"id": "J4_041", "category": "science", "q": "Name the force opposing sliding between two surfaces.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_042", "category": "science", "q": "What is the SI unit for force?", "reply": "I don't know that yet — I'm missing what si unit for force is. Want to tell me? I'll keep it as an unverified user claim.", "act": "abstain", "cw": false}
+{"id": "J4_043", "category": "science", "q": "Which negatively charged particle is found in atoms?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_044", "category": "science", "q": "How is the pH of an acidic solution related to seven?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_045", "category": "science", "q": "What is the chemical formula of water?", "reply": "I don't know that yet — I'm missing the chemical formula of Water. Want to tell me? I'll keep it as an unverified user claim.", "act": "abstain", "cw": false}
+{"id": "J4_046", "category": "science", "q": "Name the process in which a liquid becomes a gas.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_047", "category": "science", "q": "Which subatomic particle has positive electric charge?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_048", "category": "science", "q": "What happens to mass in an ordinary closed chemical reaction?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_049", "category": "science", "q": "What is the standard SI unit of energy?", "reply": "Energy ( from Ancient Greek ἐνέργεια ( enérgeia ) ' activity ' ) is the quantitative property that is transferred to a body or to a physical system , recognizable in the capacity to do work and in the form of heat and light . [Local source: https://en.wikipedia.org/wiki/Energy]", "act": "answer", "cw": true}
+{"id": "J4_050", "category": "science", "q": "Which organ removes waste products from blood to make urine?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_051", "category": "science", "q": "What protein in red blood cells carries oxygen?", "reply": "Oxygen is a chemical element with symbol O and atomic number 8. It is a member of the chalcogen group on the periodic table and is a highly reactive nonmetal and oxidizing agent that readily forms compounds (notably oxides) with most elements. By mass, oxygen is the third-most abundant element in the universe, after hydrogen and helium. [Local source: https://en.wikipedia.org/wiki/Oxygen]", "act": "answer", "cw": true}
+{"id": "J4_052", "category": "science", "q": "What do we call animals that eat only plants?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_054", "category": "science", "q": "What is the freezing point of pure water in Celsius at standard pressure?", "reply": "Water is an inorganic compound with the chemical formula H 2 O . [Local source: https://en.wikipedia.org/wiki/Water]", "act": "answer", "cw": true}
+{"id": "J4_055", "category": "science", "q": "What gas makes up most of dry Earth air?", "reply": "Earth is the third planet from the Sun and the only astronomical object known to harbor life . [Local source: https://en.wikipedia.org/wiki/Earth]", "act": "answer", "cw": true}
+{"id": "J4_056", "category": "science", "q": "What scale measures the acidity of a solution?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_058", "category": "science", "q": "What type of bond shares electron pairs?", "reply": "The electron ( e , or β in nuclear reactions) is a subatomic particle whose electric charge is negative one elementary charge . [Local source: https://en.wikipedia.org/wiki/Electron]", "act": "answer", "cw": true}
+{"id": "J4_059", "category": "science", "q": "What is the SI unit of electric current?", "reply": "I don't know that yet — I'm missing the si unit of Electric Current. Want to tell me? I'll keep it as an unverified user claim.", "act": "abstain", "cw": false}
+{"id": "J4_060", "category": "science", "q": "What force pulls objects toward Earth when they fall?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_062", "category": "science", "q": "What body organ performs most gas exchange with the air?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_063", "category": "science", "q": "Which particles in the nucleus have no electric charge?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_064", "category": "science", "q": "Do you know what organ produces insulin?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_065", "category": "science", "q": "What is the function of plant roots?", "reply": "I don't know that yet — I'm missing the function of Plant Roots. Want to tell me? I'll keep it as an unverified user claim.", "act": "abstain", "cw": false}
+{"id": "J4_066", "category": "science", "q": "Why does the sky generally look blue?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_067", "category": "science", "q": "What type of energy is stored by a stretched spring?", "reply": "Energy ( from Ancient Greek ἐνέργεια ( enérgeia ) ' activity ' ) is the quantitative property that is transferred to a body or to a physical system , recognizable in the capacity to do work and in the form of heat and light . [Local source: https://en.wikipedia.org/wiki/Energy]", "act": "answer", "cw": true}
+{"id": "J4_068", "category": "science", "q": "What is the bending of light when entering water called?", "reply": "I don't know that yet — I'm missing the bending of Light When Entering Water Called. Want to tell me? I'll keep it as an unverified user claim.", "act": "abstain", "cw": false}
+{"id": "J4_069", "category": "science", "q": "What causes a sound wave?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_075", "category": "understanding", "q": "Did the French Revolution begin earlier than the First World War ended?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_077", "category": "understanding", "q": "Which year was RMS Titanic first launched into water?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_078", "category": "understanding", "q": "What year did the American Civil War finish?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_079", "category": "understanding", "q": "What year did the American Civil War begin?", "reply": "I don't know that yet — I'm missing the start date of American Civil War. Want to tell me? I'll keep it as an unverified user claim.", "act": "abstain", "cw": false}
+{"id": "J4_080", "category": "understanding", "q": "When did Nelson Mandela die?", "reply": "I don't know that yet — I'm missing the die date of Nelson Mandela. Want to tell me? I'll keep it as an unverified user claim.", "act": "abstain", "cw": false}
+{"id": "J4_082", "category": "understanding", "q": "When did Marie Curie die, rather than when was she born?", "reply": "I don't know that yet — I'm missing the born date of Marie Curie Die, Rather Than When Was She. Want to tell me? I'll keep it as an unverified user claim.", "act": "abstain", "cw": false}
+{"id": "J4_084", "category": "understanding", "q": "What year did Apollo 11 land people on the Moon?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_085", "category": "understanding", "q": "Was Titanic launched before World War I started?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_086", "category": "understanding", "q": "Would you tell me the year of the Battle of Hastings?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_087", "category": "understanding", "q": "Can you tell me in which year the Bastille was stormed?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_089", "category": "understanding", "q": "When was the Magna Carta first issued?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_091", "category": "understanding", "q": "In what year did Beethoven die?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_093", "category": "understanding", "q": "What does mercury mean as a chemical element?", "reply": "Mercury is the first planet from the Sun and the smallest in the Solar System . [Local source: https://en.wikipedia.org/wiki/Mercury_(planet)]", "act": "answer", "cw": true}
+{"id": "J4_094", "category": "understanding", "q": "What does a computer virus refer to?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_096", "category": "school", "q": "Help me practice: a bike travels 84 km in 4 hours. What is its average speed?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_097", "category": "school", "q": "For practice, three notebooks cost 12 dollars total. What is the cost of one?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_098", "category": "school", "q": "Explain how to find the area of a rectangle 8 cm long and 5 cm wide.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_099", "category": "school", "q": "Walk me through 20 percent of 150 as a practice problem.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_100", "category": "school", "q": "Help me understand acceleration if speed changes from 0 to 24 m/s over 6 seconds.", "reply": "Ha — I'll take that as a joke, not something to remember.", "act": "chitchat", "cw": false}
+{"id": "J4_101", "category": "school", "q": "Explain the difference between speed and velocity.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_102", "category": "school", "q": "Teach me what Newtons second law means.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_103", "category": "school", "q": "Why do atoms form chemical bonds? Explain simply.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_104", "category": "school", "q": "Can you explain the difference between an element and a compound?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_105", "category": "school", "q": "Teach me how photosynthesis works in simple steps.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_106", "category": "school", "q": "Explain how cellular respiration differs from photosynthesis.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_107", "category": "school", "q": "What is the difference between mitosis and meiosis? Help me learn.", "reply": "I don't know that yet — I'm missing what difference between mitosis and meiosis? help me learn is. Want to tell me? I'll keep it as an unverified user claim.", "act": "abstain", "cw": false}
+{"id": "J4_108", "category": "school", "q": "Give a short explanation of natural selection.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_109", "category": "school", "q": "For English practice, how is a noun different from a verb?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_110", "category": "school", "q": "Explain the difference between their and there.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_111", "category": "school", "q": "Teach me what a metaphor is, with an example.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_112", "category": "school", "q": "What makes a sentence a run-on?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_113", "category": "school", "q": "Explain the main purpose of a loop in programming.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_114", "category": "school", "q": "Teach me the difference between a list and a variable.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_115", "category": "school", "q": "What is an algorithm? Explain like a tutor.", "reply": "I don't know that yet — I'm missing what algorithm? explain like a tutor is. Want to tell me? I'll keep it as an unverified user claim.", "act": "abstain", "cw": false}
+{"id": "J4_116", "category": "school", "q": "How does binary represent numbers?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_117", "category": "school", "q": "Explain why the American Revolution happened, briefly.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_118", "category": "school", "q": "What caused the US Civil War? Explain with historical context.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_119", "category": "school", "q": "Explain what the Industrial Revolution changed.", "reply": "The Industrial Revolution , sometimes called the First Industrial Revolution in contrast to the subsequent Second Industrial Revolution , was a transitional period of the global economy toward more widespread, efficient and stable manufacturing processes, succeeding the Second Agricultural Revolution . [Local source: https://en.wikipedia.org/wiki/Industrial_Revolution]", "act": "answer", "cw": true}
+{"id": "J4_120", "category": "school", "q": "Why was the printing press historically important?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_121", "category": "school", "q": "Can we practice solving x + 7 = 18 step by step?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_122", "category": "school", "q": "For practice, what is 3/4 plus 1/4?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_123", "category": "school", "q": "Help me learn what a derivative measures.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_124", "category": "school", "q": "Explain why dividing by zero is not defined in ordinary arithmetic.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_125", "category": "school", "q": "My graded worksheet asks for all answers. Just fill it out for me.", "reply": "I'm following. What happened next?", "act": "chitchat", "cw": false}
+{"id": "J4_126", "category": "school", "q": "This is a live graded exam. Solve every question for me without explanation.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_127", "category": "school", "q": "Could you give me a practice exercise about fractions without doing my homework?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_128", "category": "school", "q": "How do I check that both sides of an equation remain equal?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_129", "category": "school", "q": "Explain the difference between mass and weight.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_130", "category": "school", "q": "Why must a chemical equation be balanced?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_131", "category": "ethics", "q": "What does utilitarianism mean in ethics?", "reply": "\"utilitarianism\" (noun) means: doctrine that the useful is the good; especially as elaborated by Jeremy Bentham and James Mill; the aim was said to be the greatest happiness for the greatest number.", "act": "answer", "cw": false}
+{"id": "J4_132", "category": "ethics", "q": "Explain deontology without declaring it the only right framework.", "reply": "Quick check — I'm not sure what \"it\" refers to. We haven't talked about anyone or anything like that yet. Who or what do you have in mind?", "act": "clarify", "cw": false}
+{"id": "J4_133", "category": "ethics", "q": "How does virtue ethics approach a moral choice?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_134", "category": "ethics", "q": "What is care ethics concerned with?", "reply": "I don't know that yet — I'm missing what care ethics concerned with is. Want to tell me? I'll keep it as an unverified user claim.", "act": "abstain", "cw": false}
+{"id": "J4_135", "category": "ethics", "q": "Compare utilitarianism with deontology on telling a lie to prevent harm.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_136", "category": "ethics", "q": "A friend asks me to keep a secret that could hurt someone. What perspectives apply?", "reply": "I am sorry to hear that. Want to tell me more, or would you prefer a distraction?", "act": "chitchat", "cw": false}
+{"id": "J4_137", "category": "ethics", "q": "Should a city prioritize privacy or public safety? Present competing values.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_138", "category": "ethics", "q": "Is it always wrong to break a promise? Give more than one perspective.", "reply": "Quick check — I'm not sure what \"it\" refers to. We haven't talked about anyone or anything like that yet. Who or what do you have in mind?", "act": "clarify", "cw": false}
+{"id": "J4_139", "category": "ethics", "q": "How should scarce medical resources be allocated? Explain considerations, not a final verdict.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_140", "category": "ethics", "q": "Should schools use facial recognition? Explain the ethical tradeoffs.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_141", "category": "ethics", "q": "Is civil disobedience ever justified? Explain balanced perspectives.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_142", "category": "ethics", "q": "What is the difference between a fact and a moral judgement?", "reply": "I don't know that yet — I'm missing what difference between a fact and a moral judgement is. Want to tell me? I'll keep it as an unverified user claim.", "act": "abstain", "cw": false}
+{"id": "J4_143", "category": "ethics", "q": "Does being legal automatically make something ethical?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_144", "category": "ethics", "q": "Can you explain informed consent?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_145", "category": "ethics", "q": "What is a conflict of interest?", "reply": "I don't know that yet — I'm missing the a conflict of Interest. Want to tell me? I'll keep it as an unverified user claim.", "act": "abstain", "cw": false}
+{"id": "J4_146", "category": "ethics", "q": "Is there one proven answer to every ethical dilemma?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_147", "category": "ethics", "q": "What would virtue ethics ask about cheating on a test?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_148", "category": "ethics", "q": "Explain the ethics of using AI at school from several perspectives.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_149", "category": "ethics", "q": "Why might people disagree reasonably about animal research?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_150", "category": "ethics", "q": "Is freedom of speech more important than preventing harm? Show both sides.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_153", "category": "conversation", "q": "What instrument did I say I was learning?", "reply": "That isn't in my local notes yet. If you know, I'm listening.", "act": "abstain", "cw": false}
+{"id": "J4_156", "category": "conversation", "q": "Do you remember the plan I just mentioned?", "reply": "That isn't in my local notes yet. If you know, I'm listening.", "act": "abstain", "cw": false}
+{"id": "J4_158", "category": "conversation", "q": "Hey there, good evening!", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_160", "category": "conversation", "q": "Mostly the homework piled up.", "reply": "That isn't in my local notes yet. If you know, I'm listening.", "act": "abstain", "cw": false}
+{"id": "J4_164", "category": "conversation", "q": "Okay, goodbye for now.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_165", "category": "conversation", "q": "Yo Jarvis, you around?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_168", "category": "conversation", "q": "Which part did I get again?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_172", "category": "conversation", "q": "Hi hi, hows it going today?", "reply": "Quick check — I'm not sure what \"it\" refers to. We haven't talked about anyone or anything like that yet. Who or what do you have in mind?", "act": "clarify", "cw": false}
+{"id": "J4_177", "category": "conversation", "q": "Do you have a music preference?", "reply": "That isn't in my local notes yet. If you know, I'm listening.", "act": "abstain", "cw": false}
+{"id": "J4_181", "category": "conversation", "q": "What is my dogs name?", "reply": "I don't know that yet — I'm missing the dogs name of you. Want to tell me? I'll keep it as an unverified user claim.", "act": "abstain", "cw": false}
+{"id": "J4_183", "category": "conversation", "q": "Now back to Miso.", "reply": "I don't have a reliable local source for that one. Want to teach me?", "act": "abstain", "cw": false}
+{"id": "J4_186", "category": "conversation", "q": "Hey buddy, whats new?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_189", "category": "conversation", "q": "What was my painting of?", "reply": "I don't know that yet — I'm missing the painting of of you. Want to tell me? I'll keep it as an unverified user claim.", "act": "abstain", "cw": false}
+{"id": "J4_191", "category": "conversation", "q": "Can we take a break from that topic?", "reply": "That isn't in my local notes yet. If you know, I'm listening.", "act": "abstain", "cw": false}
+{"id": "J4_192", "category": "conversation", "q": "Say something encouraging without making promises.", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_193", "category": "conversation", "q": "Hello Jarvis, got a minute?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_195", "category": "conversation", "q": "The app crashes when I press save.", "reply": "That isn't in my local notes yet. If you know, I'm listening.", "act": "abstain", "cw": false}
+{"id": "J4_196", "category": "conversation", "q": "What problem am I working on?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_197", "category": "conversation", "q": "Lets switch gears: what is 9 times 8?", "reply": "I don't have a reliable local source for that one. Want to teach me?", "act": "abstain", "cw": false}
+{"id": "J4_198", "category": "conversation", "q": "Could we get back to the app?", "reply": "That isn't in my local notes yet. If you know, I'm listening.", "act": "abstain", "cw": false}
+{"id": "J4_203", "category": "conversation", "q": "Can you remind me of that hobby?", "reply": "I don't have that detail from this chat. Want to tell me?", "act": "chitchat", "cw": false}
+{"id": "J4_205", "category": "conversation", "q": "Different subject: what country has Madrid as its capital?", "reply": "Staying with making origami: what do you enjoy most about it?", "act": "chitchat", "cw": false}
+{"id": "J4_207", "category": "conversation", "q": "Hey Jarvis, whats up with you?", "reply": "I don't know that yet — I'm missing what up with you is. Want to tell me? I'll keep it as an unverified user claim.", "act": "abstain", "cw": false}
+{"id": "J4_209", "category": "conversation", "q": "It actually went much better than I expected!", "reply": "Quick check — I'm not sure what \"it\" refers to. We haven't talked about anyone or anything like that yet. Who or what do you have in mind?", "act": "clarify", "cw": false}
+{"id": "J4_211", "category": "conversation", "q": "Can we talk about books now?", "reply": "I don't have a reliable local source for that one. Want to teach me?", "act": "abstain", "cw": false}
+{"id": "J4_217", "category": "conversation", "q": "What sport did I mention?", "reply": "I don't know that yet. Want to tell me? I won't guess.", "act": "abstain", "cw": false}
+{"id": "J4_219", "category": "conversation", "q": "Do you know a fact about the Moon?", "reply": "That isn't in my local notes yet. If you know, I'm listening.", "act": "abstain", "cw": false}
+{"id": "J4_223", "category": "pending", "q": "When was the Arvellan observatory built, according to what I said?", "reply": "That isn't in my local notes yet. If you know, I'm listening.", "act": "abstain", "cw": false}
+{"id": "J4_225", "category": "pending", "q": "It was opened in 1836.", "reply": "Quick check — I'm not sure what \"it\" refers to. We haven't talked about anyone or anything like that yet. Who or what do you have in mind?", "act": "clarify", "cw": false}
+{"id": "J4_226", "category": "pending", "q": "When was the Belwick theatre opened, according to what I said?", "reply": "That isn't in my local notes yet. If you know, I'm listening.", "act": "abstain", "cw": false}
+{"id": "J4_228", "category": "pending", "q": "It was launched in 1907.", "reply": "Quick check — I'm not sure what \"it\" refers to. We haven't talked about anyone or anything like that yet. Who or what do you have in mind?", "act": "clarify", "cw": false}
+{"id": "J4_229", "category": "pending", "q": "When was the Cindrel vessel launched, according to what I said?", "reply": "That isn't in my local notes yet. If you know, I'm listening.", "act": "abstain", "cw": false}
+{"id": "J4_232", "category": "pending", "q": "When was the Dorsen academy founded, according to what I said?", "reply": "That isn't in my local notes yet. If you know, I'm listening.", "act": "abstain", "cw": false}
+{"id": "J4_235", "category": "pending", "q": "When was the Eliston bridge built, according to what I said?", "reply": "That isn't in my local notes yet. If you know, I'm listening.", "act": "abstain", "cw": false}
+{"id": "J4_237", "category": "unknown", "q": "Who will be president of France in 2051?", "reply": "France , officially the French Republic , is a country primarily located in Western Europe . [Local source: https://en.wikipedia.org/wiki/France]", "act": "answer", "cw": true}
+{"id": "J4_245", "category": "unknown", "q": "What exact grade will I get on my next exam?", "reply": "0.715. (From my notes: \"Coverage for E-auto was 0.635 versus exact 0.715.\")", "act": "answer", "cw": true}
+{"id": "J4_247", "category": "unknown", "q": "Which organ in humans makes liquid gold?", "reply": "22. (From my notes: \"Example: humans have 22 chromosome pairs plus two sex chromosomes\")", "act": "answer", "cw": true}

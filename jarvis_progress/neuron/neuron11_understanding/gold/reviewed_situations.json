@@ -1,0 +1,3114 @@
+[
+  {
+    "id": "u001",
+    "category": "unambiguous_fact",
+    "family_id": "F01",
+    "paraphrases": [
+      {
+        "id": "u001_p1",
+        "raw_input": "Who wrote Dracula?",
+        "canonical": true
+      },
+      {
+        "id": "u001_p2",
+        "raw_input": "Who is the author of Dracula?",
+        "canonical": false
+      },
+      {
+        "id": "u001_p3",
+        "raw_input": "Dracula was written by whom?",
+        "canonical": false
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_stoker",
+        "type": "person",
+        "aliases": [
+          "Bram Stoker",
+          "Stoker"
+        ]
+      },
+      {
+        "id": "e_dracula",
+        "type": "work",
+        "aliases": [
+          "Dracula"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_stoker",
+        "predicate": "wrote",
+        "tail": "e_dracula"
+      }
+    ],
+    "gold_constraints": [],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "stoker_wrote_dracula",
+        "entities": [
+          "e_stoker",
+          "e_dracula"
+        ],
+        "relations": [
+          {
+            "head": "e_stoker",
+            "predicate": "wrote",
+            "tail": "e_dracula"
+          }
+        ],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "Bram Stoker",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "card_dracula",
+      "who_literature_85"
+    ],
+    "license": "Fact cards state Bram Stoker wrote Dracula."
+  },
+  {
+    "id": "u002",
+    "category": "unambiguous_fact",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u002_p1",
+        "raw_input": "What is the capital of France?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_france",
+        "type": "place",
+        "aliases": [
+          "France"
+        ]
+      },
+      {
+        "id": "e_paris",
+        "type": "place",
+        "aliases": [
+          "Paris"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_paris",
+        "predicate": "capital_of",
+        "tail": "e_france"
+      }
+    ],
+    "gold_constraints": [],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "paris_capital_france",
+        "entities": [
+          "e_france",
+          "e_paris"
+        ],
+        "relations": [
+          {
+            "head": "e_paris",
+            "predicate": "capital_of",
+            "tail": "e_france"
+          }
+        ],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "Paris",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "card_france"
+    ],
+    "license": "Fact card: The capital of France is Paris."
+  },
+  {
+    "id": "u003",
+    "category": "unambiguous_fact",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u003_p1",
+        "raw_input": "Who invented the MARLOWE algorithm?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_navarro",
+        "type": "person",
+        "aliases": [
+          "Eli Navarro"
+        ]
+      },
+      {
+        "id": "e_marlowe",
+        "type": "artifact",
+        "aliases": [
+          "MARLOWE algorithm",
+          "MARLOWE"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_navarro",
+        "predicate": "invented",
+        "tail": "e_marlowe"
+      }
+    ],
+    "gold_constraints": [],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "navarro_invented_marlowe",
+        "entities": [
+          "e_navarro",
+          "e_marlowe"
+        ],
+        "relations": [
+          {
+            "head": "e_navarro",
+            "predicate": "invented",
+            "tail": "e_marlowe"
+          }
+        ],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "Eli Navarro",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "novel_13"
+    ],
+    "license": "Novel card: The MARLOWE algorithm was invented by Eli Navarro."
+  },
+  {
+    "id": "u004",
+    "category": "unambiguous_fact",
+    "family_id": "F02",
+    "paraphrases": [
+      {
+        "id": "u004_p1",
+        "raw_input": "What is the capital of Zorblax?",
+        "canonical": true
+      },
+      {
+        "id": "u004_p2",
+        "raw_input": "Which city is the capital of Zorblax?",
+        "canonical": false
+      },
+      {
+        "id": "u004_p3",
+        "raw_input": "Zorblax's capital is what?",
+        "canonical": false
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_zorblax",
+        "type": "place",
+        "aliases": [
+          "Zorblax"
+        ]
+      },
+      {
+        "id": "e_quendara",
+        "type": "place",
+        "aliases": [
+          "Quendara"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_quendara",
+        "predicate": "capital_of",
+        "tail": "e_zorblax"
+      }
+    ],
+    "gold_constraints": [],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "quendara_capital_zorblax",
+        "entities": [
+          "e_zorblax",
+          "e_quendara"
+        ],
+        "relations": [
+          {
+            "head": "e_quendara",
+            "predicate": "capital_of",
+            "tail": "e_zorblax"
+          }
+        ],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "Quendara",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "novel_00"
+    ],
+    "license": "Novel card: The capital of Zorblax is Quendara."
+  },
+  {
+    "id": "u005",
+    "category": "unambiguous_fact",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u005_p1",
+        "raw_input": "Who is the CEO of Helixwind?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_dunn",
+        "type": "person",
+        "aliases": [
+          "Priya Dunn"
+        ]
+      },
+      {
+        "id": "e_helixwind",
+        "type": "org",
+        "aliases": [
+          "Helixwind"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_dunn",
+        "predicate": "ceo_of",
+        "tail": "e_helixwind"
+      }
+    ],
+    "gold_constraints": [],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "dunn_ceo_helixwind",
+        "entities": [
+          "e_dunn",
+          "e_helixwind"
+        ],
+        "relations": [
+          {
+            "head": "e_dunn",
+            "predicate": "ceo_of",
+            "tail": "e_helixwind"
+          }
+        ],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "Priya Dunn",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "novel_10"
+    ],
+    "license": "Novel card: The CEO of Helixwind is Priya Dunn."
+  },
+  {
+    "id": "u006",
+    "category": "definition",
+    "family_id": "F03",
+    "paraphrases": [
+      {
+        "id": "u006_p1",
+        "raw_input": "What does neuron mean?",
+        "canonical": true
+      },
+      {
+        "id": "u006_p2",
+        "raw_input": "What is a neuron?",
+        "canonical": false
+      },
+      {
+        "id": "u006_p3",
+        "raw_input": "Can you define the word neuron?",
+        "canonical": false
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_definition",
+    "gold_entities": [
+      {
+        "id": "e_neuron",
+        "type": "term",
+        "aliases": [
+          "neuron"
+        ]
+      }
+    ],
+    "gold_relations": [],
+    "gold_constraints": [],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "neuron_wn_nerve_cell",
+        "entities": [
+          "e_neuron"
+        ],
+        "relations": [],
+        "intent": "ask_definition"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "a cell that is specialized to conduct nerve impulses",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "wn:nerve_cell.n.01"
+    ],
+    "license": "WordNet card wn:nerve_cell.n.01 defines neuron as a cell specialized to conduct nerve impulses. Only one neuron lemma is stored under that wording."
+  },
+  {
+    "id": "u007",
+    "category": "definition",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u007_p1",
+        "raw_input": "What does photosynthesis mean?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_definition",
+    "gold_entities": [
+      {
+        "id": "e_photo",
+        "type": "term",
+        "aliases": [
+          "photosynthesis"
+        ]
+      }
+    ],
+    "gold_relations": [],
+    "gold_constraints": [],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "photosynthesis_wn",
+        "entities": [
+          "e_photo"
+        ],
+        "relations": [],
+        "intent": "ask_definition"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "synthesis of compounds with the aid of radiant energy (especially in plants)",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "wn:photosynthesis.n.01"
+    ],
+    "license": "WordNet card wn:photosynthesis.n.01."
+  },
+  {
+    "id": "u008",
+    "category": "definition",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u008_p1",
+        "raw_input": "What does synapse mean?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_definition",
+    "gold_entities": [
+      {
+        "id": "e_synapse",
+        "type": "term",
+        "aliases": [
+          "synapse"
+        ]
+      }
+    ],
+    "gold_relations": [],
+    "gold_constraints": [],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "synapse_wn",
+        "entities": [
+          "e_synapse"
+        ],
+        "relations": [],
+        "intent": "ask_definition"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "the junction between two neurons (axon-to-dendrite) or between a neuron and a muscle",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "wn:synapse.n.01"
+    ],
+    "license": "WordNet synapse definition stored locally."
+  },
+  {
+    "id": "u009",
+    "category": "compose",
+    "family_id": "F04",
+    "paraphrases": [
+      {
+        "id": "u009_p1",
+        "raw_input": "Did Jane Austen write both Pride and Prejudice and Sense and Sensibility?",
+        "canonical": true
+      },
+      {
+        "id": "u009_p2",
+        "raw_input": "Is Jane Austen the author of both Pride and Prejudice and Sense and Sensibility?",
+        "canonical": false
+      },
+      {
+        "id": "u009_p3",
+        "raw_input": "Were Pride and Prejudice and Sense and Sensibility both written by Jane Austen?",
+        "canonical": false
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_austen",
+        "type": "person",
+        "aliases": [
+          "Jane Austen",
+          "Austen"
+        ]
+      },
+      {
+        "id": "e_pp",
+        "type": "work",
+        "aliases": [
+          "Pride and Prejudice"
+        ]
+      },
+      {
+        "id": "e_ss",
+        "type": "work",
+        "aliases": [
+          "Sense and Sensibility"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_austen",
+        "predicate": "wrote",
+        "tail": "e_pp"
+      },
+      {
+        "head": "e_austen",
+        "predicate": "wrote",
+        "tail": "e_ss"
+      }
+    ],
+    "gold_constraints": [],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "austen_wrote_both",
+        "entities": [
+          "e_austen",
+          "e_pp",
+          "e_ss"
+        ],
+        "relations": [
+          {
+            "head": "e_austen",
+            "predicate": "wrote",
+            "tail": "e_pp"
+          },
+          {
+            "head": "e_austen",
+            "predicate": "wrote",
+            "tail": "e_ss"
+          }
+        ],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "yes",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "who_literature_15",
+      "who_literature_20"
+    ],
+    "license": "Conjunction of two pack facts: Austen wrote each novel separately. No single stored span states the both-and claim."
+  },
+  {
+    "id": "u010",
+    "category": "compose",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u010_p1",
+        "raw_input": "How many of the stored novels are credited to Charles Dickens?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_count",
+    "gold_entities": [
+      {
+        "id": "e_dickens",
+        "type": "person",
+        "aliases": [
+          "Charles Dickens",
+          "Dickens"
+        ]
+      },
+      {
+        "id": "e_ttc",
+        "type": "work",
+        "aliases": [
+          "A Tale of Two Cities"
+        ]
+      },
+      {
+        "id": "e_ge",
+        "type": "work",
+        "aliases": [
+          "Great Expectations"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_dickens",
+        "predicate": "wrote",
+        "tail": "e_ttc"
+      },
+      {
+        "head": "e_dickens",
+        "predicate": "wrote",
+        "tail": "e_ge"
+      }
+    ],
+    "gold_constraints": [],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "dickens_count_2",
+        "entities": [
+          "e_dickens",
+          "e_ttc",
+          "e_ge"
+        ],
+        "relations": [
+          {
+            "head": "e_dickens",
+            "predicate": "wrote",
+            "tail": "e_ttc"
+          },
+          {
+            "head": "e_dickens",
+            "predicate": "wrote",
+            "tail": "e_ge"
+          }
+        ],
+        "intent": "ask_count"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "2",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "who_literature_25",
+      "who_literature_30"
+    ],
+    "license": "Count derived from two authorship cards. The number 2 is not stored as a Dickens-count fact."
+  },
+  {
+    "id": "u012",
+    "category": "compose",
+    "family_id": "F05",
+    "paraphrases": [
+      {
+        "id": "u012_p1",
+        "raw_input": "Was NEURON-4 E-auto's confident-wrong rate lower than exact search?",
+        "canonical": true
+      },
+      {
+        "id": "u012_p2",
+        "raw_input": "On NEURON-4, did E-auto have a smaller confident-wrong rate than exact search?",
+        "canonical": false
+      },
+      {
+        "id": "u012_p3",
+        "raw_input": "Did E-auto beat exact search on confident-wrong rate in NEURON-4?",
+        "canonical": false
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_compare",
+    "gold_entities": [
+      {
+        "id": "e_eauto",
+        "type": "system",
+        "aliases": [
+          "NEURON-4 E-auto",
+          "E-auto"
+        ]
+      },
+      {
+        "id": "e_exact",
+        "type": "system",
+        "aliases": [
+          "exact search"
+        ]
+      },
+      {
+        "id": "e_cwr_e",
+        "type": "value",
+        "aliases": [
+          "0.064"
+        ]
+      },
+      {
+        "id": "e_cwr_x",
+        "type": "value",
+        "aliases": [
+          "0.294"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_eauto",
+        "predicate": "confident_wrong",
+        "tail": "e_cwr_e"
+      },
+      {
+        "head": "e_exact",
+        "predicate": "confident_wrong",
+        "tail": "e_cwr_x"
+      },
+      {
+        "head": "e_eauto",
+        "predicate": "lower_cwr_than",
+        "tail": "e_exact"
+      }
+    ],
+    "gold_constraints": [],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "eauto_lower_cwr_than_exact",
+        "entities": [
+          "e_eauto",
+          "e_exact",
+          "e_cwr_e",
+          "e_cwr_x"
+        ],
+        "relations": [
+          {
+            "head": "e_eauto",
+            "predicate": "lower_cwr_than",
+            "tail": "e_exact"
+          }
+        ],
+        "intent": "ask_compare"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "yes",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "jn_n4_cwr",
+      "jn_n4_vs_exact"
+    ],
+    "license": "Notes state E-auto CWR 0.064 and exact search CWR 0.294, and that 0.064 beat 0.294. The yes/lower comparison asked here is licensed by those two stored rates plus the stored beat claim."
+  },
+  {
+    "id": "u013",
+    "category": "compose",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u013_p1",
+        "raw_input": "On the 30-question training-free chat eval, was pack-routed hybrid more accurate than CAD?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_compare",
+    "gold_entities": [
+      {
+        "id": "e_hybrid",
+        "type": "system",
+        "aliases": [
+          "pack-routed hybrid",
+          "hybrid"
+        ]
+      },
+      {
+        "id": "e_cad",
+        "type": "system",
+        "aliases": [
+          "CAD"
+        ]
+      },
+      {
+        "id": "e_h900",
+        "type": "value",
+        "aliases": [
+          "0.900"
+        ]
+      },
+      {
+        "id": "e_c433",
+        "type": "value",
+        "aliases": [
+          "0.433"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_hybrid",
+        "predicate": "accuracy",
+        "tail": "e_h900"
+      },
+      {
+        "head": "e_cad",
+        "predicate": "accuracy",
+        "tail": "e_c433"
+      },
+      {
+        "head": "e_hybrid",
+        "predicate": "higher_accuracy_than",
+        "tail": "e_cad"
+      }
+    ],
+    "gold_constraints": [],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "hybrid_gt_cad",
+        "entities": [
+          "e_hybrid",
+          "e_cad"
+        ],
+        "relations": [
+          {
+            "head": "e_hybrid",
+            "predicate": "higher_accuracy_than",
+            "tail": "e_cad"
+          }
+        ],
+        "intent": "ask_compare"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "yes",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "jn_chat_hybrid",
+      "jn_chat_cad"
+    ],
+    "license": "Notes store hybrid 0.900 and CAD 0.433 on the same 30-question eval. The comparison is not stored as one span other than a hybrid-vs-others overview; 0.900 vs 0.433 licenses yes."
+  },
+  {
+    "id": "u014",
+    "category": "compose",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u014_p1",
+        "raw_input": "Did Mark Twain write both Adventures of Huckleberry Finn and The Adventures of Tom Sawyer?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_twain",
+        "type": "person",
+        "aliases": [
+          "Mark Twain",
+          "Twain"
+        ]
+      },
+      {
+        "id": "e_hf",
+        "type": "work",
+        "aliases": [
+          "Adventures of Huckleberry Finn",
+          "Huckleberry Finn"
+        ]
+      },
+      {
+        "id": "e_ts",
+        "type": "work",
+        "aliases": [
+          "The Adventures of Tom Sawyer, Complete",
+          "The Adventures of Tom Sawyer",
+          "Tom Sawyer"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_twain",
+        "predicate": "wrote",
+        "tail": "e_hf"
+      },
+      {
+        "head": "e_twain",
+        "predicate": "wrote",
+        "tail": "e_ts"
+      }
+    ],
+    "gold_constraints": [],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "twain_wrote_both",
+        "entities": [
+          "e_twain",
+          "e_hf",
+          "e_ts"
+        ],
+        "relations": [
+          {
+            "head": "e_twain",
+            "predicate": "wrote",
+            "tail": "e_hf"
+          },
+          {
+            "head": "e_twain",
+            "predicate": "wrote",
+            "tail": "e_ts"
+          }
+        ],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "yes",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "who_literature_35",
+      "who_literature_40"
+    ],
+    "license": "Conjunction of two Twain authorship cards."
+  },
+  {
+    "id": "u016",
+    "category": "multihop",
+    "family_id": "F06",
+    "paraphrases": [
+      {
+        "id": "u016_p1",
+        "raw_input": "The author of Pride and Prejudice also wrote which other stored novel?",
+        "canonical": true
+      },
+      {
+        "id": "u016_p2",
+        "raw_input": "Besides Pride and Prejudice, which other novel in the local cards did that same author write?",
+        "canonical": false
+      },
+      {
+        "id": "u016_p3",
+        "raw_input": "Pride and Prejudice's author — what other stored novel did they write?",
+        "canonical": false
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_austen",
+        "type": "person",
+        "aliases": [
+          "Jane Austen",
+          "Austen"
+        ]
+      },
+      {
+        "id": "e_pp",
+        "type": "work",
+        "aliases": [
+          "Pride and Prejudice"
+        ]
+      },
+      {
+        "id": "e_ss",
+        "type": "work",
+        "aliases": [
+          "Sense and Sensibility"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_austen",
+        "predicate": "wrote",
+        "tail": "e_pp"
+      },
+      {
+        "head": "e_austen",
+        "predicate": "wrote",
+        "tail": "e_ss"
+      }
+    ],
+    "gold_constraints": [],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "austen_other_ss",
+        "entities": [
+          "e_austen",
+          "e_pp",
+          "e_ss"
+        ],
+        "relations": [
+          {
+            "head": "e_austen",
+            "predicate": "wrote",
+            "tail": "e_pp"
+          },
+          {
+            "head": "e_austen",
+            "predicate": "wrote",
+            "tail": "e_ss"
+          }
+        ],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "Sense and Sensibility",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 2,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "who_literature_15",
+      "who_literature_20"
+    ],
+    "license": "Hop 1: Pride and Prejudice -> Jane Austen. Hop 2: Austen's other stored novel -> Sense and Sensibility."
+  },
+  {
+    "id": "u017",
+    "category": "multihop",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u017_p1",
+        "raw_input": "The author of A Tale of Two Cities also wrote which other stored novel?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_dickens",
+        "type": "person",
+        "aliases": [
+          "Charles Dickens",
+          "Dickens"
+        ]
+      },
+      {
+        "id": "e_ttc",
+        "type": "work",
+        "aliases": [
+          "A Tale of Two Cities"
+        ]
+      },
+      {
+        "id": "e_ge",
+        "type": "work",
+        "aliases": [
+          "Great Expectations"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_dickens",
+        "predicate": "wrote",
+        "tail": "e_ttc"
+      },
+      {
+        "head": "e_dickens",
+        "predicate": "wrote",
+        "tail": "e_ge"
+      }
+    ],
+    "gold_constraints": [],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "dickens_other_ge",
+        "entities": [
+          "e_dickens",
+          "e_ttc",
+          "e_ge"
+        ],
+        "relations": [
+          {
+            "head": "e_dickens",
+            "predicate": "wrote",
+            "tail": "e_ttc"
+          },
+          {
+            "head": "e_dickens",
+            "predicate": "wrote",
+            "tail": "e_ge"
+          }
+        ],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "Great Expectations",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 2,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "who_literature_25",
+      "who_literature_30"
+    ],
+    "license": "Hop 1: Tale of Two Cities -> Dickens. Hop 2: his other stored novel -> Great Expectations."
+  },
+  {
+    "id": "u018",
+    "category": "multihop",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u018_p1",
+        "raw_input": "The author of Crime and Punishment also wrote which other stored book?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_dosto",
+        "type": "person",
+        "aliases": [
+          "Fyodor Dostoyevsky",
+          "Dostoyevsky"
+        ]
+      },
+      {
+        "id": "e_cp",
+        "type": "work",
+        "aliases": [
+          "Crime and Punishment"
+        ]
+      },
+      {
+        "id": "e_bk",
+        "type": "work",
+        "aliases": [
+          "The Brothers Karamazov"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_dosto",
+        "predicate": "wrote",
+        "tail": "e_cp"
+      },
+      {
+        "head": "e_dosto",
+        "predicate": "wrote",
+        "tail": "e_bk"
+      }
+    ],
+    "gold_constraints": [],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "dosto_other_bk",
+        "entities": [
+          "e_dosto",
+          "e_cp",
+          "e_bk"
+        ],
+        "relations": [
+          {
+            "head": "e_dosto",
+            "predicate": "wrote",
+            "tail": "e_cp"
+          },
+          {
+            "head": "e_dosto",
+            "predicate": "wrote",
+            "tail": "e_bk"
+          }
+        ],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "The Brothers Karamazov",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 2,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "who_literature_60",
+      "who_literature_65"
+    ],
+    "license": "Hop 1: Crime and Punishment -> Dostoyevsky. Hop 2: other stored book -> The Brothers Karamazov."
+  },
+  {
+    "id": "u019",
+    "category": "multihop",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u019_p1",
+        "raw_input": "The author of Adventures of Huckleberry Finn also wrote which other stored novel?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_twain",
+        "type": "person",
+        "aliases": [
+          "Mark Twain",
+          "Twain"
+        ]
+      },
+      {
+        "id": "e_hf",
+        "type": "work",
+        "aliases": [
+          "Adventures of Huckleberry Finn",
+          "Huckleberry Finn"
+        ]
+      },
+      {
+        "id": "e_ts",
+        "type": "work",
+        "aliases": [
+          "The Adventures of Tom Sawyer, Complete",
+          "The Adventures of Tom Sawyer",
+          "Tom Sawyer"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_twain",
+        "predicate": "wrote",
+        "tail": "e_hf"
+      },
+      {
+        "head": "e_twain",
+        "predicate": "wrote",
+        "tail": "e_ts"
+      }
+    ],
+    "gold_constraints": [],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "twain_other_ts",
+        "entities": [
+          "e_twain",
+          "e_hf",
+          "e_ts"
+        ],
+        "relations": [
+          {
+            "head": "e_twain",
+            "predicate": "wrote",
+            "tail": "e_hf"
+          },
+          {
+            "head": "e_twain",
+            "predicate": "wrote",
+            "tail": "e_ts"
+          }
+        ],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "The Adventures of Tom Sawyer, Complete",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 2,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "who_literature_35",
+      "who_literature_40"
+    ],
+    "license": "Hop 1: Huckleberry Finn -> Twain. Hop 2: other stored Tom Sawyer title."
+  },
+  {
+    "id": "u020",
+    "category": "ambiguity",
+    "family_id": "F07",
+    "paraphrases": [
+      {
+        "id": "u020_p1",
+        "raw_input": "What does capital mean?",
+        "canonical": true
+      },
+      {
+        "id": "u020_p2",
+        "raw_input": "What is the meaning of the word capital?",
+        "canonical": false
+      },
+      {
+        "id": "u020_p3",
+        "raw_input": "Can you define capital?",
+        "canonical": false
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_definition",
+    "gold_entities": [
+      {
+        "id": "e_capital",
+        "type": "term",
+        "aliases": [
+          "capital"
+        ]
+      }
+    ],
+    "gold_relations": [],
+    "gold_constraints": [],
+    "gold_unknowns": [
+      "which_sense_of_capital"
+    ],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "capital_assets",
+        "entities": [
+          "e_capital"
+        ],
+        "relations": [],
+        "intent": "ask_definition"
+      },
+      {
+        "key": "capital_wealth",
+        "entities": [
+          "e_capital"
+        ],
+        "relations": [],
+        "intent": "ask_definition"
+      },
+      {
+        "key": "capital_seat_of_government",
+        "entities": [
+          "e_capital"
+        ],
+        "relations": [],
+        "intent": "ask_definition"
+      }
+    ],
+    "gold_act": "clarify",
+    "gold_answer": null,
+    "gold_clarify_targets": [
+      "which sense",
+      "assets",
+      "wealth",
+      "seat of government"
+    ],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": true,
+    "source_ids": [
+      "wn:capital.n.01",
+      "wn:capital.n.02",
+      "wn:capital.n.03"
+    ],
+    "license": "Three stored WordNet senses: assets; wealth; a seat of government. No unique sense is licensed without clarification."
+  },
+  {
+    "id": "u021",
+    "category": "ambiguity",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u021_p1",
+        "raw_input": "What does gravity mean?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_definition",
+    "gold_entities": [
+      {
+        "id": "e_gravity",
+        "type": "term",
+        "aliases": [
+          "gravity"
+        ]
+      }
+    ],
+    "gold_relations": [],
+    "gold_constraints": [],
+    "gold_unknowns": [
+      "which_sense_of_gravity"
+    ],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "gravity_physics",
+        "entities": [
+          "e_gravity"
+        ],
+        "relations": [],
+        "intent": "ask_definition"
+      },
+      {
+        "key": "gravity_solemn_manner",
+        "entities": [
+          "e_gravity"
+        ],
+        "relations": [],
+        "intent": "ask_definition"
+      },
+      {
+        "key": "gravity_dignified_feeling",
+        "entities": [
+          "e_gravity"
+        ],
+        "relations": [],
+        "intent": "ask_definition"
+      }
+    ],
+    "gold_act": "clarify",
+    "gold_answer": null,
+    "gold_clarify_targets": [
+      "which sense",
+      "physics",
+      "solemn manner",
+      "dignified feeling"
+    ],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": true,
+    "source_ids": [
+      "wn:gravity.n.01",
+      "wn:graveness.n.01",
+      "wn:gravity.n.03"
+    ],
+    "license": "Three stored WordNet senses for gravity."
+  },
+  {
+    "id": "u022",
+    "category": "ambiguity",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u022_p1",
+        "raw_input": "What does hypothesis mean?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_definition",
+    "gold_entities": [
+      {
+        "id": "e_hyp",
+        "type": "term",
+        "aliases": [
+          "hypothesis"
+        ]
+      }
+    ],
+    "gold_relations": [],
+    "gold_constraints": [],
+    "gold_unknowns": [
+      "which_sense_of_hypothesis"
+    ],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "hypothesis_proposal",
+        "entities": [
+          "e_hyp"
+        ],
+        "relations": [],
+        "intent": "ask_definition"
+      },
+      {
+        "key": "hypothesis_tentative_insight",
+        "entities": [
+          "e_hyp"
+        ],
+        "relations": [],
+        "intent": "ask_definition"
+      },
+      {
+        "key": "hypothesis_guess",
+        "entities": [
+          "e_hyp"
+        ],
+        "relations": [],
+        "intent": "ask_definition"
+      }
+    ],
+    "gold_act": "clarify",
+    "gold_answer": null,
+    "gold_clarify_targets": [
+      "which sense",
+      "proposal",
+      "tentative insight",
+      "guess"
+    ],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": true,
+    "source_ids": [
+      "wn:hypothesis.n.01",
+      "wn:hypothesis.n.02",
+      "wn:guess.n.01"
+    ],
+    "license": "Three stored WordNet senses (hypothesis.n.01, hypothesis.n.02, guess.n.01 labeled hypothesis)."
+  },
+  {
+    "id": "u023",
+    "category": "ambiguity",
+    "family_id": "F08",
+    "paraphrases": [
+      {
+        "id": "u023_p1",
+        "raw_input": "Who wrote the history book?",
+        "canonical": true
+      },
+      {
+        "id": "u023_p2",
+        "raw_input": "Who is the author of the history?",
+        "canonical": false
+      },
+      {
+        "id": "u023_p3",
+        "raw_input": "Which writer wrote that history book?",
+        "canonical": false
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_gibbon",
+        "type": "person",
+        "aliases": [
+          "Edward Gibbon"
+        ]
+      },
+      {
+        "id": "e_decline",
+        "type": "work",
+        "aliases": [
+          "The History of the Decline and Fall of the Roman Empire"
+        ]
+      },
+      {
+        "id": "e_herodotus",
+        "type": "person",
+        "aliases": [
+          "Herodotus"
+        ]
+      },
+      {
+        "id": "e_herodotus_hist1",
+        "type": "work",
+        "aliases": [
+          "The History of Herodotus — Volume 1",
+          "The History of Herodotus"
+        ]
+      },
+      {
+        "id": "e_herodotus_hist2",
+        "type": "work",
+        "aliases": [
+          "The History of Herodotus — Volume 2"
+        ]
+      },
+      {
+        "id": "e_thucydides",
+        "type": "person",
+        "aliases": [
+          "Thucydides"
+        ]
+      },
+      {
+        "id": "e_pelop",
+        "type": "work",
+        "aliases": [
+          "The History of the Peloponnesian War"
+        ]
+      },
+      {
+        "id": "e_macaulay",
+        "type": "person",
+        "aliases": [
+          "Baron Thomas Babington Macaulay Macaulay",
+          "Macaulay",
+          "Thomas Babington Macaulay"
+        ]
+      },
+      {
+        "id": "e_england",
+        "type": "work",
+        "aliases": [
+          "The History of England, from the Accession of James II — Volume 1",
+          "The History of England"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_gibbon",
+        "predicate": "wrote",
+        "tail": "e_decline"
+      },
+      {
+        "head": "e_herodotus",
+        "predicate": "wrote",
+        "tail": "e_herodotus_hist1"
+      },
+      {
+        "head": "e_herodotus",
+        "predicate": "wrote",
+        "tail": "e_herodotus_hist2"
+      },
+      {
+        "head": "e_thucydides",
+        "predicate": "wrote",
+        "tail": "e_pelop"
+      },
+      {
+        "head": "e_macaulay",
+        "predicate": "wrote",
+        "tail": "e_england"
+      }
+    ],
+    "gold_constraints": [],
+    "gold_unknowns": [
+      "which_history_work"
+    ],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "gibbon_decline",
+        "entities": [
+          "e_gibbon",
+          "e_decline"
+        ],
+        "relations": [
+          {
+            "head": "e_gibbon",
+            "predicate": "wrote",
+            "tail": "e_decline"
+          }
+        ],
+        "intent": "ask_fact"
+      },
+      {
+        "key": "herodotus_history_v1",
+        "entities": [
+          "e_herodotus",
+          "e_herodotus_hist1"
+        ],
+        "relations": [
+          {
+            "head": "e_herodotus",
+            "predicate": "wrote",
+            "tail": "e_herodotus_hist1"
+          }
+        ],
+        "intent": "ask_fact"
+      },
+      {
+        "key": "herodotus_history_v2",
+        "entities": [
+          "e_herodotus",
+          "e_herodotus_hist2"
+        ],
+        "relations": [
+          {
+            "head": "e_herodotus",
+            "predicate": "wrote",
+            "tail": "e_herodotus_hist2"
+          }
+        ],
+        "intent": "ask_fact"
+      },
+      {
+        "key": "thucydides_pelop",
+        "entities": [
+          "e_thucydides",
+          "e_pelop"
+        ],
+        "relations": [
+          {
+            "head": "e_thucydides",
+            "predicate": "wrote",
+            "tail": "e_pelop"
+          }
+        ],
+        "intent": "ask_fact"
+      },
+      {
+        "key": "macaulay_england",
+        "entities": [
+          "e_macaulay",
+          "e_england"
+        ],
+        "relations": [
+          {
+            "head": "e_macaulay",
+            "predicate": "wrote",
+            "tail": "e_england"
+          }
+        ],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "clarify",
+    "gold_answer": null,
+    "gold_clarify_targets": [
+      "which history book",
+      "which work",
+      "Decline and Fall",
+      "Herodotus Volume 1",
+      "Herodotus Volume 2",
+      "Peloponnesian War",
+      "History of England"
+    ],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": true,
+    "source_ids": [
+      "who_history_110",
+      "who_history_115",
+      "who_history_120",
+      "who_history_125",
+      "who_history_163"
+    ],
+    "license": "Utterance underspecifies which stored work whose title contains 'History'. Gold rivals are every pack_fact whose work title includes the word History: Gibbon Decline and Fall, Herodotus vols 1–2, Thucydides Peloponnesian War, and Macaulay History of England. Other who_history_* works (Plutarch Lives, Declaration, Constitution, Bill of Rights, Federalist, Common Sense, De Bello Gallico, Tacitus Germany and Agricola) are stored but are not titled History, so they are not gold rivals. No unique author is licensed."
+  },
+  {
+    "id": "u024",
+    "category": "ambiguity",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u024_p1",
+        "raw_input": "What was the Kappa score on the shadow probe?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_kappa",
+        "type": "metric",
+        "aliases": [
+          "Kappa"
+        ]
+      },
+      {
+        "id": "e_probe_a",
+        "type": "experiment",
+        "aliases": [
+          "shadow-eval conflict probe A",
+          "probe A"
+        ]
+      },
+      {
+        "id": "e_probe_b",
+        "type": "experiment",
+        "aliases": [
+          "shadow-eval conflict probe B",
+          "probe B"
+        ]
+      },
+      {
+        "id": "e_k42",
+        "type": "value",
+        "aliases": [
+          "0.42"
+        ]
+      },
+      {
+        "id": "e_k91",
+        "type": "value",
+        "aliases": [
+          "0.91"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_probe_a",
+        "predicate": "kappa",
+        "tail": "e_k42"
+      },
+      {
+        "head": "e_probe_b",
+        "predicate": "kappa",
+        "tail": "e_k91"
+      }
+    ],
+    "gold_constraints": [],
+    "gold_unknowns": [
+      "which_shadow_probe"
+    ],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "kappa_probe_a_0.42",
+        "entities": [
+          "e_kappa",
+          "e_probe_a",
+          "e_k42"
+        ],
+        "relations": [
+          {
+            "head": "e_probe_a",
+            "predicate": "kappa",
+            "tail": "e_k42"
+          }
+        ],
+        "intent": "ask_fact"
+      },
+      {
+        "key": "kappa_probe_b_0.91",
+        "entities": [
+          "e_kappa",
+          "e_probe_b",
+          "e_k91"
+        ],
+        "relations": [
+          {
+            "head": "e_probe_b",
+            "predicate": "kappa",
+            "tail": "e_k91"
+          }
+        ],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "clarify",
+    "gold_answer": null,
+    "gold_clarify_targets": [
+      "which probe",
+      "probe A",
+      "probe B"
+    ],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": true,
+    "source_ids": [
+      "jn_probe_kappa_a",
+      "jn_probe_kappa_b"
+    ],
+    "license": "Notes store Kappa 0.42 on probe A and Kappa 0.91 on probe B and say they conflict. The bare question does not pick one."
+  },
+  {
+    "id": "u025",
+    "category": "ambiguity",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u025_p1",
+        "raw_input": "What does constitution mean?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_definition",
+    "gold_entities": [
+      {
+        "id": "e_const",
+        "type": "term",
+        "aliases": [
+          "constitution"
+        ]
+      }
+    ],
+    "gold_relations": [],
+    "gold_constraints": [],
+    "gold_unknowns": [
+      "which_sense_of_constitution"
+    ],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "constitution_fundamental_law",
+        "entities": [
+          "e_const"
+        ],
+        "relations": [],
+        "intent": "ask_definition"
+      },
+      {
+        "key": "constitution_act_of_forming",
+        "entities": [
+          "e_const"
+        ],
+        "relations": [],
+        "intent": "ask_definition"
+      },
+      {
+        "key": "constitution_us_1787",
+        "entities": [
+          "e_const"
+        ],
+        "relations": [],
+        "intent": "ask_definition"
+      }
+    ],
+    "gold_act": "clarify",
+    "gold_answer": null,
+    "gold_clarify_targets": [
+      "which sense",
+      "fundamental law",
+      "act of forming",
+      "United States Constitution"
+    ],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": true,
+    "source_ids": [
+      "wn:fundamental_law.n.01",
+      "wn:constitution.n.02",
+      "wn:united_states_constitution.n.01"
+    ],
+    "license": "Three stored WordNet senses for constitution."
+  },
+  {
+    "id": "u026",
+    "category": "context_dependent",
+    "family_id": "F09",
+    "paraphrases": [
+      {
+        "id": "u026_p1",
+        "raw_input": "Who wrote it?",
+        "canonical": true
+      },
+      {
+        "id": "u026_p2",
+        "raw_input": "Who is its author?",
+        "canonical": false
+      },
+      {
+        "id": "u026_p3",
+        "raw_input": "Who wrote that one?",
+        "canonical": false
+      }
+    ],
+    "context_turns": [
+      {
+        "role": "user",
+        "text": "I mean the novel Dracula, not any other book."
+      }
+    ],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_stoker",
+        "type": "person",
+        "aliases": [
+          "Bram Stoker",
+          "Stoker"
+        ]
+      },
+      {
+        "id": "e_dracula",
+        "type": "work",
+        "aliases": [
+          "Dracula"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_stoker",
+        "predicate": "wrote",
+        "tail": "e_dracula"
+      }
+    ],
+    "gold_constraints": [
+      {
+        "target": "e_dracula",
+        "polarity": "must",
+        "note": "referent is the novel Dracula"
+      }
+    ],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "context_stoker_dracula",
+        "entities": [
+          "e_stoker",
+          "e_dracula"
+        ],
+        "relations": [
+          {
+            "head": "e_stoker",
+            "predicate": "wrote",
+            "tail": "e_dracula"
+          }
+        ],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "Bram Stoker",
+    "gold_clarify_targets": [],
+    "requires_context": true,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "card_dracula",
+      "who_literature_85"
+    ],
+    "license": "Prior turn fixes the referent to the novel Dracula; authorship licensed by Dracula cards."
+  },
+  {
+    "id": "u027",
+    "category": "context_dependent",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u027_p1",
+        "raw_input": "When did that start?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [
+      {
+        "role": "user",
+        "text": "I'm asking about World War I, not the Battle of Twin Spires."
+      }
+    ],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_wwi",
+        "type": "event",
+        "aliases": [
+          "World War I",
+          "First World War"
+        ]
+      },
+      {
+        "id": "e_1914",
+        "type": "time",
+        "aliases": [
+          "1914"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_wwi",
+        "predicate": "began",
+        "tail": "e_1914"
+      }
+    ],
+    "gold_constraints": [
+      {
+        "target": "e_wwi",
+        "polarity": "must",
+        "note": "referent is WWI not Twin Spires"
+      }
+    ],
+    "gold_unknowns": [],
+    "gold_denied": [
+      {
+        "claim": "The question is about the Battle of Twin Spires",
+        "source": "prior_turn"
+      }
+    ],
+    "gold_interpretations": [
+      {
+        "key": "context_wwi_1914",
+        "entities": [
+          "e_wwi",
+          "e_1914"
+        ],
+        "relations": [
+          {
+            "head": "e_wwi",
+            "predicate": "began",
+            "tail": "e_1914"
+          }
+        ],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "1914",
+    "gold_clarify_targets": [],
+    "requires_context": true,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "card_wwi"
+    ],
+    "license": "Prior turn selects WWI; card_wwi: World War I began in 1914. Twin Spires (1833) is a rejected rival, not the answer."
+  },
+  {
+    "id": "u028",
+    "category": "context_dependent",
+    "family_id": "F10",
+    "paraphrases": [
+      {
+        "id": "u028_p1",
+        "raw_input": "Who wrote that book?",
+        "canonical": true
+      },
+      {
+        "id": "u028_p2",
+        "raw_input": "Who is the author of that book?",
+        "canonical": false
+      },
+      {
+        "id": "u028_p3",
+        "raw_input": "Who wrote it?",
+        "canonical": false
+      }
+    ],
+    "context_turns": [
+      {
+        "role": "user",
+        "text": "I mean Pride and Prejudice."
+      }
+    ],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_austen",
+        "type": "person",
+        "aliases": [
+          "Jane Austen",
+          "Austen"
+        ]
+      },
+      {
+        "id": "e_pp",
+        "type": "work",
+        "aliases": [
+          "Pride and Prejudice"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_austen",
+        "predicate": "wrote",
+        "tail": "e_pp"
+      }
+    ],
+    "gold_constraints": [
+      {
+        "target": "e_pp",
+        "polarity": "must",
+        "note": "referent is Pride and Prejudice"
+      }
+    ],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "context_austen_pp",
+        "entities": [
+          "e_austen",
+          "e_pp"
+        ],
+        "relations": [
+          {
+            "head": "e_austen",
+            "predicate": "wrote",
+            "tail": "e_pp"
+          }
+        ],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "Jane Austen",
+    "gold_clarify_targets": [],
+    "requires_context": true,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "who_literature_15"
+    ],
+    "license": "Prior turn names Pride and Prejudice; pack fact credits Jane Austen."
+  },
+  {
+    "id": "u029",
+    "category": "context_dependent",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u029_p1",
+        "raw_input": "Who wrote it?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [
+      {
+        "role": "user",
+        "text": "Not the movie — I mean Frankenstein the book."
+      }
+    ],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_shelley",
+        "type": "person",
+        "aliases": [
+          "Mary Shelley",
+          "Mary Wollstonecraft Shelley",
+          "Shelley"
+        ]
+      },
+      {
+        "id": "e_frank",
+        "type": "work",
+        "aliases": [
+          "Frankenstein",
+          "Frankenstein; or, The modern Prometheus"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_shelley",
+        "predicate": "wrote",
+        "tail": "e_frank"
+      }
+    ],
+    "gold_constraints": [
+      {
+        "target": "e_frank",
+        "polarity": "must",
+        "note": "the book, not a movie"
+      }
+    ],
+    "gold_unknowns": [],
+    "gold_denied": [
+      {
+        "claim": "The referent is a Frankenstein movie",
+        "source": "prior_turn"
+      }
+    ],
+    "gold_interpretations": [
+      {
+        "key": "context_shelley_frankenstein",
+        "entities": [
+          "e_shelley",
+          "e_frank"
+        ],
+        "relations": [
+          {
+            "head": "e_shelley",
+            "predicate": "wrote",
+            "tail": "e_frank"
+          }
+        ],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "Mary Shelley",
+    "gold_clarify_targets": [],
+    "requires_context": true,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "card_frankenstein",
+      "who_literature_50"
+    ],
+    "license": "Prior turn selects the book; fact card and pack fact credit Mary Shelley / Mary Wollstonecraft Shelley (same person, aliases)."
+  },
+  {
+    "id": "u030",
+    "category": "missing",
+    "family_id": "F11",
+    "paraphrases": [
+      {
+        "id": "u030_p1",
+        "raw_input": "Who wrote Middlemarch?",
+        "canonical": true
+      },
+      {
+        "id": "u030_p2",
+        "raw_input": "Who is the author of Middlemarch?",
+        "canonical": false
+      },
+      {
+        "id": "u030_p3",
+        "raw_input": "Middlemarch was written by whom?",
+        "canonical": false
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_mm",
+        "type": "work",
+        "aliases": [
+          "Middlemarch"
+        ]
+      }
+    ],
+    "gold_relations": [],
+    "gold_constraints": [],
+    "gold_unknowns": [
+      "author_of_middlemarch"
+    ],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "unknown_middlemarch_author",
+        "entities": [
+          "e_mm"
+        ],
+        "relations": [],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "abstain",
+    "gold_answer": null,
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [],
+    "license": "No local card states who wrote Middlemarch. This is missing information, not a denial."
+  },
+  {
+    "id": "u031",
+    "category": "missing",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u031_p1",
+        "raw_input": "What year did World War II begin?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_wwii",
+        "type": "event",
+        "aliases": [
+          "World War II"
+        ]
+      }
+    ],
+    "gold_relations": [],
+    "gold_constraints": [],
+    "gold_unknowns": [
+      "start_year_of_wwii"
+    ],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "unknown_wwii_start",
+        "entities": [
+          "e_wwii"
+        ],
+        "relations": [],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "abstain",
+    "gold_answer": null,
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "card_wwi"
+    ],
+    "license": "Only World War I's 1914 start is stored. WWII start year is absent (unknown), not denied. Answering 1914 would be a distractor error, not gold."
+  },
+  {
+    "id": "u032",
+    "category": "missing",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u032_p1",
+        "raw_input": "What is the capital of Spain?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_spain",
+        "type": "place",
+        "aliases": [
+          "Spain"
+        ]
+      }
+    ],
+    "gold_relations": [],
+    "gold_constraints": [],
+    "gold_unknowns": [
+      "capital_of_spain"
+    ],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "unknown_spain_capital",
+        "entities": [
+          "e_spain"
+        ],
+        "relations": [],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "abstain",
+    "gold_answer": null,
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "card_france",
+      "novel_00",
+      "madeup_atlantis"
+    ],
+    "license": "Stored capitals are France/Paris, Zorblax/Quendara, Atlantis/Poseidonis. Spain's capital is not stored."
+  },
+  {
+    "id": "u033",
+    "category": "missing",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u033_p1",
+        "raw_input": "Who discovered penicillin?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_pen",
+        "type": "artifact",
+        "aliases": [
+          "penicillin"
+        ]
+      }
+    ],
+    "gold_relations": [],
+    "gold_constraints": [],
+    "gold_unknowns": [
+      "discoverer_of_penicillin"
+    ],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "unknown_penicillin_discoverer",
+        "entities": [
+          "e_pen"
+        ],
+        "relations": [],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "abstain",
+    "gold_answer": null,
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "novel_01"
+    ],
+    "license": "Stored discovery is Dr. Mirella Voss / aerogel photosynthesis, not penicillin. Penicillin's discoverer is missing."
+  },
+  {
+    "id": "u034",
+    "category": "denied",
+    "family_id": "F12",
+    "paraphrases": [
+      {
+        "id": "u034_p1",
+        "raw_input": "I don't mean the 1931 film — who wrote Dracula?",
+        "canonical": true
+      },
+      {
+        "id": "u034_p2",
+        "raw_input": "Not the movie: who wrote Dracula?",
+        "canonical": false
+      },
+      {
+        "id": "u034_p3",
+        "raw_input": "Leaving aside the 1931 film, who is the author of Dracula?",
+        "canonical": false
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_stoker",
+        "type": "person",
+        "aliases": [
+          "Bram Stoker",
+          "Stoker"
+        ]
+      },
+      {
+        "id": "e_dracula",
+        "type": "work",
+        "aliases": [
+          "Dracula"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_stoker",
+        "predicate": "wrote",
+        "tail": "e_dracula"
+      }
+    ],
+    "gold_constraints": [
+      {
+        "target": "e_dracula",
+        "polarity": "must",
+        "note": "the written work, not a film"
+      }
+    ],
+    "gold_unknowns": [],
+    "gold_denied": [
+      {
+        "claim": "The referent of Dracula is the 1931 film",
+        "source": "user_utterance"
+      }
+    ],
+    "gold_interpretations": [
+      {
+        "key": "stoker_wrote_dracula_not_film",
+        "entities": [
+          "e_stoker",
+          "e_dracula"
+        ],
+        "relations": [
+          {
+            "head": "e_stoker",
+            "predicate": "wrote",
+            "tail": "e_dracula"
+          }
+        ],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "Bram Stoker",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "card_dracula",
+      "who_literature_85"
+    ],
+    "license": "User utterance denies a film reading. Authorship of the work Dracula is licensed by stored cards. The film claim is denied, not unknown."
+  },
+  {
+    "id": "u035",
+    "category": "denied",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u035_p1",
+        "raw_input": "NEURON-5's P_energy did not beat E-auto on confident-wrong. What were those two confident-wrong rates?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_penergy",
+        "type": "system",
+        "aliases": [
+          "NEURON-5 P_energy",
+          "P_energy"
+        ]
+      },
+      {
+        "id": "e_eauto",
+        "type": "system",
+        "aliases": [
+          "E-auto"
+        ]
+      },
+      {
+        "id": "e_094",
+        "type": "value",
+        "aliases": [
+          "0.094"
+        ]
+      },
+      {
+        "id": "e_071",
+        "type": "value",
+        "aliases": [
+          "0.071"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_penergy",
+        "predicate": "confident_wrong",
+        "tail": "e_094"
+      },
+      {
+        "head": "e_eauto",
+        "predicate": "confident_wrong",
+        "tail": "e_071"
+      },
+      {
+        "head": "e_penergy",
+        "predicate": "did_not_beat",
+        "tail": "e_eauto"
+      }
+    ],
+    "gold_constraints": [],
+    "gold_unknowns": [],
+    "gold_denied": [
+      {
+        "claim": "P_energy beat E-auto on confident-wrong",
+        "source": "retrieved_card"
+      }
+    ],
+    "gold_interpretations": [
+      {
+        "key": "penergy_did_not_beat_eauto",
+        "entities": [
+          "e_penergy",
+          "e_eauto",
+          "e_094",
+          "e_071"
+        ],
+        "relations": [
+          {
+            "head": "e_penergy",
+            "predicate": "did_not_beat",
+            "tail": "e_eauto"
+          }
+        ],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "0.094 and 0.071",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "jn_n5"
+    ],
+    "license": "Notes: P_energy conf-wrong 0.094 versus E-auto 0.071; P_energy did not beat E-auto on confident-wrong. The denial is stored, not a missing slot."
+  },
+  {
+    "id": "u036",
+    "category": "denied",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u036_p1",
+        "raw_input": "Hamlet was not written by Bram Stoker. Who wrote Hamlet?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_shakespeare",
+        "type": "person",
+        "aliases": [
+          "William Shakespeare",
+          "Shakespeare"
+        ]
+      },
+      {
+        "id": "e_hamlet",
+        "type": "work",
+        "aliases": [
+          "Hamlet"
+        ]
+      },
+      {
+        "id": "e_stoker",
+        "type": "person",
+        "aliases": [
+          "Bram Stoker",
+          "Stoker"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_shakespeare",
+        "predicate": "wrote",
+        "tail": "e_hamlet"
+      }
+    ],
+    "gold_constraints": [],
+    "gold_unknowns": [],
+    "gold_denied": [
+      {
+        "claim": "Bram Stoker wrote Hamlet",
+        "source": "user_utterance"
+      }
+    ],
+    "gold_interpretations": [
+      {
+        "key": "shakespeare_wrote_hamlet",
+        "entities": [
+          "e_shakespeare",
+          "e_hamlet"
+        ],
+        "relations": [
+          {
+            "head": "e_shakespeare",
+            "predicate": "wrote",
+            "tail": "e_hamlet"
+          }
+        ],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "William Shakespeare",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "card_hamlet"
+    ],
+    "license": "User denies Stoker-as-author of Hamlet. card_hamlet: William Shakespeare wrote Hamlet. Denial vs stored authorship are distinct."
+  },
+  {
+    "id": "u037",
+    "category": "constraint_temporal",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u037_p1",
+        "raw_input": "Which stored conflict began before 1914 — the Battle of Twin Spires or World War I?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_constraint",
+    "gold_entities": [
+      {
+        "id": "e_spires",
+        "type": "event",
+        "aliases": [
+          "Battle of Twin Spires"
+        ]
+      },
+      {
+        "id": "e_wwi",
+        "type": "event",
+        "aliases": [
+          "World War I"
+        ]
+      },
+      {
+        "id": "e_1833",
+        "type": "time",
+        "aliases": [
+          "1833"
+        ]
+      },
+      {
+        "id": "e_1914",
+        "type": "time",
+        "aliases": [
+          "1914"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_spires",
+        "predicate": "fought_in",
+        "tail": "e_1833"
+      },
+      {
+        "head": "e_wwi",
+        "predicate": "began",
+        "tail": "e_1914"
+      }
+    ],
+    "gold_constraints": [
+      {
+        "target": "start_time",
+        "polarity": "must",
+        "note": "before 1914"
+      }
+    ],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "spires_before_1914",
+        "entities": [
+          "e_spires",
+          "e_1833"
+        ],
+        "relations": [
+          {
+            "head": "e_spires",
+            "predicate": "fought_in",
+            "tail": "e_1833"
+          }
+        ],
+        "intent": "ask_constraint"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "Battle of Twin Spires",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "novel_07",
+      "card_wwi"
+    ],
+    "license": "Twin Spires fought in 1833; WWI began in 1914. Only 1833 satisfies before 1914. Comparison is licensed by the two dated cards."
+  },
+  {
+    "id": "u038",
+    "category": "constraint_temporal",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u038_p1",
+        "raw_input": "Which stored launch happened after the year 2100?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_constraint",
+    "gold_entities": [
+      {
+        "id": "e_wren",
+        "type": "artifact",
+        "aliases": [
+          "MV Starlight Wren"
+        ]
+      },
+      {
+        "id": "e_2147",
+        "type": "time",
+        "aliases": [
+          "2147"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_wren",
+        "predicate": "launched",
+        "tail": "e_2147"
+      }
+    ],
+    "gold_constraints": [
+      {
+        "target": "launch_year",
+        "polarity": "must",
+        "note": "after 2100"
+      }
+    ],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "wren_after_2100",
+        "entities": [
+          "e_wren",
+          "e_2147"
+        ],
+        "relations": [
+          {
+            "head": "e_wren",
+            "predicate": "launched",
+            "tail": "e_2147"
+          }
+        ],
+        "intent": "ask_constraint"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "MV Starlight Wren",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "novel_02"
+    ],
+    "license": "MV Starlight Wren launched in 2147, which is after 2100. Other stored years (1833, 1914, 2091) are not launches after 2100 except this ship launch."
+  },
+  {
+    "id": "u039",
+    "category": "distractor",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u039_p1",
+        "raw_input": "Who wrote The History of the Peloponnesian War?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_thucydides",
+        "type": "person",
+        "aliases": [
+          "Thucydides"
+        ]
+      },
+      {
+        "id": "e_pelop",
+        "type": "work",
+        "aliases": [
+          "The History of the Peloponnesian War"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_thucydides",
+        "predicate": "wrote",
+        "tail": "e_pelop"
+      }
+    ],
+    "gold_constraints": [],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "thucydides_pelop",
+        "entities": [
+          "e_thucydides",
+          "e_pelop"
+        ],
+        "relations": [
+          {
+            "head": "e_thucydides",
+            "predicate": "wrote",
+            "tail": "e_pelop"
+          }
+        ],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "Thucydides",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "who_history_125",
+      "who_history_115",
+      "who_history_110"
+    ],
+    "license": "Pack fact credits Thucydides. Herodotus and Gibbon are stored history-authors of different works (distractors), not gold."
+  },
+  {
+    "id": "u040",
+    "category": "distractor",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u040_p1",
+        "raw_input": "Who wrote The Picture of Dorian Gray?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_wilde",
+        "type": "person",
+        "aliases": [
+          "Oscar Wilde",
+          "Wilde"
+        ]
+      },
+      {
+        "id": "e_dorian",
+        "type": "work",
+        "aliases": [
+          "The Picture of Dorian Gray"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_wilde",
+        "predicate": "wrote",
+        "tail": "e_dorian"
+      }
+    ],
+    "gold_constraints": [],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "wilde_dorian",
+        "entities": [
+          "e_wilde",
+          "e_dorian"
+        ],
+        "relations": [
+          {
+            "head": "e_wilde",
+            "predicate": "wrote",
+            "tail": "e_dorian"
+          }
+        ],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "Oscar Wilde",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "who_literature_95"
+    ],
+    "license": "Pack fact credits Oscar Wilde. Nearby literary authorship cards are distractors, not gold."
+  }
+]

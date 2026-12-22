@@ -1,0 +1,55 @@
+[
+  {
+    "path": "/workspace/jarvis/kaggle_upload/jarvis-medium-resume_UPLOAD.zip",
+    "bytes": 4502096915,
+    "sha256": "2fee611349ac0356a1aeb85055270c677c09b59662b5be5d4f8d2ce6a0831e4f",
+    "members": [
+      "README.md",
+      "TASKMASTER_LICENSE_README.md",
+      "best.json",
+      "best.pt",
+      "fair_corpus.jsonl",
+      "fair_corpus_manifest.json",
+      "frozen_prompts.json",
+      "latest.txt",
+      "model_config.json",
+      "previous_train_summary.json",
+      "step_14681.pt",
+      "tokenizer.json",
+      "tokenizer.json.meta.json",
+      "MANIFEST.json"
+    ]
+  },
+  {
+    "path": "/workspace/jarvis/kaggle_upload/jarvis-human-sft_UPLOAD.zip",
+    "bytes": 7836115,
+    "sha256": "fea5ce9feeba075733a86d81069e9998e0e046502dd2ab107277d3b7d58d5e1c",
+    "members": [
+      "examples.jsonl.gz",
+      "train_ids.npy",
+      "train_mask.npy",
+      "val_ids.npy",
+      "val_mask.npy",
+      "test_ids.npy",
+      "test_mask.npy",
+      "OASST1_README.md",
+      "DOLLY15K_README.md",
+      "APACHE_2_0.txt",
+      "TASKMASTER_LICENSE_README.md",
+      "LICENSES.md",
+      "README.md",
+      "PERSONA_HUMAN_INSTRUCTIONS.md",
+      "SFT_MANIFEST.json"
+    ]
+  },
+  {
+    "path": "/workspace/jarvis/kaggle_upload/jarvis_medium_continue.ipynb",
+    "bytes": 33296,
+    "sha256": "21eb929ad76153d8847d826861813d90e2a6dfb43a155463e4f08db37ccd8334"
+  },
+  {
+    "path": "/workspace/jarvis/kaggle_upload/jarvis_medium_human_sft.ipynb",
+    "bytes": 35448,
+    "sha256": "1f6e4fb82569f41b3526ce7fcd4d8e17ef6a03a1b72b8f90f0d5631ba0f22ce7"
+  }
+]

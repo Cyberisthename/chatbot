@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-11-09T14:12:33.485945-05:00",
+  "files": [
+    {
+      "path": "/workspace/jarvis/jarvis7_better/web_server.py",
+      "sha256": "277da91601ecbf30b1ac373d2a8cea96a8a5b0169de2f87ef9dd315d4fa28265"
+    },
+    {
+      "path": "/workspace/jarvis/jarvis7_better/j7/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/workspace/jarvis/jarvis7_better/j7/casual.py",
+      "sha256": "7d23ea205083bb3c20c1eb3561bd5b298491ba7bfa9b1d3f286e7f0c32c97dfc"
+    },
+    {
+      "path": "/workspace/jarvis/jarvis7_better/j7/core.py",
+      "sha256": "2cfb1432ad377a309c4aed3e2631f71bfc6c14f88ed0a6f94fd0fb0cc2bf82ea"
+    },
+    {
+      "path": "/workspace/jarvis/jarvis7_better/j7/library.py",
+      "sha256": "74a4fab8071fbe28e41df8d0647c5d9daa94f4cbccd47af81064ea685243a5b3"
+    },
+    {
+      "path": "/workspace/jarvis/jarvis7_better/j7/opinions.py",
+      "sha256": "b091bccec39379575ff1416ee5b62f7fe28d85f123d3b3cf14141fa9ea72dc1b"
+    },
+    {
+      "path": "/workspace/jarvis/jarvis7_better/eval/score_stage3.py",
+      "sha256": "d8ec0dcc9620851be96019c57571564e5c7ce1d203224445df79580ba03ef3fe"
+    },
+    {
+      "path": "/workspace/jarvis/jarvis7_better/eval/stage3.json",
+      "sha256": "97ff9f756cb8e598c531570e116f93980cb02cabf0bd7cb6b835934302ce20a4"
+    },
+    {
+      "path": "/workspace/jarvis/jarvis7_better/eval/STAGE3_FREEZE.json",
+      "sha256": "063cc6ec74191ba273d392e8cc61a72490d3aba6dd1ef5afffaf2da4f23642fb"
+    },
+    {
+      "path": "/workspace/jarvis/jarvis7_better/SOURCES.md",
+      "sha256": "41d0e08522cba1c94d8c05f312f2f90c6cbc9c08b4a16943a15c856178b8f5da"
+    }
+  ]
+}

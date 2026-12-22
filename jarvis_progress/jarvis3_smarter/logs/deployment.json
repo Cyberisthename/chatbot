@@ -1,0 +1,13 @@
+{
+  "swapped_at": "2026-11-09T07:57:26.620193-05:00",
+  "j3_pid": 61619,
+  "old_n12_pid": 5773,
+  "measured_swap_seconds": 0.546,
+  "health_status": 200,
+  "version": "JARVIS-3",
+  "load_errors": {},
+  "ngrok_http_status": 302,
+  "redirect_host": "idp.ngrok.com",
+  "opinions_enabled": false,
+  "public_default_profanity": false
+}

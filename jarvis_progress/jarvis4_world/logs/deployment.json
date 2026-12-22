@@ -1,0 +1,19 @@
+{
+  "at": "2026-11-09T08:32:46.837044-05:00",
+  "selected": "j4_understanding",
+  "pid": 79437,
+  "rollback_standby_pid": 79438,
+  "auto_rollback": false,
+  "ngrok_restarted": false,
+  "swap_seconds": 0.5,
+  "health_status": 200,
+  "build": "c3eae928077bc2b1",
+  "http_regression_checks": 21,
+  "http_regressions_pass": true,
+  "public_status": 302,
+  "public_redirect_host": "idp.ngrok.com",
+  "opinions_enabled": false,
+  "library_enabled": false,
+  "public_default_profanity": false,
+  "rollback_standby_retired_after_success": true
+}

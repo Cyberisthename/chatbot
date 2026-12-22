@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-11-09T09:51:45.685108-05:00",
+  "old_protected": 1906,
+  "old_changed": [],
+  "new_protected": 20,
+  "new_changed": [],
+  "health": 200,
+  "version": "JARVIS-5",
+  "build": "648aead50269f4e3",
+  "variant": "J5-context-rules",
+  "classifier_live": false,
+  "opinions": false,
+  "load_errors": {},
+  "public_default_profanity": false,
+  "ngrok_status": 302,
+  "ngrok_redirect_host": "idp.ngrok.com",
+  "listening_ports": {
+    "8099": true,
+    "8100": false,
+    "8101": false
+  }
+}

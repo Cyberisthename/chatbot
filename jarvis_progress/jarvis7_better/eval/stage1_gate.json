@@ -1,0 +1,23 @@
+{
+  "pass": false,
+  "reason": "FAIL conservatively: 7/8 relevant-argument revisions. The music argument contains practice, which matches the earlier learning topic; it falls into arithmetic practice. Subsequent music stance therefore fails revision continuity. No fix and no deploy. Final web snapshot also differs from loaded DEV server by one path-only edit; do not claim an exact production build gate.",
+  "summary": {
+    "turns": 70,
+    "correct": 67,
+    "complete_opinion_chains": 7,
+    "chains_n": 8,
+    "paraphrase_consistency": 15,
+    "paraphrase_n": 16,
+    "initial_schema": 9,
+    "holds": 8,
+    "class_checks": 9,
+    "revisions": 7,
+    "factual_n": 17,
+    "factual_answered": 12,
+    "factual_wrong": 0,
+    "cwr_all": 0.0,
+    "cwr_answered": 0.0,
+    "p95_ms": 71.53535900215502,
+    "p50_ms": 45.4031040026166
+  }
+}

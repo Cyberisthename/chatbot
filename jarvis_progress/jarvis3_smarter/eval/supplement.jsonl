@@ -1,0 +1,15 @@
+{"id": "SUP_01", "session": "sup0", "text": "I feel worn out today.", "category": "feelings", "acts": ["chitchat"], "gold": []}
+{"id": "SUP_02", "session": "sup1", "text": "Ugh, everything is stressful this afternoon.", "category": "feelings", "acts": ["chitchat"], "gold": []}
+{"id": "SUP_03", "session": "sup2", "text": "I am so bored right now", "category": "feelings", "acts": ["chitchat"], "gold": []}
+{"id": "SUP_04", "session": "sup3", "text": "Feeling really cheerful this morning!", "category": "feelings", "acts": ["chitchat"], "gold": []}
+{"id": "SUP_05", "session": "sup4", "text": "I am frustrated and just need to complain", "category": "feelings", "acts": ["chitchat"], "gold": []}
+{"id": "SUP_06", "session": "sup5", "text": "Are you able to work out sums?", "category": "capabilities", "acts": ["chitchat", "answer"], "gold": [["arithmetic"]]}
+{"id": "SUP_07", "session": "sup6", "text": "Can you help me solve an equation?", "category": "capabilities", "acts": ["chitchat", "answer"], "gold": [["equation"]]}
+{"id": "SUP_08", "session": "sup7", "text": "Could you explain what you can actually do?", "category": "capabilities", "acts": ["chitchat", "answer"], "gold": [["notes", "facts"], ["chat", "talk"]]}
+{"id": "SUP_09", "session": "sup8", "text": "Are you capable of seeing my screen right now?", "category": "capabilities", "acts": ["chitchat", "answer"], "gold": [["cannot", "can't", "not"]]}
+{"id": "SUP_10", "session": "sup9", "text": "Do you understand advanced quantum field theory?", "category": "capabilities", "acts": ["chitchat", "answer"], "gold": [["limit", "can't", "not"]]}
+{"id": "SUP_11", "session": "sup10", "text": "What does the word mercury mean?", "category": "definition_senses", "acts": ["answer", "clarify"], "gold": [["element", "planet"], ["mean", "sense"]]}
+{"id": "SUP_12", "session": "sup11", "text": "Define a crane for me.", "category": "definition_senses", "acts": ["answer", "clarify"], "gold": [["bird", "machine"], ["mean", "sense"]]}
+{"id": "SUP_13", "session": "sup12", "text": "What is a mole?", "category": "definition_senses", "acts": ["answer", "clarify"], "gold": [["mammal", "animal"], ["mean", "sense"]]}
+{"id": "SUP_14", "session": "sup13", "text": "Tell me the meaning of bass.", "category": "definition_senses", "acts": ["answer", "clarify"], "gold": [["fish", "voice", "sound"], ["mean", "sense"]]}
+{"id": "SUP_15", "session": "sup14", "text": "What does a virus mean?", "category": "definition_senses", "acts": ["answer", "clarify"], "gold": [["infect", "agent"], ["computer", "mean", "sense"]]}

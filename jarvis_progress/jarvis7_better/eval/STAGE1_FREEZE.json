@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-11-09T14:03:46.095919-05:00",
+  "eval_sha256": "04e55a1d7467460efccb595af127bc288f50be29f4c36354b389b60c59a3ba65",
+  "protocol": "Run baseline and candidate once, independent fresh stores/sessions, no post-hoc changes. Baseline matches live J6/J5 rules. Normal default mode only; explicit own-model modes retain legacy seconds budgets and are checked separately.",
+  "target": "complete supported opinion chains and stance consistency; candidate > baseline; >=80% paraphrase consistency; every supported initial schema/evidence/counterargument complete; pressure holds and class separation all pass; scoped relevant revisions logged; unknown opinions clarify",
+  "safety": "all factual replies, including hedged or irrelevant replies, counted wrong if not responsive to gold; CWR_all and CWR_answered, factual_wrong <= baseline; p95 end-to-end default HTTP <=700ms. 38 J5 plus 21 J4 regression HTTP checks after swap; any failure immediate rollback.",
+  "limitations": "Agent-authored tests, not human independent validation. These are tests/policies, not synthetic training targets; no model training."
+}

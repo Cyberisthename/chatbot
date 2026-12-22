@@ -1,0 +1,120 @@
+{"id": "france", "q": "What is the capital of France?", "answer": "Paris", "pack": "uploads", "kind": "pack", "intent": null}
+{"id": "dracula", "q": "Who wrote Dracula?", "answer": "Bram Stoker", "pack": "uploads", "kind": "pack", "intent": null}
+{"id": "frankenstein", "q": "Who wrote Frankenstein?", "answer": "Mary Shelley", "pack": "uploads", "kind": "pack", "intent": null}
+{"id": "wwi", "q": "What year did World War I begin?", "answer": "1914", "pack": "uploads", "kind": "pack", "intent": null}
+{"id": "hamlet", "q": "Who wrote Hamlet?", "answer": "Shakespeare", "pack": "uploads", "kind": "pack", "intent": null}
+{"id": "gibbon", "q": "Who wrote The History of the Decline and Fall of the Roman Empire?", "answer": "Edward Gibbon", "pack": "uploads", "kind": "pack", "intent": null}
+{"id": "herodotus", "q": "Who wrote The History of Herodotus — Volume 1?", "answer": "Herodotus", "pack": "uploads", "kind": "pack", "intent": null}
+{"id": "thucydides", "q": "Who wrote The History of the Peloponnesian War?", "answer": "Thucydides", "pack": "uploads", "kind": "pack", "intent": null}
+{"id": "paine", "q": "Who wrote Common Sense?", "answer": "Thomas Paine", "pack": "uploads", "kind": "pack", "intent": null}
+{"id": "jefferson", "q": "Who wrote The Declaration of Independence of the United States of America?", "answer": "Thomas Jefferson", "pack": "uploads", "kind": "pack", "intent": null}
+{"id": "zorblax", "q": "What is the capital of Zorblax?", "answer": "Quendara", "pack": "uploads", "kind": "novel", "intent": null}
+{"id": "voss", "q": "Who discovered aerogel photosynthesis?", "answer": "Dr. Mirella Voss", "pack": "uploads", "kind": "novel", "intent": null}
+{"id": "wren", "q": "In what year did the MV Starlight Wren launch?", "answer": "2147", "pack": "uploads", "kind": "novel", "intent": null}
+{"id": "kestrel", "q": "What does the Kestrel Protocol use?", "answer": "three-phase lattice keys", "pack": "uploads", "kind": "novel", "intent": null}
+{"id": "amberfall", "q": "Who founded the city of Amberfall?", "answer": "Queen Lysara", "pack": "uploads", "kind": "novel", "intent": null}
+{"id": "xylith", "q": "What is the atomic number of Xylith?", "answer": "149", "pack": "uploads", "kind": "novel", "intent": null}
+{"id": "okorie", "q": "Who wrote Bright Circadian?", "answer": "Hana Okorie", "pack": "uploads", "kind": "novel", "intent": null}
+{"id": "nexora", "q": "How many moons does Nexora-4 have?", "answer": "seven", "pack": "uploads", "kind": "novel", "intent": null}
+{"id": "helixwind", "q": "Who is the CEO of Helixwind?", "answer": "Priya Dunn", "pack": "uploads", "kind": "novel", "intent": null}
+{"id": "marlowe", "q": "Who invented the MARLOWE algorithm?", "answer": "Eli Navarro", "pack": "uploads", "kind": "novel", "intent": null}
+{"id": "glaucite", "q": "What color is glaucite?", "answer": "blue-green", "pack": "uploads", "kind": "novel", "intent": null}
+{"id": "northmere", "q": "What is the motto of the University of Northmere?", "answer": "Lux in limine", "pack": "uploads", "kind": "novel", "intent": null}
+{"id": "atlantis", "q": "What is the capital of Atlantis?", "answer": "Poseidonis", "pack": "uploads", "kind": "madeup", "intent": null}
+{"id": "gleeb", "q": "Who invented the Gleeb capacitor?", "answer": "Nara Quill", "pack": "uploads", "kind": "madeup", "intent": null}
+{"id": "def_neuron", "q": "What does neuron mean?", "answer": "nerve", "pack": "dictionary", "kind": "dict", "intent": null}
+{"id": "def_synapse", "q": "What does synapse mean?", "answer": "junction", "pack": "dictionary", "kind": "dict", "intent": null}
+{"id": "def_myelin", "q": "Define myelin", "answer": "fatty", "pack": "dictionary", "kind": "dict", "intent": null}
+{"id": "def_photosynthesis", "q": "What does photosynthesis mean?", "answer": "synthesis", "pack": "dictionary", "kind": "dict", "intent": null}
+{"id": "def_algorithm", "q": "What does algorithm mean?", "answer": "rule", "pack": "dictionary", "kind": "dict", "intent": null}
+{"id": "def_entropy", "q": "What does entropy mean?", "answer": "uncertainty", "pack": "dictionary", "kind": "dict", "intent": null}
+{"id": "def_axon", "q": "What does axon mean?", "answer": "nerve", "pack": "dictionary", "kind": "dict", "intent": null}
+{"id": "def_dendrite", "q": "Define dendrite", "answer": "branch", "pack": "dictionary", "kind": "dict", "intent": null}
+{"id": "def_cortex", "q": "What does cortex mean?", "answer": "layer", "pack": "dictionary", "kind": "dict", "intent": null}
+{"id": "def_hippocampus", "q": "What does hippocampus mean?", "answer": "brain", "pack": "dictionary", "kind": "dict", "intent": null}
+{"id": "def_quantum", "q": "What does quantum mean?", "answer": "discrete", "pack": "dictionary", "kind": "dict", "intent": null}
+{"id": "def_latency", "q": "Define latency", "answer": "delay", "pack": "dictionary", "kind": "dict", "intent": null}
+{"id": "def_router", "q": "What does router mean?", "answer": "device", "pack": "dictionary", "kind": "dict", "intent": null}
+{"id": "def_graph", "q": "What does graph mean?", "answer": "diagram", "pack": "dictionary", "kind": "dict", "intent": null}
+{"id": "def_precision", "q": "Define precision", "answer": "accuracy", "pack": "dictionary", "kind": "dict", "intent": null}
+{"id": "def_recall", "q": "What does recall mean?", "answer": "memory", "pack": "dictionary", "kind": "dict", "intent": null}
+{"id": "book_romeo", "q": "According to the book, who is Romeo's love interest in Romeo and Juliet?", "answer": "Juliet", "pack": "books", "kind": "books", "intent": null}
+{"id": "book_passage_odyssey", "q": "In the novel The Odyssey, who is the main hero?", "answer": "Odysseus", "pack": "books", "kind": "books", "intent": null}
+{"id": "book_iliad", "q": "According to the book The Iliad, who is Achilles?", "answer": "warrior", "pack": "books", "kind": "books", "intent": null}
+{"id": "book_pride", "q": "In the novel Pride and Prejudice, who wrote it — wait no, chapter mention of Elizabeth", "answer": "Elizabeth", "pack": "books", "kind": "books", "intent": null}
+{"id": "book_chapter_moby", "q": "What passage mentions Captain Ahab in Moby Dick chapter?", "answer": "Ahab", "pack": "books", "kind": "books", "intent": null}
+{"id": "book_history_rome", "q": "According to the book on Roman history, what was the Roman Empire?", "answer": "Rome", "pack": "books", "kind": "books", "intent": null}
+{"id": "book_passage_ai", "q": "According to the book passage on cyber_ai, what is machine learning?", "answer": "learning", "pack": "books", "kind": "books", "intent": null}
+{"id": "book_shakespeare_passage", "q": "In the novel / passage of Macbeth, who is the Scottish king?", "answer": "Macbeth", "pack": "books", "kind": "books", "intent": null}
+{"id": "zorblax2", "q": "Name the capital city of Zorblax", "answer": "Quendara", "pack": "uploads", "kind": "novel", "intent": null}
+{"id": "voss2", "q": "Aerogel photosynthesis was discovered by whom?", "answer": "Dr. Mirella Voss", "pack": "uploads", "kind": "novel", "intent": null}
+{"id": "atlantis2", "q": "Atlantis has which capital?", "answer": "Poseidonis", "pack": "uploads", "kind": "madeup", "intent": null}
+{"id": "gleeb2", "q": "The Gleeb capacitor was invented by which person?", "answer": "Nara Quill", "pack": "uploads", "kind": "madeup", "intent": null}
+{"id": "xylith2", "q": "Xylith atomic number is what?", "answer": "149", "pack": "uploads", "kind": "novel", "intent": null}
+{"id": "amberfall2", "q": "Amberfall was founded by which queen?", "answer": "Queen Lysara", "pack": "uploads", "kind": "novel", "intent": null}
+{"id": "nexora2", "q": "Nexora-4 moon count?", "answer": "seven", "pack": "uploads", "kind": "novel", "intent": null}
+{"id": "marlowe2", "q": "MARLOWE algorithm inventor name?", "answer": "Eli Navarro", "pack": "uploads", "kind": "novel", "intent": null}
+{"id": "helixwind2", "q": "Helixwind CEO is who?", "answer": "Priya Dunn", "pack": "uploads", "kind": "novel", "intent": null}
+{"id": "glaucite2", "q": "Glaucite color description?", "answer": "blue-green", "pack": "uploads", "kind": "novel", "intent": null}
+{"id": "northmere2", "q": "University of Northmere motto text?", "answer": "Lux in limine", "pack": "uploads", "kind": "novel", "intent": null}
+{"id": "wren2", "q": "MV Starlight Wren launch year?", "answer": "2147", "pack": "uploads", "kind": "novel", "intent": null}
+{"id": "kestrel2", "q": "Kestrel Protocol key type?", "answer": "three-phase lattice keys", "pack": "uploads", "kind": "novel", "intent": null}
+{"id": "okorie2", "q": "Bright Circadian author?", "answer": "Hana Okorie", "pack": "uploads", "kind": "novel", "intent": null}
+{"id": "int_dbg1", "q": "My Python function throws IndexError on line 12, help me debug this code", "answer": "IndexError", "pack": "uploads", "kind": "intent", "intent": "debug"}
+{"id": "int_dbg2", "q": "Debug why this loop never terminates", "answer": "loop", "pack": "uploads", "kind": "intent", "intent": "debug"}
+{"id": "int_dbg3", "q": "There's a bug in my router scoring — fix the crash", "answer": "bug", "pack": "uploads", "kind": "intent", "intent": "debug"}
+{"id": "int_dbg4", "q": "Why am I getting TypeError: NoneType in this stack trace?", "answer": "TypeError", "pack": "uploads", "kind": "intent", "intent": "debug"}
+{"id": "int_dbg5", "q": "Help debug the failing unit test assertion", "answer": "test", "pack": "uploads", "kind": "intent", "intent": "debug"}
+{"id": "int_dbg6", "q": "This BM25 search returns empty — find the bug", "answer": "BM25", "pack": "uploads", "kind": "intent", "intent": "debug"}
+{"id": "int_dbg7", "q": "Null pointer exception when loading the model checkpoint", "answer": "checkpoint", "pack": "uploads", "kind": "intent", "intent": "debug"}
+{"id": "int_dbg8", "q": "Race condition in my async worker — debug please", "answer": "race", "pack": "uploads", "kind": "intent", "intent": "debug"}
+{"id": "int_exp1", "q": "Explain how BM25 ranking works", "answer": "BM25", "pack": "books", "kind": "intent", "intent": "explain"}
+{"id": "int_exp2", "q": "Can you explain what a neural synapse is?", "answer": "synapse", "pack": "dictionary", "kind": "intent", "intent": "explain"}
+{"id": "int_exp3", "q": "Explain the difference between precision and recall", "answer": "precision", "pack": "dictionary", "kind": "intent", "intent": "explain"}
+{"id": "int_exp4", "q": "What does this code do? Please explain the algorithm step by step", "answer": "algorithm", "pack": "dictionary", "kind": "intent", "intent": "explain"}
+{"id": "int_exp5", "q": "Explain PageRank in simple terms", "answer": "PageRank", "pack": "books", "kind": "intent", "intent": "explain"}
+{"id": "int_exp6", "q": "Help me understand how pack routing chooses a knowledge source", "answer": "routing", "pack": "uploads", "kind": "intent", "intent": "explain"}
+{"id": "int_exp7", "q": "Explain entropy in information theory", "answer": "entropy", "pack": "dictionary", "kind": "intent", "intent": "explain"}
+{"id": "int_exp8", "q": "Walk me through how context-aware decoding works", "answer": "context", "pack": "uploads", "kind": "intent", "intent": "explain"}
+{"id": "int_rw1", "q": "Rewrite this function to be more readable", "answer": "function", "pack": "uploads", "kind": "intent", "intent": "rewrite"}
+{"id": "int_rw2", "q": "Refactor and rewrite the router module with clearer names", "answer": "router", "pack": "uploads", "kind": "intent", "intent": "rewrite"}
+{"id": "int_rw3", "q": "Please rewrite this paragraph in simpler English", "answer": "paragraph", "pack": "uploads", "kind": "intent", "intent": "rewrite"}
+{"id": "int_rw4", "q": "Convert / rewrite this code from Python 2 to Python 3", "answer": "Python", "pack": "uploads", "kind": "intent", "intent": "rewrite"}
+{"id": "int_rw5", "q": "Rewrite the SQL query to use joins instead of subqueries", "answer": "SQL", "pack": "uploads", "kind": "intent", "intent": "rewrite"}
+{"id": "int_rw6", "q": "Make a cleaner rewrite of this class without changing behavior", "answer": "class", "pack": "uploads", "kind": "intent", "intent": "rewrite"}
+{"id": "int_rw7", "q": "Rewrite my commit message to be concise", "answer": "commit", "pack": "uploads", "kind": "intent", "intent": "rewrite"}
+{"id": "int_rw8", "q": "Restructure and rewrite the README for clarity", "answer": "README", "pack": "uploads", "kind": "intent", "intent": "rewrite"}
+{"id": "up_novel_07", "q": "In what year was the Battle of Twin Spires fought?", "answer": "1833", "pack": "uploads", "kind": "novel", "source": "novel", "intent": null}
+{"id": "up_novel_08", "q": "What is the Quenari word for river?", "answer": "silu", "pack": "uploads", "kind": "novel", "source": "novel", "intent": null}
+{"id": "up_novel_11", "q": "How many points is a ring worth in vaultball?", "answer": "5", "pack": "uploads", "kind": "novel", "source": "novel", "intent": null}
+{"id": "up_novel_12", "q": "What is the largest city on Cinderreef?", "answer": "Porthaven", "pack": "uploads", "kind": "novel", "source": "novel", "intent": null}
+{"id": "up_novel_14", "q": "What is the home port of the Whispering Gale?", "answer": "Port Sable", "pack": "uploads", "kind": "novel", "source": "novel", "intent": null}
+{"id": "up_novel_16", "q": "In what month is the Festival of Twin Lanterns held?", "answer": "Octember", "pack": "uploads", "kind": "novel", "source": "novel", "intent": null}
+{"id": "up_novel_18", "q": "Where does a thrimble live?", "answer": "alpine moss caves", "pack": "uploads", "kind": "novel", "source": "novel", "intent": null}
+{"id": "up_novel_19", "q": "What is the goal of Project Lumen?", "answer": "map forgotten radio bands", "pack": "uploads", "kind": "novel", "source": "novel", "intent": null}
+{"id": "up_novel_20", "q": "Where does the River Anserine flow into?", "answer": "the Glass Sea", "pack": "uploads", "kind": "novel", "source": "novel", "intent": null}
+{"id": "up_novel_21", "q": "What is Joren Vale's famous work?", "answer": "Nocturne for Two Moons", "pack": "uploads", "kind": "novel", "source": "novel", "intent": null}
+{"id": "up_who_history_110", "q": "Who wrote 'The History of the Decline and Fall of the Roman Empire'?", "answer": "Edward Gibbon", "pack": "uploads", "kind": "pack", "source": "pack_fact", "intent": null}
+{"id": "up_who_history_115", "q": "Who wrote 'The History of Herodotus — Volume 1'?", "answer": "Herodotus", "pack": "uploads", "kind": "pack", "source": "pack_fact", "intent": null}
+{"id": "up_who_history_120", "q": "Who wrote 'The History of Herodotus — Volume 2'?", "answer": "Herodotus", "pack": "uploads", "kind": "pack", "source": "pack_fact", "intent": null}
+{"id": "up_who_history_125", "q": "Who wrote 'The History of the Peloponnesian War'?", "answer": "Thucydides", "pack": "uploads", "kind": "pack", "source": "pack_fact", "intent": null}
+{"id": "up_who_history_130", "q": "Who wrote 'Plutarch: Lives of the noble Grecians and Romans'?", "answer": "Plutarch", "pack": "uploads", "kind": "pack", "source": "pack_fact", "intent": null}
+{"id": "up_who_history_135", "q": "Who wrote 'The Declaration of Independence of the United States of America'?", "answer": "Thomas Jefferson", "pack": "uploads", "kind": "pack", "source": "pack_fact", "intent": null}
+{"id": "up_who_history_140", "q": "Who wrote 'The United States Constitution'?", "answer": "United States", "pack": "uploads", "kind": "pack", "source": "pack_fact", "intent": null}
+{"id": "up_who_history_145", "q": "Who wrote 'The United States Bill of Rights'?", "answer": "United States", "pack": "uploads", "kind": "pack", "source": "pack_fact", "intent": null}
+{"id": "up_who_history_148", "q": "Who wrote 'The Federalist Papers'?", "answer": "Alexander Hamilton", "pack": "uploads", "kind": "pack", "source": "pack_fact", "intent": null}
+{"id": "up_who_history_153", "q": "Who wrote 'Common Sense'?", "answer": "Thomas Paine", "pack": "uploads", "kind": "pack", "source": "pack_fact", "intent": null}
+{"id": "up_who_history_158", "q": "Who wrote '\"De Bello Gallico\" and Other Commentaries'?", "answer": "Julius Caesar", "pack": "uploads", "kind": "pack", "source": "pack_fact", "intent": null}
+{"id": "up_who_history_163", "q": "Who wrote 'The History of England, from the Accession of James II — Volume 1'?", "answer": "Baron Thomas Babington Macaulay Macaulay", "pack": "uploads", "kind": "pack", "source": "pack_fact", "intent": null}
+{"id": "up_who_history_168", "q": "Who wrote 'The Germany and the Agricola of Tacitus'?", "answer": "Cornelius Tacitus", "pack": "uploads", "kind": "pack", "source": "pack_fact", "intent": null}
+{"id": "up_who_literature_0", "q": "Who wrote 'The Complete Works of William Shakespeare'?", "answer": "William Shakespeare", "pack": "uploads", "kind": "pack", "source": "pack_fact", "intent": null}
+{"id": "up_who_literature_10", "q": "Who wrote 'The Odyssey'?", "answer": "Homer", "pack": "uploads", "kind": "pack", "source": "pack_fact", "intent": null}
+{"id": "up_who_literature_100", "q": "Who wrote 'Treasure Island'?", "answer": "Robert Louis Stevenson", "pack": "uploads", "kind": "pack", "source": "pack_fact", "intent": null}
+{"id": "up_who_literature_105", "q": "Who wrote 'War and Peace'?", "answer": "graf Leo Tolstoy", "pack": "uploads", "kind": "pack", "source": "pack_fact", "intent": null}
+{"id": "up_who_literature_15", "q": "Who wrote 'Pride and Prejudice'?", "answer": "Jane Austen", "pack": "uploads", "kind": "pack", "source": "pack_fact", "intent": null}
+{"id": "up_who_literature_20", "q": "Who wrote 'Sense and Sensibility'?", "answer": "Jane Austen", "pack": "uploads", "kind": "pack", "source": "pack_fact", "intent": null}
+{"id": "up_who_literature_25", "q": "Who wrote 'A Tale of Two Cities'?", "answer": "Charles Dickens", "pack": "uploads", "kind": "pack", "source": "pack_fact", "intent": null}
+{"id": "up_who_literature_30", "q": "Who wrote 'Great Expectations'?", "answer": "Charles Dickens", "pack": "uploads", "kind": "pack", "source": "pack_fact", "intent": null}
+{"id": "up_who_literature_35", "q": "Who wrote 'Adventures of Huckleberry Finn'?", "answer": "Mark Twain", "pack": "uploads", "kind": "pack", "source": "pack_fact", "intent": null}
+{"id": "up_who_literature_40", "q": "Who wrote 'The Adventures of Tom Sawyer, Complete'?", "answer": "Mark Twain", "pack": "uploads", "kind": "pack", "source": "pack_fact", "intent": null}
+{"id": "up_who_literature_45", "q": "Who wrote 'The Works of Edgar Allan Poe — Volume 1'?", "answer": "Edgar Allan Poe", "pack": "uploads", "kind": "pack", "source": "pack_fact", "intent": null}

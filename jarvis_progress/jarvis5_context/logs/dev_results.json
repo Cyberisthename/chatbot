@@ -1,0 +1,817 @@
+[
+  {
+    "q": "hi",
+    "reply": "Hey! How's your day going?",
+    "act": "chitchat",
+    "decision": {
+      "expected_before": {
+        "kind": "NONE",
+        "asked": null,
+        "options": []
+      },
+      "previous_act": "NONE",
+      "normalized": "hi",
+      "mode": "combined",
+      "rule_act": "GREET",
+      "classifier": {
+        "label": "GREET",
+        "confidence": 0.9996476260553128,
+        "top3": [
+          {
+            "label": "GREET",
+            "probability": 0.9996476260553128
+          },
+          {
+            "label": "DETAIL",
+            "probability": 0.0001920520112580762
+          },
+          {
+            "label": "ACK",
+            "probability": 6.590964880123832e-05
+          }
+        ]
+      },
+      "selected_act": "GREET",
+      "answered_expected_question": false,
+      "reciprocal": false,
+      "epistemic_class": "conversation_policy",
+      "expected_after": {
+        "kind": "WELLBEING",
+        "asked": "Hey! How's your day going?",
+        "options": [],
+        "topic": null
+      },
+      "final_act": "chitchat",
+      "decided_by": "J3.j5:context:greet"
+    }
+  },
+  {
+    "q": "good you",
+    "reply": "Glad to hear it! I'm here and ready to chat. What are you up to?",
+    "act": "chitchat",
+    "decision": {
+      "expected_before": {
+        "kind": "WELLBEING",
+        "asked": "Hey! How's your day going?",
+        "options": [],
+        "topic": null
+      },
+      "previous_act": "GREET",
+      "normalized": "good you",
+      "mode": "combined",
+      "rule_act": "RECIPROCAL",
+      "classifier": {
+        "label": "WELLBEING_POS",
+        "confidence": 0.7396101513015247,
+        "top3": [
+          {
+            "label": "WELLBEING_POS",
+            "probability": 0.7396101513015247
+          },
+          {
+            "label": "GREET",
+            "probability": 0.1429071166548277
+          },
+          {
+            "label": "RECIPROCAL",
+            "probability": 0.06600151073444271
+          }
+        ]
+      },
+      "selected_act": "RECIPROCAL",
+      "answered_expected_question": true,
+      "reciprocal": true,
+      "epistemic_class": "conversation_policy",
+      "expected_after": {
+        "kind": "ACTIVITY",
+        "asked": "Glad to hear it! I'm here and ready to chat. What are you up to?",
+        "options": [],
+        "topic": null
+      },
+      "final_act": "chitchat",
+      "decided_by": "J3.j5:context:reciprocal"
+    }
+  },
+  {
+    "q": "nm",
+    "reply": "Fair enough \u2014 a quiet moment. We can just chat or practice something small. Which sounds better?",
+    "act": "chitchat",
+    "decision": {
+      "expected_before": {
+        "kind": "ACTIVITY",
+        "asked": "Glad to hear it! I'm here and ready to chat. What are you up to?",
+        "options": [],
+        "topic": null
+      },
+      "previous_act": "RECIPROCAL",
+      "normalized": "not much",
+      "mode": "combined",
+      "rule_act": "QUIET",
+      "classifier": {
+        "label": "QUIET",
+        "confidence": 0.2678758896324548,
+        "top3": [
+          {
+            "label": "QUIET",
+            "probability": 0.2678758896324548
+          },
+          {
+            "label": "FACT",
+            "probability": 0.13538690788638486
+          },
+          {
+            "label": "DETAIL",
+            "probability": 0.13002084655022672
+          }
+        ]
+      },
+      "selected_act": "QUIET",
+      "answered_expected_question": true,
+      "reciprocal": false,
+      "epistemic_class": "conversation_policy",
+      "expected_after": {
+        "kind": "ACTIVITY_CHOICE",
+        "asked": "Fair enough \u2014 a quiet moment. We can just chat or practice something small. Which sounds better?",
+        "options": [],
+        "topic": null
+      },
+      "final_act": "chitchat",
+      "decided_by": "J3.j5:context:quiet"
+    }
+  },
+  {
+    "q": "bet",
+    "reply": "Got you. We can take it one part at a time \u2014 what would you like to say next?",
+    "act": "chitchat",
+    "decision": {
+      "expected_before": {
+        "kind": "ACTIVITY_CHOICE",
+        "asked": "Fair enough \u2014 a quiet moment. We can just chat or practice something small. Which sounds better?",
+        "options": [],
+        "topic": null
+      },
+      "previous_act": "QUIET",
+      "normalized": "okay sounds good",
+      "mode": "combined",
+      "rule_act": "ACK",
+      "classifier": {
+        "label": "ACK",
+        "confidence": 0.8089609230597746,
+        "top3": [
+          {
+            "label": "ACK",
+            "probability": 0.8089609230597746
+          },
+          {
+            "label": "DETAIL",
+            "probability": 0.04884220308064477
+          },
+          {
+            "label": "PRACTICE",
+            "probability": 0.047970075839611555
+          }
+        ]
+      },
+      "selected_act": "ACK",
+      "answered_expected_question": true,
+      "reciprocal": false,
+      "epistemic_class": "conversation_policy",
+      "expected_after": {
+        "kind": "DETAIL",
+        "asked": "Got you. We can take it one part at a time \u2014 what would you like to say next?",
+        "options": [],
+        "topic": null
+      },
+      "final_act": "chitchat",
+      "decided_by": "J3.j5:context:ack"
+    }
+  },
+  {
+    "q": "I'm tired",
+    "reply": "That sounds exhausting. Would you like ideas, a distraction, or just someone to listen?",
+    "act": "chitchat",
+    "decision": {
+      "expected_before": {
+        "kind": "NONE",
+        "asked": null,
+        "options": []
+      },
+      "previous_act": "NONE",
+      "normalized": "I am tired",
+      "mode": "combined",
+      "rule_act": "SOCIAL_STATE",
+      "classifier": {
+        "label": "SOCIAL_STATE",
+        "confidence": 0.9556529044316752,
+        "top3": [
+          {
+            "label": "SOCIAL_STATE",
+            "probability": 0.9556529044316752
+          },
+          {
+            "label": "PERSONAL",
+            "probability": 0.036123549272374274
+          },
+          {
+            "label": "FACT",
+            "probability": 0.002574009236983536
+          }
+        ]
+      },
+      "selected_act": "SOCIAL_STATE",
+      "answered_expected_question": false,
+      "reciprocal": false,
+      "epistemic_class": "conversation_policy",
+      "expected_after": {
+        "kind": "SUPPORT_CHOICE",
+        "asked": "That sounds exhausting. Would you like ideas, a distraction, or just someone to listen?",
+        "options": [],
+        "topic": null
+      },
+      "final_act": "chitchat",
+      "decided_by": "J3.j5:context:social_state"
+    }
+  },
+  {
+    "q": "just listen",
+    "reply": "I'm listening \u2014 no advice unless you ask. What would you like to get off your chest?",
+    "act": "chitchat",
+    "decision": {
+      "expected_before": {
+        "kind": "SUPPORT_CHOICE",
+        "asked": "That sounds exhausting. Would you like ideas, a distraction, or just someone to listen?",
+        "options": [],
+        "topic": null
+      },
+      "previous_act": "SOCIAL_STATE",
+      "normalized": "just listen",
+      "mode": "combined",
+      "rule_act": "SUPPORT_LISTEN",
+      "classifier": {
+        "label": "SUPPORT_LISTEN",
+        "confidence": 0.850809649129706,
+        "top3": [
+          {
+            "label": "SUPPORT_LISTEN",
+            "probability": 0.850809649129706
+          },
+          {
+            "label": "PERSONAL",
+            "probability": 0.05535811006491504
+          },
+          {
+            "label": "RECIPROCAL",
+            "probability": 0.01200384824757848
+          }
+        ]
+      },
+      "selected_act": "SUPPORT_LISTEN",
+      "answered_expected_question": true,
+      "reciprocal": false,
+      "epistemic_class": "conversation_policy",
+      "expected_after": {
+        "kind": "DETAIL",
+        "asked": "I'm listening \u2014 no advice unless you ask. What would you like to get off your chest?",
+        "options": [],
+        "topic": null
+      },
+      "final_act": "chitchat",
+      "decided_by": "J3.j5:context:support_listen"
+    }
+  },
+  {
+    "q": "mostly my commute",
+    "reply": "I\u2019m following \u2014 you said \u201cmostly my commute\u201d. What has that been like for you?",
+    "act": "chitchat",
+    "decision": {
+      "expected_before": {
+        "kind": "DETAIL",
+        "asked": "I'm listening \u2014 no advice unless you ask. What would you like to get off your chest?",
+        "options": [],
+        "topic": null
+      },
+      "previous_act": "SUPPORT_LISTEN",
+      "normalized": "mostly my commute",
+      "mode": "combined",
+      "rule_act": "PERSONAL",
+      "classifier": {
+        "label": "PERSONAL",
+        "confidence": 0.3449858378166886,
+        "top3": [
+          {
+            "label": "PERSONAL",
+            "probability": 0.3449858378166886
+          },
+          {
+            "label": "FACT",
+            "probability": 0.20801874964201317
+          },
+          {
+            "label": "DETAIL",
+            "probability": 0.13185665167030217
+          }
+        ]
+      },
+      "selected_act": "PERSONAL",
+      "answered_expected_question": true,
+      "reciprocal": false,
+      "epistemic_class": "conversation_policy",
+      "expected_after": {
+        "kind": "DETAIL",
+        "asked": "I\u2019m following \u2014 you said \u201cmostly my commute\u201d. What has that been like for you?",
+        "options": [],
+        "topic": null
+      },
+      "final_act": "chitchat",
+      "decided_by": "J3.j5:context:personal"
+    }
+  },
+  {
+    "q": "nah",
+    "reply": "No pressure. We can pause or change the topic whenever you want.",
+    "act": "chitchat",
+    "decision": {
+      "expected_before": {
+        "kind": "DETAIL",
+        "asked": "I\u2019m following \u2014 you said \u201cmostly my commute\u201d. What has that been like for you?",
+        "options": [],
+        "topic": null
+      },
+      "previous_act": "PERSONAL",
+      "normalized": "no",
+      "mode": "combined",
+      "rule_act": "NO",
+      "classifier": {
+        "label": "NO",
+        "confidence": 0.5672352352201272,
+        "top3": [
+          {
+            "label": "NO",
+            "probability": 0.5672352352201272
+          },
+          {
+            "label": "PERSONAL",
+            "probability": 0.13275956474768644
+          },
+          {
+            "label": "RECIPROCAL",
+            "probability": 0.11226047325005922
+          }
+        ]
+      },
+      "selected_act": "NO",
+      "answered_expected_question": true,
+      "reciprocal": false,
+      "epistemic_class": "conversation_policy",
+      "expected_after": {
+        "kind": "NONE",
+        "asked": null,
+        "options": [],
+        "topic": null
+      },
+      "final_act": "chitchat",
+      "decided_by": "J3.j5:context:no"
+    }
+  },
+  {
+    "q": "What is the capital of France?",
+    "reply": "Paris. [Local source: https://github.com/mledoze/countries; ODbL-1.0]",
+    "act": "answer",
+    "decision": {
+      "expected_before": {
+        "kind": "NONE",
+        "asked": null,
+        "options": []
+      },
+      "previous_act": "NONE",
+      "normalized": "What is the capital of France?",
+      "mode": "combined",
+      "route": "protected fact/tutor question",
+      "expected_after": {
+        "kind": "NONE",
+        "asked": null,
+        "options": [],
+        "topic": null
+      },
+      "final_act": "answer",
+      "decided_by": "J3.j4:sourced"
+    }
+  },
+  {
+    "q": "and Germany?",
+    "reply": "Berlin. [Local source: https://github.com/mledoze/countries; ODbL-1.0]",
+    "act": "answer",
+    "decision": {
+      "expected_before": {
+        "kind": "NONE",
+        "asked": null,
+        "options": [],
+        "topic": null
+      },
+      "previous_act": "j4:sourced",
+      "normalized": "and Germany?",
+      "mode": "combined",
+      "selected_act": "FACT_FOLLOWUP",
+      "route": "grounded prior slot",
+      "resolved_question": "What is the capital of Germany?",
+      "expected_after": {
+        "kind": "NONE",
+        "asked": null,
+        "options": [],
+        "topic": null
+      },
+      "final_act": "answer",
+      "decided_by": "J3.j4:sourced"
+    }
+  },
+  {
+    "q": "how about Japan?",
+    "reply": "Tokyo. [Local source: https://github.com/mledoze/countries; ODbL-1.0]",
+    "act": "answer",
+    "decision": {
+      "expected_before": {
+        "kind": "NONE",
+        "asked": null,
+        "options": [],
+        "topic": null
+      },
+      "previous_act": "FACT_FOLLOWUP",
+      "normalized": "how about Japan?",
+      "mode": "combined",
+      "selected_act": "FACT_FOLLOWUP",
+      "route": "grounded prior slot",
+      "resolved_question": "What is the capital of Japan?",
+      "expected_after": {
+        "kind": "NONE",
+        "asked": null,
+        "options": [],
+        "topic": null
+      },
+      "final_act": "answer",
+      "decided_by": "J3.j4:sourced"
+    }
+  },
+  {
+    "q": "I enjoy building model trains",
+    "reply": "I\u2019m following \u2014 you said \u201cI enjoy building model trains\u201d. What has that been like for you?",
+    "act": "chitchat",
+    "decision": {
+      "expected_before": {
+        "kind": "NONE",
+        "asked": null,
+        "options": []
+      },
+      "previous_act": "NONE",
+      "normalized": "I enjoy building model trains",
+      "mode": "combined",
+      "rule_act": "PERSONAL",
+      "classifier": {
+        "label": "PERSONAL",
+        "confidence": 0.6873174844568525,
+        "top3": [
+          {
+            "label": "PERSONAL",
+            "probability": 0.6873174844568525
+          },
+          {
+            "label": "DETAIL",
+            "probability": 0.1728335602590604
+          },
+          {
+            "label": "FACT",
+            "probability": 0.056796183398493086
+          }
+        ]
+      },
+      "selected_act": "PERSONAL",
+      "answered_expected_question": false,
+      "reciprocal": false,
+      "epistemic_class": "conversation_policy",
+      "expected_after": {
+        "kind": "DETAIL",
+        "asked": "I\u2019m following \u2014 you said \u201cI enjoy building model trains\u201d. What has that been like for you?",
+        "options": [],
+        "topic": "building model trains"
+      },
+      "final_act": "chitchat",
+      "decided_by": "J3.j5:context:personal"
+    }
+  },
+  {
+    "q": "new topic: photography",
+    "reply": "Sure \u2014 we can switch to photography. What would you like to start with?",
+    "act": "chitchat",
+    "decision": {
+      "expected_before": {
+        "kind": "DETAIL",
+        "asked": "I\u2019m following \u2014 you said \u201cI enjoy building model trains\u201d. What has that been like for you?",
+        "options": [],
+        "topic": "building model trains"
+      },
+      "previous_act": "PERSONAL",
+      "normalized": "new topic: photography",
+      "mode": "combined",
+      "selected_act": "TOPIC_CHANGE",
+      "epistemic_class": "conversation_policy",
+      "expected_after": {
+        "kind": "DETAIL",
+        "asked": "Sure \u2014 we can switch to photography. What would you like to start with?",
+        "options": [],
+        "topic": "photography"
+      },
+      "final_act": "chitchat",
+      "decided_by": "J3.j5:context:topic_change"
+    }
+  },
+  {
+    "q": "what is 3+3",
+    "reply": "6",
+    "act": "answer",
+    "decision": {
+      "expected_before": {
+        "kind": "DETAIL",
+        "asked": "Sure \u2014 we can switch to photography. What would you like to start with?",
+        "options": [],
+        "topic": "photography"
+      },
+      "previous_act": "TOPIC_CHANGE",
+      "normalized": "what is 3+3",
+      "mode": "combined",
+      "route": "protected CALCULATION",
+      "expected_after": {
+        "kind": "NONE",
+        "asked": null,
+        "options": [],
+        "topic": "photography"
+      },
+      "final_act": "answer",
+      "decided_by": "J3.j4:calculation"
+    }
+  },
+  {
+    "q": "Can we practice addition?",
+    "reply": "Try this addition practice problem: 8 + 5. What do you get?",
+    "act": "chitchat",
+    "decision": {
+      "expected_before": {
+        "kind": "NONE",
+        "asked": null,
+        "options": []
+      },
+      "previous_act": "NONE",
+      "normalized": "Can we practice addition?",
+      "mode": "combined",
+      "rule_act": "PRACTICE",
+      "classifier": {
+        "label": "PRACTICE",
+        "confidence": 0.9839117882401685,
+        "top3": [
+          {
+            "label": "PRACTICE",
+            "probability": 0.9839117882401685
+          },
+          {
+            "label": "FACT",
+            "probability": 0.013106776454316191
+          },
+          {
+            "label": "DETAIL",
+            "probability": 0.002111066450431123
+          }
+        ]
+      },
+      "selected_act": "PRACTICE",
+      "answered_expected_question": false,
+      "reciprocal": false,
+      "epistemic_class": "conversation_policy",
+      "expected_after": {
+        "kind": "PRACTICE_ANSWER",
+        "asked": "Try this addition practice problem: 8 + 5. What do you get?",
+        "options": [],
+        "topic": "arithmetic practice"
+      },
+      "final_act": "chitchat",
+      "decided_by": "J3.j5:context:practice"
+    }
+  },
+  {
+    "q": "13",
+    "reply": "Correct \u2014 8 + 5 = 13. Want another practice problem?",
+    "act": "chitchat",
+    "decision": {
+      "expected_before": {
+        "kind": "PRACTICE_ANSWER",
+        "asked": "Try this addition practice problem: 8 + 5. What do you get?",
+        "options": [],
+        "topic": "arithmetic practice"
+      },
+      "previous_act": "PRACTICE",
+      "normalized": "13",
+      "mode": "combined",
+      "selected_act": "PRACTICE_ANSWER",
+      "expected_after": {
+        "kind": "PRACTICE_MORE",
+        "asked": "Want another practice problem?",
+        "options": [],
+        "topic": "arithmetic practice"
+      },
+      "final_act": "chitchat",
+      "decided_by": "J3.j5:practice_check"
+    }
+  },
+  {
+    "q": "another one",
+    "reply": "Try this addition practice problem: 6 + 9. What do you get?",
+    "act": "chitchat",
+    "decision": {
+      "expected_before": {
+        "kind": "PRACTICE_MORE",
+        "asked": "Want another practice problem?",
+        "options": [],
+        "topic": "arithmetic practice"
+      },
+      "previous_act": "PRACTICE_ANSWER",
+      "normalized": "another one",
+      "mode": "combined",
+      "rule_act": "PRACTICE",
+      "classifier": {
+        "label": "PRACTICE",
+        "confidence": 0.9999952988016428,
+        "top3": [
+          {
+            "label": "PRACTICE",
+            "probability": 0.9999952988016428
+          },
+          {
+            "label": "PERSONAL",
+            "probability": 1.1105332454185605e-06
+          },
+          {
+            "label": "ACK",
+            "probability": 7.856167176075219e-07
+          }
+        ]
+      },
+      "selected_act": "PRACTICE",
+      "answered_expected_question": true,
+      "reciprocal": false,
+      "epistemic_class": "conversation_policy",
+      "expected_after": {
+        "kind": "PRACTICE_ANSWER",
+        "asked": "Try this addition practice problem: 6 + 9. What do you get?",
+        "options": [],
+        "topic": "arithmetic practice"
+      },
+      "final_act": "chitchat",
+      "decided_by": "J3.j5:context:practice"
+    }
+  },
+  {
+    "q": "When was the Qelvan bridge built?",
+    "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+    "act": "abstain",
+    "decision": {
+      "expected_before": {
+        "kind": "NONE",
+        "asked": null,
+        "options": []
+      },
+      "previous_act": "NONE",
+      "normalized": "When was the Qelvan bridge built?",
+      "mode": "combined",
+      "route": "protected fact/tutor question",
+      "expected_after": {
+        "kind": "TEACH_OR_DECLINE",
+        "asked": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+        "options": [],
+        "topic": null
+      },
+      "final_act": "abstain",
+      "decided_by": "J3.j4:verified_gap"
+    }
+  },
+  {
+    "q": "It was built in 1827.",
+    "reply": "Got it \u2014 I'll remember that Qelvan bridge was built in 1827. I'll keep it as something you told me, not a checked fact.",
+    "act": "learn",
+    "decision": {
+      "expected_before": {
+        "kind": "TEACH_OR_DECLINE",
+        "asked": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+        "options": [],
+        "topic": null
+      },
+      "previous_act": "j4:verified_gap",
+      "normalized": "It was built in 1827.",
+      "mode": "combined",
+      "route": "pending taught answer",
+      "expected_after": {
+        "kind": "NONE",
+        "asked": null,
+        "options": [],
+        "topic": null
+      },
+      "final_act": "learn",
+      "decided_by": "N12.store(user_taught)"
+    }
+  },
+  {
+    "q": "When was the Qelvan bridge built?",
+    "reply": "You told me Qelvan bridge was built in 1827. I haven't checked that against a source.",
+    "act": "answer",
+    "decision": {
+      "expected_before": {
+        "kind": "NONE",
+        "asked": null,
+        "options": [],
+        "topic": null
+      },
+      "previous_act": "n12:learn",
+      "normalized": "When was the Qelvan bridge built?",
+      "mode": "combined",
+      "route": "protected fact/tutor question",
+      "expected_after": {
+        "kind": "NONE",
+        "asked": null,
+        "options": [],
+        "topic": null
+      },
+      "final_act": "answer",
+      "decided_by": "N12.store(direct; N4/N7 overlay cross-check)"
+    }
+  },
+  {
+    "q": "When was the Tarlon tower built?",
+    "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+    "act": "abstain",
+    "decision": {
+      "expected_before": {
+        "kind": "NONE",
+        "asked": null,
+        "options": []
+      },
+      "previous_act": "NONE",
+      "normalized": "When was the Tarlon tower built?",
+      "mode": "combined",
+      "route": "protected fact/tutor question",
+      "expected_after": {
+        "kind": "TEACH_OR_DECLINE",
+        "asked": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+        "options": [],
+        "topic": null
+      },
+      "final_act": "abstain",
+      "decided_by": "J3.j4:verified_gap"
+    }
+  },
+  {
+    "q": "3+3 is 6",
+    "reply": "Yes \u2014 I checked it locally: 3+3 = 6. Your statement matches; no unverified teaching needed.",
+    "act": "chitchat",
+    "decision": {
+      "expected_before": {
+        "kind": "TEACH_OR_DECLINE",
+        "asked": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+        "options": [],
+        "topic": null
+      },
+      "previous_act": "j4:verified_gap",
+      "normalized": "3+3 is 6",
+      "mode": "combined",
+      "route": "protected TEACHING_CALCULATION",
+      "expected_after": {
+        "kind": "NONE",
+        "asked": null,
+        "options": [],
+        "topic": null
+      },
+      "final_act": "chitchat",
+      "decided_by": "J3.j4:verified_math_teach"
+    }
+  },
+  {
+    "q": "I just did",
+    "reply": "You're right \u2014 you did. I checked your earlier calculation: 3+3 = 6. That was verified by local arithmetic, so I won't ask you to teach it again.",
+    "act": "chitchat",
+    "decision": {
+      "expected_before": {
+        "kind": "NONE",
+        "asked": null,
+        "options": [],
+        "topic": null
+      },
+      "previous_act": "j4:verified_math_teach",
+      "normalized": "I just did",
+      "mode": "combined",
+      "route": "protected CONTEXT_REFERENCE",
+      "expected_after": {
+        "kind": "NONE",
+        "asked": null,
+        "options": [],
+        "topic": null
+      },
+      "final_act": "chitchat",
+      "decided_by": "J3.j4:context_reference"
+    }
+  }
+]

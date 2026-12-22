@@ -1,0 +1,17 @@
+{
+ "script_sha256": "5f3beb4880b9bca0d4c157761941cd9fd60dd3a9ab0c2aef03646636be318cae",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "audit_wrapper": true,
+ "extra_skips": [
+  "/jarvis/neuron/frozen/",
+  "/jarvis/neuron/neuron2_audit/"
+ ],
+ "when_et": "2026-11-05T10:56:05.707956-05:00",
+ "prereg": "PREREG.md"
+}

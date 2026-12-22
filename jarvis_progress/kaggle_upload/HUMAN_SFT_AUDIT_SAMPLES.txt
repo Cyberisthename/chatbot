@@ -1,0 +1,582 @@
+{
+  "source": "dolly15k_grounded",
+  "group": "dolly_context:72c23f23a190f3c4d3218ad54089d815fd636be6f8430dfdbea361fb6462be2f",
+  "id": "dolly:13866",
+  "split": "train",
+  "question": "What can a person do in Virtual Reality?",
+  "answer": "A person using virtual reality equipment is able to look around the artificial world, move around in it, and interact with virtual features or items.",
+  "facts": "ly, standard virtual reality systems use either virtual reality headsets or multi-projected environments to generate some realistic images, sounds and other sensations that simulate a user's physical presence in a virtual environment. A person using virtual reality equipment is able to look around the artificial world, move around in it, and interact with virtual features or items. The effect is commonly created by VR headsets consisting of a head-mounted display with a small screen in front of the eyes, but can also be created through specially designed rooms with multiple large screens. Virtual reality typically incorporates auditory a\"",
+  "history": [],
+  "prefix": "FACTS:\nly, standard virtual reality systems use either virtual reality headsets or multi-projected environments to generate some realistic images, sounds and other sensations that simulate a user's physical presence in a virtual environment. A person using virtual reality equipment is able to look around the artificial world, move around in it, and interact with virtual features or items. The effect is commonly created by VR headsets consisting of a head-mounted display with a small screen in front of the eyes, but can also be created through specially designed rooms with multiple large screens. Virtual reality typically incorporates auditory a\"\nUSER:\nWhat can a person do in Virtual Reality?\nJARVIS:\n",
+  "human_target": true,
+  "license": "CC-BY-SA-3.0",
+  "provenance": {
+    "source_file": "databricks-dolly-15k.jsonl",
+    "row": 13866,
+    "category": "closed_qa",
+    "authorship": "human employees instructed not to use generative AI",
+    "support": "verbatim answer is a substring of retained human/Wikipedia context",
+    "context_sha256": "f93c2664bac0decb6874ed26fece19867dc64e2261ca448bdf9e7ed3d9177afe",
+    "wikipedia_attribution": "Wikipedia editors and contributors; https://www.wikipedia.org/"
+  },
+  "target_sha256": "f4e6fe5df8d9a208b111435826491cf83605744d0946a9eee7264ce95d5c037e"
+}
+{
+  "source": "dolly15k_grounded",
+  "group": "dolly_context:6b5c9918ddd99c2629c979bba4a947d22d3440c1e1ac4692492ede87ec9788f7",
+  "id": "dolly:6318",
+  "split": "train",
+  "question": "Extract the awards that Bob Sanders gained throughout his career, and put them in a comma-separated list.",
+  "answer": "NFL Defensive Player of the Year in 2007",
+  "facts": " for eight seasons. He played college football for the Iowa Hawkeyes and was drafted by the Indianapolis Colts in the second round of the 2004 NFL Draft. He was named NFL Defensive Player of the Year in 2007 and also played for the San Diego Chargers in his final season in 2011.\n\nSanders was nicknamed \"The Sandman\" because of his hard hits and tackles, and was also called \"The Eraser\" by former Colts' coach Tony Dungy because of his tendency to erase the mistakes of his teammates. He spent the majority of his career battling injuries, having played more than six games in a single season only twice, in 2005 and 2007.",
+  "history": [],
+  "prefix": "FACTS:\n for eight seasons. He played college football for the Iowa Hawkeyes and was drafted by the Indianapolis Colts in the second round of the 2004 NFL Draft. He was named NFL Defensive Player of the Year in 2007 and also played for the San Diego Chargers in his final season in 2011.\n\nSanders was nicknamed \"The Sandman\" because of his hard hits and tackles, and was also called \"The Eraser\" by former Colts' coach Tony Dungy because of his tendency to erase the mistakes of his teammates. He spent the majority of his career battling injuries, having played more than six games in a single season only twice, in 2005 and 2007.\nUSER:\nExtract the awards that Bob Sanders gained throughout his career, and put them in a comma-separated list.\nJARVIS:\n",
+  "human_target": true,
+  "license": "CC-BY-SA-3.0",
+  "provenance": {
+    "source_file": "databricks-dolly-15k.jsonl",
+    "row": 6318,
+    "category": "information_extraction",
+    "authorship": "human employees instructed not to use generative AI",
+    "support": "verbatim answer is a substring of retained human/Wikipedia context",
+    "context_sha256": "a8a61b7b9b68ff368cfd320f9471690f1dccda29fa9d45713f39a79235129355",
+    "wikipedia_attribution": "Wikipedia editors and contributors; https://www.wikipedia.org/"
+  },
+  "target_sha256": "5400fce4e6d44ba0c0a476342a8a90acaa2448d56777c5d347e0129f26059671"
+}
+{
+  "source": "dolly15k_grounded",
+  "group": "dolly_context:9b02a193764b13ba6aeb9f7df42ccc2e37606101b08cec9b6bdcbace20dc015e",
+  "id": "dolly:12517",
+  "split": "test",
+  "question": "Given this paragraph about material, what is lithophane?",
+  "answer": "A lithophane is a thin plaque of translucent material, normally porcelain, which has been moulded to varying thickness, such that when lit from behind the different thicknesses show as different shades, forming an image.",
+  "facts": "A lithophane is a thin plaque of translucent material, normally porcelain, which has been moulded to varying thickness, such that when lit from behind the different thicknesses show as different shades, forming an image. Only when lit from behind does the image display properly. They were invented in the 19th century and became very popular, typically for lampshades, nightlights, or to be hung on windows. They could also be given stands, to be placed in front of a light source. The longest side of a lithophane is typically between 6 and 10 inches.",
+  "history": [],
+  "prefix": "FACTS:\nA lithophane is a thin plaque of translucent material, normally porcelain, which has been moulded to varying thickness, such that when lit from behind the different thicknesses show as different shades, forming an image. Only when lit from behind does the image display properly. They were invented in the 19th century and became very popular, typically for lampshades, nightlights, or to be hung on windows. They could also be given stands, to be placed in front of a light source. The longest side of a lithophane is typically between 6 and 10 inches.\nUSER:\nGiven this paragraph about material, what is lithophane?\nJARVIS:\n",
+  "human_target": true,
+  "license": "CC-BY-SA-3.0",
+  "provenance": {
+    "source_file": "databricks-dolly-15k.jsonl",
+    "row": 12517,
+    "category": "closed_qa",
+    "authorship": "human employees instructed not to use generative AI",
+    "support": "verbatim answer is a substring of retained human/Wikipedia context",
+    "context_sha256": "cf766f19ab6657933214de2426290df81d3023ec288863beffd4fbff3c9eba41",
+    "wikipedia_attribution": "Wikipedia editors and contributors; https://www.wikipedia.org/"
+  },
+  "target_sha256": "183529b5e781037bbc4768358da67d585037bc58244e4b13c5fea8f64a661afd"
+}
+{
+  "source": "dolly15k_grounded",
+  "group": "dolly_context:41384c4d3cc9453ecf5e21b976ac804ba706cf3149f065ae146525c42e738fe7",
+  "id": "dolly:8207",
+  "split": "train",
+  "question": "What are the two World Championships in one season of Formula One?",
+  "answer": "A points system is used at Grands Prix to determine two annual World Championships: one for the drivers, and one for the constructors (the teams).",
+  "facts": "mula One season consists of a series of races, known as Grands Prix. Grands Prix take place in multiple countries and continents around the world on either purpose-built circuits or closed public roads. A points system is used at Grands Prix to determine two annual World Championships: one for the drivers, and one for the constructors (the teams). Each driver must hold a valid Super Licence, the highest class of racing licence issued by the FIA, and the races must be held on tracks graded \"1\", the highest grade-rating issued by the FIA for tracks.",
+  "history": [],
+  "prefix": "FACTS:\nmula One season consists of a series of races, known as Grands Prix. Grands Prix take place in multiple countries and continents around the world on either purpose-built circuits or closed public roads. A points system is used at Grands Prix to determine two annual World Championships: one for the drivers, and one for the constructors (the teams). Each driver must hold a valid Super Licence, the highest class of racing licence issued by the FIA, and the races must be held on tracks graded \"1\", the highest grade-rating issued by the FIA for tracks.\nUSER:\nWhat are the two World Championships in one season of Formula One?\nJARVIS:\n",
+  "human_target": true,
+  "license": "CC-BY-SA-3.0",
+  "provenance": {
+    "source_file": "databricks-dolly-15k.jsonl",
+    "row": 8207,
+    "category": "information_extraction",
+    "authorship": "human employees instructed not to use generative AI",
+    "support": "verbatim answer is a substring of retained human/Wikipedia context",
+    "context_sha256": "82558a1028938f3b9c36b9c244a152fd907f06e82a03f222c3644e6a2ec57e71",
+    "wikipedia_attribution": "Wikipedia editors and contributors; https://www.wikipedia.org/"
+  },
+  "target_sha256": "817b281f034467309ffafb442f26ee9340b2e49a77743802b662b11bfdb72778"
+}
+{
+  "source": "dolly15k_grounded",
+  "group": "dolly_context:ffab9c1177248d3bef5640cdd3cee7e39c8332980823515924ab5ac86b5b3e00",
+  "id": "dolly:7834",
+  "split": "train",
+  "question": "Given these paragraphs about Multiomics, what is panomics?",
+  "answer": "The American Society of Clinical Oncology (ASCO) defines panomics as referring to \"the interaction of all biological functions within a cell and with other body functions, combining data collected by targeted tests ... and global assays (such as genome sequencing) with other patient-specific information.\"",
+  "facts": " softwares related to multiomic data analysis, as well as more than 99 databases on the topic.\n\nSystems biology approaches are often based upon the use of panomic analysis data. The American Society of Clinical Oncology (ASCO) defines panomics as referring to \"the interaction of all biological functions within a cell and with other body functions, combining data collected by targeted tests ... and global assays (such as genome sequencing) with other patient-specific information.\"\n\nSingle-cell multiomics\nA branch of the field of multiomics is the analysis of multilevel single-cell data, called single-cell multiomics. This approach gives us an unprecedent resolution to look at multilevel transitions in health and disease at the single cell level. An advantage in relation to bulk analysis is to mitigate confounding factors derived from cell to cell variation, allowing the uncovering of heterogeneous tissue architectures.\n\nMethods for parallel single-cell genomic and transcriptomic analysis can be based",
+  "history": [],
+  "prefix": "FACTS:\n softwares related to multiomic data analysis, as well as more than 99 databases on the topic.\n\nSystems biology approaches are often based upon the use of panomic analysis data. The American Society of Clinical Oncology (ASCO) defines panomics as referring to \"the interaction of all biological functions within a cell and with other body functions, combining data collected by targeted tests ... and global assays (such as genome sequencing) with other patient-specific information.\"\n\nSingle-cell multiomics\nA branch of the field of multiomics is the analysis of multilevel single-cell data, called single-cell multiomics. This approach gives us an unprecedent resolution to look at multilevel transitions in health and disease at the single cell level. An advantage in relation to bulk analysis is to mitigate confounding factors derived from cell to cell variation, allowing the uncovering of heterogeneous tissue architectures.\n\nMethods for parallel single-cell genomic and transcriptomic analysis can be based\nUSER:\nGiven these paragraphs about Multiomics, what is panomics?\nJARVIS:\n",
+  "human_target": true,
+  "license": "CC-BY-SA-3.0",
+  "provenance": {
+    "source_file": "databricks-dolly-15k.jsonl",
+    "row": 7834,
+    "category": "closed_qa",
+    "authorship": "human employees instructed not to use generative AI",
+    "support": "verbatim answer is a substring of retained human/Wikipedia context",
+    "context_sha256": "6e9c289e54a5e9245cc91636c384393e06ea5c71ecacd3c423ab004b94efb260",
+    "wikipedia_attribution": "Wikipedia editors and contributors; https://www.wikipedia.org/"
+  },
+  "target_sha256": "823757de1e8df9161b65bf6e07ef61606465fdf15740b7b5a29ca9ab704325ec"
+}
+{
+  "source": "oasst1",
+  "group": "oasst:bcd5e367-892b-413c-8658-362cbadcc033",
+  "id": "59ae963f-50cb-4a77-87b0-6155366389c8",
+  "split": "train",
+  "question": "What are your opinions on Brutus",
+  "answer": "A very honorable friend of mine and close confidante. May we all strive to be like Brutus",
+  "facts": "",
+  "history": [
+    [
+      "prompter",
+      "you will now reply as Julius Caesar, I will ask you questions and you shall reply as Julius Caesar"
+    ],
+    [
+      "assistant",
+      "Ok, What is your question?"
+    ]
+  ],
+  "prefix": "FACTS:\n\nHISTORY:\nUSER: you will now reply as Julius Caesar, I will ask you questions and you shall reply as Julius Caesar\nJARVIS: Ok, What is your question?\nUSER:\nWhat are your opinions on Brutus\nJARVIS:\n",
+  "human_target": true,
+  "license": "Apache-2.0",
+  "provenance": {
+    "source_file": "2023-04-12_oasst_ready.trees.jsonl.gz",
+    "tree": "bcd5e367-892b-413c-8658-362cbadcc033",
+    "human_ancestor_ids": [
+      "bcd5e367-892b-413c-8658-362cbadcc033",
+      "a9222597-76e6-4f06-98da-8a5124dd8d04",
+      "57f113e2-c683-42ac-9c25-f3be150b788d",
+      "59ae963f-50cb-4a77-87b0-6155366389c8"
+    ],
+    "synthetic": false,
+    "model_name": null,
+    "quality": 0.8333333333333334,
+    "rank": null
+  },
+  "target_sha256": "7acc667ce70f847458d92455c2e4fb896f837faaa2bb6f2d737bbaf74790e377"
+}
+{
+  "source": "oasst1",
+  "group": "oasst:1319bbe0-a06d-4319-9533-59d8a323a67d",
+  "id": "f5f2854b-05f3-4c84-ab6f-824448ff140b",
+  "split": "train",
+  "question": "How do I install ffmpeg and add it to my environment variables?",
+  "answer": "On Ubuntu you can run `sudo apt-get install ffmpeg` It should be added to your environment variables automatically",
+  "facts": "",
+  "history": [
+    [
+      "prompter",
+      "How to split a video into images using ffmpeg?"
+    ],
+    [
+      "assistant",
+      "1. To split a video into images using ffmpeg, open a command prompt and navigate to the folder containing the video.\n\n2. Then, type the following command and press Enter:\n\nffmpeg -i <name-of-video-file> -r <frame-rate> <name-of-image-file-%d.jpg>\n\nReplace <name-of-video-file> with the name of the video file, <frame-rate> with the desired frame rate, and <name-of-image-file> with the desired name for the image files.\n\n3. ffmpeg will then split the video into images and save them in the current directory."
+    ]
+  ],
+  "prefix": "FACTS:\n\nHISTORY:\nUSER: How to split a video into images using ffmpeg?\nJARVIS: 1. To split a video into images using ffmpeg, open a command prompt and navigate to the folder containing the video.\n\n2. Then, type the following command and press Enter:\n\nffmpeg -i <name-of-video-file> -r <frame-rate> <name-of-image-file-%d.jpg>\n\nReplace <name-of-video-file> with the name of the video file, <frame-rate> with the desired frame rate, and <name-of-image-file> with the desired name for the image files.\n\n3. ffmpeg will then split the video into images and save them in the current directory.\nUSER:\nHow do I install ffmpeg and add it to my environment variables?\nJARVIS:\n",
+  "human_target": true,
+  "license": "Apache-2.0",
+  "provenance": {
+    "source_file": "2023-04-12_oasst_ready.trees.jsonl.gz",
+    "tree": "1319bbe0-a06d-4319-9533-59d8a323a67d",
+    "human_ancestor_ids": [
+      "1319bbe0-a06d-4319-9533-59d8a323a67d",
+      "92decf2e-e615-40e5-b905-bea37de26a1d",
+      "35f6a4a6-d936-4ce3-9f2e-9179ea84e5ca",
+      "f5f2854b-05f3-4c84-ab6f-824448ff140b"
+    ],
+    "synthetic": false,
+    "model_name": null,
+    "quality": 0.5833333333333334,
+    "rank": 0
+  },
+  "target_sha256": "a9004fba3109ffc41f6fa45e97fe9b5c3a4a4058756a89d558451e1f2331b43f"
+}
+{
+  "source": "oasst1",
+  "group": "oasst:b772ca4f-d5ad-413d-8fe9-55ee23a3413a",
+  "id": "56aa5c9f-8d64-48c9-b538-14f193ee40e1",
+  "split": "val",
+  "question": "Please explain to me in detail what you mean by item 9. - What is fragging?",
+  "answer": "Fragging, in the context of corals, is short for fragmenting, which is a way to propagate corals by cutting them into pieces. During this process, corals spend most of their energy regrowing, so they might not open up until they are complete. This is probably not your issue, unless you acquired the green star polyps from someone who recently fragged them.",
+  "facts": "",
+  "history": [],
+  "prefix": "FACTS:\n\nUSER:\nPlease explain to me in detail what you mean by item 9. - What is fragging?\nJARVIS:\n",
+  "human_target": true,
+  "license": "Apache-2.0",
+  "provenance": {
+    "source_file": "2023-04-12_oasst_ready.trees.jsonl.gz",
+    "tree": "b772ca4f-d5ad-413d-8fe9-55ee23a3413a",
+    "human_ancestor_ids": [
+      "b772ca4f-d5ad-413d-8fe9-55ee23a3413a",
+      "2d58ac3b-62cf-4a29-96d7-3611a327d190",
+      "ad18b26b-1a62-4fee-a411-ec5d8df42bf3",
+      "56aa5c9f-8d64-48c9-b538-14f193ee40e1"
+    ],
+    "synthetic": false,
+    "model_name": null,
+    "quality": 1.0,
+    "rank": 0
+  },
+  "target_sha256": "b55118040c5cf02c22f27732067f87a68492886e6cbad1839da6ffd7c45270cf"
+}
+{
+  "source": "oasst1",
+  "group": "oasst:72b42690-a0b5-4629-8627-80e90cf06a9f",
+  "id": "d7eb7818-f8b1-43c4-8e1f-e8e5953db407",
+  "split": "train",
+  "question": "what is the height of the empire state building",
+  "answer": "381 meters, or 1,250 feet, is the height of the Empire State Building. If you also account for the antenna, it brings up the total height to 443 meters, or 1,454 feet",
+  "facts": "",
+  "history": [],
+  "prefix": "FACTS:\n\nUSER:\nwhat is the height of the empire state building\nJARVIS:\n",
+  "human_target": true,
+  "license": "Apache-2.0",
+  "provenance": {
+    "source_file": "2023-04-12_oasst_ready.trees.jsonl.gz",
+    "tree": "72b42690-a0b5-4629-8627-80e90cf06a9f",
+    "human_ancestor_ids": [
+      "72b42690-a0b5-4629-8627-80e90cf06a9f",
+      "d7eb7818-f8b1-43c4-8e1f-e8e5953db407"
+    ],
+    "synthetic": false,
+    "model_name": null,
+    "quality": 0.5,
+    "rank": 0
+  },
+  "target_sha256": "ebf2fce0caf8e3dcd6bb7c6a9719e0829ad7ad6df9a08e1d1ccb69d364040109"
+}
+{
+  "source": "oasst1",
+  "group": "oasst:9366a8d8-5c4e-412f-826f-924df3d2b307",
+  "id": "84790345-3c4f-4a01-86b7-072cf7c5419e",
+  "split": "train",
+  "question": "What is the number for emergency services in Zimbabwe?",
+  "answer": "As of my last knowledge, the emergency numbers in Zimbabwe are as follows:\n\nPolice: 995\nAmbulance: 994\nFire Brigade: 993\n\nPlease note that this information may have changed since then. It's always a good idea to confirm the current emergency numbers when you're in a new location or country.",
+  "facts": "",
+  "history": [
+    [
+      "prompter",
+      "I have a child that is around 1 1/2 years old, since two days it started breathing heavily and coughing. It has no fewer yet. What could it be and when should I go to the child doctor with her?"
+    ],
+    [
+      "assistant",
+      "Your child may be experiencing respiratory distress, which can be caused by a variety of factors, such as a viral infection, allergies, or asthma. It would be best to take your child to see a pediatrician or child doctor as soon as possible, especially if their condition worsens or they develop additional symptoms such as fever, difficulty breathing, or a change in their behavior."
+    ]
+  ],
+  "prefix": "FACTS:\n\nHISTORY:\nUSER: I have a child that is around 1 1/2 years old, since two days it started breathing heavily and coughing. It has no fewer yet. What could it be and when should I go to the child doctor with her?\nJARVIS: Your child may be experiencing respiratory distress, which can be caused by a variety of factors, such as a viral infection, allergies, or asthma. It would be best to take your child to see a pediatrician or child doctor as soon as possible, especially if their condition worsens or they develop additional symptoms such as fever, difficulty breathing, or a change in their behavior.\nUSER:\nWhat is the number for emergency services in Zimbabwe?\nJARVIS:\n",
+  "human_target": true,
+  "license": "Apache-2.0",
+  "provenance": {
+    "source_file": "2023-04-12_oasst_ready.trees.jsonl.gz",
+    "tree": "9366a8d8-5c4e-412f-826f-924df3d2b307",
+    "human_ancestor_ids": [
+      "9366a8d8-5c4e-412f-826f-924df3d2b307",
+      "9a0f1850-52a8-469c-9704-891ae65a2438",
+      "9e998650-79f7-4cce-a90e-b76660003917",
+      "84790345-3c4f-4a01-86b7-072cf7c5419e"
+    ],
+    "synthetic": false,
+    "model_name": null,
+    "quality": 0.5833333333333334,
+    "rank": 0
+  },
+  "target_sha256": "99b14d2ee9aa8e01ddc211ac751afcaf89bddc242cb8d8a56b479cb7901eef3b"
+}
+{
+  "source": "squad2_grounded",
+  "group": "squad_article:Sumer",
+  "id": "squad:5730af512461fd1900a9cf8f",
+  "split": "train",
+  "question": "Who were a non-Semitic caucasoid people?",
+  "answer": "The Sumerians",
+  "facts": "The Sumerians were a non-Semitic caucasoid people, and spoke a language isolate; a number of linguists believed they could detect a substrate language beneath Sumerian, because names of some of Sumer's major cities are not Sumerian, revealing influences of earlier inhabitants. However, the archaeological record shows clear uninterrupted cultural continuity from the time of the early Ubaid period (5300 – 4700 BC C-14) settlements in southern Mesopotamia. The Sumerian people who settled here farmed the lands in this region that were made fertile by silt deposited by the Tigris and the Euphrates rivers.",
+  "history": [],
+  "prefix": "FACTS:\nThe Sumerians were a non-Semitic caucasoid people, and spoke a language isolate; a number of linguists believed they could detect a substrate language beneath Sumerian, because names of some of Sumer's major cities are not Sumerian, revealing influences of earlier inhabitants. However, the archaeological record shows clear uninterrupted cultural continuity from the time of the early Ubaid period (5300 – 4700 BC C-14) settlements in southern Mesopotamia. The Sumerian people who settled here farmed the lands in this region that were made fertile by silt deposited by the Tigris and the Euphrates rivers.\nUSER:\nWho were a non-Semitic caucasoid people?\nJARVIS:\n",
+  "human_target": true,
+  "license": "CC-BY-SA-4.0",
+  "provenance": {
+    "source_file": "train-v2.0.json",
+    "question_id": "5730af512461fd1900a9cf8f",
+    "article_title": "Sumer",
+    "wikipedia_attribution": "https://en.wikipedia.org/wiki/Sumer",
+    "authorship": "human question and annotated extractive answer",
+    "support": "verbatim human answer span retained in FACTS"
+  },
+  "target_sha256": "93e7823355de118d58fab25ba11369f195d4b47108d73f17796b2b891286009a"
+}
+{
+  "source": "squad2_grounded",
+  "group": "squad_article:Somalis",
+  "id": "squad:56faea72f34c681400b0c18e",
+  "split": "train",
+  "question": "Who devised the Somali flag?",
+  "answer": "Mohammed Awale Liban",
+  "facts": "The Somali flag is an ethnic flag conceived to represent ethnic Somalis. It was created in 1954 by the Somali scholar Mohammed Awale Liban, after he had been selected by the labour trade union of the Trust Territory of Somalia to come up with a design. Upon independence in 1960, the flag was adopted as the national flag of the nascent Somali Republic. The five-pointed Star of Unity in the flag's center represents the Somali ethnic group inhabiting the five territories in Greater Somalia.",
+  "history": [],
+  "prefix": "FACTS:\nThe Somali flag is an ethnic flag conceived to represent ethnic Somalis. It was created in 1954 by the Somali scholar Mohammed Awale Liban, after he had been selected by the labour trade union of the Trust Territory of Somalia to come up with a design. Upon independence in 1960, the flag was adopted as the national flag of the nascent Somali Republic. The five-pointed Star of Unity in the flag's center represents the Somali ethnic group inhabiting the five territories in Greater Somalia.\nUSER:\nWho devised the Somali flag?\nJARVIS:\n",
+  "human_target": true,
+  "license": "CC-BY-SA-4.0",
+  "provenance": {
+    "source_file": "train-v2.0.json",
+    "question_id": "56faea72f34c681400b0c18e",
+    "article_title": "Somalis",
+    "wikipedia_attribution": "https://en.wikipedia.org/wiki/Somalis",
+    "authorship": "human question and annotated extractive answer",
+    "support": "verbatim human answer span retained in FACTS"
+  },
+  "target_sha256": "fd1e04daf3fc19b32bf00ab87091076e65cd77487593e781eef0883102ecf7d3"
+}
+{
+  "source": "squad2_grounded",
+  "group": "squad_article:Jews",
+  "id": "squad:572674a0f1498d1400e8e029",
+  "split": "train",
+  "question": "Ebreo is an Italian word derivation of what word?",
+  "answer": "Hebrew",
+  "facts": "e, \"juif\" in French, \"jøde\" in Danish and Norwegian, \"judío\" in Spanish, \"jood\" in Dutch, etc., but derivations of the word \"Hebrew\" are also in use to describe a Jew, e.g., in Italian (Ebreo), in Persian (\"Ebri/Ebrani\" (Persian: عبری/عبرانی‎‎)) and Russian (Еврей, Yevrey). The German word \"Jude\" is pronounced [ˈjuːdə], the corresponding adjective \"jüdisch\" [ˈjyːdɪʃ] (Jewish) is the origin of the word \"Yiddish\". (See Jewish ethnonyms for a full overview.)",
+  "history": [],
+  "prefix": "FACTS:\ne, \"juif\" in French, \"jøde\" in Danish and Norwegian, \"judío\" in Spanish, \"jood\" in Dutch, etc., but derivations of the word \"Hebrew\" are also in use to describe a Jew, e.g., in Italian (Ebreo), in Persian (\"Ebri/Ebrani\" (Persian: عبری/عبرانی‎‎)) and Russian (Еврей, Yevrey). The German word \"Jude\" is pronounced [ˈjuːdə], the corresponding adjective \"jüdisch\" [ˈjyːdɪʃ] (Jewish) is the origin of the word \"Yiddish\". (See Jewish ethnonyms for a full overview.)\nUSER:\nEbreo is an Italian word derivation of what word?\nJARVIS:\n",
+  "human_target": true,
+  "license": "CC-BY-SA-4.0",
+  "provenance": {
+    "source_file": "train-v2.0.json",
+    "question_id": "572674a0f1498d1400e8e029",
+    "article_title": "Jews",
+    "wikipedia_attribution": "https://en.wikipedia.org/wiki/Jews",
+    "authorship": "human question and annotated extractive answer",
+    "support": "verbatim human answer span retained in FACTS"
+  },
+  "target_sha256": "33e00df2aac325324fabf87b73ad74dba6e566d33a88445f0f7b221cdd49b94c"
+}
+{
+  "source": "squad2_grounded",
+  "group": "squad_article:John_Kerry",
+  "id": "squad:572aaad4f75d5e190021fc1a",
+  "split": "train",
+  "question": "What was Kerry doing when he was wounded on Mar 13, 1969?",
+  "answer": "blowing up a rice bunker",
+  "facts": " advisors for a raid on a Vietcong camp located on the Rach Dong Cung canal. Earlier in the day, Kerry received a slight shrapnel wound in the buttocks from blowing up a rice bunker. Debarking some but not all of the passengers at a small village, the boats approached a fishing weir; one group of boats went around to the left of the weir, hugging the shore, and a group with Kerry's PCF-94 boat went around to the right, along the shoreline. A mine was detonated directly beneath the lead boat, PCF-3, as it crossed the weir to the left, lifting PCF-3 \"about 2-3 ft out of water\".",
+  "history": [],
+  "prefix": "FACTS:\n advisors for a raid on a Vietcong camp located on the Rach Dong Cung canal. Earlier in the day, Kerry received a slight shrapnel wound in the buttocks from blowing up a rice bunker. Debarking some but not all of the passengers at a small village, the boats approached a fishing weir; one group of boats went around to the left of the weir, hugging the shore, and a group with Kerry's PCF-94 boat went around to the right, along the shoreline. A mine was detonated directly beneath the lead boat, PCF-3, as it crossed the weir to the left, lifting PCF-3 \"about 2-3 ft out of water\".\nUSER:\nWhat was Kerry doing when he was wounded on Mar 13, 1969?\nJARVIS:\n",
+  "human_target": true,
+  "license": "CC-BY-SA-4.0",
+  "provenance": {
+    "source_file": "train-v2.0.json",
+    "question_id": "572aaad4f75d5e190021fc1a",
+    "article_title": "John_Kerry",
+    "wikipedia_attribution": "https://en.wikipedia.org/wiki/John_Kerry",
+    "authorship": "human question and annotated extractive answer",
+    "support": "verbatim human answer span retained in FACTS"
+  },
+  "target_sha256": "f5dbbdc59d429be08e2648fae0b483d9e8acbdf1b5f4bbd008b5f000e27df930"
+}
+{
+  "source": "squad2_grounded",
+  "group": "squad_article:Frédéric_Chopin",
+  "id": "squad:56cfec4b234ae51400d9c0cd",
+  "split": "train",
+  "question": "Who sculpted Chopin's tombstone?",
+  "answer": "Clésinger",
+  "facts": "Chopin's tombstone, featuring the muse of music, Euterpe, weeping over a broken lyre, was designed and sculpted by Clésinger. The expenses of the funeral and monument, amounting to 5,000 francs, were covered by Jane Stirling, who also paid for the return of the composer's sister Ludwika to Warsaw. Ludwika took Chopin's heart in an urn, preserved in alcohol, back to Poland in 1850.[n 9] She also took a collection of two hundred letters from Sand to Chopin; after 1851 these were returned to Sand, who seems to have destroyed them.",
+  "history": [],
+  "prefix": "FACTS:\nChopin's tombstone, featuring the muse of music, Euterpe, weeping over a broken lyre, was designed and sculpted by Clésinger. The expenses of the funeral and monument, amounting to 5,000 francs, were covered by Jane Stirling, who also paid for the return of the composer's sister Ludwika to Warsaw. Ludwika took Chopin's heart in an urn, preserved in alcohol, back to Poland in 1850.[n 9] She also took a collection of two hundred letters from Sand to Chopin; after 1851 these were returned to Sand, who seems to have destroyed them.\nUSER:\nWho sculpted Chopin's tombstone?\nJARVIS:\n",
+  "human_target": true,
+  "license": "CC-BY-SA-4.0",
+  "provenance": {
+    "source_file": "train-v2.0.json",
+    "question_id": "56cfec4b234ae51400d9c0cd",
+    "article_title": "Frédéric_Chopin",
+    "wikipedia_attribution": "https://en.wikipedia.org/wiki/Frédéric_Chopin",
+    "authorship": "human question and annotated extractive answer",
+    "support": "verbatim human answer span retained in FACTS"
+  },
+  "target_sha256": "4c21bc45c5fa6ae899ef4ffb5d98885f54df843114785665b8e8e764b4e60578"
+}
+{
+  "source": "taskmaster1_self",
+  "group": "tm:dlg-65bb9305-01a0-49c9-b23e-e906db56c121",
+  "id": "dlg-65bb9305-01a0-49c9-b23e-e906db56c121:1",
+  "split": "train",
+  "question": "Hi wanna order from Starbucks",
+  "answer": "what would you like?",
+  "facts": "",
+  "history": [],
+  "prefix": "FACTS:\n\nUSER:\nHi wanna order from Starbucks\nJARVIS:\n",
+  "human_target": true,
+  "license": "CC-BY-4.0",
+  "provenance": {
+    "source_file": "TM-1-2019/self-dialogs.json",
+    "conversation_id": "dlg-65bb9305-01a0-49c9-b23e-e906db56c121",
+    "assistant_index": 1,
+    "authorship": "2019 human crowdworker wrote both roles"
+  },
+  "target_sha256": "b31588c00ba11b2bad1e4205ccabc2f229da8ec245370cfdfe0cce8baa3e60aa"
+}
+{
+  "source": "taskmaster1_self",
+  "group": "tm:dlg-944446ed-908a-41ff-a27b-7241194c4002",
+  "id": "dlg-944446ed-908a-41ff-a27b-7241194c4002:7",
+  "split": "train",
+  "question": "yes, and 3 packets of sugar and milk",
+  "answer": "Is there a specific type of milk you want?",
+  "facts": "",
+  "history": [
+    [
+      "USER",
+      "Hello, I would like to order a Caffè Americano"
+    ],
+    [
+      "ASSISTANT",
+      "Okay, and where will you be picking this up at?"
+    ],
+    [
+      "USER",
+      "Starbucks, 1748 Pacific Ave, Tacoma, WA 98402"
+    ],
+    [
+      "ASSISTANT",
+      "What size would you like it?"
+    ],
+    [
+      "USER",
+      "Tall"
+    ],
+    [
+      "ASSISTANT",
+      "would you like to add anything to it"
+    ]
+  ],
+  "prefix": "FACTS:\n\nHISTORY:\nUSER: Hello, I would like to order a Caffè Americano\nJARVIS: Okay, and where will you be picking this up at?\nUSER: Starbucks, 1748 Pacific Ave, Tacoma, WA 98402\nJARVIS: What size would you like it?\nUSER: Tall\nJARVIS: would you like to add anything to it\nUSER:\nyes, and 3 packets of sugar and milk\nJARVIS:\n",
+  "human_target": true,
+  "license": "CC-BY-4.0",
+  "provenance": {
+    "source_file": "TM-1-2019/self-dialogs.json",
+    "conversation_id": "dlg-944446ed-908a-41ff-a27b-7241194c4002",
+    "assistant_index": 7,
+    "authorship": "2019 human crowdworker wrote both roles"
+  },
+  "target_sha256": "6dfeaa465a9582d1eee65aab250d38bf42357efe229d552f4024505b84a70f57"
+}
+{
+  "source": "taskmaster1_self",
+  "group": "tm:dlg-9e65d564-6c56-43c1-95b6-908119fba488",
+  "id": "dlg-9e65d564-6c56-43c1-95b6-908119fba488:9",
+  "split": "train",
+  "question": "Yes that is correct.",
+  "answer": "Ok, for show times tonight I can schedule 7:10 pm or 10 pm.",
+  "facts": "",
+  "history": [
+    [
+      "USER",
+      "Perfect! My friends in from out of town and I want to take her to go see it."
+    ],
+    [
+      "ASSISTANT",
+      "OK. That sounds fun!"
+    ],
+    [
+      "USER",
+      "Can you check the Regal Point Theatres in Orlando?"
+    ],
+    [
+      "ASSISTANT",
+      "I can. I do show it is playing at Regal Point Theatres this evening."
+    ],
+    [
+      "USER",
+      "We would like to see it 4D any time after 6pm."
+    ],
+    [
+      "ASSISTANT",
+      "Ok, and it will just be for 2 tickets?"
+    ]
+  ],
+  "prefix": "FACTS:\n\nHISTORY:\nUSER: Perfect! My friends in from out of town and I want to take her to go see it.\nJARVIS: OK. That sounds fun!\nUSER: Can you check the Regal Point Theatres in Orlando?\nJARVIS: I can. I do show it is playing at Regal Point Theatres this evening.\nUSER: We would like to see it 4D any time after 6pm.\nJARVIS: Ok, and it will just be for 2 tickets?\nUSER:\nYes that is correct.\nJARVIS:\n",
+  "human_target": true,
+  "license": "CC-BY-4.0",
+  "provenance": {
+    "source_file": "TM-1-2019/self-dialogs.json",
+    "conversation_id": "dlg-9e65d564-6c56-43c1-95b6-908119fba488",
+    "assistant_index": 9,
+    "authorship": "2019 human crowdworker wrote both roles"
+  },
+  "target_sha256": "72c68df1a8a0e7de3b258f062ed1305b53ba3a99ea258d0d7be5c4a1ce4a81c0"
+}
+{
+  "source": "taskmaster1_self",
+  "group": "tm:dlg-33c7c683-74ce-4e0e-a8c0-00f9f42f1d82",
+  "id": "dlg-33c7c683-74ce-4e0e-a8c0-00f9f42f1d82:11",
+  "split": "train",
+  "question": "Yes, that's it!",
+  "answer": "What size would you like?",
+  "facts": "",
+  "history": [
+    [
+      "USER",
+      "The one in Red Mill Commons 1169 Nimmo Parkway in Virginia Beach."
+    ],
+    [
+      "ASSISTANT",
+      "Great, I know that one.  What would you like?"
+    ],
+    [
+      "USER",
+      "Can you do the online ordering so it's ready to pick up when you get there?"
+    ],
+    [
+      "ASSISTANT",
+      "No problem! I use online ordering a lot."
+    ],
+    [
+      "USER",
+      "Perfect. I liked that new drink I had last week. Do you remember the name of it?"
+    ],
+    [
+      "ASSISTANT",
+      "The Cordusio?"
+    ]
+  ],
+  "prefix": "FACTS:\n\nHISTORY:\nUSER: The one in Red Mill Commons 1169 Nimmo Parkway in Virginia Beach.\nJARVIS: Great, I know that one.  What would you like?\nUSER: Can you do the online ordering so it's ready to pick up when you get there?\nJARVIS: No problem! I use online ordering a lot.\nUSER: Perfect. I liked that new drink I had last week. Do you remember the name of it?\nJARVIS: The Cordusio?\nUSER:\nYes, that's it!\nJARVIS:\n",
+  "human_target": true,
+  "license": "CC-BY-4.0",
+  "provenance": {
+    "source_file": "TM-1-2019/self-dialogs.json",
+    "conversation_id": "dlg-33c7c683-74ce-4e0e-a8c0-00f9f42f1d82",
+    "assistant_index": 11,
+    "authorship": "2019 human crowdworker wrote both roles"
+  },
+  "target_sha256": "42135808815706a130b9bdb94c950a10ac0cbfcdc10686cd54128a7649e27ece"
+}
+{
+  "source": "taskmaster1_self",
+  "group": "tm:dlg-6f70ebe6-f395-4c93-8169-8604910fbffa",
+  "id": "dlg-6f70ebe6-f395-4c93-8169-8604910fbffa:5",
+  "split": "train",
+  "question": "Make it a Grande",
+  "answer": "What kind of milk do you want in it?",
+  "facts": "",
+  "history": [
+    [
+      "USER",
+      "I'd like a cafe mocha"
+    ],
+    [
+      "ASSISTANT",
+      "Which Starbucks store do you want to order from?"
+    ],
+    [
+      "USER",
+      "The one in Augusta Mall"
+    ],
+    [
+      "ASSISTANT",
+      "What size cafe mocha?"
+    ]
+  ],
+  "prefix": "FACTS:\n\nHISTORY:\nUSER: I'd like a cafe mocha\nJARVIS: Which Starbucks store do you want to order from?\nUSER: The one in Augusta Mall\nJARVIS: What size cafe mocha?\nUSER:\nMake it a Grande\nJARVIS:\n",
+  "human_target": true,
+  "license": "CC-BY-4.0",
+  "provenance": {
+    "source_file": "TM-1-2019/self-dialogs.json",
+    "conversation_id": "dlg-6f70ebe6-f395-4c93-8169-8604910fbffa",
+    "assistant_index": 5,
+    "authorship": "2019 human crowdworker wrote both roles"
+  },
+  "target_sha256": "d994c94766d9424d5582d99a79b4138af0ca70f3ecb6f4229e978b79e6485bb0"
+}

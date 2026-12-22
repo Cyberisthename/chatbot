@@ -1,0 +1,51 @@
+{
+  "seed": 20261109,
+  "temperatures": [
+    0.7,
+    1.0
+  ],
+  "top_k": 40,
+  "max_new_tokens": 48,
+  "prompts": [
+    [
+      "continuation_story",
+      "Once upon a time, a young student found a mysterious book."
+    ],
+    [
+      "continuation_world",
+      "The Earth orbits the Sun, and the Moon"
+    ],
+    [
+      "chat_hi",
+      "User: hi\nJARVIS:"
+    ],
+    [
+      "chat_followup",
+      "User: hi\nJARVIS: Hey! How is your day going?\nUser: good you\nJARVIS:"
+    ],
+    [
+      "chat_how_are_you",
+      "User: how are you?\nJARVIS:"
+    ],
+    [
+      "fact",
+      "Question: What is the capital of France?\nAnswer:"
+    ],
+    [
+      "science",
+      "Question: What organ pumps blood around the human body?\nAnswer:"
+    ],
+    [
+      "emotion",
+      "User: im tired after school\nJARVIS:"
+    ],
+    [
+      "grounded_voice",
+      "Fact: Humans breathe oxygen.\nUser: What gas do humans breathe?\nJARVIS:"
+    ],
+    [
+      "math",
+      "User: whats 3+3\nJARVIS:"
+    ]
+  ]
+}

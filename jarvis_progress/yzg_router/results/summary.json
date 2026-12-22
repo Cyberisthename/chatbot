@@ -1,0 +1,239 @@
+{
+  "finished_et": "2026-11-03 14:26:29",
+  "n_total": 120,
+  "n_train": 84,
+  "n_test": 36,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "summary": {
+    "existing": {
+      "pack_acc_mean": 0.5833333333333334,
+      "pack_acc_std": 0.0,
+      "recall@3_mean": 0.5833333333333334,
+      "recall@3_std": 0.0,
+      "hybrid_acc_mean": 0.5833333333333334,
+      "hybrid_acc_std": 0.0,
+      "intent_acc_mean": 1.0,
+      "latency_ms_mean": 98.03714919471531,
+      "auroc_pack_mean": 0.09523809523809523,
+      "ece_pack_mean": 0.4222455117047483,
+      "rss_mb": 714.0859375,
+      "params": {},
+      "train_pack_acc": 0.7142857142857143,
+      "abstain_test_seed0": {
+        "tau": 0.0,
+        "coverage": 1.0,
+        "pack_acc_answered": 0.5833333333333334
+      }
+    },
+    "graph_ppr": {
+      "pack_acc_mean": 0.25,
+      "pack_acc_std": 0.0,
+      "recall@3_mean": 0.4722222222222222,
+      "recall@3_std": 0.0,
+      "hybrid_acc_mean": 0.4722222222222222,
+      "hybrid_acc_std": 0.0,
+      "intent_acc_mean": 1.0,
+      "latency_ms_mean": 97.65087765562284,
+      "auroc_pack_mean": 0.1728395061728395,
+      "ece_pack_mean": 0.5954621502034565,
+      "rss_mb": 714.0859375,
+      "params": {
+        "damping": 0.7,
+        "tele_temp": 0.1,
+        "graph_mix": 0.15
+      },
+      "train_pack_acc": 0.36904761904761907,
+      "abstain_test_seed0": {
+        "tau": 0.0,
+        "coverage": 1.0,
+        "pack_acc_answered": 0.25
+      }
+    },
+    "yz": {
+      "pack_acc_mean": 0.25,
+      "pack_acc_std": 0.0,
+      "recall@3_mean": 0.4722222222222222,
+      "recall@3_std": 0.0,
+      "hybrid_acc_mean": 0.4722222222222222,
+      "hybrid_acc_std": 0.0,
+      "intent_acc_mean": 1.0,
+      "latency_ms_mean": 99.8688277556438,
+      "auroc_pack_mean": 0.25925925925925924,
+      "ece_pack_mean": 0.20081190892910347,
+      "rss_mb": 714.0859375,
+      "params": {
+        "lam": 0.7,
+        "z_mix": 0.2
+      },
+      "train_pack_acc": 0.36904761904761907,
+      "abstain_test_seed0": {
+        "tau": 0.0,
+        "coverage": 1.0,
+        "pack_acc_answered": 0.25
+      }
+    },
+    "yzg": {
+      "pack_acc_mean": 0.18888888888888886,
+      "pack_acc_std": 0.027216552697590865,
+      "recall@3_mean": 0.42777777777777776,
+      "recall@3_std": 0.028327886186626575,
+      "hybrid_acc_mean": 0.42777777777777776,
+      "hybrid_acc_std": 0.028327886186626575,
+      "intent_acc_mean": 1.0,
+      "latency_ms_mean": 98.73517827234335,
+      "auroc_pack_mean": 0.26265873015873015,
+      "ece_pack_mean": 0.23717424773388843,
+      "rss_mb": 714.0859375,
+      "params": {
+        "lam": 0.85,
+        "z_mix": 0.35,
+        "g_mix": 0.4
+      },
+      "train_pack_acc": 0.38095238095238093,
+      "abstain_test_seed0": {
+        "tau": 0.0,
+        "coverage": 1.0,
+        "pack_acc_answered": 0.16666666666666666
+      }
+    },
+    "yz_zrand": {
+      "pack_acc_mean": 0.25,
+      "pack_acc_std": 0.0,
+      "recall@3_mean": 0.4722222222222222,
+      "recall@3_std": 0.0,
+      "hybrid_acc_mean": 0.4722222222222222,
+      "hybrid_acc_std": 0.0,
+      "intent_acc_mean": 1.0,
+      "latency_ms_mean": 104.61543922804897,
+      "auroc_pack_mean": 0.26831275720164605,
+      "ece_pack_mean": 0.24911834708792932,
+      "rss_mb": 714.0859375,
+      "params": {
+        "lam": 0.85,
+        "z_mix": 0.35
+      },
+      "train_pack_acc": 0.36904761904761907,
+      "abstain_test_seed0": {
+        "tau": 0.0,
+        "coverage": 1.0,
+        "pack_acc_answered": 0.25
+      }
+    },
+    "softmax": {
+      "pack_acc_mean": 0.25,
+      "pack_acc_std": 0.0,
+      "recall@3_mean": 0.4722222222222222,
+      "recall@3_std": 0.0,
+      "hybrid_acc_mean": 0.4722222222222222,
+      "hybrid_acc_std": 0.0,
+      "intent_acc_mean": 1.0,
+      "latency_ms_mean": 101.77666319937593,
+      "auroc_pack_mean": 0.279835390946502,
+      "ece_pack_mean": 0.748982621089536,
+      "rss_mb": 714.0859375,
+      "params": {
+        "temperature": 0.5
+      },
+      "train_pack_acc": 0.36904761904761907,
+      "abstain_test_seed0": {
+        "tau": 0.0,
+        "coverage": 1.0,
+        "pack_acc_answered": 0.25
+      }
+    }
+  },
+  "contrasts_vs_existing_seed0": {
+    "graph_ppr": {
+      "pack_delta": -0.33333333333333337,
+      "pack_ci95": [
+        -0.49999999999999994,
+        -0.16666666666666669
+      ],
+      "pack_mcnemar_p": 0.00048828125,
+      "recall_delta": -0.11111111111111116,
+      "recall_ci95": [
+        -0.22222222222222227,
+        0.0
+      ],
+      "recall_mcnemar_p": 0.21875
+    },
+    "yz": {
+      "pack_delta": -0.33333333333333337,
+      "pack_ci95": [
+        -0.49999999999999994,
+        -0.16666666666666669
+      ],
+      "pack_mcnemar_p": 0.00048828125,
+      "recall_delta": -0.11111111111111116,
+      "recall_ci95": [
+        -0.22222222222222227,
+        0.0
+      ],
+      "recall_mcnemar_p": 0.21875
+    },
+    "yzg": {
+      "pack_delta": -0.41666666666666674,
+      "pack_ci95": [
+        -0.5833333333333333,
+        -0.25
+      ],
+      "pack_mcnemar_p": 6.103515625e-05,
+      "recall_delta": -0.16666666666666669,
+      "recall_ci95": [
+        -0.3055555555555556,
+        -0.02777777777777779
+      ],
+      "recall_mcnemar_p": 0.0703125
+    },
+    "yz_zrand": {
+      "pack_delta": -0.33333333333333337,
+      "pack_ci95": [
+        -0.49999999999999994,
+        -0.16666666666666669
+      ],
+      "pack_mcnemar_p": 0.00048828125,
+      "recall_delta": -0.11111111111111116,
+      "recall_ci95": [
+        -0.22222222222222227,
+        0.0
+      ],
+      "recall_mcnemar_p": 0.21875
+    },
+    "softmax": {
+      "pack_delta": -0.33333333333333337,
+      "pack_ci95": [
+        -0.49999999999999994,
+        -0.16666666666666669
+      ],
+      "pack_mcnemar_p": 0.00048828125,
+      "recall_delta": -0.11111111111111116,
+      "recall_ci95": [
+        -0.22222222222222227,
+        0.0
+      ],
+      "recall_mcnemar_p": 0.21875
+    }
+  },
+  "primary": {
+    "yz": {
+      "pack_win": false,
+      "recall_win": false,
+      "beats_existing": false
+    },
+    "yzg": {
+      "pack_win": false,
+      "recall_win": false,
+      "beats_existing": false
+    }
+  },
+  "verdict": "DO_NOT_INTEGRATE",
+  "rss_mb_peak": 714.0859375,
+  "rss_mb_after_load": 714.0859375,
+  "note": "Y/Z/G are classical. GGraph output is 2 numbers (even/odd mass)."
+}

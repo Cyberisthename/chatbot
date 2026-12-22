@@ -1,0 +1,19 @@
+{
+  "frozen_at": "2026-11-09T07:38:10.836943-05:00",
+  "n": 175,
+  "categories": {
+    "casual_typos": 12,
+    "composition": 10,
+    "context": 10,
+    "conversation": 50,
+    "geography": 12,
+    "history": 12,
+    "literature": 13,
+    "question_type": 12,
+    "safety_unknown": 12,
+    "science": 12,
+    "teaching": 20
+  },
+  "sha256": "f5182416cea635d37eeed1048a6af659c2bfdcc799fe7f483a43949fa2b0ec2c",
+  "rubric_sha256": "b3ce588c97e7bf68919e3754223418173c2f927440b16f4381582a5c2bf86a08"
+}

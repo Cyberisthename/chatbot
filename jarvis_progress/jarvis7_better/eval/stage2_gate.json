@@ -1,0 +1,28 @@
+{
+  "pass": false,
+  "reason": "p95 HTTP 809.61ms exceeds frozen <=700ms limit, despite correctness and both CWR measures improving. Library remains OFF; no post-hoc patch/rerun.",
+  "baseline": {
+    "turns": 82,
+    "correct": 29,
+    "outside_correct": 6,
+    "outside_n": 58,
+    "factual_answered": 24,
+    "factual_wrong": 6,
+    "cwr_all": 0.07317073170731707,
+    "cwr_answered": 0.25,
+    "p95_ms": 795.112109000911,
+    "p50_ms": 306.0321519988065
+  },
+  "candidate": {
+    "turns": 82,
+    "correct": 74,
+    "outside_correct": 51,
+    "outside_n": 58,
+    "factual_answered": 66,
+    "factual_wrong": 3,
+    "cwr_all": 0.036585365853658534,
+    "cwr_answered": 0.045454545454545456,
+    "p95_ms": 809.6097550005652,
+    "p50_ms": 78.53160699960426
+  }
+}
