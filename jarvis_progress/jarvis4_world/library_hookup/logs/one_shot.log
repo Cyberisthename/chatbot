@@ -1,0 +1,4 @@
+J4-live-config {"n": 150, "correct": 51, "accuracy": 0.34, "eligible": 143, "answered": 35, "coverage": 0.24475524475524477, "cw": 8, "cwr_answered": 0.22857142857142856, "cwr_overall": 0.055944055944055944, "cw_all_turns": 0.05333333333333334, "median_ms": 229.90088199912861, "p95_ms": 803.4559490006359}
+normal {"n": 150, "correct": 107, "accuracy": 0.7133333333333334, "eligible": 143, "answered": 91, "coverage": 0.6363636363636364, "cw": 11, "cwr_answered": 0.12087912087912088, "cwr_overall": 0.07692307692307693, "cw_all_turns": 0.07333333333333333, "median_ms": 45.94074200031173, "p95_ms": 747.9698499992082}
+strict {"n": 150, "correct": 107, "accuracy": 0.7133333333333334, "eligible": 143, "answered": 91, "coverage": 0.6363636363636364, "cw": 11, "cwr_answered": 0.12087912087912088, "cwr_overall": 0.07692307692307693, "cw_all_turns": 0.07333333333333333, "median_ms": 44.77540200059593, "p95_ms": 719.150418000936}
+SELECTED None

@@ -1,0 +1,68 @@
+OASST {'oasst1:length': 4179, 'oasst:quality_or_rank': 16272, 'oasst:excluded_nonhuman_or_unknown_ancestor': 7824, 'oasst1:kept': 3087, 'oasst1:safety_or_false_action': 691, 'oasst1:tokenizer_lossy': 9, 'oasst1:duplicate': 1}
+TASKMASTER {'oasst1:length': 4179, 'oasst:quality_or_rank': 16272, 'oasst:excluded_nonhuman_or_unknown_ancestor': 7824, 'oasst1:kept': 3087, 'oasst1:safety_or_false_action': 691, 'oasst1:tokenizer_lossy': 9, 'oasst1:duplicate': 1, 'taskmaster1_self:kept': 66039, 'taskmaster1_self:safety_or_false_action': 4279, 'taskmaster1_self:length': 21, 'taskmaster1_self:duplicate': 1411}
+{
+  "splits": {
+    "train": {
+      "examples": 12977,
+      "input_tokens_real": 2070572,
+      "input_tokens_padded": 6644224,
+      "assistant_loss_tokens": 394437,
+      "grounded_examples": 2971,
+      "by_source": {
+        "taskmaster1_self": 7258,
+        "oasst1": 2748,
+        "dolly15k_grounded": 337,
+        "squad2_grounded": 2634
+      }
+    },
+    "val": {
+      "examples": 697,
+      "input_tokens_real": 117741,
+      "input_tokens_padded": 356864,
+      "assistant_loss_tokens": 21115,
+      "grounded_examples": 206,
+      "by_source": {
+        "taskmaster1_self": 351,
+        "oasst1": 140,
+        "squad2_grounded": 183,
+        "dolly15k_grounded": 23
+      }
+    },
+    "test": {
+      "examples": 743,
+      "input_tokens_real": 120534,
+      "input_tokens_padded": 380416,
+      "assistant_loss_tokens": 25769,
+      "grounded_examples": 153,
+      "by_source": {
+        "taskmaster1_self": 391,
+        "oasst1": 199,
+        "dolly15k_grounded": 21,
+        "squad2_grounded": 132
+      }
+    }
+  },
+  "filters": {
+    "oasst1:length": 4179,
+    "oasst:quality_or_rank": 16272,
+    "oasst:excluded_nonhuman_or_unknown_ancestor": 7824,
+    "oasst1:kept": 3087,
+    "oasst1:safety_or_false_action": 691,
+    "oasst1:tokenizer_lossy": 9,
+    "oasst1:duplicate": 1,
+    "taskmaster1_self:kept": 66039,
+    "taskmaster1_self:safety_or_false_action": 4279,
+    "taskmaster1_self:length": 21,
+    "taskmaster1_self:duplicate": 1411,
+    "dolly:nonextractive_or_long": 2854,
+    "dolly15k_grounded:length": 26,
+    "dolly15k_grounded:kept": 381,
+    "dolly15k_grounded:safety_or_false_action": 14,
+    "dolly15k_grounded:tokenizer_lossy": 3,
+    "dolly15k_grounded:duplicate": 1,
+    "squad:unanswerable_skipped_no_human_abstention_prose": 43498,
+    "squad2_grounded:kept": 2949,
+    "squad2_grounded:safety_or_false_action": 49,
+    "squad2_grounded:tokenizer_lossy": 2
+  }
+}

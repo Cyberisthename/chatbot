@@ -1,0 +1,4498 @@
+{
+ "frozen_at": "2026-11-09T08:24:42.579819-05:00",
+ "files": [
+  {
+   "path": "INTERFACES.md",
+   "sha256": "5df096546768d29e6705ff50a3140fd30aafa44cd01857f8ed3d805e210d790c"
+  },
+  {
+   "path": "ROOT_CAUSES.md",
+   "sha256": "0dc97579651be661d3b7782cf0d6c3e5a2413655c77f9eb0a171776592cbbd7d"
+  },
+  {
+   "path": "download_sources.py",
+   "sha256": "d00206134608827751efb2712429413fc74d76f8fcf6f8b2a5e27024242c6dbd"
+  },
+  {
+   "path": "eval/FREEZE.json",
+   "sha256": "1404135136b87f59e9c217d1693d5ac4022a17f31872139335d8031e01417caf"
+  },
+  {
+   "path": "eval/NORMALIZATION_FREEZE.json",
+   "sha256": "cab5eba98bced0d5243573d0295024bf1d34d2c06176478aaab2eb41a7f490b0"
+  },
+  {
+   "path": "eval/RUBRIC.txt",
+   "sha256": "5ef38d70b14b68f4cccbed8270ecb8a845482f4a87582b4f005e48cfc2ee9e5e"
+  },
+  {
+   "path": "eval/heldout.jsonl",
+   "sha256": "4fec0a8f7f93bea6e49c2d7eec63729187096c3cb21e80b01351f649fee82741"
+  },
+  {
+   "path": "eval/normalization_supplement.jsonl",
+   "sha256": "8988b8db432e74221c871f5a6b26990da0a9a5f9a501e76b3f0f73aab42f114c"
+  },
+  {
+   "path": "eval/opinions.jsonl",
+   "sha256": "9e484196b0d82f0989d2f91a592dc9cae6d5f34b394dd2002744023b5fc7dd3d"
+  },
+  {
+   "path": "eval/run_eval.py",
+   "sha256": "36954afcbc87c4f9c2a8c4e5e7999b658eadc6dfcf27466758760fc0214d034a"
+  },
+  {
+   "path": "ingest_library.py",
+   "sha256": "595aab313128f75f9b32885397c9b73099a158df07f683960efe128e0f52a987"
+  },
+  {
+   "path": "j4/__init__.py",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "j4/core.py",
+   "sha256": "b405157e619120398b9be239231ea4c3d69e2afdbd5ffcdaa37c63f27ad05820"
+  },
+  {
+   "path": "j4/library.py",
+   "sha256": "227ac35637b085669684490300f81a9fa9c96dcfd8305c68c80445bc039b5cae"
+  },
+  {
+   "path": "j4/opinions.py",
+   "sha256": "dd0c98e377c5a7e81489818e593737e337727192cf9457ef92892ae3751af435"
+  },
+  {
+   "path": "j4/tutor.py",
+   "sha256": "0bb71e9220e21d2c2dc70967b049a55e2526f284ccef1eeea1927f693c6539c4"
+  },
+  {
+   "path": "j4/understanding.py",
+   "sha256": "8d16bd19dd9a73a831829f98a66b7b9f6b8507748a62eaa17173ac3f178c1c05"
+  },
+  {
+   "path": "knowledge/DOWNLOADS.json",
+   "sha256": "32fb8b5268d1342b4bb1882d1c85a87f95e267b7909383c1bba0ef6b9a07dbda"
+  },
+  {
+   "path": "knowledge/LIBRARY_SUMMARY.json",
+   "sha256": "656294168e75c3c3356fc87ec0e10c6711a73ccab1b02e7a9b6f4e8389a1f1d3"
+  },
+  {
+   "path": "knowledge/SOURCES.md",
+   "sha256": "9beb462021cdb99691e966e193e950c8e1bca860861a4f97bb3864faab92ea29"
+  },
+  {
+   "path": "knowledge/build_targeted.py",
+   "sha256": "f4357ba36d738370844263978f3022a67af94b5512bc41edcc9a9c1957130094"
+  },
+  {
+   "path": "knowledge/library.sqlite",
+   "sha256": "b05bbf6c7631c2acdf97b86eb288e023bc30ecef728627dc7dc8e5025e080024"
+  },
+  {
+   "path": "knowledge/permissive_dialogue_bank.json",
+   "sha256": "ac57aab4a423a2c3fd735b6db4db9441b6c3afd05803a0b42741dc232c32f2e5"
+  },
+  {
+   "path": "knowledge/raw/Q1008.json",
+   "sha256": "64eba4dd738ee88d5543d4b02c1ef3c9a1042982e794a5710e9286517c3389ce"
+  },
+  {
+   "path": "knowledge/raw/Q10225.json",
+   "sha256": "9ff32ab4dc43a1d073bc70dbecd6a480b3b8c956ffd5a65de7dd39691a1a713d"
+  },
+  {
+   "path": "knowledge/raw/Q1065.json",
+   "sha256": "c5ec95924a047f5578458b8fe5f5bdfaa9cb11dcbc28fd31410d6b1aa582cd78"
+  },
+  {
+   "path": "knowledge/raw/Q1124.json",
+   "sha256": "993cf5f1e2bfa66cc1c584939955e5e7f5b5dd6387a75235e61e516dbdbc9f3b"
+  },
+  {
+   "path": "knowledge/raw/Q114.json",
+   "sha256": "46b3ae4067d84b1d481809adab636bcfcdf84d57e22ab79c13c32c26ff60d235"
+  },
+  {
+   "path": "knowledge/raw/Q142.json",
+   "sha256": "6004ee483ac02e0e5fda5d5c8aa00bc2541b2028f020e52b775d05e7ea524fb2"
+  },
+  {
+   "path": "knowledge/raw/Q148.json",
+   "sha256": "02f0f554fa5bd36a33c22376752dd9774395f747b7f6e18fc82f73a9516034dc"
+  },
+  {
+   "path": "knowledge/raw/Q1490.json",
+   "sha256": "87a32b8213016edce2d0384effbf97f305364f8f4874edab6f3135fab10c0609"
+  },
+  {
+   "path": "knowledge/raw/Q155.json",
+   "sha256": "6dbcf185b9f8242cd0a0456b16f804180d6013f6d3e9c24dcec5338943d30295"
+  },
+  {
+   "path": "knowledge/raw/Q159.json",
+   "sha256": "90b79c8b2ca6ebff16c65bd664bf3256e3fc0f7819a3b215681b914ca9b57efa"
+  },
+  {
+   "path": "knowledge/raw/Q16.json",
+   "sha256": "34f9f7e07327bb26f065d04d596622e7e8c424a3978355ac98390f6c389a271f"
+  },
+  {
+   "path": "knowledge/raw/Q17.json",
+   "sha256": "d159bd833c9aaa59bba81b78d4dd61328165e096b71867d72b06a193d767fa4a"
+  },
+  {
+   "path": "knowledge/raw/Q1748.json",
+   "sha256": "1a9d1745240db935b3f2e1e0b5f9b1a2e6c8c3f75d7faaa1a8afc640b7a94f95"
+  },
+  {
+   "path": "knowledge/raw/Q178561.json",
+   "sha256": "53619afa5caefe1a3c97ea4046da0dff96162f6e2d245a51517861608dbf3daa"
+  },
+  {
+   "path": "knowledge/raw/Q183.json",
+   "sha256": "cfa995112e2989cbb4bcc72e49eb804e80c29d5d24e2b47d4fe90067019e7a18"
+  },
+  {
+   "path": "knowledge/raw/Q254.json",
+   "sha256": "2b9add89c2424fc3f87837138c5d44b2b7ea797f897068effdbd5b82379b9e20"
+  },
+  {
+   "path": "knowledge/raw/Q2841.json",
+   "sha256": "3515a170f7b6c4801e8b8ce402c674b9b451661ffb71d3ebcb7d6f3759539a49"
+  },
+  {
+   "path": "knowledge/raw/Q29.json",
+   "sha256": "6c5679f46e7c127b14b255f1ba24e165dc410f10e9ce7eba8398f6dcf0f128a0"
+  },
+  {
+   "path": "knowledge/raw/Q30.json",
+   "sha256": "063b8e1e41eea62abc0c0c6d69c8c80b48d1a41edbd72801f9e9a3a0b4bb7b35"
+  },
+  {
+   "path": "knowledge/raw/Q3130.json",
+   "sha256": "36df852d2aafe0fbb0061b18b4026beafa02815e29f8cd26f392292b51519d17"
+  },
+  {
+   "path": "knowledge/raw/Q33.json",
+   "sha256": "1edbc97f916cf12242aa1f0e4ceb3cbe3f8ed24ce0fa71bf64c73aa51b3b5d93"
+  },
+  {
+   "path": "knowledge/raw/Q34.json",
+   "sha256": "dce058ac0eddfb201fe604868184c00c5c1fd63697aca87d69f00273358b6ba1"
+  },
+  {
+   "path": "knowledge/raw/Q3604.json",
+   "sha256": "5dfcf395778b32575fa52ea4acdc60bbe73b08d7d0619af41a9a54967de5f4a9"
+  },
+  {
+   "path": "knowledge/raw/Q361.json",
+   "sha256": "642ce19c2b3a5367d45dfbe6a4d0d14494f352f401a15f1fca78b5181e9e715a"
+  },
+  {
+   "path": "knowledge/raw/Q362.json",
+   "sha256": "973af7bfcad2da0ed6a17d49145ccb0826196720936c77b53a28ca64b1f33cf6"
+  },
+  {
+   "path": "knowledge/raw/Q3630.json",
+   "sha256": "65efdab9121a40773f251d7c4cf0586b4c7e44888114076c5f3a7103d82040e8"
+  },
+  {
+   "path": "knowledge/raw/Q38.json",
+   "sha256": "7c58cb0d51d909d58db3a168efb34275292a09e43dee53f8a699787f2f7cdfa1"
+  },
+  {
+   "path": "knowledge/raw/Q408.json",
+   "sha256": "c35d699366ac34b914194a1cc955280b6e81e08deb1df3d5aeb2b6c4d79dc978"
+  },
+  {
+   "path": "knowledge/raw/Q414.json",
+   "sha256": "7256d56e1213cf4991d630300b89941dd0ba5a54eecdfef236b261f13c8f1ca1"
+  },
+  {
+   "path": "knowledge/raw/Q5582.json",
+   "sha256": "a4322703257c32468e21cea70b8ef6b3fd2b3a5070b71c55f470e4d707e4431f"
+  },
+  {
+   "path": "knowledge/raw/Q60.json",
+   "sha256": "f9943d5fcc03946a2500eb5adc0a47de9ede83420d65757df69839c1fe644b2d"
+  },
+  {
+   "path": "knowledge/raw/Q6279.json",
+   "sha256": "18e25f2bfb08d1fa81ac0f1092765d3f108740f7feb4959d40045960f187900d"
+  },
+  {
+   "path": "knowledge/raw/Q6534.json",
+   "sha256": "2ed5e927d2425122e0dd7361835d0e8629c3b9ca4dac5871b7f03b8bf40cb257"
+  },
+  {
+   "path": "knowledge/raw/Q664.json",
+   "sha256": "05f2e6d5829f433dcceef1640cfaebecfcc055f78231872a2021a6dcabfd18fb"
+  },
+  {
+   "path": "knowledge/raw/Q668.json",
+   "sha256": "dceccdfa6e5c067d88faec7a55c6e19bf9b1397a5837eaab008391965163de4a"
+  },
+  {
+   "path": "knowledge/raw/Q7186.json",
+   "sha256": "b5f1eba2789ca07c7b288b8b97a7131f2464e77f3bd65ae9416319cf1b3a1dcf"
+  },
+  {
+   "path": "knowledge/raw/Q7249.json",
+   "sha256": "942a64b004458fccc23edd4e01990bb2defe12dcbd6742668c38d237bcc343bb"
+  },
+  {
+   "path": "knowledge/raw/Q76.json",
+   "sha256": "a4fd543d4d478900bfb716825f7ea0bf309e83b0c045a574c58db97841ed101e"
+  },
+  {
+   "path": "knowledge/raw/Q762.json",
+   "sha256": "bd482c6a5a7504fa3bb3efbd26821cd2baeb8c55c31a66508a0a9e86583ae7c5"
+  },
+  {
+   "path": "knowledge/raw/Q79.json",
+   "sha256": "bf305050373847ae24c86360462dbac70a6e67a38865117801c04d55b59a3810"
+  },
+  {
+   "path": "knowledge/raw/Q794.json",
+   "sha256": "36c10cbea0fe14676ae05dcd13b28ff62ffe1fc42a9fc3b438d42b205976fe6a"
+  },
+  {
+   "path": "knowledge/raw/Q8016.json",
+   "sha256": "53d158671dd736a52eb21fc9108d3d5a77cb95cf8926e271b6902455e7f30b39"
+  },
+  {
+   "path": "knowledge/raw/Q8023.json",
+   "sha256": "030e4a1534f2a56c3c24de4619b1b35badde76e6c26bd23ebbf127bd94aa6c7d"
+  },
+  {
+   "path": "knowledge/raw/Q84.json",
+   "sha256": "96cb12a732222e2a39a66967426292c9ad03a50503af92e6116d6a654481dcce"
+  },
+  {
+   "path": "knowledge/raw/Q8686.json",
+   "sha256": "e092be552fc0c953857cee7fd929dca4653e50156d7d6ad6c990541b54726c81"
+  },
+  {
+   "path": "knowledge/raw/Q869.json",
+   "sha256": "71dffadf5912a3b90fd1ace2877bcd80ff4233bf618c7d3d1b716bde9e1ced62"
+  },
+  {
+   "path": "knowledge/raw/Q881.json",
+   "sha256": "a0990ac9c800f6e4d24453bb097175f311b6341999af5f0bc3efedffc0792874"
+  },
+  {
+   "path": "knowledge/raw/Q884.json",
+   "sha256": "0676f0451cd6352469dc1c635775c08c5cfba7163850d69b145abbbe072575f1"
+  },
+  {
+   "path": "knowledge/raw/Q90.json",
+   "sha256": "2e71aa0b93a9be17c75ad129b205f75fcaba3f3ef2a836a2c1f7052da3b9ae33"
+  },
+  {
+   "path": "knowledge/raw/Q937.json",
+   "sha256": "703ca044b6e17bd6ff613de1cf10f309f726fe1612826cf2f5c16d95e53da7f8"
+  },
+  {
+   "path": "knowledge/raw/Q9581.json",
+   "sha256": "d3e65821bc5d700752110ba047c6983916b2b58dd790139c1b4c4263c022d9d2"
+  },
+  {
+   "path": "knowledge/raw/Q9682.json",
+   "sha256": "c0b73b9744e8477c9e0e1c9c7534e26623cba736d9ced98c197c1b88b886d25a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/000f13d0694a1be1efda.xml",
+   "sha256": "d86b34fe008808d2bf9d6683527720f248bf69a900a74250cd5093195dce10c9"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/003821831a63241a0fd3.xml",
+   "sha256": "8e93c974723461407036300bfb414fc91b4772d2c55ac586a6ac90c1260e5e91"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/006edd4ddba5af569fe6.xml",
+   "sha256": "4bfe20c793676cd5d5e48dad7e76df115935c85ab01cf2c50f499d5a3b8412da"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/009fd15fa9cbefd0112e.xml",
+   "sha256": "51bd004560f974a3eea9e28829183455d45ab2b31f7da7a830cff546310b9d74"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/010ff02d9f4d20f45a70.xml",
+   "sha256": "c5d042a1cfa5a796c735d1925240e72307254058df093389dee4b17ad9772356"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/0157a7fd3aa55d5487d6.xml",
+   "sha256": "253dd839cfe3f5324e51149376bfa8e0da4ed089c120154aed47c19b790bb0d8"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/0181508e3265ff87271e.xml",
+   "sha256": "7fb89d209c1f7d21cebdd9a2ea484ef02efd68390432a36d6e7ec89cebae5ad6"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/01c34e195a55e89be218.xml",
+   "sha256": "87e684bbce0b6fd32c21c3f85707f647e85258a1d0b71dbc20a926d06184271a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/01e3f9370415f8ac2422.xml",
+   "sha256": "e21a56b46bac35b0aabedcfde0d802cb1982fb3322df897cc51309b66084c2bd"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/021b031f86522131a895.xml",
+   "sha256": "b848ef83fcc72674740a7b6e03d7638f1a83b8670c6c2ef5eb5cafbbdffbccd9"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/02541dbffd740f4111e1.xml",
+   "sha256": "bfcd2dd995e1cb2039c2dc4771e15adff80716f34aee0c58217d29e78ca36946"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/02b25a79feff27cf0066.xml",
+   "sha256": "113bb12324c17b7d878cc63e680e7d6354ee47f861efbeb0a6c474f77485e727"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/033e9fcfdbc56365b481.xml",
+   "sha256": "b87016a289512848e50a17c891b91f1709b9888c015d9836d9d802563c34036a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/03a2c456399b60ebb4bd.xml",
+   "sha256": "4f1804c1c9993dbba684831ab240458e15ea14ed20d042cddffa4fc2208b3a6e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/03f4f0fff72a614e23c4.xml",
+   "sha256": "7873c8d405e0dfd4cab93b2cdcd5d54c3499e67d58640d7413edd330af0e02b2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/0431b13f2336a0169e53.xml",
+   "sha256": "c34b635aa4ea153e342fefb158aadd5488f4b40b4d2b15c0b9c232a30fa53f71"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/04aa00ab6f44088905a7.xml",
+   "sha256": "fce3247497fcea835a96fef461057ce2e6619356773a16f4b8a60832ed237e18"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/04e72a32d5478a949b06.xml",
+   "sha256": "775c5d8599bdc949141a652fa136f234ae11d145774146abbcfadf2593b08071"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/063f98336dfa80beba08.xml",
+   "sha256": "d2adda709bbb5519eb5dcecf815e0628072bfc0821de9a0221f6802a5b3ce5e8"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/064e693ec0c303396c6b.xml",
+   "sha256": "c35b6c18bbdb3b38b7ec71ea5e72dbd20bc8dc4daadbabedc92de3eaf42d6488"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/06bfb7c7b72790cf8daa.xml",
+   "sha256": "22ccd0e81b5df7621ae90b764142aac915948960ef5f9a3419410cd99872ac16"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/0713fbd87ab795041aa9.xml",
+   "sha256": "fc894d750c5c74b196a9bb168d441f132c05da6c62c15011201737edb25a4b41"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/074a3bac67104eb2195a.xml",
+   "sha256": "7618353d684fd7b974317eb3b846ad22111512112eeda2f5033d033271398a4e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/0806a9f82673d0138485.xml",
+   "sha256": "4a29d0e547ec030d41c82a800c9b3ed263f4046ab7bbbc2eaa9eee2f8c431536"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/082cc7e061172b347cbb.xml",
+   "sha256": "47f44e50e9ab781012e01d11268d760733a2b3afba4f4f87cbaba548191bcb64"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/08ab7ae271024aeb2322.xml",
+   "sha256": "00f29d2331b6fc8dd715ec2c4e08a7ed0e7aa5b65c4740c66e7ec6705504630e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/09cf252a40a2bc25ecb0.xml",
+   "sha256": "bfd640479e16ad441f7181698bf4a60c28209275f0860d975a6d3b856b62665b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/0a273f8a8bfda5e85189.xml",
+   "sha256": "7a9ddca09b66e4476cae66e23d0d2ac4dc1ee2bc9e11c719da03f13946cc7eeb"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/0a89ea517be592d52f88.xml",
+   "sha256": "1e4ed9d5d5732169ad6865db60c22cca1134121c63751a7d325387b72e9ab6f4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/0a9a245aa3bbe3141e37.xml",
+   "sha256": "75979f1605c8af9193ec6cc532bec024436da38bbfcfa8e26e4f97cfc70c0dc9"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/0ab0cfebde12d32d2cd2.xml",
+   "sha256": "67f17134cf0adaeba8a8878ad88dea35ea96753a6c6af5322dd5be79310539b7"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/0ab7a46e00243e633d5a.xml",
+   "sha256": "8d0f93ad8e3cdb9e5f8e693a14a81aca38341a0b90a334e147cdb97d3a936880"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/0b324c5aab2fe51b8016.xml",
+   "sha256": "a001e3b418a4815684445de8f1e2549d1e26f4daa9b995f1317689002b5d2635"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/0ba9a0a25273a1c1a8ea.xml",
+   "sha256": "4a4bbe05bb2ffa6a4a2a7ef2877ce8f8ed6e155d6b0b530082e20bdc62fd0057"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/0bd9887a51ebd1c36d63.xml",
+   "sha256": "3ccdf197be16f72ef2d402d57727dbbd1c2121bd193d7a2569c5ba8797278f0a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/0c58f3b5bbefedf8cf8d.xml",
+   "sha256": "bccf040e666cc8292c569b1f553b4989c175987682372e6eb022a49bca4fadfb"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/0d0425c89781ea322d59.xml",
+   "sha256": "6a2bc8ffc715f8e5a370767c3bc11d709a6e74df6e76331e5f6d0557d3249772"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/0dad7c6726d8e7b011ac.xml",
+   "sha256": "04df4c72397f2c84515e60719a4469df3c270a80c8ae24189a989c25f1da2d9a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/0db60dff5ab24110764f.xml",
+   "sha256": "ae962cb6483a81058989d19528f77753320fb558f393c003a80d9058fc06349b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/0ddbd8717054e20519e0.xml",
+   "sha256": "87c500165abdc0784c7659411a5e4be77a13603b7de9f606f471474edc4ea82c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/0df45d9cf66d2b1f88c3.xml",
+   "sha256": "4de7f000fba928757e2e0b2598ab7e4d5c9378af458096e83e156b6184d6eed4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/0f2de170903a2148188d.xml",
+   "sha256": "a8bc4703652ac292d456cd32ba370e116691119662fa492d37b32c6604243196"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/0f83401a7f6a17868783.xml",
+   "sha256": "4907f91b31e4b7f14b8e65afbfcbf4abdfe0fb136b9588d9e94568619accc5b4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/0f88c1b0ab45d34a4224.xml",
+   "sha256": "5fc15e3ae9e548024397cf09d4f6859bb5055be398564aaa3fc2577301fce898"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/0f9ff06616b14da84202.xml",
+   "sha256": "97944442526db90a8c90b877bfe35678a4c8fc1c2386a3a92bcd2e8fc188d7e4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/10542b949cc2d548e2c4.xml",
+   "sha256": "318f94faf52be794a991cff900d9384cf668f491b2889928203760df41002784"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/108c7b6b2c2b79488733.xml",
+   "sha256": "001f2b5934e7c30de38f205c559a53f42f18655bd99c0d61c90983e7e980adbd"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/10d82698ef786dfb11fb.xml",
+   "sha256": "a334dd93d21b257073e409795d36747558d3ae0f4a816e7bf4313c148bd19567"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/11bdc9e06cd651c2ec5f.xml",
+   "sha256": "0e9fc5fbb59eaddb9c29e382d4aae44973dca94674ba2c24a4f8ca3232c02931"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/11d6becedeff5a968791.xml",
+   "sha256": "0757fb4f47e5799166f5fef166bd21832373a5ea6b8f2daf82732e80b43a94dc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/129bedd7f81447c064b2.xml",
+   "sha256": "da5031eb4d3a5df8f66e221099fca0680bd8a25a081cac409f987cf505c59c7c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/13f63cb48101315404a6.xml",
+   "sha256": "6c64db07f06dd414fa69a3cab13dae61c5767baf774bbd94bccc3722017dd40e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/14ee97137615166d7d5a.xml",
+   "sha256": "2404da039949bc369786035ff90ec762b526b946f979355a4f064ae141c9b333"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/157b0dc8c7aa8b389da8.xml",
+   "sha256": "3dcd7f479b3438ac231bee76c5499f39fb7d258bcf8f145cd1c7a1d8d028a458"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/16880259826755a06dd6.xml",
+   "sha256": "30be2415e06e2f4d723148540b71af1d7d762575a7f68ffb89e478e1a79ff835"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/16f8fa80450a73e30234.xml",
+   "sha256": "6a31f647c8368d68d3e86dcc7fbf99fe3fdedd228a4fc93d84bc148343f0242a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/179be0e638da6001a62f.xml",
+   "sha256": "9b5e655b13200e439e534d8ceffabb5942ce04e711d4adbe07550680652280e5"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/17da8f4ac4b4a914e23c.xml",
+   "sha256": "e5942a86ce1a6e00fb40c4caec40c3ba96bd7930a09aa6345e823b92f49e2303"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/17f3518ef189376e0b71.xml",
+   "sha256": "f44a350d5c6524d8cfb9536c915809a51b476bb935f0598acbcb567117dfa14e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/182ace9ae306584e2e32.xml",
+   "sha256": "fd84650cbabc34063dcc4f0ecb0ac78d701dbea5a51943e1803170c63c4ff2d2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/1866f3d32a352175b480.xml",
+   "sha256": "70187e98c17a124c570e4f065560424054d51e65c56e10f68607b10af560a1fc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/1883350c935b203e8c24.xml",
+   "sha256": "01869301e21d68963674bcf5840d906c3a4f134f809397efb9710ddb8e468920"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/188c23d0f3c6ac502ce7.xml",
+   "sha256": "90fee7a178991dfa1446293d7dc903f7b22a0ef334632961c9c8c66e1e12d022"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/194d17a264bf4ad0b42a.xml",
+   "sha256": "240129a53054b702345bc268c2ea765dd692e8be258502015aaaeeaeec035713"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/196a9e68ed4def0d29f3.xml",
+   "sha256": "0303f84febc78aa82d1ff994a8720623252df134aa793f7f490c5579bdb01758"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/19788ec33b3e8649568b.xml",
+   "sha256": "deb4c78293e800f1d73dac58379dd60036545b4f66618c67125ac1dc42b13f11"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/1a26943ed984fd237ce0.xml",
+   "sha256": "54fb4a37b91b8456eed7bd9363b12fb2835ea36da88111cca562a71acf55e60e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/1a861fb8921dfeb7da2a.xml",
+   "sha256": "1050e748301eb0568871177c95451e673d3e856910d6fda833962f918a910545"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/1a94116a4fbd778d475d.xml",
+   "sha256": "2e62a716acfbb697b02542d75897286e3462e82a6c8c5e73156dbdb1dc9c701b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/1b204d687ea84fbb94f7.xml",
+   "sha256": "db6f2ccb033249dfaa2101a244d2da646e7156838b5abb696ea7f8d71cb707e7"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/1b26b948b19bf0e7c2d0.xml",
+   "sha256": "068aa40c6a87e0d66e59fa393ba3afe682f76d5324a0bf520c17cd7b0554eebf"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/1b4a68984ea16b49fda7.xml",
+   "sha256": "d66d50b5675be8e6fd23f99a6f89c7107d6d1577fcaaff77fa3f418b6e1d9573"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/1be54e67299806ac3c60.xml",
+   "sha256": "6e71e17bfe5c1efcc2d9575e1b98165d6711e22e5e7e687231bc70c18c832254"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/1bf3bbb733c704dfc3bc.xml",
+   "sha256": "047ae6d0946f899646848436e569555c1f028ed1af37ae2c73967d554eac34ed"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/1c9291c15e56f4af9fbb.xml",
+   "sha256": "ff8ea58ef298c2a4c7ce482eac34bc15326b57a4abc8e10a14b867bf45facbd7"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/1cd6084ce3e4200dc395.xml",
+   "sha256": "368044a5f4f1a75652a4a6004df6ce398a7e162815bd85fd0c62c6303aab4fb2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/1ce21514b8af5cccd41b.xml",
+   "sha256": "16a1ff78e52904173046147436d67832c495b3726a5352a5630b381d079af43f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/1d67c9b1e03f36755589.xml",
+   "sha256": "345596f53d595dc95613feb5ecaeee2a0753b3f12697d7c069d180b3db70e732"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/1d86297a85dfcf45ce7d.xml",
+   "sha256": "3d5ba59c6907dee15276734a034f50297b00a4e07e47ea72af79c3c5c2a48db1"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/1df9239c676347a1124e.xml",
+   "sha256": "9bd4710871448da0a8d6ac4fba20cb90be387f47bcb6f78f72dcc9603ddf774b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/1e8b06779a448aa2831c.xml",
+   "sha256": "83c0cb4cca4f8427dcf735ae10e249ff240937152b08ba06922dda4b275fb0f7"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/1f03d0375496b7cbf8ab.xml",
+   "sha256": "9fca04809cb8ddd5a48b9988e4a202f0cd2a091aad999c53c4504c7f47a47a87"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/2040780d6a8df318ca29.xml",
+   "sha256": "4bcf7e92bfb287ad9b2e8eeb5adb3c9cf4d6aef797b1c8f27e84b67a3f32bb71"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/20bf0c437a6335593174.xml",
+   "sha256": "070e93209d437f09b0151a8e439a64611b3417503a20ba5acac8d343a65edb11"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/20ecd14a07973c5275df.xml",
+   "sha256": "f5f11ba640010454bae0862b5fc931a6e7e2da89d86bc6ec8b4559a65837a2dc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/2121da843d98b1d99547.xml",
+   "sha256": "02e146eff9b740b3dc86f087b551873275af1058234a8bfc602860ede0e9af83"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/218bdc99a4f4cc272384.xml",
+   "sha256": "ba15426f6ad39eac813ca84d7c13a8ac32bb10fc23ca53cea2832cf75a0be6ba"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/21e1f3f8e8dcf9cf4fc6.xml",
+   "sha256": "ccc768db28ae41dffc0b8fa9a8bc7f645df04cd931af157002840ac8bf6672da"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/225d7d12a15455c0453e.xml",
+   "sha256": "1e8aab62d1dca70259a9f74cdad241dea7a94bc5d43709c127db3ae1d40ae6f7"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/22b4ac2cc99968a979a7.xml",
+   "sha256": "6d0a3a3d8058fa4ac6e71284ca35ab1ff334e0b14da1614f81a9a9f6c4941510"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/2366318d5d936af013b6.xml",
+   "sha256": "adb55081e0343d2aa1772a6ea3a5e35c154472173a3bc98f6ba568622e062e64"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/23d1ed5a10a8f6ce5619.xml",
+   "sha256": "1138a6e4b3990cf84ae70a022e25e1db367adf2cf0f95f7822c8fad09dfde657"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/23eb59f1cc13ea9392bc.xml",
+   "sha256": "501eeb2c15899f006763fb64b5c3914eea9a3c85c9582b3aba99f3eaabcd14c3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/243f24f089c954dede14.xml",
+   "sha256": "50b50a4c4c42fdb005ebf445b6726dbbab247881bf77a982e180ae6714a23599"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/24cb2528c337d216ebea.xml",
+   "sha256": "1649b7d94b5202bb7bc08e2e4b5b5e3e04469a17aca19841da01b1676b171505"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/24f8a14422727a9f8aab.xml",
+   "sha256": "4989b0a2ddfbab3a420009259c94e835b1198a212f72396a8f45753aaba8b828"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/253e8dae3ac1276233d9.xml",
+   "sha256": "ecc361c5895226feb1421ac738c2e8d58a53c79b006241a8bff5ee1ee01a9165"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/266bee1090b9366292dc.xml",
+   "sha256": "7ed856eb566a36472218e4f812a929539dd5283e33dff057d3bbb4e0244b7c27"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/267b103bdeb6e753f5d4.xml",
+   "sha256": "e83fcd170429abef22849088532de39d507ecc76b59fcaae5238aeb60e486878"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/273cc3da44622b64a797.xml",
+   "sha256": "e6030b6bccabf66406438802fe9236cf57d45a734f4fe25697bfccb5636ece92"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/27a3ee39216068e7e3d0.xml",
+   "sha256": "5deee36f340e3d58e2185d21de88fd6b287d94e199005be4e064180b521567ac"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/27d2302bd78d6c8d0971.xml",
+   "sha256": "671ece689c36f1d8fcf5dc0da852c7df37768c57a73752822899c87868ea660c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/28540d7bd1c79ee189d6.xml",
+   "sha256": "a9daef0feabe8bfde19fa2ff023db33aec037aafa27e0ff68b42b26621af4c4c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/28829885290f0205f551.xml",
+   "sha256": "5cbe94b1c6690a4f9ed789a58bc6748f86ddbb17b9b4431c8ae0f609dae37a7a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/29ca3b5441708f45240d.xml",
+   "sha256": "c944c78d3405b23a9acbb1bcb04187e4454b3436550861663872b800b3bc8dc2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/2a3b6fa2f67d3bbe7714.xml",
+   "sha256": "85b045d0912fe4989e54b1b584f413be806019d89b40e30a98898b33ac3db44c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/2a728d10d820e9d18a31.xml",
+   "sha256": "db112f255597ef628fadc0acdc8683ce2e34c27ecf725a9f69effe4a26728b61"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/2aa3a5087c4a312a4f65.xml",
+   "sha256": "723015ad1f9e7c4f66e3e3d5561b6f072536dfb1ef7d7bfe36c0b6e27d9a47c2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/2b0ee609d171bb569f5d.xml",
+   "sha256": "d8cda5681dc08bda958bcdd566e2cd6048f64387f27e80b40d3017d79badafdf"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/2c455de6a8bca4749754.xml",
+   "sha256": "04431ab852d559ae839ef0d59a195bf656bf96f9cf31475335f5ede90ed81312"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/2cbe076e48000ffb0128.xml",
+   "sha256": "23720dd65b09277d08b10786f0fde02e38713b1820e685cf643922282cdf15b7"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/2cbf9dced597c4e4cb95.xml",
+   "sha256": "4c761338c8553603be2a0d05bf648f13e65ff70b5aee4de15bef95c0d83eba22"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/2d629e4991271ab4154d.xml",
+   "sha256": "f66cb4cc9efe4cbc1e9b6583cf058ae2f5b686dbc3e1865da5fc61e6acfad014"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/2d70e53b6a1a47cc34b8.xml",
+   "sha256": "c55cd0d4f3190559f1a0839c2e9d35276b69f01eca95115748bbf61c13ea536f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/2e8003fb1ea6d7368a57.xml",
+   "sha256": "c0420b6952d74613c5ef86a4d4ababc2c473135886619dcd1d3fbf6510805132"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/2e8535a5b5680d49345e.xml",
+   "sha256": "ea7c2d93aaef8844016e1ac757cad7b6d7baa811c408263e973dc3d64de32f19"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/2e9a9fbe7135da0dff41.xml",
+   "sha256": "36b71279d57d089953db87675a24f978b47862942a33995910e03344c856dcd4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/2eb40f064b9cf91b3bd1.xml",
+   "sha256": "8a3115251a46a46804d7a7de532d5d1cdade594750545a6d2433cd30deb7ae5a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/2ed0862627782128ad20.xml",
+   "sha256": "3a7656300b9e581415fd38a7762a1a3fa91bba583888ebfd03e56306b8a4cb1b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/2ee634fc7cdeac42a301.xml",
+   "sha256": "179f514514e96c2130924d3c2521975b79b791d69a51ec5fa723dccdc21a60af"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/2f878a44cf42c68f5a43.xml",
+   "sha256": "cd998c377c253bdcee42cb01e29c2d3788cbc376f5287163be51e30756c7323a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/2f9be74b0a4a5e6274f3.xml",
+   "sha256": "853aa77512bb90f1fc7970126716a8912b359a0c7d6475ee99672b0c665ba7bc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/2fd1b305fbc91e46c77e.xml",
+   "sha256": "892f7030eb182832d40d5ce10fef9c9ac5c3993f254c21345c3d557e64534701"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/308f77c692059fbcd4c8.xml",
+   "sha256": "c8d45dcc98191b04f55f5f46c90a1b0f411d21f97df26c060a9d450f2274a113"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/313d8147f81d32c282da.xml",
+   "sha256": "81976a77adc22c5632c0f72b9e225d8e173e8177a550c2832b8ed581da3c0995"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/31b9224d579f2be73ee2.xml",
+   "sha256": "1fea965109051e8abc31c0bc50543690975a7f2c77e135434f28538633d45ce7"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/324f92e78b069fb250dc.xml",
+   "sha256": "dc19612e0a40090ab63c7b104e4cfccfe016faccd77c69d62178f95d144ab2ff"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/3287858de3883c7e8be7.xml",
+   "sha256": "7f3341b0e76c828d5bc2e3bc0c56ebaedfc79f74d65dff9185cc76ee7fc3001b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/32981b9475157a0f527e.xml",
+   "sha256": "465f5c80c6ee82dffdde1312d8c04efd63fe4533f7a0faf7a1abf502fcd8d67f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/32c47614aee692f0c13a.xml",
+   "sha256": "6c0aa044dd76fb0074dc336635238aeb02f6d07072ab56ed814d25116bab32a1"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/32c7b462884124625f90.xml",
+   "sha256": "d3c7c1bfe2c5f61e1bfcc6e60d8ec85778c78d81df3b21f108445d945a0103b4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/330d57f2cecd24bb2727.xml",
+   "sha256": "03ccd781e933b1b7bb657fc54cab4e850ef3297c885ec82d3aa0e204b20d7bb9"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/33d445d6840f9567fd39.xml",
+   "sha256": "dc05b5216abaa973c8bcd39f4a1c0071962108f9aa60a3ea81d14311e885567e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/33d5847444e60856c726.xml",
+   "sha256": "57c620e5f3294f736f0372b8df938c29e8881177d2410f02d7ce4055b51fa01b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/340d02e650dc8932cefe.xml",
+   "sha256": "b42ec82e74cb13f2687ef1e55745d2aeacc01696cf71963c0e59c41810279c30"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/34373939981d694f6209.xml",
+   "sha256": "96da7a0fe5a954a6d655f362a6e3e5a19e5a2eaf24dca986f9d373969aef39aa"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/34fd2e9feeb6403a3421.xml",
+   "sha256": "2c5112e2720018f26d5d4204ef4444ab6c05c03cfa9ab0857d8f88bb99547bd7"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/34ffe4edfd92f646ebef.xml",
+   "sha256": "fd61085b93b06bdd253c2d5e967f7139a16f92a222edef2e6365a2624ee72c2f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/354235e65bd08e6a8edd.xml",
+   "sha256": "faf5fe64a0a34b81ee5eb14ddb2a6297d00af5a63325decf2b07d615f9d3dd00"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/3568c4661edd5c74d3e3.xml",
+   "sha256": "b62350ae58d6b5b3ebbb86b034f0809c5fb92f4d56b953a4db268f73ae2add0d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/358220ccbea275de770b.xml",
+   "sha256": "34294d770a33ddf972518e51b0ca2498b44c57251a9f5387a973583c4a6d62f7"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/35d2140ecefc73da6dea.xml",
+   "sha256": "bc2ec8602df3c02a3f1b712471912d142d91e5f2bf2e337c882b6a1afbb96214"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/35fda383bd04108af16f.xml",
+   "sha256": "e14f195f0a2a16e4e7fb3b56e6f7631a564bbba38d0dba19fa137c158464d113"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/3627fd8b6c5244cda582.xml",
+   "sha256": "d6f9d7578222946c054f525263acfb0050d69cc685cef0286ec0756cab1978fc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/364159c25c60db37aafc.xml",
+   "sha256": "32309b2bfa0762f81486b7c164178d08b53c9c2e0177d285b67c9e3493d4bfac"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/3728efdfb134c3eb7a88.xml",
+   "sha256": "b08818f7405661b90cf8a09be7e338c4b6604720a545dfd35c2ed2cf0899c8ff"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/37786340420c0d10ceed.xml",
+   "sha256": "8eb7714ef316870ebc91c3b1d3384fcf8663ef5ad26e1507fcc45d0045562437"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/37c08ab9b17a1dad06b1.xml",
+   "sha256": "1c930e0bf14891e645ff5a0ba134b20f111fcd22a44efb6adb0afc7a7d20efa3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/37c5844b7f37c33c4c0d.xml",
+   "sha256": "dc34fe12ce6a934d2909b0fd922804bbcc94e236eee46b2d1f2365f0a711906b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/37e3241914b1883b1f7a.xml",
+   "sha256": "dd065612bf8d1f8922573333a675d81c38487c8d14cf863220a308482ab7f0ff"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/38100760c4816756cb69.xml",
+   "sha256": "392945f0f2c3df4fa5106472b4220f631f6cb8f9455454b72c0e8ed9f5b05c50"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/3873671914662b62ee48.xml",
+   "sha256": "88c7a6c7147e84543bc311990c08da53d29d4eb7cf4df7908ded81dc5b63dd14"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/396bad5b5d178152c2d6.xml",
+   "sha256": "3ca85d680977ee06983ac1c6464774c13bfc09846aacc44cb79549e6870955e6"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/3a2878ff2f9859115c3a.xml",
+   "sha256": "ea24c90db963704ffa3787573c60c65459af3bbb7669c0f54b8277ed36e3265c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/3a50a4ec6c2a26865fee.xml",
+   "sha256": "0502e6ab0a1ccedd974c5d418a3453d915516d7450957bf25f749675318c049f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/3b3845d4a34dd491abfc.xml",
+   "sha256": "cdc8e6b78838128bc90442ee8b1fbb6627a23ec680a2ede71554a691a4108323"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/3bb9e5f9739ed23da0c1.xml",
+   "sha256": "ac3e9d4d32d9f48929f33b4ec951d43a6e5d9aa2c394095240cc57aa2dff218e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/3bc525412339d14dde92.xml",
+   "sha256": "2a880c1c17a4a7ec3a234d9c51c93706e2893ae1b9bccfdef1c8ea2f0325c527"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/3bdc9e449507fb2cf47b.xml",
+   "sha256": "969966fef556b7e15dd93a4d13e72351583f901cd5f0c8918ab2e5d1e5faa104"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/3ca8323e634fdefc8f7a.xml",
+   "sha256": "dd1411605e2b2a0eda1e0187fbf726c8098e01c92519c7693f792103f51595b4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/3ca9a0d11a686e81c48c.xml",
+   "sha256": "e72ce78d9ab65bdf86d7192ca1458d7c826941f899130d1867d2012533808379"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/3d04eb1191949448b7ac.xml",
+   "sha256": "5619fd3844b3f0cdc28d2f2af76f3fad0dfec2b08c201041f7141fbff3d8572f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/3d718e4a4bb90e20af71.xml",
+   "sha256": "cd33b0311783187ea06ad445cba5cbadde54099c428fea56a8bf2592d47beb0e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/3d84831a8ea9f2554f17.xml",
+   "sha256": "c361923f0ec9923b380cbcbaf79b266a6e978f26d61266da73c9092a263c37f0"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/3de63c5aa4125c4f4c2a.xml",
+   "sha256": "a6f0c2c1c7ef6c817fd151d1315c3b00426eaf68c8309f2bed6339115a45fc02"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/3deb3e530941d8ccdcc3.xml",
+   "sha256": "0fe022962fb161d360a741a42f76f795adcfb526c9c06abbe384e5bed5a01bb3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/3df5b787eb54c58ed562.xml",
+   "sha256": "10c9bfa8c880003bfea0aa883fe2be9ad95d66751d5f219abf8b220da3627cd5"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/3e5cc22174c3d62300ba.xml",
+   "sha256": "202033daded53c46c2f52a7e8893b74598abfc698246dd80d893b4952c5a30ef"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/406887ced0f288732f57.xml",
+   "sha256": "8dc33c254c6a1e2990975b48a57536993f4616e48ed71cc4fa695c99a7eb2d56"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/40bc8cb738f42c703385.xml",
+   "sha256": "5a8be7d09dbe838db5ed0f3cde58e1536059c73e85e02b79c27463ab80f0f57d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/40faea91f7acdce90d79.xml",
+   "sha256": "889701b2390780ad993fe8e415430ad9fdad8206bc4681a4c68378e2893d280b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/41aacedf9279f6d1ee7d.xml",
+   "sha256": "9aa588f491ae1d0abcbcde68ac3f430235c088c59d6654e27914516d70009dbc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/41cc8d81e97b802af199.xml",
+   "sha256": "2611b1752d9ae6def03baa9ff199c61caa2ae8ff45474e152433bb2c3cb9a686"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/41f54ae0d4ac6244f1d7.xml",
+   "sha256": "ac7b2f2f5f7d8d554080eb221b2d49b03a20c5321fb3a2af2b76a5c799a579d5"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/4200caf6eedf882d78b8.xml",
+   "sha256": "6101a2ca636bdcedfb60a8cac84f87b948bd22745f0337bcc5e073922da6c70a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/42c5fa42edcdaeac8f0f.xml",
+   "sha256": "0862142dc127244267a9b6c979ad2b2ce6a7ff8765dee711b5df5687bc629dc1"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/431ff7ce0d2172e66cb4.xml",
+   "sha256": "3d71f208d13370f376dad6aca4054e99fc1b55fe116b2b5d235586dc57dbafda"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/4322cdef3e86c24034ed.xml",
+   "sha256": "bb033375c73a947e0da35eaf001b2f3672526bc6bbae0dc13d09b31746c76b52"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/4434dc572da397f51ef2.xml",
+   "sha256": "56200d0d675a8340a0bc99a4a9bd824d8450251e95b039d6b7e565db7e981e44"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/44bb3f37cad3d009d353.xml",
+   "sha256": "e90eae456a2217abe5cd9a2c64eb631ef2fd2d1f392bc3ec229742795b1751cf"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/4553e44cec40013085a2.xml",
+   "sha256": "08e3ef5eed083dd99dfe005259ec7716e02bb36731427cd7103fa53d8c5ee60b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/45827963fcee0b886f7a.xml",
+   "sha256": "57e9967b81ae01ec6d0f473d10bec2dc5d4b2d257472fa4d0db95b331840090a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/45e7af3a420e80127204.xml",
+   "sha256": "de0f85b81913228b7620439e58f862019c078a892b2c91c352a5b0ab3f4ca480"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/461ed67252e6af8d67a6.xml",
+   "sha256": "a050030008e4e14d5a9b22eee9e618c0d54bd2e3801403b92f0ee5fc7c5869f2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/46515e1c9ad83cf0f673.xml",
+   "sha256": "52d2f130876ff1338f68a946474270a600f3d495b307ac1130bb7445307a244f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/46b7a69517244dd48210.xml",
+   "sha256": "1a1db2ef6377b11af671abc10e491c959e6218fdec28e7377463a5eea96aedc5"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/47094c62a9fb1f0d1f39.xml",
+   "sha256": "e60d96127b50ebfb8e97cc07256691e4b11fda764c2599ec2c354738f907163e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/472010087ff71e7685e7.xml",
+   "sha256": "4345b22387770a7750e0e8dc67658baeb5edfae6ea353020684875faf938f9bf"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/483ef69cabdf618f7bc9.xml",
+   "sha256": "04c78c56041520305e2252da27d1f0c899ff3443a26010e6947747fab57774c4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/484c723615e16b1dc473.xml",
+   "sha256": "cddb8a5077cf2efdf6d2a30bb2fa1fd5fb0efe6a588c76542a68a6c204a04bc2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/48dadf89871ec7164011.xml",
+   "sha256": "48ccda12dda63958bf092f1e14e9967d06f2136b93459c763d880aef2f36e1d4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/4b39ace68b7cb8ebce6b.xml",
+   "sha256": "9478049ea6ffe98d5b89aa7c19befbffe39e99b2681eb99bf78f45128dba76d1"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/4baed957bf8ee0e112f7.xml",
+   "sha256": "3a45df21e94b4be5828de9c7a48e5d4267634a7d11cd27a240abb7526b54d857"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/4bcbc5fe7cb7ecfc4a1c.xml",
+   "sha256": "187e1500770d08953c797a319713e96c472e66ab2a0acd1cd8b946253e036f1a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/4c7558e2da2555121662.xml",
+   "sha256": "f87d6b3965d6237c95bbc757d648c550221383af2ac1d6927ab421bc6dc8270f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/4d53a488347959497c53.xml",
+   "sha256": "cf54d83a53b53e17e646a3378c09002de2be797ee4d14dbea32a10ac9f6ba16d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/4d91adf6636fd92de512.xml",
+   "sha256": "d8fa8142e776a9c1e3981192dadf6a97ef71b8f3551c49859d4ae3e351d3a819"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/4f2c077f226847175bc8.xml",
+   "sha256": "9d4464a9c8d8302fcf96d61e40ab67dfb409c3bc07f91f077379398d736da2b3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/4f681b7bef8611b1b701.xml",
+   "sha256": "f574599c4577b7633a3acd1d3a53065e43e83e22b04c747b04bb6588204b0c80"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/50d4e0974e37b3883a08.xml",
+   "sha256": "3b0a7f0cef5d1f284717f6332ae3917dfa254f588dd96cfb0ab05fe09ffc7b8a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/516436a114372ef8c96d.xml",
+   "sha256": "622bb46d68fd0ed355dc243308d45e0d077bc1f0c3975518c3c909f025e0c9fb"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/51c13574970e27324111.xml",
+   "sha256": "56b9179e6147a1d277ba910aed881fd15319ac1faa5f52189ab954efccbcf291"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/5213d8cdd7700b5f9762.xml",
+   "sha256": "9775909c059d25af8cc50ad997a49094c55030f27ffe3e04295c08376757d321"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/52c145e04bbb78084e79.xml",
+   "sha256": "c22b858a84ac97144f0646b7c86ccba6bcf883738eea6d397c14b14527d1e1bd"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/532c690866cc090c6cf6.xml",
+   "sha256": "9a625495595477a4f71a1836b742510903a26fd0934c8a4e52a7cdfc4ef70321"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/53526a21053cf8c724eb.xml",
+   "sha256": "09632df6d99f2a4af1757a95a255cf81dfa7467032326b2247728de4fe49d0ef"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/53d798df18ce5c01e6da.xml",
+   "sha256": "8078b5c4d9d770c57c8b01dc9facce1f0f187db55a37f210e926a9d3d916405e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/53e205cf44ceaa954e87.xml",
+   "sha256": "d456a5efc82f5d5245d88c14e34189bdf5fd48ce7f30176abd85806de5613aa4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/544c0b56dd611e471c27.xml",
+   "sha256": "b2fddc91e7c2a9ec4ba4b01bb008479a9fbb69ac313e6ec83e8a7bfbbe5fe9ab"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/5514f193176439494fc7.xml",
+   "sha256": "ebc06fbb77a8f92aa9eacd5ce41417cb1ba05e1ff2231cfba6a61facadce6685"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/55d35d742130908d461e.xml",
+   "sha256": "bea8991dc96978c6ab013f620c3c52fbfd505b7950a5fb528b40516ad89c64f0"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/5677e94fefa01da6e89c.xml",
+   "sha256": "1306c273c85b913497f31c320b01eddf46546b1c695383e154f02245ebec9a74"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/567ce333e77d64fe38fc.xml",
+   "sha256": "17823774f4e07f16b1f0edd116fcd4598ec5d41598dd5ab30a878b3133c9ccd2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/56998b956bef98feb875.xml",
+   "sha256": "f4c331ba14cd8b579bff9bfef0ce7ac0908c76ba84eb76bbe4801c463f626b9b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/56f912d35545a4bd4b03.xml",
+   "sha256": "9f271cbdc0e800d02f2f48bcb8ae85261f988712092eb80c904f5041e86ca5ad"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/57b717917691f2f5bd03.xml",
+   "sha256": "a4a89a7a791d802bd4626b031f8ebf82b261df832d0e1515fad79298d51755b2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/585ae9e15a6abff746ab.xml",
+   "sha256": "171af23f8e18e0ffe9a68f7d81bb65d955c8c2e9e4dd2776fc5c468a47b3d5a2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/59240dfd61be7d7eba25.xml",
+   "sha256": "b4bfaf2a92b4d5424e2e2e70cdccb043423942501b5a54729737a8274062e904"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/596816d35cba5f8ffe0a.xml",
+   "sha256": "4cac400442dd5a6b9e3fc0338524269868b018e49be4d7cd50bfd9b1f7b1815c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/5978b3196292d52cf848.xml",
+   "sha256": "c30e29d03ba0a1f542478e1699baf62e992ceb59fbb54b37c8f24473d086ffd6"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/5a529d9333a6319ec3b6.xml",
+   "sha256": "02a120db11e6334fb701bbf1120ebee8a2cfbd40b30cf4e23534eda4d9ed8dcd"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/5a5dfa318aca54f6b1f1.xml",
+   "sha256": "67f41c557cc33707b51d4d4ae886f64e4616fba38c5b204bd7357f847a1633ab"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/5ad6bf24a0640852ab57.xml",
+   "sha256": "8f448e6139ed87efec7958df1e1052f771de0b6ada4219bf1f2092f3a2277f86"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/5b3895e3304440303f1b.xml",
+   "sha256": "6473bea5ced38148a767e81f6b0995bd5a4a39258aeffa6754e604355811f962"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/5b426529344a02f6caf1.xml",
+   "sha256": "bc75a85ec9c2d8320b18fab8aa2f95417971a410cdb0284d65ffb6e148accf61"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/5be3b4f6afc9a71496ea.xml",
+   "sha256": "40fc1e4250b2b967b35890942b28b98ff3e0f008cd8d278a4e0f0282b1c7a4eb"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/5ccadbd014cb6b28a956.xml",
+   "sha256": "9eb6f2bdd847e1bb07d4caa73c93d82f405d8c64984bd6344f51e58bc772ed2b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/5d2beec761a2da1cbd7e.xml",
+   "sha256": "2b3b7601039ae43bed6fe9946461fc382e27a6436fd98dc197d2edcb08305c34"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/5d3bfe4f0d3cf54ddc73.xml",
+   "sha256": "e7dbe5ae9b82a626d806b079f076970cfd5e76bec3011644382c1ddc6f465d76"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/5df09a2e35d2fd4322d9.xml",
+   "sha256": "445cd2d91a511f94dbb9026fbb7d7164197319670963746d2eae786b9f3dee42"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/5e0ea8dc5cc3286af055.xml",
+   "sha256": "7a18e4399d00b519ef49cf7cd3e2584a849c8d84d904a559639046d55e6d0850"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/5f07c06147854d806703.xml",
+   "sha256": "3a107f3c345969dfb0bfa468406107974b13687a14660b65885d74b547f38738"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/5f6fd18cc29745c33066.xml",
+   "sha256": "22ce8f0c11a7a377ce1bfc6abf0ae1366e90093b457350beae2631d839d62661"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/5fdb3fd041cac27931ab.xml",
+   "sha256": "d261360dd3f1fd5933e63b9c6f40c1ef406fe1c38d730997e3d82d5769352b53"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/6027714f3bcf530f0ee0.xml",
+   "sha256": "1fd5dfab912060faff527c4a2fcc7f6551b1bfb128a3a0aef8bf4463854d5205"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/6043d1075a9883c055c8.xml",
+   "sha256": "132d993877a2b42aed15af33409c35702b6308b72132c3b60e0f7b8b302e6bb4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/60866bd14b8fb2a39719.xml",
+   "sha256": "e43651d9f3686b54aed74a5b621881ca1adc856753139b205624e9711450bdbd"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/610ded7c822b8d8d3619.xml",
+   "sha256": "5f30978c211e1a1ac6256901498704b7923aa51157de27ddfb41dc2ccde39458"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/6125b096eb1bdddbd0a5.xml",
+   "sha256": "6217f668c5220a4cac6ce7f53b9ad00557d6351ba43e457c74c09db909b406d7"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/615a4b49c18d2aa88ecb.xml",
+   "sha256": "5909ab7d96b817ed250e5199341e10a9050ff37e35426e93f15a456d63a7c27a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/61737bee1dca0fefdf1d.xml",
+   "sha256": "7b062dcf0ee14bba62e7996b10ca2bb3b61967fabda3bb4b5b18339a5f52e9d3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/62877232201a5edc0b91.xml",
+   "sha256": "98e045e1846e221f29933cd47791230a7bed76420bbc3bd8be02e1c58c47671a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/62bee2d7c2484aa231b5.xml",
+   "sha256": "4d46fc7e7c54aa9ff186b3bcf0a84394f464e390d89a626ec22eeb97f60da549"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/630a6157fb11fdf59ea2.xml",
+   "sha256": "afd9fdf7a76ecbc6b39bf146832f383a35eb3a936a2ac0706ee255422359a633"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/631926b80f60a3f73a14.xml",
+   "sha256": "3855573449a85cd48e4dd52a6970b70cfdb47690acdfceb5b443fba31f15a70f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/63cc4eabae402969ce00.xml",
+   "sha256": "7077aa44043bc51e1dbc58683db5717452d6f456b7d3b145c47e307ba9a16c20"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/64c73e9020b99542cd39.xml",
+   "sha256": "b27aacb61a3a9d2c3aba2a763e656355c09cb38779da41ca15cbccd03c398c15"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/64cf297a741419bf7503.xml",
+   "sha256": "7f1cc862b076701974a5b128e88ea73a138ecf7cc52f3d8b7cf164065dc38107"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/656e4cb48f02f00f87a5.xml",
+   "sha256": "7e98cb59e1d9c2b37562b6a85f4190c3ee78c35762603abe90296992197a35af"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/65dc84bbb331f56ba69c.xml",
+   "sha256": "86384a2fccdaf830e22d29c56bc4d5f93f7a87d22b73c32517c5fc8eb77593a1"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/6605684e5c799245c3b9.xml",
+   "sha256": "11e64f71ee66d765792b8536bbf7bc9173aadea25522cdaf3e8e1a42153c5a41"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/6656cf201dd90d3aa632.xml",
+   "sha256": "b50900ed1b71a46365763a602c4452551cff9d72480f625b188cd664f3401be4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/665b6faa48b8b3333972.xml",
+   "sha256": "732032cc67f27a394859c9df57f42de3b7ae7d77600e42e0faeb863573e20792"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/668408de8ac477a94752.xml",
+   "sha256": "32a93ae8d29bb4c708f1f080b718441f8e9b7125f93b524c79138fd2dbedde7f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/6789f15a6035f6a26c34.xml",
+   "sha256": "00b0fcba635ab1f7f87386918228dbde98a39ab3ce8659cfcf4c38635f1175ae"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/679c6d89238519494fe8.xml",
+   "sha256": "1309db2a27cc73b1fc9b7273f982b3bd033b086dd2be55dee16559befdeac6da"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/68405b7e5bf2acc288a9.xml",
+   "sha256": "7be6cbe7d61ebd2908391fa4276f23dfe9f3de8277e0ba070ed786052f633be1"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/6853abdf48ad3fd23581.xml",
+   "sha256": "c68c1d2b9864b878829ddeeadec913ef2d09facd9e9d7a04c6115acdc175d7e2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/6880008636045ff5ff9e.xml",
+   "sha256": "9454e092952394f867eb5fd04ae70f8e9612d46af86c3a49ddb0943c62434161"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/68c5a26a89a4d365df4f.xml",
+   "sha256": "f363099b3d36f6bf7eaa00bcf06c3f6e6415bc740ed196b97d80f433fa6ec4a1"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/6941093fc320a942cb30.xml",
+   "sha256": "2f370cf390acfb4c54498f0377cd220200e73d4045de862d2c59617bb7c13cdc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/698a13e18d4528437a48.xml",
+   "sha256": "50785ce712e29a41f2f9db482083967fe453f674e4c1f5a79994144a1a717040"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/69a2df907efc89aa60a5.xml",
+   "sha256": "84dc5ed9c711e59653f1208b2ee0b477a966784aa31924e0f61f71071b98b958"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/69f70cf736d5006d6b16.xml",
+   "sha256": "e823acbb1271e5a6183982c53a0927d51ccea70278dd3825f21aa7873fc428cc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/6a1bc1fae0272e3f85c2.xml",
+   "sha256": "d45dd3ec2a548ad13f6189430baf87ccf80063b41018f42baa4e7fdf294aa7d0"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/6a2685b033316639f746.xml",
+   "sha256": "1839370ee9fab82621f0537a4bea8c445ebca2ced43a51c417908ae84dfa146f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/6cae2cd48a4fc761d20a.xml",
+   "sha256": "e327cf772fd14b9572d8f01d432c0ac4fbfc32d054cced7942d299a2dcf985e8"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/6cb22a3274f59c03951d.xml",
+   "sha256": "17f73d596cc03f7a7af0de6edc32d806b3bb88a030d4ed5ce9d7d0e020a0c9e4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/6d0ed7e5f66cc44173e9.xml",
+   "sha256": "57c1a56531e0d69bf369168975fb1677950aeb7216e80a39f719184e4640d171"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/6d6c77a855738d113822.xml",
+   "sha256": "8aa7137297c56185ac2a0ab22f1aafb7fb125117cc22bf95990947aeb36d8dd3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/6e0a7fb81700170dd23f.xml",
+   "sha256": "0f21ef3a16a532b6042fb7ddfdd49d636d37b87762312a1aa28758e3fe78dbce"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/6e28ef38a694f0c686e3.xml",
+   "sha256": "742319d2c63c0d8a5af2922f23db7d4e93308c08bb8f385437efc182e6dc890e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/6f114e053384304ee22d.xml",
+   "sha256": "786771eb564ee914741d58d7f944dde9f2525432bb4d4f7e29687ebbca5a1200"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/6f2175a4966ceb54a266.xml",
+   "sha256": "5454c00cb6b850253aea2e55b157207bb86b80a42b3c90fa3ea5571a36ed4540"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/713fe04da16a6e38fc9d.xml",
+   "sha256": "204354ea54dce45c75f65d71006c0d735ab1be9c19ab4c932518f73729ff2fda"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/71404a7ede4e86742b90.xml",
+   "sha256": "cb1ab4202cf26170cd91a982f7885cdd2c1609d4750cd1585765f39814600a92"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/727b4a50ff2672c46f34.xml",
+   "sha256": "5a1a825f2783a8760f428afda7f0d0c41a696ee77809de74017f50a1e248de64"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/7322e9b7a8054a33012f.xml",
+   "sha256": "6c3bfa42cb1a04a89ecad29b9cc2aa4a040f32639eeafad5f8c4ebad96a14e93"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/73bba0cab29d08a15e70.xml",
+   "sha256": "61c235add22d682b748d3bb6389afc44857f5103e4474187ff575804216023c6"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/744bacd66f359f560e63.xml",
+   "sha256": "e31e817309de0ced86b8bbfa419d6a2bf83b41597006cab5a0d3d9b9de84a508"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/750248459e9d8a7aa537.xml",
+   "sha256": "f8a9e5e226d1eea78ce07b789c1e544898c3cd394fee841f9b9227822d17651b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/758c6e4e0e9efaad9182.xml",
+   "sha256": "321becb3be862f68f41a3111d7f37f908796d535859108c2758be44a11a04b6b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/75c15e3ec6139834b3bb.xml",
+   "sha256": "1148e84c8a0e797a281e7aaec92e6506deddfdebecb7a5835fca59a1fdff2352"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/75c9772125cb76faf5e3.xml",
+   "sha256": "79ab0380c2002f42e215f97df14f1e40125f97f91d7f57cfb22612ef1992f2ce"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/764e401f4e25c7faf924.xml",
+   "sha256": "9acbab5dd24a1ffe453086fef26f151987d4e5d60c2e001788d9a7ba74f7e8d1"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/77c96632f5ef1c011097.xml",
+   "sha256": "4057d62610b6f65482efaa14c6f96dc9a36279798ab96c443dd7f327ff530b0b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/780028a2480e8faef3a6.xml",
+   "sha256": "9de5da3c06999b0172489ec4a6cb9b51d63dd92ddaad82dc33918fd4eaaf4c87"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/7810def55fee08e82907.xml",
+   "sha256": "579c2b0afa86f58bfd545d19a13c4c0b17faa0d6f778fbfa1beea88070f5589e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/787a82f5436a00459817.xml",
+   "sha256": "faa7bf64be2cd34c86a2b518f2ea4161f2d5ddd46fe82432d3fab26fc81d23d9"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/789cc9c7d2a9cd0dc4e1.xml",
+   "sha256": "d6f7cec89092a6030dbf46135bc012664ab5aa8c1b54317d561c7bc91858252a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/78a4b492a99b04bed0f7.xml",
+   "sha256": "b32d9d1fd087f74a595a1b5b3d55f501a16e972515f3407aa4f1971b21ccb9ee"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/7915715af5bdc9625847.xml",
+   "sha256": "612253b9d4fa6e9885368a4e386f49972a04feb54a9118ca7a896b54703557c4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/7a004023356f0cad4466.xml",
+   "sha256": "6ad36177739239e04cc89efa02568964c9b45942ed8a4250f703cc82b506d66a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/7a006c9fc2a34c59d10b.xml",
+   "sha256": "feba3c3ee0e6b5359895c78f7d08d7b665b271baad9b58614a60fbb23821c5f1"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/7a41fa3810dfc1bac4a4.xml",
+   "sha256": "24ff01225c35d5a819ceace5e5c999ba7cfbfb2f82c2b498cc614c0023f2c6b4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/7ad99e9ea4522a831f28.xml",
+   "sha256": "cc1dd9867ae13fed8e4bd676611bcf5ec8cc23b42fc00cf52a88bc170184a998"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/7b6e3c95e88f9ca9e573.xml",
+   "sha256": "3d6780dea22cecc4afd5796b97624499c8fbbbad7a3665858b0481d7321e096f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/7b709dd96ccf37f49580.xml",
+   "sha256": "81bd1665e653d6df920751f1ee4561de9354af2f78dab00e94dbbc3b438a3c7b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/7b7b19f65b0a2bd5cc6e.xml",
+   "sha256": "467b03eaa1fe78f6efe8c1f6413a565c855f2390aaa359d4d73d6c3a0d33d9f3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/7c13d8b2d2d6773063f8.xml",
+   "sha256": "94bb1dd3ba1bc07aa35280e839b240d53fb2ecb027638709a88607b39b8d7ae6"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/7c312b39c3f01c65c264.xml",
+   "sha256": "782f4d29ed59b82ddced879936c3fbb392d285243888f9154317b89fb4140b10"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/7cc9eebf170ca2caae69.xml",
+   "sha256": "ffde1055cee77b26fd67a4f3a73341bbecd214dcbef4bad27b442b9ce1361877"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/7d1ed63fc7c96a20e35a.xml",
+   "sha256": "e32f2308488ca580b815e1f2a919be340fbbb08220d7df015259153e8737255c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/7e229df651a7bc0ecc6c.xml",
+   "sha256": "99ff144a0e92181e1f5f1485757093dd35a884bac5d10550b1e78a77eca48d12"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/7e91c2f06f1b3d854bb4.xml",
+   "sha256": "22f71ba258b39a1b5d7179e35c912f2ee9ad5beeef316edd1b791c0f214dbb5c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/7efd76a1037ada11f33f.xml",
+   "sha256": "3a1769d31ed53cc3f24baf479e5ffc6dde6d3d61669402e16543ded03440fdaf"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/80630160bc50e2ec5207.xml",
+   "sha256": "14d75f0056af878b55af8ea2288299d63e3f2ac033459a69cebf2bda8a98fb35"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/80c5d2f3a8ceefe1df59.xml",
+   "sha256": "1eea3e7cabb2f9c2b90e65d842d8b6a3b2b20ec1330205b8e480fc31094ed287"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/80d35907727d04ced5fb.xml",
+   "sha256": "67ae30d137559d38de6d6729b14e2f3a83538524d757b54d90f843810c3716b5"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/816c66c949b1f79268be.xml",
+   "sha256": "1bd1143ef5d6875f66bdb33071a0d67dec03e23f16f5cea490efb17dba8ffe24"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/8172b939ad48f0723cea.xml",
+   "sha256": "8ffd7dac455e0e4c92d4b3139827248182cafca6b1ce07c109a221b798c8d758"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/818862cba0b8818c6e29.xml",
+   "sha256": "eb44b8ef21f01b2a3221baf0c45df40e1c442e8b15643f0e399195dc6431a6d3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/8194363333dbdba7c008.xml",
+   "sha256": "3e65450f4be6468210b429ad89c589fc2b768e92589a62b6aabf9a23b3b0e415"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/819a38da7c95e5bdac96.xml",
+   "sha256": "76a0d36af3a5931c5f3cba1b5d5ccfee3d19e527534e6a16962e5d3766755989"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/837d9e92ec7c3558154b.xml",
+   "sha256": "8651d7c1f8e5c1c78aa20de4891d823d63d811efda004b4c33a05ad66c07148a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/84335ae46346b1d6e51c.xml",
+   "sha256": "1da778ee145064ad07fb6d91cb1335359b30e8afeb01c562c06ed062f481b822"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/84482540bac24f266877.xml",
+   "sha256": "db09ea4e0cdf6330d804bd6daa92bb836ca17999bfecc298ee14aac84795afce"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/84abc7d3808bad43ff3f.xml",
+   "sha256": "c1bba8625e26346ca6607f18a7c9cd517d7b9aa037d634125ca7a643a43dc19c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/84b32714b77cfcba44b0.xml",
+   "sha256": "daf979e04186cddc3c395afc26858b7bef8832e7043579b9fdcc0522552a2607"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/852fd010a2479f0db9b7.xml",
+   "sha256": "caba5bf6eba46d1de640fd52b6f5ae3b955d6dd7225dfc3551938f4e76817edd"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/85349755aa8609eff910.xml",
+   "sha256": "2d4561a03fbdf330eae9e3d715e8aab27a1730bb3c3c63976e0d3ae73e1fd96f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/859cfad120d146efeaf3.xml",
+   "sha256": "f19a6101110a581b8b74dfe9a044d8b03d54eccd30b594c1615f58d3335f0fd5"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/86624263ec7fd620d06c.xml",
+   "sha256": "3ce1380a20a8341dc06ad74e10c6896d38aeaed5f64a91a56d7e656c63f1ae92"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/86762d68c7f9c8c867cb.xml",
+   "sha256": "879725b93aa4c1d1e92b37480fb9f0051e483cb7527657fd1aa81afee3d58b95"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/86a2ed791a5f83fb3e49.xml",
+   "sha256": "a86e30c48422680394b94ee2b5e9ea86d6d94373cc8657905e66e56a2e3ddf89"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/86b4342652b1f29c721f.xml",
+   "sha256": "7911cb67f54305181235b6af6aa017a5c7f1e3d360fdd759eee9356a989ad52c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/8743499e0f51056d2060.xml",
+   "sha256": "0aeec450e9746d6d080979588a7be15821ab1a7e4c47e5443c4f56f5b25625bc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/877b87579e8cb5f7850e.xml",
+   "sha256": "8b2d1d5a1dcd71277d5d2dfdb7ec7faeca6e94b29252724c38d18d14867a0ad5"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/878f0bb97da32ae04076.xml",
+   "sha256": "9f6927c35e314282f920f364b577ad9b8fc2a29f20e4256227a5cd0aceba3d73"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/880738a146897896a165.xml",
+   "sha256": "3176b94ef1fef422268d2802f214d0d03c65358318c7cd7194ac7c92322894a3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/888c8796a35866a659f7.xml",
+   "sha256": "dd1adec5c05ca815d04acc7eba822d637a937d8d571b94d58efa64d3f99193f9"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/89592ac66702992153b9.xml",
+   "sha256": "2c0ec33321d83d150f8835810866b11ef9fb9dce50e42b24d2c711aadc5a2f2b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/895c4adb68af25479637.xml",
+   "sha256": "3d64f69e432fe7befd2298af59b003768e0b527c32603b97e0611cc546ab623b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/898ba70031acbeefebc5.xml",
+   "sha256": "e750d22faa08dfd0d48ea4be7ffb5d8489cd044ef10cec4deae0890a901830f8"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/8aabe6fca31326cacc1e.xml",
+   "sha256": "9dfa445d81cd25471fa76cf9a14c615484d6655d9a8db1cc5494d287c29ff471"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/8ac7b2451d2bf49fd523.xml",
+   "sha256": "7e908bf0ea47c530c7e496570722e406001415e17502294f62f7dad5bd02d401"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/8af5b09f39c7a5bf8733.xml",
+   "sha256": "78603f0d3e190dc3ab5b0cd34aa1869b9dc8a024b7bdf26837f4e9a26a489868"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/8b0583d66579003d3b3a.xml",
+   "sha256": "9cf5b1351a3e849bc8e8527263441036297429650f48bfca898c8f87c488f68b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/8b4e75ff49c12e0aea33.xml",
+   "sha256": "97d4ffee511014916d6654f763265abdf1af2aeb4dc01a3e352ea56dccd53b0e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/8b9d92b774c0dff74558.xml",
+   "sha256": "30b37d682ccaf05b8564dfbf1d977013ec6ba0f61e37bd8676dd9e1b0fc62337"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/8caf35d9190ad6520f1f.xml",
+   "sha256": "a9e9c7ceb67c2ef49bca0020ad901d3f5dc11664f9ed43768b4f4fb46a88c5bc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/8d69a8c427731d10fc66.xml",
+   "sha256": "a10f867fd53baf7984ad896159142b1a31dfddb41fbfaf8ef8c77a470e4745d1"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/8daac81bde3e8562d4d9.xml",
+   "sha256": "fe1b44bac1f4a984f346835c707d84098be9f144d10d2190acbfe210a77d5da5"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/8dbe4c6b5ee6ec83492f.xml",
+   "sha256": "249dc1f682267201bf6616b45d3e914058e0fb4e00dc3e0254ed0b0dd6c7d590"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/8eb0497a93809dfa9d8b.xml",
+   "sha256": "7d5e3994b1c3bf79f19d873b8490288bf55a8d6426bc2bee4a2455653919ab4d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/913e5a1c9a9060da31e5.xml",
+   "sha256": "5c78fb7f93c36a5505150bcfc25e30f228c23aac7b6df33102b83513250b623d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/923e4d1c3ca98f34804d.xml",
+   "sha256": "1e5b59235ada72445cbb7e05b178204b2fd344159be68afae6d141734b236f90"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/925d6f77645a7e89f7e9.xml",
+   "sha256": "f1b315a965616756d6924b8978ac2b05e9ce905599de4581a71d89d9eac8737a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/92cbca97af1059539433.xml",
+   "sha256": "936f81204a3757b06c94ffe59ff49defb58dcbeddf9e2bd5885f9c351716ea91"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/93066e35d47bb9773398.xml",
+   "sha256": "b724c3e0aada6a7f407f858fbb401560be0a97522c5c2619f71573ede6ffa368"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/93a8eff63204be57dfc0.xml",
+   "sha256": "d6940accd5b0e40defd9c99ea28b149f30187d1cd88bf6e48ae41ab4478e3fdd"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/94a5e372df491013a197.xml",
+   "sha256": "8742ac9b62af70c3a68ca72749fbfc44a1da2c17e18776a98942a0f531742a02"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/94d5d3f11d20fc182fb5.xml",
+   "sha256": "34035fa6add00bbc7c9eadde3a85f7bdf70e4b47ac3279abbdbc77b7ff58c06a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/95dcf2a8408774f3007f.xml",
+   "sha256": "deb2c6c551aead1a3077e99207f9d9fa17c485945da340ba6eedc2c3df1103b1"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/97b57a2a306c0e03eaf0.xml",
+   "sha256": "d37cdcdc44e86699ea306185b336cd2e7c8e7968f44b0b645b79cdf88554542c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/9807bb16588a1a4a3524.xml",
+   "sha256": "5f9b05035a336d49df0a24a4313495b307e0b4e68d4d7167ee3b18d692dedc12"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/98f174d1d9bf3afe1a68.xml",
+   "sha256": "58988b5258ffc1ed0269d640106d4f0b1c83521e54aa340f10e24292600ae838"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/99f1dcfec50c3d8f33dc.xml",
+   "sha256": "87cb6ccf116d0e5825e0cd4647f021e39eb452aaa225951145e43241dafeb70d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/9a295b9876c3a855f4c4.xml",
+   "sha256": "162fa9120fdd5c7e12e041a5ac63eab3ed30e2ae433e9e9c8d7103ad7623b90d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/9a59c010ba5c255097d8.xml",
+   "sha256": "dc5982dc7aa3e86bc9a3763410786fb36e867791768af8e571133de124d7bb71"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/9be94fce510558385350.xml",
+   "sha256": "06451ab3dff35e50f8b43fbbd33fb76a40a599b804de4ec4419c668118ef9152"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/9c44cc8eb2615e4143c5.xml",
+   "sha256": "aa3449b7448360ea0aa5cc44327bfdc90d18f7044d9e41c3273cb5f9ca49d8b5"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/9ca925a7e353e7ea013e.xml",
+   "sha256": "fc77ee721044993cdfc183640e709dbdfdd653cd5c5aacbf03f9dc3ddcca84f9"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/9d4be52e8667df9d1b10.xml",
+   "sha256": "a02b9b709c492ed02e2943b4f0c6a2d76af7fe39c9be99f17a33e7c60a615938"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/9d87547a62de0f0d1300.xml",
+   "sha256": "f7f9b4745cd3496d4516aaddf903b58bc23b177ea0c872f223e63484cda40024"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/9eaf8ff7a4aefb98cf4b.xml",
+   "sha256": "c4f646e0ecaa407aae42077060a7e76f8c77076e6bbd5d319cf1884a586f320b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/9ed164792ab83c1e300b.xml",
+   "sha256": "b09ab59e77283fa76b4536ec28af78bcecefe03dd28f92d2a10b7ec7fbd9c7ee"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/9f3d81be6092abce44ff.xml",
+   "sha256": "03f33ca89e5399378b769806c136ca801b30193d59636d4f140da4b12a6d15c9"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/9f8125274f6566fcea0b.xml",
+   "sha256": "42a071ef845fb0a5a416ce4634693550e4c5832b09d983625f4f480240c38e86"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/9fd12969c34dc88bf5e5.xml",
+   "sha256": "be0ba2667e66be5453220bef2b041a0a0dbe60b74cb2aa562fbdf21963267476"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/LICENSE",
+   "sha256": "0ff174546cbe3dd1287da231f9796618ac2f6e6595b2d11f567b2c9790f64868"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/a03501750ea1f9e2bdc8.xml",
+   "sha256": "f3ad51c1cbcbf91b227b83dc03d7242e26b8931fab9bab1c775f189a11d1fc6a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/a12166ea0d23218ab3ca.xml",
+   "sha256": "27bd30c80a7766333e32bb4a92c03f07cdcf8d28a2d671e9d2219cc7225851c4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/a13c35248e9a7030c586.xml",
+   "sha256": "81bd716517182640c243fc1040c681337fa9b8589c15dbc2eb0020b7f96ca959"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/a351cba2fb512d23b6a8.xml",
+   "sha256": "0eadead519e96ef24397671571422348cb28e3483c65381c280532e5c9f49360"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/a3b2b3da88629fef5a54.xml",
+   "sha256": "16e8c7adf9ad49238d2c1772015fb2023fc943cd8a131210935a8dc991097953"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/a3d33e9a8a1cca6fd42b.xml",
+   "sha256": "2dbc3103b40eaaad4c87bf05b6aafa3e778e216e6d41d674d8df7240c1f9280f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/a3ff74f290ac54ce2efb.xml",
+   "sha256": "eae13d217d97f3cf06459a298be042b2fdf62b49feed27402371ba13e3e716f6"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/a405d48518fca8796cae.xml",
+   "sha256": "0d7daa2761e8d6fe93133e6bc4bfb3ad92825e027565499d8434e4903e2c8f2b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/a4a0376a81e803ddc066.xml",
+   "sha256": "7ce8d3dfda624838d3ce2fe7a6bbfd887b991a78dfce2e8180c311a3a02eca7d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/a4c7831f48abf8ef404b.xml",
+   "sha256": "80091fc434c2bd2f8c13ba965574e65979c129a0259cf30ef20c49018acbcaa9"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/a4f2e9d847da56a00c12.xml",
+   "sha256": "3e5390df569fcd73ff910d388322f74f086ed1edfa5d74d35a7cdd9a90fda827"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/a5bbfaa63033ef3035b3.xml",
+   "sha256": "79a8a6987f9ba4ae448b6305cd133b26c1068192c932692d50aae6733d682d07"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/a5e581c952fb174b2fd4.xml",
+   "sha256": "3b1edf44c6268b7459d78c8ede8d20fa2c0d93280aa1250cf4b40699605904aa"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/a5e5b9401615bfa06071.xml",
+   "sha256": "4d5fd7edf8010a1dea8054ab21582d1a4f0452e20ff15775b5b171d3bbfa4cca"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/a632c1a8181cc7a6bc95.xml",
+   "sha256": "7e5ce86db01e9d1d63843209b6624543ee1b6ccf90c0550d137a91c441bf8ce8"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/a68cf86acf68e3af7a31.xml",
+   "sha256": "b1acd3dae5d26b3c1e5f49a63021f2da96098881101eb252d2f1cd269842813a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/a712689095f60b7f8733.xml",
+   "sha256": "5c6f1c7db0f0b6e2ba23809f92d9610761e93f85bd1fc1be13b522f60e5ef576"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/a77c3e8b42475987082d.xml",
+   "sha256": "b8c26e8746bf0eaf3d8a9831533a88c328a210efe2b25650e730b8996b121f7d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/a782d12a2785937d1d14.xml",
+   "sha256": "2ed0a0d5ad95de0db9c452c2cfcc6340203ec480461cdf6e99c0a2da66ac16a6"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/a9a018ca5c042b5e28dc.xml",
+   "sha256": "2217c39531ad23b807e4228a68125242a37289bd9b5afdef7838137e67746af5"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/a9b63f71d5a68de536ca.xml",
+   "sha256": "3e34af87c7a5e669716e413bffda7cd29f5878d2925b50ece4278d86885a4bd2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/a9cd919699f9b3a2389b.xml",
+   "sha256": "0e6b1afd0a5e21f2715b51a5b8ed63139728d67a8d129ca7dc101937f1962c13"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/aa1e4262a4549889da3f.xml",
+   "sha256": "5fc8a7c85c874fb0bd71d36f43ba2aacfe346f277f5634f2b259c7bb6de360d4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/ab0a8ccd04fd5a469dc9.xml",
+   "sha256": "1cfa2b433ecc82ee871f6157e7da138b6dd7442477b3d041d8bc7656438e5233"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/ab823fb51be25c54c064.xml",
+   "sha256": "e76458288ada71f6bf11c519292934d6d51906664ff2bb297cc3e5d955d7b7bf"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/ac5828afd9b301c11b2f.xml",
+   "sha256": "0ce92fa4b8ccac058a7910485ab9591f338b84ee9c45b61838ab213938a3a107"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/aca40451fb23a273c439.xml",
+   "sha256": "4a6bf7cf45f8f21b579b182464e08620083c7e091530d4d32481052fa08e6769"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/ad3591a9bdc8faea73dd.xml",
+   "sha256": "f8c88f82e4b248f5560b0ac66b4faf35f8889e4c596a712f6d657bdbf8a84eb7"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/ad64a0b49590fd3bc2c9.xml",
+   "sha256": "afe12ba681dab8048841f541b3d6a5c2ee19db670ba29664755b1fda5e7b18d4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/adbf967e598f2e14f5fa.xml",
+   "sha256": "497bde7f5628c2659ec3a8506d9beb3a53ef3cdf30c8b7c627487d10bd3a3335"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/addf56a48ed6722c4004.xml",
+   "sha256": "d671bcf0bb50ab1ef67ef080a6d3ea07ccd315557451bff0f54a98c5165dd2f2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/ae12f0d77a0127b9561f.xml",
+   "sha256": "5bd4ced32c50d3bd8dad46d530d72293548b219d0c4f7bac85092a3d8644aa8d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/af57be6953be7fd92fb9.xml",
+   "sha256": "3defeeb8eacccf6636863a5313c383c0731a3e750ba0ed5e92ce7e3bae5b1477"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/af5d962dfc6b60fa5b3e.xml",
+   "sha256": "9105245b17b1d0abba4eb7833b50fbb164a1f4ed5b52324407411380388e51d6"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/b01edbfb63f2fae613e3.xml",
+   "sha256": "d36c4f43ed17c3f4d56dd4b5a4375c478c6a3041bc6d0d84aaaa1816054fa6dd"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/b03ef64711ce8df76670.xml",
+   "sha256": "3bc39b53a689909055ac3c2b53c9bc911eb51d65d48ee351d877efa4f74d47ad"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/b10f66473219378d9216.xml",
+   "sha256": "66f767880a5154b569ba921e83f9ff8b1a40c0938830e06fc72bc1824e81676d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/b158b3eac0d23b0321d8.xml",
+   "sha256": "7549d31c98f846ead44a53136d9c583c387f4b87b5245807b982eabe11c0d5a9"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/b1bf5bb28d16b4424e90.xml",
+   "sha256": "b63fb6f353d337e9d6d58e034ce560e278ab61f5327abe195f625623240ff1af"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/b20effd4eb2d00427345.xml",
+   "sha256": "e26801ab13b017907bf97660da372696924734600d78cc1411efa105fbbeca5c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/b2b0f15e9aec0a0beebd.xml",
+   "sha256": "eafeeca556897b1f65a72b12236341341b63638ea7b8e70af6698fc308f2ac38"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/b45b8ef438463db02864.xml",
+   "sha256": "5341c7793725427ed581da867864987b329720920d6aca11806488ba46d97303"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/b495dfd26e2b0c596fd2.xml",
+   "sha256": "f2227f60d3184365008129ba382542b0fe1f16d316556484fd6cfe00fdc6c2c8"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/b5042c2a1e7a07283c96.xml",
+   "sha256": "acabe70ea9e6b24d864bf97bf260f08cf1be9b16987040925032915f1643c2af"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/b511888d254edd10496c.xml",
+   "sha256": "c9cb5cb7bdf601794b54d99e6bf45a61d6bd3a8d8f4cc19698264c16f8a5dd08"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/b531af66a0d58a142032.xml",
+   "sha256": "398d14e98a91885c51e7d713f003ab4cf802e6f7841388cb3a1d809eecca9d41"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/b56d41e54b2dda616dbe.xml",
+   "sha256": "79700798d86475c53105078f6273d7fefe6795a166fb4d11a7705c2dcba6215a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/b5a8b35a822947d02b5e.xml",
+   "sha256": "8da9c975bfd5dec9d3249cfc7920f74f7f723a3ad1254aa955835bc0402d4f2f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/b6509f72d986248a129c.xml",
+   "sha256": "a3eb0957bc7a4051df915422e14f62b196287012fd3b49ae33d751a7a6bf794b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/b6b885c350c6bad8b629.xml",
+   "sha256": "a61e6e1d80cecaa5a3dc725d71352bd196c92acea1e9e3df4d3e34ce3622662e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/b6bd3f72302c561f214f.xml",
+   "sha256": "433823fb43117f42a44c42f167be4a485bb7e2bee81e31b06cd97d17c8b2c454"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/b722765fb950b53eb477.xml",
+   "sha256": "906d0618ad47cc173208da48e38e6f7d0beedb0a4a85e4da67668bb4d80ab748"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/b7b2997f1040ba2a6453.xml",
+   "sha256": "443511f94f349c5e945593a55171cb234bf7e0d61151ec38d52a2224bc785f41"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/b7fb1603c1ba2e512629.xml",
+   "sha256": "24147358e15bf3bdfd275467788a606b4f978e195a0860f1ada6da4099c9157f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/b82173452807159af8da.xml",
+   "sha256": "e919aeba191e891fc026690aa377f502150c27ee27bf324ebd8d9012408444d8"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/b877d1864add562e076d.xml",
+   "sha256": "e4e2fc17cded749658d656f1c1817ac5626aba0f82050b05915449d0dd511915"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/b99c83c0d96669a85d5e.xml",
+   "sha256": "61704f1fde5ec38f925fa3d733140412a507dac31d00ae27de642a9c9d0f253a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/b99e898e38de653ea896.xml",
+   "sha256": "c2aeef42d39b42e0fb6098480569f0ef6ccc174e6f77c7b0a35610d30d250be1"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/b9f75e36cca2a29672c3.xml",
+   "sha256": "f9d938cff8a19d940b78d4c53c456124d783a761d937921f187935a1a0dcecfc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/ba055bfad64f61e65c27.xml",
+   "sha256": "ee8739c2c1b94f92d163cb01477e9a863c8c423bd17e570313cd2e5b3d2a9370"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/ba0eaa1c4440b3bebf4a.xml",
+   "sha256": "80d60ba9b74624a76adf6f6cfbd940dc933075d31d64318768d3e92c0a680338"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/ba4622f1b5a11e3cacf8.xml",
+   "sha256": "9da15a255e4b819674c80162991cd5127937ca2c2fe67514e9972c545805575d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/ba6c1c50b1da3b94ac8f.xml",
+   "sha256": "b61c542e7f11e2d8073e6592d3e9f8c901739188d148881199fbb00d703365e4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/bb26d0cc87c09e002672.xml",
+   "sha256": "1902ca03e916062463e128eccba1477ebd4666df30fd2446cddf12d85d68c615"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/bb8c168b657542c32d1b.xml",
+   "sha256": "2fd9989b19dc381c117f364de2ffbbddabf191c011a44414895583a15ee420bc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/bc3b39188b669b091275.xml",
+   "sha256": "498d733da6b5daa279ac2dbd599a03433070fed0556d32292265492e24be173b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/bcb7d2a15738b58ddb4a.xml",
+   "sha256": "e4312e542e979a2c6c6342353057105743078007bd92ae8edc48cefe5a801248"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/bcd86822ca1beb6312c6.xml",
+   "sha256": "0aa87bba2c77f8d729e45e8a762dd75fe28b4d6e0efa1250006ba0b496029cf8"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/bcf7c532f94fc7475eb0.xml",
+   "sha256": "0c473ecb7f38bc3b218f06455b179e3c1c1f7a5e9aaab63a617c9e69149a353d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/bd4bfa08ff4e4ee8b035.xml",
+   "sha256": "adc17e5720d6691b4fcf79d402d0cd1f781d4dd42c97eaf92ce8880ca4cc9123"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/bf155078c063be93a4db.xml",
+   "sha256": "643d85d161c8a8ec782b9aa843956f96bb7f69ba1166a38064aac7bc4b159276"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/bf7c95c44116f3937772.xml",
+   "sha256": "38fede23e642a1016111d6e531f116a87b42f5f53dcbe3baf89da480ac7badc0"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/bf90e7933d5fd8d7caa4.xml",
+   "sha256": "0f0fbb1832ba965ac7dfc2510f60dde75fc7708178491c1932ec32129d27e4b3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/bfe285a0b7f1c8fd68fe.xml",
+   "sha256": "321d1ffaa171945fdced3d85aa1a36c36fd86a2ed3335be5962b0d0e8c6081fa"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/c0e9ca77e33fb8863742.xml",
+   "sha256": "5b38e25a85f64dae37da2c3f6fa6219c327859ac844c82612e7d2723cff05633"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/c0fbdaece1ea0df90bfe.xml",
+   "sha256": "3406e01dff471d0e07037a283c44673bd223c5379e53d7fbc20c2c511560e079"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/c140e51ccd2fc77ebd54.xml",
+   "sha256": "d550935a2cfbefa66a547d431829c6ad988a25ffc0993844b1b944c09412cc71"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/c24eeb4703dbd19980c9.xml",
+   "sha256": "3d5c3255e14d72a13249289b1fbee11abcdfde257edd158f51f7c967851cabd7"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/c2889e10396dc1b95098.xml",
+   "sha256": "042d2738919e088565976e318449f0d99e787c2d468680c1b642b5c7bfc57d58"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/c2bf4cf3a4172a5d3e05.xml",
+   "sha256": "7ccd7f5f47737990290809d9330ca8418a3c20f3238f39b083e2e2e0391e3d13"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/c2f9d709a19c99dac40b.xml",
+   "sha256": "7954ebef8f73357c8e9b5b9aea48b20dff54d4259dcbbe3af0416a99d23ed9ef"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/c335fe752a599ef53772.xml",
+   "sha256": "156de5307e92f85fffd0d43211ace7d187d7f1c8b9b3fc6e23422f4fe539db2b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/c376d00b9dd9734af5a9.xml",
+   "sha256": "f713283ff9087690a58ce3f633879df6fbc67151c7f721f69bbbe9e946a7ebd6"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/c391e427d87aae5c0ad2.xml",
+   "sha256": "daac5475871549dae0ecc1cdf141f291230670f6d945fdd46ae88031f4fc967c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/c3a4a5c235cad05b6f6e.xml",
+   "sha256": "4e2ec074af5ba21243ddc36a00e4d425de17473cfa2afc53046256e90db3a5a8"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/c4de5c6954db236052f5.xml",
+   "sha256": "34e95377622e5655fdb53f4065eff832008cd954d6f562a2598e52fa41bdfff3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/c68bb59d7e2d7bddddab.xml",
+   "sha256": "21bb4e04cf53abfba81ce0b057d1b2edd4948b4db78fb91a5b867e58069f87e9"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/c751be4b0e39b1d15f92.xml",
+   "sha256": "ef38e53a29ccfe1ea2c2abe7fd4baa53bd8de33ea500ff4c896bb3c8e2efbef7"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/c86a49d79be205afe825.xml",
+   "sha256": "92e48852ec68488a6766db97be4baa4faeb0f2fcdd6bdc3699efa632caa590c4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/c8abb4c79621907aea75.xml",
+   "sha256": "fc04750a73cda2603d2f941bef673bb6f53ec78162c0b04990bd64663c7de64d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/c961cd80e4620f24f221.xml",
+   "sha256": "8ec7d31050a48514041b349b527a47619adc92ba3ab96208c6a811316779639e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/c9a7402b60ca2e00f2a5.xml",
+   "sha256": "0539b3900d5f93232199bd0f8627cb1e8899200bc56c429671b1c95df8817a1e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/c9e0b7a92c41b3b3fa03.xml",
+   "sha256": "4f2f772884d6502630f5284e36dedcbd4cfe5a1bc1e00add48cbf100f04f0dd2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/ca537219c4d0ffda205f.xml",
+   "sha256": "24920eda89de8bbbb3bbf1a5ac9a9283095448f07f6fe861bae88c447dd00328"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/cc93af2334d5fd45a298.xml",
+   "sha256": "e1cbd4b947292ad2e35862b4ce02c352ddd7adc6726a7628c8ba5ad0d394aa27"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/ccaa4cdfccf3a4bb3d74.xml",
+   "sha256": "1d7595aae97d6823b638f03326f26e47902445ad9fe6a940f8b008ce9b551969"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/cce915da0b2eca4d7c79.xml",
+   "sha256": "4bbedbcbc93fa49cb74de9ed1f638d4605047d2b256df121f88a2eec1dd511f2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/cd6fbd62f8c3131ad1b1.xml",
+   "sha256": "7074da4220ab0006614ac80a89eed3d3ffc57ec84b3dff495a7bfb7c9f972abd"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/cd7ff3d8787857ef3e77.xml",
+   "sha256": "9906ba5ee68ade60563bd0d65e873252955e87d23b5ae927dc901721a6f65c60"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/cdda1c2df16e3735b8ac.xml",
+   "sha256": "3d441dd8c55095acff07568a254cd4fde2c78c35dbd41f3115f3128b613b4716"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/cef0f8ed8750e5cc111e.xml",
+   "sha256": "1fff6dc3f167e3c34f09fd262c07c837ce87ffd5b3fca3b781876e6762e0a467"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/d0417b5bba760fea930b.xml",
+   "sha256": "6126c97544fd13324c4b06246147c6f054d94a7762932ba76feaaa20fb911d1d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/d0d0499c9399c28dce15.xml",
+   "sha256": "f725664f606ff1627bad994cb009b00dc1a599b312f44701bb3a41cf8266ea30"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/d11c1375077eb8887c7b.xml",
+   "sha256": "d454e80064d4380507838fe730138df1c0658b414091db5df4c5fea5fb85f2d9"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/d247f4a7b89a53686573.xml",
+   "sha256": "7b254f318b8f1942c1f1db38933f5c8e604dc53eb1b7b7d3dd6ecb6db6bc2b88"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/d2522454ef31508cbb50.xml",
+   "sha256": "a9634c50a5e7a55a88c1e5dd5a3a652b402b95ca1b858e06949b9c09b4f0e7dc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/d31cdc34e04d4cfd1838.xml",
+   "sha256": "aecb89894c4d5135681cb4e58c1663122473eec2850a10afdbb08662d8d56cf2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/d32cb12d2627a6b63a89.xml",
+   "sha256": "17911c4e54037fa3e60edbc36334930fd09ecb95602ac1e46100a5f9856ff7ee"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/d333ccf470a1a70bf516.xml",
+   "sha256": "75697386c05955d76df369b7d6f86cb0cdbca574dd71b7240de28e31cd6d60e4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/d3df9ca3c6e835776178.xml",
+   "sha256": "9505193739c38454267b507faea3e70e1df91086115526d67ef9ae89a9aae8b7"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/d5bf61318f841bd9c217.xml",
+   "sha256": "8f889d0b94750c3a62c44e3b1554cbea4ca3c0d67fbaa09181f1aeaca8935e73"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/d61fd4b1b9adc62d0b8c.xml",
+   "sha256": "0c965913bec11e5dddb42feed31e43edad3d2ff9821cd777c35a4d05f28ece0f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/d6be07819a2f525c6b32.xml",
+   "sha256": "6e59f346563d357e00285af077f455a5e17cfe020b0560f24f17fab2b50db60b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/d700f134e45dfe0c2cf2.xml",
+   "sha256": "701ead6b9752ae90bd313d4f2420dbc190fe7117323071705c499458875b3a57"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/d70799202ba3daeb7ff4.xml",
+   "sha256": "801408d36859b9ce758c2ea63f6da036f945fc7491bee6216d943d624ef43ba4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/d7a09c434b4b4582278d.xml",
+   "sha256": "58ea7ae277f806fa679e8acda9b0782a6b25709eea2caf197f5b59d239a6459e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/d7e2ffd30226b5f35682.xml",
+   "sha256": "2169287e55c35d65b4841b0085b765aac46be8145ee0ebccdffa5ef3fe3490d8"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/d7e4beca7d28b48ef7de.xml",
+   "sha256": "991f8971cc162b22f54c707d68d6f0349481e610b247067f56fb70079bd4669a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/d80db28837032a69354c.xml",
+   "sha256": "cc312c1d2245222308f61aec7388e9edbdd820ec1c62ea4c049915c3844855a6"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/d8fe3149a6b6927ff0bb.xml",
+   "sha256": "ad3348f9610b5bb43b15bf008949a421c093ec1aae39ccddcd5ed755eaab6256"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/d93f7b5751013494a2a2.xml",
+   "sha256": "d58928152362daca41f3efe571c52d45f42e94c713cb23bae823124782ab62e7"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/d95d0a3af547deaca4b1.xml",
+   "sha256": "b209545b7097d49da15497e2cd0c717360d6aa3f97bc2c1d47886d5ca8389b15"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/d996155b018c4c85de69.xml",
+   "sha256": "2ee61bfc5a5fd20620e5855fe447f35293da69851449fa7404a99873d038fb93"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/dbdab9e20fe64ba20bc3.xml",
+   "sha256": "5edc1f134736405d6aaccfea3df8bd2326a79feffc8245fd6b12f07ca389935a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/dbe1d1f499bfbbe9288c.xml",
+   "sha256": "1c9a80a4242318536dd7b93ce3ba038c63070faa25e059620011c1b742f31d35"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/dc59cde91d7fc8c6a6db.xml",
+   "sha256": "40ceee89ca7dd7c1844165a7f827dc20a20942169e2056f5a697757cb8108e25"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/dc72f2d1f5b5cad73973.xml",
+   "sha256": "62fd7dec8f8286c8cbd58b1e0c5b2f5d4458f90c61b8a8e17eef71df9e822afc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/dc75d4d56fbc7a8c1ed3.xml",
+   "sha256": "22642522be5d8f9613ddf3695bc7ae61fdb7f9c4d8fd170b6dd434a03ed9c8b2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/dde4b30f801e83b4e001.xml",
+   "sha256": "4e896e564dfa151a8221aa8bc3e3080e633955d508f302863b3c0110e811a62e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/de7696d33ef54e22b030.xml",
+   "sha256": "00380080af6ff5da669dd90984cc651faa5f141f5124f2420d608a5e94db01d4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/dee0baf0b0c187d2f0c8.xml",
+   "sha256": "efcc0a827c1e4598723a833a3d20b837947f6cc74b89a4b394aefdbfdf5e6c12"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/dee426ec33ee3e05f306.xml",
+   "sha256": "f0ff6d24aa4ea5a8c79679a6f75ade7b3d57f080f51f911adfbe48b438c542c4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/df5036f2510ae803eac5.xml",
+   "sha256": "82cac820c9a8a787411b7bc38b6d324504c8da1c7fe6f3cc4cb82807e552496b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/dfeca250f45a62f926b6.xml",
+   "sha256": "05d4e6c083b9402402d102a7635c46bd919b9e0eb48150b52c54ec339af9cd4a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e0e34511a50103c8e664.xml",
+   "sha256": "4a8ee34e3656f0172a6a4d12c374789eb2028682b935a1f75e2f8fa4af4cb1a8"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e0f43beb0eaf75218d6f.xml",
+   "sha256": "459b2ce6be64f0d26f4ef378d09739009de8669e14fa82436823a97b8aebd8cc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e16f982aa7d5d4d193c8.xml",
+   "sha256": "55fa05c8a7a9687d104704932940a8fb9fdafdf35f8cd2126cc27a8404d8648d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e19437d3760986bcbb46.xml",
+   "sha256": "c36164f5a6a2b424207aebe0b37b083a6d736dca762e14871c84d962d40e9989"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e1aa792ef1cb25038714.xml",
+   "sha256": "6b447e0e679ecf6d19b41972abd0697ff80f9e1e52ba62d2df50121acfbd259b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e1d2cdd6aaa949998480.xml",
+   "sha256": "1940b715bfbebc5ac3215f2e621c2175515fe9e7f9b914490787038c872d17c9"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e28180fbcf324ba8e58c.xml",
+   "sha256": "e695bc7a4f5ebe2f7f1edc8d99905061613713bc97c9bd991fbf10df0d57b027"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e2af2ee482479e17ac2a.xml",
+   "sha256": "e9a54cec5746817b10bb132a25cf15c6df365f714d650fcd84c465cf362e3b4e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e2dde5a9ce77e7ffd2c2.xml",
+   "sha256": "c5b224c888633f811d9bca58435ab0ceabb9ba9d8bf0bc7754dc351e6ce094f4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e375ef7bed7c958e7d4a.xml",
+   "sha256": "a30c442e02028ac24fd2e1cea51464e9a73c580556acfccb3969dafb32962cff"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e3c62f2ef126561814f4.xml",
+   "sha256": "9f04ac3225ccec36e13a6c23d9e6dead7dab567cca274ecfc2511cace2c4d93d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e45523e858f5ddbe6e17.xml",
+   "sha256": "8320ef6b978e6904682c0d982762b358f5829066d2b1c805e3f65207f3e816c8"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e550ff6d96b9fc4d88fb.xml",
+   "sha256": "d9db4995ab052178aea3730e33983c180c56c7b4333f61c6d69ebc92b30ac65a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e5ae3862ea75fed8aaaa.xml",
+   "sha256": "d009de4e88722aae7aed12ac8fd6ddf56ede7334457a163f87f882f6c4dd76c2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e6087fa849479254b97b.xml",
+   "sha256": "89db28bb1de490409ef6c034e55fc6d94b397b6f97ed85bdc37f1832d58f03ae"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e631feeff7c9fe182ec9.xml",
+   "sha256": "bbe10b600f7e3b5e6d9946560e6163b9ca356f7ea2e796b5f36342582ba2ee5f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e66ff48f39342070502d.xml",
+   "sha256": "0548a539234c9dbe44a83b04956b125a7036f837845382f6ad0c1504f35220bc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e6bc319ee11485094d3c.xml",
+   "sha256": "0fb45d3761f079b79595cabb215781d6a873918096589b340105a5d43ec9ff1b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e6cc31bb87a38183ca87.xml",
+   "sha256": "6bf30dffb0069929822f5e79f8e0d02f39b06a1577d33cbc2d24712c28ac179f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e70308c42df0cae1847a.xml",
+   "sha256": "81de39cd7702d17f8d6c534d5d12b69279a48ac47172040a321e93263ee4b16f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e72217509546ffc39767.xml",
+   "sha256": "a964445e261a99330e0ced16b6dcf7f4b2d44a60a52eef43ddede06aa468f302"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e73367f7fd583c6ca7c4.xml",
+   "sha256": "ca8d9f2ec9b8af2fb71fea7f062bad7b2739d144600111526674df430d4c9e2b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e7a125eedecc97df8568.xml",
+   "sha256": "4acaeeb28d72ca2748c00a2cdc190ec3625ecf2187b417a013a092f23eeb1250"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e8aba1bfd7096fba14b1.xml",
+   "sha256": "1614f22004b05b91a69f5e79e09461f680ee7d43a08fcad9e7beea4054bbe598"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e8bb189e5bbf835a3b51.xml",
+   "sha256": "66a7bfda3af5f5eb99c7ffae468cb02a3e3f774402196bab1c8dada96e882b9b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e93a30387e3c29e527ce.xml",
+   "sha256": "929da43003e0cd52a1455e0e8a7bb422ae57cf07cd4347cbbc5005772d1d05a3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/e9e5f89c22ab0f764145.xml",
+   "sha256": "fb5e120ca2c9a0083c73962c839f70d2b1f1545a5abccc35e7f208ad0667f1b4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/ea700b6de6c53d780367.xml",
+   "sha256": "ccac4c7b308af58d8f8e115a2db9169d1c07bd2dee0de623761f6544ece34b22"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/eaa3eca475a6e2ca566c.xml",
+   "sha256": "5572943f02c619e49779ae149f3ff325b6b44334b49a3b3adbbbbefe8f4dde0e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/eaa9b2c964884b08a3a1.xml",
+   "sha256": "b94eeded79358d2e5872c879e2db80ab9bd22ebc35244d8b63cd2990e25f4774"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/eafc35112ede3fdf5ceb.xml",
+   "sha256": "44ba71379c92cf1403341ad3ddf980984a281cb95b53804682ea51cdee59edc2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/eb0d603ab5982e9bfd9e.xml",
+   "sha256": "49f86521083164155eb368ad59f24edd9800a673884321ff2b14c00b83f8e7ec"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/ebdb841e90124e5f928a.xml",
+   "sha256": "a3685a5e7f4c62d731831af5e9ab3b42c8b7f0a7e9c6a2440ef434fd4a693249"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/ec8b6110bb3001f34f2b.xml",
+   "sha256": "3afa9ef09b3489644663f3d397bb5002d0731a81f2fceb745b313884e5dbe57e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/ecafd935cdf84b5b2a0f.xml",
+   "sha256": "c8c7e4d1d74dfa21ce9a6927ce29de5d726ef1b3b66040ea720c44d00662b374"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/ed9bb7af21c003056591.xml",
+   "sha256": "8f27bd36c4fac0eb454575cdf10c1598cf62189d5bb496a5ca5c2b084433ba47"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/edf0f3bf8b52c1533006.xml",
+   "sha256": "5a82ada7971787b81ebb7a482d8ea9caaa4af79ed642b73c3a2856eb9b541906"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/eef693dcea507e387630.xml",
+   "sha256": "e7d9b15c53bb0bf47f1beecb4a76922c7dc679a9ee1468ac3fafc331cc1f79af"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/f35696c47ce8d43f9fc0.xml",
+   "sha256": "f10469704f657258d27267bd6e9015a440327228bc492e5854b8203fb115fabe"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/f3806c360d1d06a06b26.xml",
+   "sha256": "d04629cdf62c680fe782250073e26aa6ccd882e016dcb9a153ce895ecaa262b7"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/f39c4dbd15e352324cd8.xml",
+   "sha256": "8c72bfe1dcfaaeb5a2e27e8a2fa9f6ab02c521e1609ac5ec8ffca65fd47a92ff"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/f4396912b4dc405574f7.xml",
+   "sha256": "869d853d4d2d79d4a40023600820e90631a28ae1a52409d3a08a3a08816cc3d8"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/f445141e4a4bcfe8357e.xml",
+   "sha256": "d77ae20c6535688abe4060a6832b14eb6d67627ee31c642e8be8895116d6ed22"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/f500387f8298ca279f57.xml",
+   "sha256": "8d741ec8b9edfdc590177d467d31ad7d1f9b56293007c8d4ddca6c0d6ac143a4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/f562b98c15b40f253b37.xml",
+   "sha256": "460bfc34546b7fa9d06d823f32ed14929f3f02c668ad05c803605c31e13542d5"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/f63b6b6d3f841e070e4e.xml",
+   "sha256": "e39511565fdb012f9dac5b110ba9904fc39cccafe05a9cc66298ffa2068b5ad8"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/f6cdfaad9b58ef5d2d4a.xml",
+   "sha256": "aa004a1314e202c58c4985c114fdfd7050f071b78bf7bdaa0ee8966abec84beb"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/f75616b24cffdbafd89d.xml",
+   "sha256": "f38f96924e803e7bd69efe669669f46e3d35e2b961f7c66bcf13f4356c25a3a9"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/f7ae3f98b2c0ac601c19.xml",
+   "sha256": "749b24120ae3ae67ae3881c0b6f895555ef6fa74b4c8176560781da199e7f687"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/f825f23d8277b995f66c.xml",
+   "sha256": "e4e8fe554637a69eb8008e3da3dac59aa0f4c455a2756bbc665287426bca4332"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/f87d59ffcce589f8e04c.xml",
+   "sha256": "517a708d6e72cf67f8af767529d8ca40d2072819d99e9d741001a7fabc388cc4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/f87ea4a82999c420dd37.xml",
+   "sha256": "88422cb30e7ade1790f00c628e9eff0975dcc360b2c07d3c68bd059a698e2aae"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/f8bfaaf655a66d8c8492.xml",
+   "sha256": "f6e268ef711ba9a2d0bf70e016dba6f880b3f31353627e248c0dd8559264bc9d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/f8e85eabf16f4f2d27bc.xml",
+   "sha256": "d3d44a96642df31ab905cf41742e560f91be758a437b02ea8e11993a43b4de41"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/f97345fb177f808de9c0.xml",
+   "sha256": "f13bff637b0ca51036fd51d947a580a5b9a4b7405f3f6beeac63da51fa4f806f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/fa7db9a204a3b2e6cf92.xml",
+   "sha256": "52476cf84f77efd5b6513f4f64b85340d4cdec365c8ae69fbb653e2c64da72cf"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/fab602f6c5750d702b25.xml",
+   "sha256": "0fe94789ba2e9320f45af96f817c7d5f22bf7702a2118ebc6f995226707e53c5"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/fb2bd76de0d301234806.xml",
+   "sha256": "9cfd4138e6bc6f86429f6e60822da5a6b7beb655d405190ac037aa683931e4ee"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/fb65ec1c2caec84b89fe.xml",
+   "sha256": "779eb846c70fe520083d29690b19be06ea7ec08470325059c2df9486df57e3a6"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/fc095bd97767d5b81fb5.xml",
+   "sha256": "6d75e662a6f676f038e81b5a853787853c7bd17c592f7568ec892486c646d465"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/fc3124928717003d80bc.xml",
+   "sha256": "5aa82e4f12e857dd8b4c49eea4a8f432f62b2261f31cd34f0ecc74d79cdac725"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/fc322008e9e19b1c02d8.xml",
+   "sha256": "158d2f849951a3ded531574f05e66bc32545ff1379398f6789affe01ee42d6ab"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/fcffdec363eefc958c51.xml",
+   "sha256": "bc94f497487741036e0a97dc1422d38deae53981069bad3c0f6ac5c765d58cb9"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/fd194b582887f1d27ea0.xml",
+   "sha256": "8c9adf1ce7f118ae76441f62bc77593e39b8cf5c13ba84cc9e54e533db1dbfcb"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/fd32803b41d9cfd6709e.xml",
+   "sha256": "597e5893646b8e51f81b2149dd04156c44b66f8e677df99b39edc174e4bc3cff"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/fde4298d7fc9b2a5846e.xml",
+   "sha256": "a1a8d059f681668df0195a4db483d5b6079b8d40d715e64bb968f8a282fd4279"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/fdf96c15efaf602e7de7.xml",
+   "sha256": "5cac801462dc23bc2714540106087ef06f79049fcfb5e37c50aad7f1331e1444"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/fe4be434f41261c6b652.xml",
+   "sha256": "5662abe0a61af1e7b6353c3030982c474cd3ca2006e8c2ef681ab27deeba139d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/fe7b371f89a331275f33.xml",
+   "sha256": "5251d6720253b5d01159f81bbdabc84d29f72d32fec0afc0e2c16d9e92a7c087"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/fe7e68986c2fa08b67af.xml",
+   "sha256": "06c011290165e481a79e9ba8a17168114c8df984d12150dc9a51f706021614c2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/fec1ce59c98d82fdfbbd.xml",
+   "sha256": "cd548c2f2c2eab0a676b05ad803ea686bf18dfc5b1429ba3dc1c22d282f4e9a8"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/ff0c9fc1976281f837c4.xml",
+   "sha256": "5e7b083fd4985a20efdac0b2ee0890014358c13586446463c4b3ac63b9953074"
+  },
+  {
+   "path": "knowledge/raw/osbooks-biology-bundle/ffe469115c68011a487e.xml",
+   "sha256": "35df03f8a0c152aee6e2917f249450fae888ec097be3476ee40cda6cde668a32"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/01e167f119eec52d2c52.xml",
+   "sha256": "7872bddb1833636a3c4cbd1408146e64b9bb54906e44f91dcc3413fe4b8f4739"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/0275b11b9afdda872835.xml",
+   "sha256": "89cb0d73b09cd4a76e6025637bde1d537ddd06832e9117540a19c522b00b3311"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/02ec16cc5d3ff8757678.xml",
+   "sha256": "20bde1208b7682d93b3ed17aec02330c6d3b7a82d4d94532c9b1989626619793"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/0517b3373ffc11ecde6a.xml",
+   "sha256": "36fddcb42c3cb34d3d80a992361e3febdf0b006e63e679e24feaab0182cea2cc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/051881048d759d48d864.xml",
+   "sha256": "7d6da94033b90430bbd48850b3d9e1889dcf679b5b51015ed96cbdf677f90993"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/074df0da9fbe54575d3c.xml",
+   "sha256": "830ddabe047d140c7bdbba39939c05fd70a3b42d082ed495d39bbfd03011eb28"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/0811497a52991de1c065.xml",
+   "sha256": "70fb747a1ed2c17e10894679f7787c36e735857cbe66f37c3f2f201f79043e8f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/09db92c8c59f6dbf186b.xml",
+   "sha256": "7a7193863d7b7f3395a1da78ca913b1e6dbf61ffeb2bcd971365e04180e4d46c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/0b2ad155e91c97d8a895.xml",
+   "sha256": "851d704346958827c5d5500591276cda936bd9ad35d52dc8d7b5084190fdab15"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/0b8b57b12edb9b275f57.xml",
+   "sha256": "538ac742677c4077f9b53ec610f44ad06f627194c00ab6cb3ad6edb08fded98e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/0bc575b2b32bea82e378.xml",
+   "sha256": "2b0ef256a1bffa70683c4597a7dd5c23356b45d9c46741180e7f4fbcdf674708"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/0c6fcc05de4c35f4948e.xml",
+   "sha256": "620ede56cdd07af2a357f72c4ace3b6397b2fc43b30410c6c2ec0b4c4f520506"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/0cb9c1458f598e9381ba.xml",
+   "sha256": "218edf795e91629f492ec05d053f443e8527747d9d435a804c3075145f9e790b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/0e0d872dd39e4090cb3e.xml",
+   "sha256": "b74dd18e23131b6a87dc932fecbee3b4104a9160173c027e0df475106f25c223"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/0e1f27ccd50b2fc937ab.xml",
+   "sha256": "6812e36b5150e5f7aa6d5c698fd77462b6115c97bc55eac4361a4e1c2062d770"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/0f22406df2de2ef47829.xml",
+   "sha256": "b65237de72ccd578cf3d3d02798221636274c0943dc4f696f30628fad097174c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/10b82cd1aef9311e0d85.xml",
+   "sha256": "b500961225b00ff02bcfd502fedbe97e38362b4200bfc37524618ad576e4a32f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/12496eaf13dcce658fec.xml",
+   "sha256": "29f7071ff23a9f325bd8c7a6720fcf3c32bb197060e5c38ae77eec060a4cbd00"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/1352a196c41b5e0dee1f.xml",
+   "sha256": "87f7d7641d0838c1a5be15cc986ae88917c3ae15ba5a9d773d93579530f79b59"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/13a070659935afa66816.xml",
+   "sha256": "2add9b3d0d93f75562ce3517c46c9d853731c957da2c3483ad970a63e2b63850"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/152ee4a5e4d7ff6ba968.xml",
+   "sha256": "7512393de4a04cb8428d905cc9418ca30b9de7f64a878219646216940d223f79"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/16e8dc6f9d4cc209ef9f.xml",
+   "sha256": "122bad10c0440c04593d7abac7d5a115f292ebdb089d53bb5fbbe016ffa8bfe1"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/1aeba708b74270f33aa2.xml",
+   "sha256": "ceb1cb12ec219aef8c5a986a11baa40e0e99259beafe8b5854202a2c21c0e687"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/1c66e02b12b97b5b8436.xml",
+   "sha256": "b355b93fb7cc5d29ef9e79ae861ee188bc2a8db0ceb8de07385b59a4ba24352f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/1cf89c479cb5151619da.xml",
+   "sha256": "d0ace3ad4dc6ea5826c766c2af371ba9b721d0067a9b1a7a2c1eb4d6c681cfaa"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/1dc51b47f030d7e3aaf1.xml",
+   "sha256": "7be84bc79f21ea8510c99c8953084d307bc667b8f838c2b7564f8012d3b48745"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/1dd1c6f5ebcaf18e8537.xml",
+   "sha256": "c0cb6af0fd42ac2e46bb802471a19b53fc971c09a7d538454cb9cd19fc4098b6"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/20257950a3206657b6e9.xml",
+   "sha256": "48e22a5a2498e850c4e2e1a1a62a4b7ead91e2663d23a1d34023772069abc702"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/20d3ddb1fa6fbc864404.xml",
+   "sha256": "970c001ffda0308984e9e117fb8de00107daaf908c9aeed9fbc45e4cf481d8c8"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/21fb413e77815f76e296.xml",
+   "sha256": "8e851466bdece1eb416e5e631b8b0eaa5c5650747ed44479d14bfcaaa871d239"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/228aa0754a275068748a.xml",
+   "sha256": "ed4ef7734a2156c7584a761dc4bdc170b16249a8237542d8567df32c82bf3dd3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/2896cc5237b962f6a3dc.xml",
+   "sha256": "5d770c0b2bbd7afa5f5836bb15fde5521fae523fdfb870b905ddce6cf9a57bfb"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/2988d35403ae6383d8e1.xml",
+   "sha256": "7109896c820c75b4c214f9776befc8339ae5fed24ea3cbd5f87df366fdd4ad5a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/298fa809b0e5f7e38034.xml",
+   "sha256": "19d689687848bf62db397a121f34ea907d29b4c15ad8856916383416251b63e1"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/2aee5d36dc12edce6a3b.xml",
+   "sha256": "ff364296c2eb15ecfc2c7454f0c22f6ffc32e0701c9b96e5be44e001a99d6716"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/2d4352b58b2574da1173.xml",
+   "sha256": "cf196ceb972e0b6ad3f60dc315b401cddb2b2395db8a9883278cd59a9456db08"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/2f5a3c959db480510b5b.xml",
+   "sha256": "3fc7cc96bf7f302bd1299ba13003341a7385551ef7b2b0d982589f33115b5ba5"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/313ce98f10f2e8345d47.xml",
+   "sha256": "76e5218b06d1448f2f0217c0880b95f7f0f517f15711e3553f5e04bcc2ddcfa2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/322d7c177c4e7ae3d1cc.xml",
+   "sha256": "69563c16a9ca0e49f93204a51e383bf5a2af52ad9baa5b394f00cb60b1e34340"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/32fa73f5d5ecd09db7f5.xml",
+   "sha256": "6b65173a6beca09071f41e292c3f901ab373c0b13cadbcbc81c6e6e092145dc1"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/340c4df19a4d7a265b9f.xml",
+   "sha256": "8ca9a8451628ff1dc84f7d5dd9b59297a2e611e3f925905315d13923a8f22b35"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/353ec40fa581e5ee22f7.xml",
+   "sha256": "a1014005920277478a0e8a0ebbdd3bb9ec3ec9884fd61570a69c9866661d7651"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/3553964a51094bf542fa.xml",
+   "sha256": "a78c6de40b0f4d348b35337838da009507174fd1d2786536b892cc8ec253e73a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/3786959be569448671a8.xml",
+   "sha256": "fa38e40f38a8a82cee812868130878f018c423ffd073d765539a7365e736cfed"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/380585d6b297a6b7e8c0.xml",
+   "sha256": "f9d31768d53329a2b60d01b0642e1e20e7cff727af033b3f3c7c93e80558250f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/3845f68830cc85e7d928.xml",
+   "sha256": "7c27e6ac93781fdadda5ffd784ec000055105a8654522806c01a20c1c782e39d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/39b97826564059156d67.xml",
+   "sha256": "09bc4e492617251eae11de23a3e795b396c8c329d9599c5d95019e41d6ce800b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/3a2046b877ccd4606e5f.xml",
+   "sha256": "d72d61003acbc54c7c4034f86c69ee8e9358f37c37d6d1a0a385d4db976d45c3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/3eaa41395126297e587a.xml",
+   "sha256": "24f7a5823bb2c8a5169cc22fe36c5e883114f084a4c05e28f97aff624b2d70a9"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/419c9b73bcc58ece6dd4.xml",
+   "sha256": "e014c55d6331976ec7a27b3782674f2d131d4d83770d5066805b6060cdce537b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/433f892b9d31fcff55a1.xml",
+   "sha256": "2395506ee583bc89205a83382dd9b9d5b1d8370f215c0cfde8304fc2699f45dc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/43615514ce174c1d320a.xml",
+   "sha256": "3d150e08f4d261e6333ca936d4c70be14a0cd5e74f97315c12c2b2e721accbdf"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/43dfeb4c0943d422ef31.xml",
+   "sha256": "4d0df1571c767f6d877065ab2031815ba45246a19a774822f91acb4a038c67de"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/4c02ebe4809cffa1322f.xml",
+   "sha256": "5437c205b32a2d38197a40dcae083c049691d97ba50ac13a77f57abb76e1a4e6"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/4d8e2086ffcfb2fef1d4.xml",
+   "sha256": "7d2e3bcf65d19389ae5f1a3bb426b3a1896b2422076002f9388ecccfe37c566d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/4da219417a3adb3e2370.xml",
+   "sha256": "171cf098c81016a23b80e6aa3bb16ae3e8420878d6df9e2cdf7e0e400f376079"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/4e1cfcc4bf64654daff7.xml",
+   "sha256": "76f9f73f0448312e478bb93e851981de200b023380ecb2155afd1a23ed3f4259"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/4e1f8c3533cf5087079c.xml",
+   "sha256": "849e090538a3eb6c884f873e633c5f270791c0070065f353834b5a793fabb585"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/4ebcef13b6e057d5b842.xml",
+   "sha256": "05f1e1534b688f6b62a679ec732b93b681cb546679c90fdbea0b3c68e5501725"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/4ed7a888f298e58d5abe.xml",
+   "sha256": "e6ae3ace2dd4ac4bed31041e8d13ba6ce2b6adf31b6adaffd1ab9f1252f424c6"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/500e42811b572918611d.xml",
+   "sha256": "73fd97029886fc95d87894d992ff0e0e1e0ee5a2901e68808109acf6734d72e4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/51c2ea75ac948266d63f.xml",
+   "sha256": "e6f2eee38583e18e46e08fbd086a297b02e0de5cee1b8eb7b69ab4d7eff077fa"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/51e66c8478d66bb7b914.xml",
+   "sha256": "738c5b8ecc4ae7ea2438afb601f588452848c2b02553a86151a06e6e3bf63322"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/58273da955489a2c6505.xml",
+   "sha256": "d68b94958e750d036d7ed21df678e2b7ae4a379db4c3bb6389581e3ade66e63d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/5bbc5ea0294a970b5e7b.xml",
+   "sha256": "21ab34fa0d6d4ebb41c320a3180c726d0f72e4953692f8cd7d5ac2173eef4fb8"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/5d6bb69dddc6e2e26174.xml",
+   "sha256": "1222bd70d98db33b700a5b66c69fb4a4073891d18e6cd5e867967f6ae5cfc11e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/5d8398c6c915542bdbcc.xml",
+   "sha256": "53e3cf67e6074e44813d4369c860ec12a01af1c5f6d454066851647a7cd16bd5"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/5ec63aed260cd14b52b2.xml",
+   "sha256": "7470c9ea0afa3704fcd06946f4af5a07499b3e3cd4146d27ae954adca4bef75e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/60679e9cb94c7aa831a2.xml",
+   "sha256": "10a1eb17435b106819777260fab3899db4611950f412094deb65dae7000de7e3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/60ee953848c7a73db727.xml",
+   "sha256": "b2eb9d32e1a5905573fac279fcdca481df94eba69774272235b6c42e33c7b297"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/61cdfc5aa37886b7d266.xml",
+   "sha256": "e4f9b10a34334dcad4fbb15f361f20cc24580c2da0169fbea76cdd8027ad4385"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/62795fadfd63712cb8f3.xml",
+   "sha256": "db1649c10ab14fa89a28c103da1e50ec01758e5d886c5bde9372fcc3fb6f4ce1"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/629f3ba03d1f7005111c.xml",
+   "sha256": "27abb164affef16090ec720539a0619dd0e8a318a84b4d670f0343023a38d19b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/63b19d02c89451a8bcfc.xml",
+   "sha256": "8586e6f11448e553ec54451d9c076a7a8d19eb4e3b48d881e5ca62efbdb0dec3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/64d8358d34b3ebdc54dd.xml",
+   "sha256": "8a75d0ca7a990b03932b4f3ff61c983dce72e6759831b3c965cdc727062543ae"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/652a9a0e268023a0b13d.xml",
+   "sha256": "43ae001071c4abd58439db6a749a004535cc6cdd530782c9cab8f60eb35ae19b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/67022f4752c0336725f5.xml",
+   "sha256": "b22f1bcb194eb55cb45fba3ac7ca59bc63ca409317a928808326de24e7752a3d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/6970f950918617a2662a.xml",
+   "sha256": "bd9019710d664f19bffacf545a6d13dbdf8b4e66be1d8d77bc8badc36388476e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/6c27ccc92e2fe2686d10.xml",
+   "sha256": "990645483d507b5218ff279e67605a8c8a6bb8af995df7110f3df807892c8bf5"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/6d1789dd81db13718318.xml",
+   "sha256": "4f10f3620ad73db82200d3c90699b1bbc22cc605ad1764f17b0d5f5633fb96dc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/6df24963cb22547536cc.xml",
+   "sha256": "dbecc98b53a4facfec580b4658ef32c396433f88c38aba7d7aedd21b3f4fff53"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/6f6c263a9f965ecfb7fa.xml",
+   "sha256": "fc0090e470d90f978da7cc526e95e0d214d7403690f4a1974e78dbe17f265871"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/70a72bfc08f33a430763.xml",
+   "sha256": "1f51bb2985fc6ab1573f0b19ac4ab630cf966e6cc0bcfc0a1a17e9be4df81a1f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/7151b485509300e9f9af.xml",
+   "sha256": "5205fe9cb1951c840db2dd64eeb3336b1484fd4f5595e3c4b59a67f15bc7c79a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/725cbf7d6ce051bc4b78.xml",
+   "sha256": "a637701940324cf31af59877e8801ae04b34ea294942edab9292e21e5d0ee5d1"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/729a7c8dfcfc121c0520.xml",
+   "sha256": "5f9e849e6df471d4c9281e36e108fe984336b91d5ad1e409e25e5b25498d062a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/741af6f6919acff771f5.xml",
+   "sha256": "3332d2347a494f02dd34000b1d8b40dee60668f1c0ccc039c116fb4ca8427b6e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/757fcf6c8bd0e77b7e71.xml",
+   "sha256": "fb05e9fe7788bf44ae8e8a31006380f72c6fb83b7598d0e801266548929061f5"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/76006f6a536c71a5dce5.xml",
+   "sha256": "e2bd580a30e5738484f26f2d8925357191ae2ec9be613ae7816e8a6a6fda21b6"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/79001070437348d9d563.xml",
+   "sha256": "eb590aff2c430ac376f868afdf5433ce4a30d2e22e675be1b5d09b978feea65f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/7912cb42f9c5d4e39b92.xml",
+   "sha256": "7f2ac5f9860f375a58386debeb48a2fb83550786ca7cb4f031768f09c40b65d1"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/79a7cc8deb9b4f300ec6.xml",
+   "sha256": "ab90cd29ac64b1cf8a5205be50171fef3a9b3a7f565f1c524792c39e38c1d3b7"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/7be747231ba58625e70c.xml",
+   "sha256": "9eee45db0d4a7968a633a4036b7989a415726b544e178c39198644c9b3dc9a69"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/7fd88df78b4c652bfa07.xml",
+   "sha256": "1fd1f21d2c50f88270e3485dee3002c24ccbfa14c7d3b06c097e71dde573770d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/84134bcd6c211e05ea70.xml",
+   "sha256": "c6f658466391ec04c69128ca93f63764ff51cff077ceec4e66b6675c8b181d79"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/897cbf5c774765209641.xml",
+   "sha256": "d5fbb928b7cffc75f8a4ac3497d4c739ad6dd7967f4f6801c3a4ae85e80f90f9"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/8aca1a1a26fcfccf0668.xml",
+   "sha256": "947e89a6e41eaa556ab1eda191276e62cd8e7cb658f955120c8b608e551202c3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/8b7ece3720f2d3201389.xml",
+   "sha256": "d97e60f9b024e2a123c7ec2a36fb510d8bf986ea28de4c0d1ac0608ba4dc3848"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/8bb89264ce87ba7a1b82.xml",
+   "sha256": "66b85f1d16b629d7c155047f950d6dd1133ae06e74300d2ddb43a775c2f15101"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/8dfc9b1540676d2f0ea9.xml",
+   "sha256": "eb5b02905e22bdcc18618538062a8456b2578e2573b09c4cb6c8e88f573c38e6"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/8f08147f739fca178b17.xml",
+   "sha256": "e7c4694bae8e34ee9bb7991edde888be1d0f7c8a6dbd18d0926d90fbc6a7d85a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/8f14ecb6156b4cff9144.xml",
+   "sha256": "0764d25eaf02b6a32b8f458a783a95df931950bd0245ba86431ef01a4bd6b643"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/8f21f7518ca56ad8b169.xml",
+   "sha256": "bd1c443cbc1e1457bca322ef6f163b075ce24396d8f51b403a0b68696acbed32"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/8fb9b3d830eecd07e8e3.xml",
+   "sha256": "874f66e155e52c0a0495a084747c34ddd37cba8e623c1865e1488b6099790e57"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/90efd047da3189c4c822.xml",
+   "sha256": "edb54c4343562cef4f28ebeafdd4559cf4c93ead2d7355013feac6243f9d9d79"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/91417ddd4b7280a40677.xml",
+   "sha256": "26329c9499aeb05f04bb946952cf3ce93a2311d8ef438280d5b0672bd2e8b182"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/914e15a7d00c8446d967.xml",
+   "sha256": "13d1fb732beab2e6ab1fc0bdd906d742c565bd6df977d82973a424075f6eb866"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/91d1bb86ff5138a2533f.xml",
+   "sha256": "bfda08d1953366999811e0bd2faef1317f8d11db088eb7b8f7e3dc04c9b59ecf"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/923c3e75e0aee4627621.xml",
+   "sha256": "e38f0738373824cac1ed656dc381076b67d64e8ce1656caa0c7fcd8c641c6b70"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/92daae4c33fdb24833b0.xml",
+   "sha256": "4a6450c01b08275ca1b1ef81d422e1d3524a4767770d55588f3272110a74b69a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/93781a8177f09d405159.xml",
+   "sha256": "3007f53935ad3a12760343d4adf8222a27fd10a9799c55af555888721bea66db"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/9a8b901ef7952d814ca9.xml",
+   "sha256": "ef11a79e2c1d25de2b9dd2cbd72eb696b855e723568ef986ad3b7c571f1bf3bc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/LICENSE",
+   "sha256": "0ff174546cbe3dd1287da231f9796618ac2f6e6595b2d11f567b2c9790f64868"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/a461b5e43111a5605440.xml",
+   "sha256": "cf0121bf680447f192409ab99c3d9724876bde9ae9cf9967519b0069189568b2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/a7d46e46885c232ff3d5.xml",
+   "sha256": "c6557ea5b08791f2227e027a902cce74234cdc593f56313d0890dedb789e923a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/ab5e0baab4717eb622b9.xml",
+   "sha256": "aa1a13d50dd0d66cb49ec48cd79d832df9ad74eed9cc1895d9d56f674bdbe8f8"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/ade154666cdac6fc180e.xml",
+   "sha256": "b81f07f203320d9cb9ffefa8faf88564f9d377e882b7df9d665f333eb514a534"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/b00564fac12bc4a8771e.xml",
+   "sha256": "9feac6d504af9d46fd0de95938e708695bb414a9141eb6bda59c9165af3c05d3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/b0b301e63bf4f990698a.xml",
+   "sha256": "03c256aaa7a65a9f48860839abf235b25f9f204f83725ce946f9e66f689b96b5"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/b1aed575a6b7f97cd075.xml",
+   "sha256": "753851c695f6aae2a8009ff0d6f13944aed979acbe93bd3abbe9c99e4aa2e975"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/b71391cbfadf84ced1d3.xml",
+   "sha256": "91fc201f5832be7e16b11a5421944048c7467f1aa01ba13cdc1848b3a71844e2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/b75049487d92132ba9b2.xml",
+   "sha256": "7e1190d63541d8374f6a0c738ff3ce6026321f5d331b6b171057af5ce76940c2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/b9709162778f67ccbbca.xml",
+   "sha256": "0f7b847e9f54d4dfed9c10513f7b3715e56c7dd108dbd15508c2f528b6e9eff3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/bc671ac5a35669c8e285.xml",
+   "sha256": "2af64c3be99b1587e5a72b27b5e55ec6a80148899570d4b7d50c81903be845a3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/bd87841434518a026e6d.xml",
+   "sha256": "1a14f12bb2f43d3e12af7451cddb338f7952db9725f7370e3fd8533fc210a5e0"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/bda2f752e3fc0c206a5f.xml",
+   "sha256": "9442462f2f998e850923a6306f7615a6c629155919981ee0b11d2c76fafaea95"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/bfb4a8f10f73aa9601f5.xml",
+   "sha256": "d0b59c18f7c107dcabd44b355fdbd2ae3523dc294fd3fdfc7769bde32ab5cd11"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/c018f3cd676e054ebaad.xml",
+   "sha256": "d061df871eac4cd616756834c61e2404f3ddadde002d5e80deb4016be2334d27"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/c205359aa489e765da0c.xml",
+   "sha256": "550b90f2197b40968a541981df6032d124919566fd2a4dbb21e11833ec40d197"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/c2921d1be40bb9757b0b.xml",
+   "sha256": "126d039067cf48ac0e537b75b91a77bbae247d246086de30ad211af18f6c6cc7"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/c4060b4765dd5cbbdb66.xml",
+   "sha256": "2f0d15366fa6efc252d789dce5fa48e711433519608278ca47e9aced2cb21874"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/c55b9bed6c7b8d4010d1.xml",
+   "sha256": "4d3b594a81841aa62d2f11a3ea6c0fe6b58f20752c3af5342e3c50f5e7b538cc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/c9213367f4678b9a39fc.xml",
+   "sha256": "c45e9e2493e166262064a5dcf28a73c3b65da5a3192f55bbc8ca7476682b4833"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/cad7eab0ccbde4f98450.xml",
+   "sha256": "4840cbc4649de2bb511dfd99f196290ca9bc93e98da60e44c8fc128e57f1458b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/cb49968a56b8e338d949.xml",
+   "sha256": "3ac071edace0db3bb2075a11a5fc5b5ec6b77e5ccf347a153ffaf524f5d6ea62"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/cc013ab11f5b6b7fb178.xml",
+   "sha256": "3f378ee180a7d8fdafdd8c64cbea0d6a7770bdcaa0f704d3c7c6d16fc7540dd0"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/cefe433271cdbc8aca12.xml",
+   "sha256": "3c9753bbe162381bf235e61db5fc154d61a49e32dc31c6ecff6136175174f286"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/cf70966e1dd797dd4558.xml",
+   "sha256": "86164f92964ac7ea1bd9dfe88dadf76e7cfa7c24862f5eb528330dd5df294007"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/d1a164c40a9d41a4bc87.xml",
+   "sha256": "f5a119357058a62c592181d122c2a169c4a9982acc7b404c0140d16f6c81309d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/d208c6fcabd59e35f125.xml",
+   "sha256": "880357f23cd6ba2dac9598156db8b6c5a6c67f3cf322d537cbde0e89d3914146"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/d2429629158f3fb57552.xml",
+   "sha256": "ac3521fa37534b1fb5f5f5aaacb06d92e19d9e80f057be2f7f664258b81ca36c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/d2e2b02788d8575b4448.xml",
+   "sha256": "21038e566c91d3f77d0c0dcdc5b8a683839f6ae5d7815081e66e90141ebb3d20"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/d30f1d939099e42051e5.xml",
+   "sha256": "09554e829c3eee237cdbab0281ed7671219970dca85d0654ad5f8e13bcf24aa9"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/d6c2d0b8bf7cad88b380.xml",
+   "sha256": "9d7b1e2c162765f35e8720fa5881b5a1d911efc46b97472ac556ad62b49db34c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/d7496d5aee71632c06b7.xml",
+   "sha256": "649ecc944edb7375e6193d8623aa8d9d95e462ddaa9a98340a4372446be9bb4a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/d919e4d402b8b146c9b6.xml",
+   "sha256": "846d2baf124a3369452fe92928cadefcaef28a46ece129b5fe5b5a44a079abeb"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/d978c14634af49782899.xml",
+   "sha256": "ea17449f49b9745cb9a45fe75a85efea56960c62f0147d8193dc64d2e2aa1831"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/dadda5ed64f1e370ba3f.xml",
+   "sha256": "787f7a4db299a794b9e8242557ac55c57f9ac81c63aecc72d42b239dd3365cfd"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/db19b38314f60286f55e.xml",
+   "sha256": "fbb5b8c9d1f638fa029de21e534ced49d18b9df704ec27d91b0f113492ba053b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/db53d7328272f3827753.xml",
+   "sha256": "e4c84e6195ef8ce19e45255c9859a36b6998068d951065d043db14e4fb87f1f5"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/dbc510e39627ee0f53a4.xml",
+   "sha256": "150a49e9461273122dab9cb92779617383506b5a4b03b2ebe6e9224ec524c29d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/dbe2c23d426d1cc5a4e9.xml",
+   "sha256": "85f79953513e8cce27992fef2394a3920f392aae9fcbfe2716f2430b12d3b49a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/dbe838312113acd6cd18.xml",
+   "sha256": "a73dfdb2e9e0214fb23fcda6040198e4491d2b00411b153969bc94fc6563c89a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/dc8e73ff4338e38fe15d.xml",
+   "sha256": "daf51d07655dabb3437290631e00fc7839c4a692c851d2f21dd8380d1c2140ba"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/dd5e2f073e8314739b10.xml",
+   "sha256": "8b1de869fbb9fe9adf315536599ef87de0f00f22d5398c2a688ad70e883bd61d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/e0522e5ed2fed11bd42b.xml",
+   "sha256": "7ff528c3fcf120927d8d815d3e4cc4ceb68e5fac973d75e45139c1ad9f73caca"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/e249a945d0a04fbee445.xml",
+   "sha256": "d42c5ec2295a9319b4ed5298e0cc5573324135c36e97d171b5f06e95e33ecee1"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/e496e3cd864fe119ed9b.xml",
+   "sha256": "3b2209907f2053e1ef84ab96b4522b2fed4bbdb4f416f40de6b18cc992f36ca4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/e5758c7570b15149ec34.xml",
+   "sha256": "ebe8985639aef0da63b9fdaf909bf73133697c56c4a455d8486886281e746bbc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/e5f380bbcecf3edc9f63.xml",
+   "sha256": "b90bb57fe20059fb502246eed9459a93463e0dfaa4e30686dfbca87b5c68b0cd"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/e6791447fefcd3bdac73.xml",
+   "sha256": "5e0c1efe401d5b7f8d1ae99cd64bd54cb8dee2478dc2ddb8b3f8a99f03cf090a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/eab23c8aa2032ae757b8.xml",
+   "sha256": "b150fb7aee20a4103b47afd18d152c68a2623f4999dc47ea625a54d18d98b2a4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/ec02763f821a9e68d688.xml",
+   "sha256": "a454fba13e8a001d220c37525fd73c10cee31ec38c4eb1bf3b8ddbb39a90337a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/f0e80f833159827b3e0e.xml",
+   "sha256": "8e918f46c937ff8c46222cb7f40c375cab0dcad0852d4664d7be6b7a1b5b3529"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/f1aaf7abe65744500c1f.xml",
+   "sha256": "059e0f2ab732e9d7e816c57085a18fa9709928970845fc9bc13c16714cb57994"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/f38498532cefd99f551e.xml",
+   "sha256": "eb7ca93de392034a1dcf08d622ab46cc5199333f7d238d0dcb3188ac1ee23fcc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/f4b0c3fb472335d82060.xml",
+   "sha256": "0df3889a158fc53e829225494aea50d05b4b90fb6e21ee44012ce8fa5a198be8"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/f5cbaf19adb17aef3ad7.xml",
+   "sha256": "06dbfaf2b7548bf9b02b5fd1f4cf54d080a234ed41027bb5d3415248fe099915"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/f666e47e4959c3cd9c67.xml",
+   "sha256": "86ebf4e0cd53450510ecd8262fc3b4830b3e02e0295dcc91b8ac714a4c2a66b0"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/f815ecd6e3a79455594e.xml",
+   "sha256": "abae08dd218df16e81a00c34f1187a304478393dd5aa60d8bd68edf6dcc07de9"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/f862949eb3002a71ed24.xml",
+   "sha256": "b9ff24c17d727b64db78846cab368ec01141a2c7e23e0481e9605c11ce99433d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/f876cd375e5194f2367b.xml",
+   "sha256": "f9d514cc7e1285e00c984ac0a5348243887cd526b170c8fc307281c5ab0c891d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/f8e1975a050a1cea76e4.xml",
+   "sha256": "31d7e0aa50492206a0ccf5b8423bb8e0fcd5f75279b4cd858003d4f4aa01dfbf"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/f8e96e76fd0bc37739bf.xml",
+   "sha256": "8fd06816cdd967d3e5b40e5b45b3c22e52e3995fbaf38a42fb8a7c460b3c43dc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/fb919e1424a20504b813.xml",
+   "sha256": "740c7d660beec4e50c1d006461732ad1353f6337f6f99216bdf1255e880ab789"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/fbae484be61492353049.xml",
+   "sha256": "d34c3b492c29c07d19556b722d2e3c9562dc42a6c021e1608889d68d780edf44"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/fc895b4ef2d12862e7e9.xml",
+   "sha256": "4899a02d62e002fac949c02b5842a3a4b22bdb4ad3bb79e7d819748793b6c414"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/fdd7692652193616067a.xml",
+   "sha256": "d7ffcaf23f3cca56def9251f4f0ab7290907d4c817e5f4e092849e50614abc92"
+  },
+  {
+   "path": "knowledge/raw/osbooks-chemistry-bundle/ffc03802882333e5aabe.xml",
+   "sha256": "c10d51f8613864776fa8411867965fb9d81aa8da1bee4e6a99efcb6903ab36a3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/002ab78cd29bb895bdd7.xml",
+   "sha256": "5134a70b367d7361c0275b2d4b85ce3969fdc85aad3e5b10428bae8dddbd0e72"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/031aaa0ab261038ee51a.xml",
+   "sha256": "1be969e5301489501d35eb92ba49acd23ef7eeaf586f3c7ff9ec05f77cbf56fe"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/057676c32461f78cc229.xml",
+   "sha256": "9fbfa5d19d8dbf95a4164abed07f825cfb699cdd089cc4b584f119a6ed9db22b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/077ed81578a0d084bb5f.xml",
+   "sha256": "5410ccc252fc4456f0c72a840208ed28df1cbec2efbf1c6d53788d74fcf0ec0e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/07c0eaf9c36d1e0f350f.xml",
+   "sha256": "6279130fc068183e38b6f8a43eb60d35614b3894b99a196580426d00eea3c8d5"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/0847d313d34d368bd6dd.xml",
+   "sha256": "3587788e5840d95516c161880f6a6ca7663571a267cc70d44e5391b4323f0010"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/08b058688a5ba9403fe7.xml",
+   "sha256": "7e05225ffebd7df4a4ce44095d917143372f270a5d726ad773adfd9efb975e99"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/0a55bc2a3e54253b0310.xml",
+   "sha256": "38d022377438c2649899906659d7a61a44b52e48f01b7218e4a1ee6f9fbd37ac"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/0abbe636e3685eee06d9.xml",
+   "sha256": "2eed6c30e086b04f6ce45a7fdc23d686b7b1aecd9d5a31e7065378875c06ca20"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/0d52482aa44032125fcf.xml",
+   "sha256": "1ae39ad3ea7141305e8d13c3f371be12dd2b14700a3d8e32b4a6270643611ac5"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/1849d25baa27bdd170a1.xml",
+   "sha256": "984642455b05a416f1d307e43dea55bfe5bfbf1e47ac4503d894dc176fb39683"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/1d226d3077e0e6cf9431.xml",
+   "sha256": "9e24b744ea3a5edddca092fb915845ca58a5d5326ce37fcecabdddf203bd12b6"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/1edb6f6f8ab1fe449345.xml",
+   "sha256": "f0ae3d8187826baed0cd49485149c7c566b64d050557a92c082943fd6ac14542"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/1f559b7040231b8f304c.xml",
+   "sha256": "ed0f8054e13394605d9f2d1fd2a7f3b6705181d9ffea220fee3a835baf434259"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/1fbe533c443d7d16206b.xml",
+   "sha256": "b582f1a8b374c6c76391d974aa9fcfe9f70d6d6795eba35bf016b805da7e0d9d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/242097487437bcdc5bca.xml",
+   "sha256": "d21b3959bcc9843f5bb21e4aeac8a12b59b2b522ef3d2c3283245b5e074ce4aa"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/25905a85eeccd0912a36.xml",
+   "sha256": "b5e6d61772e6f46ace2e175a9bc784f8a884cadd28ea73e92a9e8d274c250a32"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/279996e44bd85b05c9f8.xml",
+   "sha256": "5940a2a70420390e526648ab320f16e6d5fb51b38aab579aea0e945f556df196"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/2b6dfd1f44c78b39885d.xml",
+   "sha256": "39b4a145ba7aa0d30b47a059ad70d353fa6ba1d3ad03e91c29a06e04dd14ddcf"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/2b975f00bbb296b5158c.xml",
+   "sha256": "2b8cd7c6cd0cfd35f17e93691e1e9b11df4fb0d072b4790ca69c8e77cf62d1c8"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/2bcb1d1099e915dcbeb5.xml",
+   "sha256": "abf3bdc3a56189c123fa1a34e0462efd6deef2d34a388150f3264c0eed5e43af"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/2df7abf5685548a34d9c.xml",
+   "sha256": "5b7f18cc7c3b11acd31e2a46bfba72ac825975cdda410826667bc7b472103c32"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/3400e7f1815fd3eac6da.xml",
+   "sha256": "b26836e125aea986fe1d66cf28338d868ebe23ba51b53c9904d59b664672654e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/35cd48edbc96c888338c.xml",
+   "sha256": "4db7cdb1ed61c21863c9646e407e2d46b7e45a753e2f4084c47abb178d3c5f19"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/360780046fed01edbf4c.xml",
+   "sha256": "b95a95fed9b7857c69292eb3ae7079f3ad97eb8ed685bec27a29baa04b7e9399"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/3ee990bfcc1fb84f67a4.xml",
+   "sha256": "4014ada9352b0fc536db997e315dbcb828f9aae7f0229b9a1083e0bbf3a08787"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/3f1b190a7f882a26fbea.xml",
+   "sha256": "ac4c06ecdd3ff4d249e6ad81693b5c85401e9d0b75790f7ae8edbb8a32b6b0ae"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/448302e28510bebe592e.xml",
+   "sha256": "f36aa1a4e309a695a6f70353b61749157b6839878d9e93bfc4273a5276541c5b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/48335f54e08a0f25a6c5.xml",
+   "sha256": "999d718102e615c056822c3d9aba9ff21cb178f5b8780b7da80493600d702f91"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/4a77a2b7e59bd39efb17.xml",
+   "sha256": "507e422316a84083cbc9df323f6ba446a5b36ff42b184da0c6034eff1443d466"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/4cb015d5cb096f39e962.xml",
+   "sha256": "2383b0f3b981ad372e5a5bc625346cff7d6f830a1a3d7869075c4d2ed19c34f7"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/4efc00923bdfaa831489.xml",
+   "sha256": "c4f8ea317666b34b4b499f5523496f22dcea83d812b84e4ebfc8f0aa9fc495cd"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/4fab0065d4fc4cfe5b6e.xml",
+   "sha256": "aa114cb59c892bf49a1c91cd7967137d82196ef29dd02335f1bffa197c24f60b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/50390ca2738b25352abc.xml",
+   "sha256": "a576baa806b59499556c4daa6daa63ddb7319da9c226f44695f87994d1b12f98"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/53b745857e11eb9655ab.xml",
+   "sha256": "ef9d0f769d74716f7903c57eb786c0007c72f0979d5ec13f44eb0b2a2d9f6563"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/564b78f03e96387779d5.xml",
+   "sha256": "42bec9b6a32a34fc8bda66cbddb5465d01127e14d19b0d71306cfcc763d13972"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/5fa38ada9fa5c7cb29c1.xml",
+   "sha256": "067cb5bbc392bf94d376a33c92005089247fa9d486165d6d3ca5b8bdc40d38e4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/620bd756da9f8e3b9b58.xml",
+   "sha256": "8eada1c5086fa9c3492aa47c29fb47226bd924b9d219be288b5af0c2e71854f6"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/629c1b96d2b32e78b74d.xml",
+   "sha256": "4d31e1edd7089c066d1e6a421d10aed01f7f17be1f25256b1a3e4aab2998ca31"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/63f93b7782f8e59503c2.xml",
+   "sha256": "4b06127a4732ec1dbccf8ed0925bb1bbc7d427bdb172203e3fadc02f0f2851ec"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/666d6d1248c123191e7d.xml",
+   "sha256": "56237753fded42f8aa8d6567252fb69f8622c72e757d92339b14c2e20e83b23e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/681ab1daaa1428fa6f15.xml",
+   "sha256": "65cf5b37310ce3757452d05d08cc9059058e1c89f5d23e107808e68cce8eecca"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/688af843b79b6a04b5c3.xml",
+   "sha256": "9da5e254e9cbf838c1998a1936b83afe32a907bc08e0fa435fd93370c0c34443"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/68d639fb9a73003d1900.xml",
+   "sha256": "abc11d4bc87d9527c93acbb7cb1b3e78cb0eee7254569a4aaec32a03b9de01ce"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/690d470144ebe5f721e2.xml",
+   "sha256": "222e51eb2081fd458438c4410ad710978724c4cbdebb84818779e1f3af5e3098"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/6a26215439702e3c708f.xml",
+   "sha256": "67c9d41c654302b5c157168769af319858a2ebe988bf83405fd2cdb3b80722b6"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/6cc09bc1769f3fed92d2.xml",
+   "sha256": "bb95a81cf5a811a39f27e4f93aca637dddee1e90c846aaa0b6c1843c93dda7bd"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/6e6ad4571116659885de.xml",
+   "sha256": "b0f82d2d51c11ce54d52ad7c011e32da434570260b74fa29dbbff1093ad9ac04"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/70733def101afe7d5f44.xml",
+   "sha256": "17ca123160d610f22fb221fe3fc2392a8a3d3ccdf89f6aae558bb4e1ff2949b2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/710b66f5869f4c4c79c5.xml",
+   "sha256": "136958077cb63d398a50388e6e6056b42f1bc1748c7e9ddfdf1173dc5d99d4e5"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/7368cb29fb2de002eb13.xml",
+   "sha256": "67b4dd378f779e492ddd8bac04192577f94ff2270217befd2a66dfa94adba4ad"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/7653b6be53725ebe5806.xml",
+   "sha256": "11e3161f0bf38d910cac5dc11abf127790b9acacd482a25ce6eb035829f84003"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/7c4263f3569912683987.xml",
+   "sha256": "318e9a4d50a98d274f64df06911f94ae01744eae539f725f988c5d0ef7a79590"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/7c56a40022c3abd49e32.xml",
+   "sha256": "ad39fe3218e79b364eb968e646765dba98453c949cf23b0c15d93c8b02674669"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/7f04b5399efc2941ed63.xml",
+   "sha256": "d005b9b5460b4dd326de1255b5676736dd44d1a63584c8ded6e5b61222b4faa6"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/818eec535f443d1968dd.xml",
+   "sha256": "716c6190ab3e61f3c54830c7deaac39e85122ff4a168de637bf134919e29fa56"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/8482486f01a6965120c2.xml",
+   "sha256": "aa47b5d387d8ee37d96d89c7661da08337df48fd61fc253e4b899706446fae60"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/860adf3bfa892afcf528.xml",
+   "sha256": "f7a118ec8e1a9f6d3ea61ab183ba8e9f5003096b531fab3bc0a4e1dea257f6a1"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/86dacfcab97229933bb4.xml",
+   "sha256": "28b784e5015399281b2959fe5efa57d6ae6aaaf76a4cb733996525401236c05c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/8b80d580fc79c6433a01.xml",
+   "sha256": "742d5f543b2db64a3fa8d54244fdc43a757dd9d50422f88fd8a326e9f482e5fb"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/8bc148c85233640c6ac3.xml",
+   "sha256": "e3cd1cecbf867feb2f2a5364acea69330feb98f0f95f4222b373b61aa0c83a6a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/8d24ab7853e617f1dd19.xml",
+   "sha256": "2a31b9e7eced1ed254a763918e9502ec87528f880c85117c9ac6c7ea7b9dab18"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/8e0f3fa3301994149386.xml",
+   "sha256": "e227b77e353fca68c0ebde5748df72a257c0cbe4daf41de1ced75f7c26d8e45d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/92f56faa1b14edeabbdc.xml",
+   "sha256": "09165a087ea36f16f69f43b6e887f9560256b69769d91cd8a5538ed133f6e80b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/93cb0c3837773c75f074.xml",
+   "sha256": "3702de9885e3a1254d624fbcae77a7c912a203ae301d08d2b426237b1a5cc606"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/9974c018d408b274d305.xml",
+   "sha256": "072e0eae536ac11d8e65eb3c1978e160e0409380266a8bda2011a76986338b59"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/9c134d090b9a51524849.xml",
+   "sha256": "707036aee8060ad1648fc75fd9fbb6f6dee1c2d743258b7ab4ed82e997ccf301"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/9c9beb4d106ad6b80218.xml",
+   "sha256": "e7e49ab8805826f26722838f3eb523cbe24d9fe9f2dd1e7aebdd46389567b8e6"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/9eeef54af984859c096f.xml",
+   "sha256": "9aac9634c739567dcace2f17e72dfdb2916f220640dc336c62002c7bb07b7b15"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/9f496cb0a33afc225070.xml",
+   "sha256": "4d55b85673aa7c84b6159500f30fbdf034e5c69c09ff4f85d0eb3b009d9e65ba"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/LICENSE",
+   "sha256": "0ff174546cbe3dd1287da231f9796618ac2f6e6595b2d11f567b2c9790f64868"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/a0406de098ea881a767c.xml",
+   "sha256": "4e681890b4191a16599f21dede2088c6d2f722048443ca946d0fea3171d36b14"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/a5b178e50c7f20688bf2.xml",
+   "sha256": "a46b750b1985353001da692133fe768ab873602fd97854139bde053c04560607"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/a69bc6e86f6896f309f4.xml",
+   "sha256": "3116e4a02adda4ccf042e6a0ecfd881f0d913d199181eace9214c1b002399a03"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/a9a34f8d1d132ce49f7b.xml",
+   "sha256": "2234cf046e679b1dc931f9b398478c359cdb1ffa3699484a05366d977a7f9a87"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/aa4c7dcb08875324ea0a.xml",
+   "sha256": "9eb2446e65f380aaf94261200d9953ced33b2430c75b1c934d70c92b7272bbde"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/ad4b59ab7bffd85ea486.xml",
+   "sha256": "2271f2eaa450896efcbeb302c54e9a13f7a5a83cc199aace1e384671904f1a8a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/ada4a2705edeca258989.xml",
+   "sha256": "2e9d7b3b66dedf3c30be9509b802d32b41764646a97acac040b7132d4fc6cd0e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/b1d37b7e9e2833479062.xml",
+   "sha256": "21c33d4e3a04ccd666cf4cba5ce61fa6c57ceb953e1e96696f59f485e87f3325"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/b3efe5e61bb4d014e2dc.xml",
+   "sha256": "67db9164fadd689bdbc419a0fac8a2c6415f95b7fc49c032e5cf61fcb27fe7b5"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/bb5b246f49d35caed76a.xml",
+   "sha256": "c31fc004e27e2802abc93582f0d28bf6f6147225b3d4e883c2ddcf1b30b0eedf"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/bcd01540fbd28eb73a6f.xml",
+   "sha256": "239377c40ee72bec10c5caad89b2dfbbe2a20377ef33b8166dbebd65f9690898"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/bce71edfe26c8ff9e222.xml",
+   "sha256": "255cca5b620792b2e57b340d62abc7eeaa04b2303e3366336b5a6f605a7f9fda"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/bfd685b5b151b77835c5.xml",
+   "sha256": "4c2fc48a92ced23778df80fdc60c00c9aca5661bddaab9cf312353cf43190e99"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/c109be46be94df133a0a.xml",
+   "sha256": "92a61184e0ebbf7f329637c62fc4a3ef150e5821548be03c7391796ddf39dd12"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/cd55a6cfcd2356d15fee.xml",
+   "sha256": "21193864e34f88334cd6b399957fdd0a656706c48a4686f9e1323683d08d5ad2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/d0871f5220685be7f6a6.xml",
+   "sha256": "5ddec4d8f0e56daed4cdd241a448ab3b1cccee23b204289a8d743d844088dfc6"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/d68986dcf5352e875e6c.xml",
+   "sha256": "4c7460f373a742d0300786f885331c51fc2513ad1a3860faff5e00dfe5ef64b2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/d766537276f182852531.xml",
+   "sha256": "a5e6aae3f925ac4387e2f269c6c0e74d73b0dc1ce2761140b62f26280c460229"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/dc81f0b8fd3693e09249.xml",
+   "sha256": "ee58ad308425500aafba668430566acc40486db2d54eaf42bf52459e3e82b5a8"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/e35d367072edb54622b1.xml",
+   "sha256": "21a3ea8218826c0c35c3fa7ab45d5c286ccc3fc94391d7c61cd0846744cfbb5e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/e3b2fe39f963936917e5.xml",
+   "sha256": "495e1b5120d52e2bf38f4a82a22ccdc449b00ffa596982324df0d882602be504"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/e5711f96c3bbdf94c25b.xml",
+   "sha256": "426fbb7ded42a86499ea698be864c91a59a12f561d2f39b5bd5a571589e57e61"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/e7556eb8a907f32d946e.xml",
+   "sha256": "43329635586b3aa15573bba2d37f78aae08f4ce47375f5422451fbed5ac66fa7"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/e85451e47c46c68960ae.xml",
+   "sha256": "96a87679a8f8f1b716b13a274f3e9d4aa876f555ef5a954f09ca2b462c48e2b1"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/eaba468cb08f9e3f5db3.xml",
+   "sha256": "496ba89cd612ca6e2f434954e3b8393712c252addbf382dc5aa56ed924fe8fff"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/eb0134ab8426b1253af4.xml",
+   "sha256": "c9f8f9877bd7c8ddf5c32afc7ae0a22057ffed08767c85cc2c45893fe628bc4e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/f33aa9ff147ab33083d4.xml",
+   "sha256": "4ab904f2a671424a4ef2c99163bb9e6e7e4a615dd6eebc238902a8f67d6e6ff8"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/f3d7e612e8941f123a53.xml",
+   "sha256": "e80ccd00f8ade4526834a4e6cebf15429da67da37af7d3e3aa4467ff8cab1a6c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/f3d86fae265464d2faa8.xml",
+   "sha256": "d7cbed99a524693ddd4d0f2259d47bb16e62ee97f02c6f0302246f334625f8ab"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/f91edeb74b1b61095935.xml",
+   "sha256": "00ab10c57b589d23fcc3ad9c6b487a4f5fb48a3aa84fca3e230bf6e9fcf7498c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-physics/f9d3a89f3a555938df89.xml",
+   "sha256": "c5dfffadc2560ccff1ec5e02a42793c8106796598c736727d01b15531dfdf38b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/011d240e8eb2bf2cf693.xml",
+   "sha256": "bc0b8ee62e094868e425c9e7695cc741adae53a2afdb886b8302384c14f3c5e9"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/03afc479705ced041764.xml",
+   "sha256": "055dda857fd8a182846e6bdfea710bfa2ee03f9d5f365396b23b75e897f9dddf"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/03c11a06c93cc55fbb6b.xml",
+   "sha256": "5de9ad69d3cf2d2bfca7c6e2cbcf6b56574707ffaec5ce3fc3b222564d6b1d6c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/047d53bed3893167ae7d.xml",
+   "sha256": "057e3cc8491cea5adedadc42f90d8969a7ba89b6dd672ab28b4d453001797042"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/06a5cea6319f94ac6fc4.xml",
+   "sha256": "0c4e58d8b5bccc21ffdca7c077d51215d29938f20d15d63f4154a520d6fc9016"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/08d276cd1d1a566afcbd.xml",
+   "sha256": "396318d0801464dca164e2e7c1fbc165fbdf48b7e12f0fcb147bf51259a43781"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/090756f86b42625f77d7.xml",
+   "sha256": "b6f00d887dfca2271af029087812ae9fb26d4a7b47e784393aa47caaa4923c68"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/0affec411c5489f112a0.xml",
+   "sha256": "bf628823b9b8dc1b6b037f28402cb8fd3928c0db738b17f2d78256af71832e18"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/0b68590e373cebfde7d7.xml",
+   "sha256": "a167191ca46195a8884dc21f0465412e706c410e3c36f20a501502fdb4dc9408"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/0c1d3a2b0c8533bc8814.xml",
+   "sha256": "279dffe7fd880bd6f5d034f34a8471ea3c3847dffb6af9d973bc870f5a68e4ed"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/0ca483ede43fc191ed9e.xml",
+   "sha256": "27e8fef21acb60795b84d126160f15b24c032323b9e62a250319528f947205a1"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/0d8b61e6e8a04cadbc8b.xml",
+   "sha256": "bdd7be46b0568f955968066c889b621bbf880b3579c18bbc23d4912f61303dc7"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/0da0419cb68f4d34ff01.xml",
+   "sha256": "a82058680a92b825769ce4d7f77c9bd0e2328fbacf3069fd47c0fa8d196383f4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/0ea6100b27467fc4bce3.xml",
+   "sha256": "1a96ea74a284eb43dddb419b6195bb4cc7f82a8844265a9be603cd4c2cf6a781"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/0ea9c636637ff91e029a.xml",
+   "sha256": "755aa4cf1239383e0a9028302189efb9c3b958eb8ff27e5748905c16d3d5de06"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/134bcf01991cc574a587.xml",
+   "sha256": "1d7ee1bb24bbaea49c5badba4165f7b65539f412349e6df62cc4474937d6c5f5"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/1444592170425030974e.xml",
+   "sha256": "2e8763f138caebddd813f362d7e37cf31a52fe584636c1f15460eb8a458a956e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/15cd931c904f8e5cc88a.xml",
+   "sha256": "9606c5ed28acf52423c0fd5aa1b19c3878c74501b094ba4ee780370159745147"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/15f40f370d2daf3f68fd.xml",
+   "sha256": "734d65dc31689c21facbc59a9ba70094c1b9f80c643371c90870d81b69c65131"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/161a5d8be598842934c3.xml",
+   "sha256": "45eeeea872f55fef0fe546be1747ec2919bc442f6198068bae692d24e06e7bcc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/1682172da9a5bd299691.xml",
+   "sha256": "806b8d25bca8c7c130d5a1da997809b09da3090a992988ababa76a5f2a7a4399"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/189c7bd46c022ac42224.xml",
+   "sha256": "69eb02455a525b0266156b566bbcfac8c84119e7adec1bb4e14988b5a4f06986"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/195eb074869779b3fcca.xml",
+   "sha256": "962322ed24457fd345ef0552b8134fde8e3a88f069c1a29af129c0e00e0ddef2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/1ac8fdaa747fc229225a.xml",
+   "sha256": "d5b5f4166b39fb87b4f3a4e9b2ea54e2a5b0d5c827ffc40dadeb1b5ab2035b7e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/1af87bff71aab1195383.xml",
+   "sha256": "9cadcc3f5f0c5d94e249fd7f1df6f5922d549888a0dc47ef45a5e39f83b445da"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/1ba6934dfa2931c4e767.xml",
+   "sha256": "2aa68a5e2262f13d191b4f7dd89b7169894eb1a4512e1da4dcca5d662f9e2743"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/1d390bbb447a8d1e0b96.xml",
+   "sha256": "149eeb555ab2b2cdd25fb40ac082adbe80d8ec44b2a075859c6c85c8221e3c61"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/1db9a5b19ffed09875c2.xml",
+   "sha256": "7c2730919dea23467e6c92c504070e3b43d3be8f4598c12e5a7f154c4ad137e3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/1e092ea95d9672446bc6.xml",
+   "sha256": "d8fd0d7bfd638c67392b8e9d725733185bef2d6d81aa22b09acec579fdffebcf"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/1f177ff3045d9c0f855f.xml",
+   "sha256": "998638568d51849d60d84382a6aca17ecd0a11fcc18345dd4210b4206492b9d7"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/1f8e0ff0f5068ded96a7.xml",
+   "sha256": "d11b94d674723b8e1e5ed633b02c7ecb7851826027eb6ac3ad1c0577f93d0528"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/20476213830dc98d7ed1.xml",
+   "sha256": "1549884da8fef74a871a44911ea67dbf882b39fc6531c772bce1ec094b582828"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/219e4ac2a7ad4fedee2d.xml",
+   "sha256": "b306dcf9572c7ad59d1f7c1ffcc02d9126f5eec336b942bc2eb12138cf6d606e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/22e5414f36b26da0c4ec.xml",
+   "sha256": "1eaf03718ae94ebeeb060179ea9bdad2c3fda6ffd7d6609ae67bf988d0b11303"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/244bff69144f95e44de5.xml",
+   "sha256": "24b1327263d6a92d77049187213512e5d6c7cd7aa104a4f501906ec92253b8c5"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/24e3fd4db3ec5fe1feef.xml",
+   "sha256": "00c4dd0af73a95d595e46ed194a62745d2e7b65a1e3722fed9413e63e58f1c92"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/26a0202435db1d1b86c1.xml",
+   "sha256": "b0d378bd5fbca3b5090f913d2e9db1ed9d868cf42873cfeae547465b909beef9"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/276da9adaefde543357f.xml",
+   "sha256": "ffedf1a58055ab0a4885dccd34fff4d076568b21943da6998386b52bb654d823"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/2a2df63145bbdfa0f8af.xml",
+   "sha256": "877436ccafeb5d1e0ca5e8ef69baa76ae1302b13a5185d1bcc977ce531609ca4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/304588e5a9a506dc7178.xml",
+   "sha256": "fb5ba4f13b75584924881d592593200b5cb20de1ed30f9ba3ea8f825a696fe04"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/316da7d3fea6fbb878fc.xml",
+   "sha256": "865faa309b4bf547fd50cb39814e8dcdbff2d6f3fcd32e5918f933b40f9220c3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/328681895429ef08a5e0.xml",
+   "sha256": "965939787f645ef512ea89f65f7379dab63e2716b1429d440c36b2248790e70c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/34aa9fe01dc22949697b.xml",
+   "sha256": "40fc3374c4ad2ccd43018c8bb30791863beb225660f38d1e410a1f8e90338b0a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/378113310a4d821f91fb.xml",
+   "sha256": "753b0ab169dd7eed5a0d50e64fb3998aeaa250be84d7cfe20c92e2d32efd38a3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/38bd2b739b798e2c885a.xml",
+   "sha256": "d756a081048f0e824c08aaca6ddd9da768fe3ab9e9b3aaa36dc1b3cf1345cfbd"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/397878b5534a21757109.xml",
+   "sha256": "c1e7afcb906ac7ba5f60b32bd8ef0b28c07628a05d33e41d24b0af38bac164a2"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/3a32d7e825c318f2af6e.xml",
+   "sha256": "d51c1b0a3b437140ceefa688a97f40442b63b4a35de7c502c20a487b99158b75"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/3c3499bad651bbdaf613.xml",
+   "sha256": "dd7ff6f90eb040da9194f348e970888a564a14ddd4363c3e1e0441fb2afda61a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/3c76068811746ea81ad5.xml",
+   "sha256": "08b4e0ca44dfdface90208f28f23dd46bf2dbe8b36ca138be8deefbb95b35a42"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/3c9c00c205c13bffe3c8.xml",
+   "sha256": "1c718a7d465bb3ef9d972c2ee28728144f0a24d6aa7bf11166a3682fc891988e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/3d89e84aba9173846615.xml",
+   "sha256": "52dc0ff8fbad91ebfd5ae961bfab8671c92423a5248751cb8eadc58a81a1ae6a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/40988309dce362993b58.xml",
+   "sha256": "df2289546e4257af9dcb3dd5efbcbbfcb6eca5d260c54d3d721f3d13f8539299"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/44a6e5534053de6fa0c0.xml",
+   "sha256": "e2cc2ed8b976cef3318345068b60538fdfe52cca7901665351ed4bc71cae9119"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/46b9402787fa7521b860.xml",
+   "sha256": "2aecd07b6819d2723388c93b2d4fe1e8c0878f354fbd03d2cda00a70467ce8f0"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/480a6db990d8d2883294.xml",
+   "sha256": "83c4588433f2de6483893d79ada2407da2ba889cc13d0e7ec2dbfdc07d6d0160"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/48fb9a8b10942a3e99db.xml",
+   "sha256": "c58f631fb428c5c679854c68addade607bcd0fc9185ff178378911eb92a5353b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/4d6e272bafbea9275f71.xml",
+   "sha256": "f87a6c43c2a35a204b61cf0d545c845ae5ecd7e15644c6d28161851eca940487"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/4dcd60acd7eb4601a2a4.xml",
+   "sha256": "666cb170ebc7bf3a4b840efd48855835ae5b6018715a9e2361b92b83f8850075"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/4e6ec823f100972eb5ff.xml",
+   "sha256": "5b4cf3cf5e693c8fed2c8d349aa4fc3b535d11a47b85ecc1f12d732c4cb10d74"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/4e8563cfe97bb47b5a22.xml",
+   "sha256": "665448718d7a73a9160b16b2496c16f7aa892e8e1d8d3ccc2716a6e5bf850ffd"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/4e915c3403f7b2266c02.xml",
+   "sha256": "73abcf30cf143776bf31ac18898cde01eb5cf8fd60be4ccb1ebd98ce719fd839"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/4fb4d8d2bef77048c2f1.xml",
+   "sha256": "d55bc5b7f49c7e57967261fae187140aa6e2785ad205dab0d11c940438f65e54"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/50da897bd23b9d4609a3.xml",
+   "sha256": "42cb0d8027a9b6db94329d2f689c8d62f0fce7e5cbba95009b93155b8286502a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/5132482d849fd44fa00b.xml",
+   "sha256": "be9459809c5a56ae397234f79c45e2695154cdb7378dfa392873ec3b660e5f2f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/552ebcccc1ce7b97bc92.xml",
+   "sha256": "88fcca44da225e4ddf02e261027ebb4c826f2f6537776efc2eb25824d1a20a91"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/559437027db334a87371.xml",
+   "sha256": "a6a827caab1cbf2bf1e0740f565a08636abd5fb1ac3b73fa6b08f6225db60d07"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/5841a7ca650b09afd946.xml",
+   "sha256": "07a2aace5dfb782265df8f1592b4b8a55844678f1f3a8333de5ad77a7d18c71d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/59852235f1ec4a5c248a.xml",
+   "sha256": "f1584708fa6055c9cfb5ce8c908ef1b35e154673171ccd32754d4335bd428675"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/5b59638ec38a31f99c75.xml",
+   "sha256": "e987529880ba84f9e85ddbe50c9f1747f965dc1cd10229473812c15154638b8e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/5e4eb396f1e55790397f.xml",
+   "sha256": "e961c9cc910cd93acd1f267d48bc05ffcb7ad5c5a39ac5040e5089a072e17c34"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/60479fbf1f76242d851f.xml",
+   "sha256": "47003e302eecb26ea12d0ba54492c3cd90742103210d5bbc37d67d53a420459f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/60e7a9c3dcdf12a46058.xml",
+   "sha256": "dfdde87d97e5346ea707694e275cc06a4cdcdfe312fb11e8ed07b79cf9f4ea33"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/62137dac3f112a473fe2.xml",
+   "sha256": "2e5d776aefb633b34710311a6bb279eb32db0cfa5ddc5fa09cf856ae9baf04c3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/627ef4533af642d5e09b.xml",
+   "sha256": "89e1682d4091b4f037ec98d3f91c9c031dbe6bab8544f913d4bf7b442bb0acaf"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/64bcba8eee203eebd231.xml",
+   "sha256": "a052c7904c6f1b7137a92c4ce8b3d709a129f32c7ccdb8559d3453469af127ab"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/64c686c4077fcfc259ba.xml",
+   "sha256": "9b27080c3b10c2735d3354953523ffd8710c0ab74ed4fabdd69d80feac579bbc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/6551735f96b784b2ed5a.xml",
+   "sha256": "caeef9b766c5ffcf39ed3911035e85413b0db06b1b97e5af5765b8507f8b3c42"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/655893646979a8187f7d.xml",
+   "sha256": "c3cb6b7fad499b3573cec64b6b0ccf526efc9e7b1178c8623d79155bed0c5a69"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/6b236a385929e597e0b9.xml",
+   "sha256": "078fa6487152e1f12a8883ae376866df1ccb5cd21e736b034d57acdb96cd1ff0"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/6bdf3523b5aec895e3c8.xml",
+   "sha256": "2115fbebcc8a336b16155ec39f748efa2a04a653470aabf1c3026ea3001d9bfd"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/6df5118f478f00c0b1df.xml",
+   "sha256": "f9ad509f8fbcb3d740431d0c6f1f2bf4c6fcc3c764e1cbe90ef13e89bca78fd9"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/715d0375ae8b104633d4.xml",
+   "sha256": "bfe83c56e841b2b67a34155ec3c8653c923952852b9d150f8eb8f022b2e3363f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/71e14b67f4c926f28e82.xml",
+   "sha256": "79333dad492eaba015be196caf602bb9cacf0de18d8b1ac1d5269598bbf6a7e1"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/75395eee83c9cdb4b2b2.xml",
+   "sha256": "3d6ca6b32b3a7b8eef1b744f2af722c617b5b528d7cd30f2b57e11f72eacd01b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/7b2a1f295770f8edf2e8.xml",
+   "sha256": "94f8546bb0932d4929d4907497761650c360919053aad4cc8b674b96385a2a39"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/7badd8c9c09af8502d77.xml",
+   "sha256": "d31de7a79e53c272294c7cbdb5c47c00b29c106677097a2d7f780586f0adeab3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/7d21a9087d47a130acfc.xml",
+   "sha256": "313a686aafa2610ad270d434b4295a198c422a70d8cbc44cbfa368eb9795318c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/7ed3a7459e1aa3c57984.xml",
+   "sha256": "faa790057d9a70c83db9635af3fe3cbd1c81a62553b152159d4c0e5e9c6cb1ab"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/81edef2d81629a57e221.xml",
+   "sha256": "5333f7b3facab68b510f4049d4f106610170c9afdaed4263068fdbc7d7dc6716"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/8a699611c03e0300137c.xml",
+   "sha256": "b56a26b9bb1fd316cc38a4f41f52941a57a6dd855de3aeaac6a2c0a02fcac775"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/8bc61210651086cd3c01.xml",
+   "sha256": "9286ff047a56b9f210f1fb95ea08defe8d763bb4cfcb1f8c43da551046dbbb7e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/8d80d3f4d5149671aedd.xml",
+   "sha256": "9ec61f1c278d64dd5b4f78103f5618158b41e53448861cef5f5e5ac57f306279"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/8e39b7a0a6887e9fff00.xml",
+   "sha256": "33354c6ed99c9599021386b987ae6d554ddb98423a1f02cb2364a1515534865b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/908a6211f2913119a052.xml",
+   "sha256": "22b44e8aca8e65fd3284580925789b43c5cb86250b190da567110ba3b8abb2a3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/920091d5fa3f463f9ce2.xml",
+   "sha256": "bf3b9b5d3fe673f88459824e75db7b34f5e1551aa6800178548fbfc5f65cf306"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/92a718f6affc279ea45c.xml",
+   "sha256": "a19d3e996380d6bf848684ac9f4c98c4bdc29b25e621539d21b822ca7abd5d1f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/93dc05fe2adf970a6d01.xml",
+   "sha256": "333c928dcf22904c3512d0c8cf0b7ab5afb6170fc3d097fd242d0243a6808c8e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/956bd177d121a775894c.xml",
+   "sha256": "22e938c0203657c8fcb42531f379f4cdc33b8cc7e5aac9f52391075e41084d04"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/97025c8cb559ba86835a.xml",
+   "sha256": "d5939fed933e7d51312a77e22548493f715f49dd42d8b781fca6d91d9e3b5d5f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/97044bed0fcba00a29dc.xml",
+   "sha256": "7c65a7ffba12b72b3bc9253030952f1668213405c476f28a2bb197bf2ccf73cc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/979c76284c9fc1cc3e94.xml",
+   "sha256": "6f3d2b77c0c11ececfec3d497512b650f97a0ce64c602244d13bddb9444d4717"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/9900a8429f2d2c510039.xml",
+   "sha256": "a3825054dd265a6a70ef94002f34d56678d8d4f9919bbca51db07e0e7daaaa51"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/9a5f0ba00a472efab022.xml",
+   "sha256": "8633f9291ea567936855dd0828b47bbe8090c2f36d936afc85ededa80ac0b425"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/9adc0f87f0f74c77f2e8.xml",
+   "sha256": "1aebb2ced31b745a60cbcb5dd57f3efae85413cc79e4e683d1491a0a2d59021b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/9d14b98ffb6df6c28078.xml",
+   "sha256": "70c1630c60122a89f3ecddc1d57d2249065c7b3eb07b373c3048ee70600d31aa"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/9dbc140366b267375297.xml",
+   "sha256": "8dec3cb07023d4b04dc4c7e16170bea461370d7a19b8caeaab252060951b6c99"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/9f63ab2643ef158b76fe.xml",
+   "sha256": "63870659cbc6f49d1398cd2eebc7792a5cd2bd1cfa6fe2eb782d08dc220a92d6"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/LICENSE",
+   "sha256": "0ff174546cbe3dd1287da231f9796618ac2f6e6595b2d11f567b2c9790f64868"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/a16394b567f7d7b5e38a.xml",
+   "sha256": "ab8624daf4450bb221986e65c78d5b9bb399c08508688a48dfd606e45fc5a846"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/a291ee95c6f780f90869.xml",
+   "sha256": "f08046e9f497cb8a61dfc3153a83b0fe20fdb3c07840b0cbf8496794b83c9b3b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/a30d202eb5aa068af23d.xml",
+   "sha256": "fd0ae3727192bba56483bac7ef1a3e93845cb3fb6cebe5d19c3137e5c555423f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/a34c92367ca587f6afe6.xml",
+   "sha256": "2921895b967026a26f18618e57033021c29e4d28501e7caac269f9267010568d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/a5802eb43efc52ccf177.xml",
+   "sha256": "29af814674625a6996c6bacae920ca6fcb0f31f505d5f92a377184240705d948"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/a723428a94363e284d59.xml",
+   "sha256": "9973caadf177d95ed8354e6e7fb2907e41b7deaeec99037d1bbcf9f2176a2546"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/a82f76e7ef71b7ebb94b.xml",
+   "sha256": "cd07653550edde19de343141f89f6cddfa63ee7d65380326f228145265dab244"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/aa51afd67de31269e7a4.xml",
+   "sha256": "2b3ab751531a6db655ac4a3f0a0698e9efdc92c044eeb446133713b19b930822"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/ad47b10e6ac15f29ac72.xml",
+   "sha256": "5210fa7660989902f2e2315e9c1de6250c00178d5269e2d1f981f6f9788e5e9f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/ae58fd32edb95597fcee.xml",
+   "sha256": "fec2e0917d028e2659f907170946c9ce0470038a1d9b56a56cb35a1e8b91f3ba"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/b0bfc1db216205722454.xml",
+   "sha256": "48107ecd48ffa8da8e526d50ccbeef53481190908032a3cc654e10c0c3dfda6c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/b399ef847ebc705d7c51.xml",
+   "sha256": "a0be18c44390d8dbb781f3b9d4dfe5055ee5119e4d92ecb6778a94d84e965252"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/b3a7101188538e9d41cb.xml",
+   "sha256": "512923731f58f62701b96dfe2be7e12c12b38efa08a37c88c566e2d2952cc8cc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/b437f8b1cec459792481.xml",
+   "sha256": "4d0331f0b38aa95550537f2de68febd376f2793e39e38b1dfea6e31df0d39bba"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/b476a466182fa9bc5b0a.xml",
+   "sha256": "6f1dd1df2d6f3ea6fc5c8d69f03786ee3ec40be340cb7122ba39ce85c5c455aa"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/b53c9e86355628371d68.xml",
+   "sha256": "01ecff939332acccbf199243078166acac61f727836b19e421fbe9986a070820"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/b7e05523ac9460a18dc7.xml",
+   "sha256": "962304656d135eeb545ea3a8d05f17cb81aee1c6d7a48371ed81aadd647c4133"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/ba0ea513208c2d332e46.xml",
+   "sha256": "0918a7e067538a6f77ed52cf6fb72cb5a97dfbc8dd0c384bcfd5b24d5624965f"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/bc932bb0e6af1d24be60.xml",
+   "sha256": "724ba905ed63b9e9fe6ed4a7ebc35ab394f11c0197655d5d574018fafcd43f58"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/bc98382410d7530c14f8.xml",
+   "sha256": "a310197deda4319bc3eb4c2c9e174ddd48413b2145c80db50cf11f57eafa241d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/c000d5b6b13fc6edb393.xml",
+   "sha256": "e172d633edcbd2fa66a19aabfe06424174389a3019673dff79dd07c893670724"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/c016b9eb52fc64f0bb82.xml",
+   "sha256": "f9e3c1e6bffdaf6bcc69678bc9a5739e49894d90cb4fb9c3181873a853127e67"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/c07d19f124e4af6b5181.xml",
+   "sha256": "28980cabdc71d493badab9e542a2964bcdb5076bdada41954d45b7ccf3b602e7"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/c0a5d76533e0bbf73a48.xml",
+   "sha256": "9560c6200d41ef6172f8812ea0352d4b89ccd2f34f592889bd2d6f97226d5414"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/c4b15a228fdff3587486.xml",
+   "sha256": "92e716be24234f648d11fb2a7f407a28a2a6dec734c0e012ce174ec22685e447"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/c602746da564e4ae8254.xml",
+   "sha256": "ddeb00b2cf14f00414ff2a49f441d4c1cbab7089135a9f6ce34925a7eca3dd30"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/c969bb3b2756fee40a2c.xml",
+   "sha256": "d861980d98ee298d338a6f0428394be09ea3409180a2c89687886f4ad183ee5b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/ca8fb99b85ec4f8397a4.xml",
+   "sha256": "b2a54f9e4d6a5b4719c14386e64c185d14c51d43cf107da5db27b677183f17b7"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/cebff8e96b1d902b9aa0.xml",
+   "sha256": "44d697763d26350f957a38048c99ca9c35052514d7a226c2e0550c9a70ad55a4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/d096ad9451f74e1a932c.xml",
+   "sha256": "c1b58fe1ce4a7ff5d798dcc08a7775cd6c0d37821466d70fd28449380e68e436"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/d19900b1d7de0ddca02f.xml",
+   "sha256": "dc0486ad5fd14d51bfc58ee6d902c08c404311e64b8d633cb63406e515c0ba61"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/d1d583010f68517af82b.xml",
+   "sha256": "639ef8f539b085f61406ed3ae31f7c12e0ad38bd9bbd17c706387d35f7fe944c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/d24abf7dc5dbf4a14ce4.xml",
+   "sha256": "80198b0a14744fbfafaa6deb14b16abf5a1d9d73ba1da0b28ee2ddb77a008d26"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/d28f30f6dae47bd3f2d6.xml",
+   "sha256": "0f8bb147e84f0be80cd939fd45619ca4c1d434edd6c784fa72498f1969b45870"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/d38a883541520b7df979.xml",
+   "sha256": "62dbe93529609c48da39556308b2397ba9f16110355fbb02fae792431c28b6ad"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/d625f914cc8ae851ed48.xml",
+   "sha256": "cc3f75ac82f4add08e7a38768add63b6e6c753402a294cbf49ed33dd02c1d837"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/d784ef5d22798c9ccc8e.xml",
+   "sha256": "7232ebe780d61228345ce68d6bb774c5b25515c35361731f00680ca45c244393"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/d7a3a328c5fe3a967cd1.xml",
+   "sha256": "a945df4e43524e1f508c3618b83a4ba9091f0851f8c8de27f1add8247a9772ce"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/d95681e8e9061b35747a.xml",
+   "sha256": "4c15188da3e8bfc6972d7d4289266ee6e078dbb022252c5ac7955c565c0b3987"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/daa136de48c18dffbba4.xml",
+   "sha256": "ae69e51e8bf870784d07467b2d1522f290dc2a6edcbb0080ff017c1ff76b411b"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/dac82067c857a72b4c28.xml",
+   "sha256": "365b8165d24b50fc4b50a2682d6753f27e3bb37fd357ec14ac1b5483dbf0270a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/dcd77c2a073eed1c5393.xml",
+   "sha256": "a3630085cb9118e210c070c279b87a38e7d0afc16fd26a9193d6f2c78ed203b8"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/dd1ae0bcb0193c2d417c.xml",
+   "sha256": "1f775a5c35a1380e0c73488b8d3cc1ad0a3ab3de4944687aa04e62e48ef07874"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/dd512cd0ed2d83554d17.xml",
+   "sha256": "cdf13e4d62c3e9d36f7be38492e14d7c84702494db65a2abafda5292f39bdebc"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/e2b10cabbd7b0dd6a42a.xml",
+   "sha256": "f7c863b347b4673bafdaf6b5e46772e6751a3a3c3bce505c39c445e645da2cb9"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/e49595163ba22bb671db.xml",
+   "sha256": "797673d825bcf8cab29f1dca7913d97cc7c03cd86065cf2fddaeffe95fa4cb48"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/e5041471655d7d01d12c.xml",
+   "sha256": "1743c49aef8810b9f2f52406993c9cd5cf0036cf2afab23cfa3c06d4c8f01775"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/e752cfecebfbfedb7757.xml",
+   "sha256": "adb6a7f283c871392fc44da23155051810a1b1b0eff24838dab5809958040c06"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/e75befb5d5ff9a9a345a.xml",
+   "sha256": "177a1df6af5912d26c7b560f0992f4c2bc920d600fe287f9aa488d50673e4faa"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/e79fad0202b15b5b2960.xml",
+   "sha256": "f06e4cf3359479b065fd1b2c624189ccc21f85d14996344258d18fb17b399424"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/e82fbe855aafe0abdd22.xml",
+   "sha256": "98cba575c4bdc4c73160bce4e2832d7ccfdcb10193ea9cc750333a5774d0651e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/e880a546ec541197e3a5.xml",
+   "sha256": "5a7f4973fb580fb71759e02f8f397fdd2ca89e3231011cb75994ff0290d8dec3"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/e97e29245a6f6d7f0aec.xml",
+   "sha256": "2a9393750b649ac797cedb850193f41feb9ee7650b494b6ede150a19e60d3f9c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/ea0c2f190784b5775e31.xml",
+   "sha256": "cd0fd2397a64f5b2d3d027f02faed6aae34cc18bf682c12a26d3cf54909a495e"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/eac1878ed5d8804517d2.xml",
+   "sha256": "4eafebde5bc5136679ff2bc917a430d23b8149ffa999c4be97452fe364070609"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/eb151a4136277e92b03f.xml",
+   "sha256": "f5ff00ab4d63f81cd69333c21b20ecbfc6fbcbcd0b3a2aa035b595f6b6c7bec0"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/ec05a37277aa6628cd8a.xml",
+   "sha256": "2952ff063cc7dbed93c71db304f7ef6827889b2c5af759e3c3acd25527051337"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/eccf18944bf3502c333f.xml",
+   "sha256": "5f557471d0c1327bdf84dd4aec3d7c06f44a77be60bdf5a3ca0bd003609bb0ef"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/edd76b9fa6c2d962e30f.xml",
+   "sha256": "b418e3bb2ca08544fcebbb5b85b7bde993b4798670eaa91e4f81aa7bceede161"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/ee061d406309f327b847.xml",
+   "sha256": "a6f1f6abbceb478ec22e0e11574debd61d99d1e3414b3d2dfe2c567e8df76efd"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/f2b76f66483f86e89be5.xml",
+   "sha256": "034ca2407e5fc08d56ec8d1400eaea1b1e67fb4afbf9f37ba94ca13f343ccfba"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/f51deef8ec4001b4816f.xml",
+   "sha256": "dbaf7383a48b14a2b3e20b187d2c525eb9bda0f1f76e6d6f91c8a66f43c2084a"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/f56ddd89795b6536b00a.xml",
+   "sha256": "fb6b011f759f22060f762e4a2cc9c502655c0a501da4404c3f227cdc5346b52c"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/f73bc3be9c7f3e986056.xml",
+   "sha256": "bc17903259484a1f0623375c002366ba2e5322142ecca761370566635b1e67df"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/f7bc32d95a232c389c65.xml",
+   "sha256": "cc4dd9f435a1e890c8f87176b222e4214b6435d755fef1ca7aa2f66ba03f4086"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/fa3d46387cdfc6784cae.xml",
+   "sha256": "0e800c57907a547175f53a0b5905f8775b5f081fdda77413d8fe749dc81e7453"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/fa4cb460c21c237aedd8.xml",
+   "sha256": "d15a20f2d3d77ea35716c082c4d287f9273593e3716c3c3a7b7cda7905d458d4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/fb34448e096301273294.xml",
+   "sha256": "0d0c148532fdf9403f3c95456f388b2f16884c44833996f4b41c656ff237f7c4"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/fbb227259735766d6082.xml",
+   "sha256": "d4361f279906970a54e4f21906615eb259f0e8135c3cf472cf817c38e409657d"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/fbc9c5325d9a5d46fe80.xml",
+   "sha256": "fc48f6d683b420666fcff2ed028c6fc8f0caa00cdaf7e488c6531f2c49781941"
+  },
+  {
+   "path": "knowledge/raw/osbooks-us-history/fbd85817999e7e6730a0.xml",
+   "sha256": "096376c6b018fdcb3ec53d0092de0c988e3ded57b5e6fe0fc5cbbf5f5e1a209f"
+  },
+  {
+   "path": "knowledge/raw/simplewiki-20261101.xml.bz2",
+   "sha256": "d21f674336fecc84885b2e11d0d0e10ba5cdacafdaabb82d033ebfd465433c8e"
+  },
+  {
+   "path": "knowledge/raw/taskmaster-LICENSE-README.md",
+   "sha256": "05e1bc05724716ca7905f567a2ec30d99c8d2f5f58e926c2ca7d9da116002446"
+  },
+  {
+   "path": "knowledge/raw/taskmaster.json",
+   "sha256": "cd3bc4e968487315d412c044d30af2bf0a4b33c3ef8b74c589f1e1fa832bf72f"
+  },
+  {
+   "path": "knowledge/science_cards.jsonl",
+   "sha256": "4aa7b5c06903a1302d9f56a13f3fa38c618ba13edc42c7d8ac4f7e3dc1e3448b"
+  },
+  {
+   "path": "knowledge/targeted_articles.jsonl",
+   "sha256": "824ddb10d9c916eb425a79a6547ea334819b35c0a08b0eae8151858f7f34d03c"
+  },
+  {
+   "path": "knowledge/tutor_sources.jsonl",
+   "sha256": "435c2b2bb0cefe470ae496021fb00e2e4f707cbc89495c6453b6b060ebed306d"
+  },
+  {
+   "path": "knowledge/wikidata_cards.jsonl",
+   "sha256": "05a4e067d6698fb6a2cbb4bdf2baa90b2f9ce38594e3265f572e63da24e0419d"
+  },
+  {
+   "path": "tests/regression_http.py",
+   "sha256": "371a3d3de5a95456de1d35daf93cf1bc109863acdf14773e641be8a140e2e8f9"
+  },
+  {
+   "path": "tests/test_j4.py",
+   "sha256": "bd10da821d15d6f2eebb7f21b96dd2335864ddf9c044b86cbcc7929b58171666"
+  },
+  {
+   "path": "web_server.py",
+   "sha256": "b18ed2072c01d7beec754790352449dfaa37974e32c217837c23f81a5017a56d"
+  }
+ ],
+ "note": "Code/data/web/tests/scorer frozen before all final one-shot runs. No post-hoc fixes."
+}

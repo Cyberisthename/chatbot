@@ -1,0 +1,42 @@
+{
+  "graph_ppr": {
+    "params": {
+      "damping": 0.7,
+      "tele_temp": 0.1,
+      "graph_mix": 0.15
+    },
+    "train_pack_acc": 0.36904761904761907
+  },
+  "yz": {
+    "params": {
+      "lam": 0.7,
+      "z_mix": 0.2
+    },
+    "train_pack_acc": 0.36904761904761907
+  },
+  "yzg": {
+    "params": {
+      "lam": 0.85,
+      "z_mix": 0.35,
+      "g_mix": 0.4
+    },
+    "train_pack_acc": 0.38095238095238093
+  },
+  "yz_zrand": {
+    "params": {
+      "lam": 0.85,
+      "z_mix": 0.35
+    },
+    "train_pack_acc": 0.36904761904761907
+  },
+  "softmax": {
+    "params": {
+      "temperature": 0.5
+    },
+    "train_pack_acc": 0.36904761904761907
+  },
+  "existing": {
+    "params": {},
+    "train_pack_acc": 0.7142857142857143
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "selection": "sha256 sort of own-model-fair-v1:<conversation_id>, first 32 accepted; first complete utterances within 4096 characters; raw utterances separated by newline; no model-generated content",
+  "source_path": "/workspace/jarvis/own_model_assess/fair_eval_sources/taskmaster1_woz.json",
+  "source_url": "https://raw.githubusercontent.com/google-research-datasets/Taskmaster/master/TM-1-2019/woz-dialogs.json",
+  "source_sha256": "cd3bc4e968487315d412c044d30af2bf0a4b33c3ef8b74c589f1e1fa832bf72f",
+  "license": "CC-BY-4.0",
+  "docs": 32,
+  "tokens": 10163,
+  "utf8_bytes": 30680,
+  "corpus_sha256": "6119550b3841e4272912f4a664a1545e5396e1eb659de38abf8d67e1cda78e10",
+  "tokenizer_sha256": "56eb09d8cb3f92eeac8594cebb2c9c033381728fb7d45f74f0b7e1dcede50492",
+  "training_overlap_check": "four 32-token anchors per document scanned against complete base and medium training token arrays; no exact matches retained; this is a partial exact-overlap check, not proof of zero semantic/near-duplicate contamination",
+  "rejected": [
+    {
+      "id": "dlg-5f3ea03b-5caa-45e9-a480-806a60dbaf4f",
+      "reason": "short or tokenizer not lossless"
+    },
+    {
+      "id": "dlg-a302d383-786d-4ea0-9ceb-dad960e1a643",
+      "reason": "short or tokenizer not lossless"
+    }
+  ],
+  "future_use": "Seal these conversation IDs out of all later SFT and development training. This is an evaluation-only corpus."
+}

@@ -1,0 +1,76 @@
+[
+ {
+  "config": "A",
+  "turns": 77,
+  "loadavg_before": [
+   0.3837890625,
+   1.0234375,
+   0.837890625
+  ],
+  "attempted": 0,
+  "accepted": 0,
+  "cache_hits": 0,
+  "coherent": 58,
+  "natural": 36,
+  "coherent_by_category": {
+   "casual": "10/14",
+   "feelings": "8/10",
+   "fact": "8/12",
+   "unknown": "10/10",
+   "math": "3/4",
+   "user_taught": "6/12",
+   "multiturn": "13/15"
+  },
+  "correct": "17/27",
+  "confident_wrong": 3,
+  "cwr": 0.081,
+  "invented_facts": [],
+  "speaker_flips": [],
+  "dropped_checked": [],
+  "p50_s": 0.042,
+  "p95_s": 0.712,
+  "max_s": 1.12,
+  "reasons": {}
+ },
+ {
+  "config": "C10",
+  "turns": 77,
+  "loadavg_before": [
+   0.6142578125,
+   1.00341796875,
+   0.83935546875
+  ],
+  "attempted": 50,
+  "accepted": 1,
+  "cache_hits": 0,
+  "coherent": 58,
+  "natural": 36,
+  "coherent_by_category": {
+   "casual": "10/14",
+   "feelings": "8/10",
+   "fact": "8/12",
+   "unknown": "10/10",
+   "math": "3/4",
+   "user_taught": "6/12",
+   "multiturn": "13/15"
+  },
+  "correct": "17/27",
+  "confident_wrong": 3,
+  "cwr": 0.081,
+  "invented_facts": [],
+  "speaker_flips": [],
+  "dropped_checked": [],
+  "p50_s": 0.486,
+  "p95_s": 0.763,
+  "max_s": 0.96,
+  "reasons": {
+   "truncated": 48,
+   "act_not_voiced": 17,
+   "stack_reply_too_long": 1,
+   "grounded_rephrase": 1,
+   "g8": 1,
+   "sensitive_input": 1,
+   "protected_intent": 8
+  }
+ }
+]

@@ -1,0 +1,49 @@
+{
+  "health": {
+    "build": "d3d36da5fe2ce9fe",
+    "model": "own-medium-319M-step17681",
+    "sha256": "e04492bfb32322424c1baa8d854106c64dd187f6327f768fe40763454647aedf"
+  },
+  "isolated": [
+    {
+      "q": "hi",
+      "reply": "[raw 319M] hi. 8:1, 6:13\nActs to the Pages:\nJapanese (Japanese): a. 6:12, 13:13",
+      "wall": 3.887,
+      "tokens": 40,
+      "stop": "repetition",
+      "seconds": 3.882
+    },
+    {
+      "q": "how are you",
+      "reply": "[raw 319M] how I've been doing?\nJonze: how do you change the\nSalvation Army to fight the Soviet Union?\nJuly 26, 2019\nDate: Nov. 9, 2019\nDate: Nov. 8",
+      "wall": 5.489,
+      "tokens": 54,
+      "stop": "repetition",
+      "seconds": 5.484
+    },
+    {
+      "q": "What is your name?",
+      "reply": "[raw 319M] That is, you have a choice. You do not need to know everything. You can\u2019t be a researcher. It\u2019s the best choice. You do have a choice. You want your friends to be in the same position.\nAnd so, you can\u2019t be a",
+      "wall": 5.544,
+      "tokens": 60,
+      "stop": "max_tokens",
+      "seconds": 5.54
+    },
+    {
+      "q": "What color is the sky?",
+      "reply": "[raw 319M] He was walking by the river, and he looked in the sky. He looked right, and he said, \"I hear you here.\" He said, \"All the earth is blue. I hear you here.\" He said, \"All the earth is blue",
+      "wall": 5.332,
+      "tokens": 52,
+      "stop": "repetition",
+      "seconds": 5.327
+    },
+    {
+      "q": "whats 2+2",
+      "reply": "[raw 319M] I know that I can't imagine that I can't imagine it.\n- The second part of the text is the \"move\" of a text. It's a kind of text.\n- That's how the second part of the text is the \"move\" of a",
+      "wall": 5.692,
+      "tokens": 60,
+      "stop": "max_tokens",
+      "seconds": 5.687
+    }
+  ]
+}

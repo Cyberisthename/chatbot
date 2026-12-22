@@ -1,0 +1,517 @@
+Offline own-model CPU assessment. Seed 20261109 reset before each offline generation; top-k40; FP32; no KV cache. Separate BF16 live raw exchanges are appended and use worker sampling settings.
+Both checkpoints are now recovered. First section preserves the initial319M offline samples; second section contains the recovered97.7M samples. See REPORT.md for the fair comparison.
+
+=== continuation_story | T=0.7 | 17 tokens | 1.678s | 10.132 tokens/s ===
+PROMPT:
+Once upon a time, a young student found a mysterious book.
+CONTINUATION (verbatim):
+ It was a long and complicated book, but the story was very different.
+
+=== continuation_story | T=1.0 | 48 tokens | 6.243s | 7.689 tokens/s ===
+PROMPT:
+Once upon a time, a young student found a mysterious book.
+CONTINUATION (verbatim):
+ It was then on course that it was a game-challenging process for him to try to create a game that could be used to bring it up to the world.
+“The first thing that I have to do with play an
+
+=== continuation_world | T=0.7 | 48 tokens | 5.865s | 8.184 tokens/s ===
+PROMPT:
+The Earth orbits the Sun, and the Moon
+CONTINUATION (verbatim):
+.
+This is the largest Moon in the Solar System, where at least 13,000 years ago, the Solar System orbiter is the largest Moon with a gravity of about 200,000 kilomet
+
+=== continuation_world | T=1.0 | 48 tokens | 5.994s | 8.008 tokens/s ===
+PROMPT:
+The Earth orbits the Sun, and the Moon
+CONTINUATION (verbatim):
+.
+This is a program that uses a lot of data to monitor how much heat is being stored during the day to day temperature.
+The Earth is an animal that transits heat in a variety of ways as
+
+=== chat_hi | T=0.7 | 48 tokens | 5.728s | 8.379 tokens/s ===
+PROMPT:
+User: hi
+JARVIS:
+CONTINUATION (verbatim):
+ Movie Entry Music Music Music Music Music Music Music Music Music Music Music Music Music Music
+
+=== chat_hi | T=1.0 | 48 tokens | 5.538s | 8.667 tokens/s ===
+PROMPT:
+User: hi
+JARVIS:
+CONTINUATION (verbatim):
+ Movan University Musual
+- Central University of ISA: Central University, DC
+- Gateway University LLocation - JMC/IJ
+
+=== chat_followup | T=0.7 | 17 tokens | 2.191s | 7.761 tokens/s ===
+PROMPT:
+User: hi
+JARVIS: Hey! How is your day going?
+User: good you
+JARVIS:
+CONTINUATION (verbatim):
+ Thank you for your time
+Submitted by Submitted by Submit
+
+=== chat_followup | T=1.0 | 48 tokens | 6.711s | 7.153 tokens/s ===
+PROMPT:
+User: hi
+JARVIS: Hey! How is your day going?
+User: good you
+JARVIS:
+CONTINUATION (verbatim):
+ Thank you for making time for the job
+JEO! If you are at your disposal, just leave a blanket to you
+You are taking the time to visit your nurses in this program. You are doing as
+
+=== chat_how_are_you | T=0.7 | 48 tokens | 6.415s | 7.482 tokens/s ===
+PROMPT:
+User: how are you?
+JARVIS:
+CONTINUATION (verbatim):
+ Movies are a combination of the two countries. And that's what's happening in Japan. And that's how Japan gets things.
+Japan has a very good reputation - in a very good country,
+
+=== chat_how_are_you | T=1.0 | 48 tokens | 5.861s | 8.189 tokens/s ===
+PROMPT:
+User: how are you?
+JARVIS:
+CONTINUATION (verbatim):
+ Movies are more efficient because of their ability, capabilities, skills, technique capabilities, and the ability to work together. However, they are not the only types of machines that use them. A computer
+
+=== fact | T=0.7 | 48 tokens | 5.835s | 8.227 tokens/s ===
+PROMPT:
+Question: What is the capital of France?
+Answer:
+CONTINUATION (verbatim):
+ Maintaining a capital is a matter of life. It is an activity of capital, not capital. What kind of capital do we have to play?
+Answer: In the first place, the capital of France was considered an
+
+=== fact | T=1.0 | 48 tokens | 6.453s | 7.439 tokens/s ===
+PROMPT:
+Question: What is the capital of France?
+Answer:
+CONTINUATION (verbatim):
+ Maintaining capital was defined as the capital from which the capital comes from, and was created as a market capital. The capital from which the capital comes from is derived from the capital from the capital from the capital. This was the basis
+
+=== science | T=0.7 | 48 tokens | 5.901s | 8.134 tokens/s ===
+PROMPT:
+Question: What organ pumps blood around the human body?
+Answer:
+CONTINUATION (verbatim):
+ Maintaining a normal blood flow in the body, especially in the stomach, is not enough to keep blood flow in the body.
+Inflammation: The blood flow in the body is controlled by the liver as
+
+=== science | T=1.0 | 48 tokens | 5.561s | 8.632 tokens/s ===
+PROMPT:
+Question: What organ pumps blood around the human body?
+Answer:
+CONTINUATION (verbatim):
+ Mindfulness provides insight into the brain.
+Answer: Nausea, vomiting, depression, depression, and many others.
+Cognition: Resting awareness, emotional aware
+
+=== emotion | T=0.7 | 48 tokens | 5.546s | 8.655 tokens/s ===
+PROMPT:
+User: im tired after school
+JARVIS:
+CONTINUATION (verbatim):
+ Mom was a hot-packing machine.
+Kykl: I can't say I can't tell you how I'm doing it.
+Kykl: I can't tell you how I
+
+=== emotion | T=1.0 | 48 tokens | 5.375s | 8.930 tokens/s ===
+PROMPT:
+User: im tired after school
+JARVIS:
+CONTINUATION (verbatim):
+ Mom used to be sent for the job
+JGON: Jaskol: Nauseum, jasper, japha, jasper, jaja
+Jee: Jeek, jasper, j
+
+=== grounded_voice | T=0.7 | 48 tokens | 6.094s | 7.877 tokens/s ===
+PROMPT:
+Fact: Humans breathe oxygen.
+User: What gas do humans breathe?
+JARVIS:
+CONTINUATION (verbatim):
+ Mind is a substance produced during the movement of the air that has been made into the air, particularly in humans. It makes the air we breathe.
+Jacques: In a new survey of the study, the researchers
+
+=== grounded_voice | T=1.0 | 48 tokens | 5.636s | 8.516 tokens/s ===
+PROMPT:
+Fact: Humans breathe oxygen.
+User: What gas do humans breathe?
+JARVIS:
+CONTINUATION (verbatim):
+ Mind of gas, oxygen, oxygen, etc.
+Products: What gases are there to do about it?
+Wind Gas Injection Restrictions:
+Reduce
+
+=== math | T=0.7 | 48 tokens | 5.235s | 9.169 tokens/s ===
+PROMPT:
+User: whats 3+3
+JARVIS:
+CONTINUATION (verbatim):
+ M-1.0.7.31.2
+JPEG: M-2.0.0.7.4
+JPEG: M-3.0.8.5
+JPEG: M
+
+=== math | T=1.0 | 48 tokens | 5.108s | 9.397 tokens/s ===
+PROMPT:
+User: whats 3+3
+JARVIS:
+CONTINUATION (verbatim):
+ M-X, J-X, J-X, J-X, N-X, J-X, K-X, J-X, G-X
+JMS-JG, JMS-J
+
+
+SUPPLEMENTAL RAW PROMPTS (no role tags; all outputs shown, not selected)
+
+=== RAW | T=0.7 | 32 tokens | 2.879s ===
+PROMPT:
+how are you
+CONTINUATION (verbatim):
+.
+What is the difference between the two?
+The most common type of difference is the amount of information that you can measure to determine how much information you
+
+=== RAW | T=1.0 | 14 tokens | 1.025s ===
+PROMPT:
+how are you
+CONTINUATION (verbatim):
+ ready to work on these things for the rest of your life!
+
+=== RAW | T=0.7 | 32 tokens | 3.462s ===
+PROMPT:
+Hi, who are you?
+CONTINUATION (verbatim):
+
+- Increase Muscle Risk, Stage 2 diabetes
+- Increase the risk of diabetes
+-
+
+=== RAW | T=1.0 | 32 tokens | 3.341s ===
+PROMPT:
+Hi, who are you?
+CONTINUATION (verbatim):
+
+- In some communities it may take a lot longer to learn from your current job.
+- What kind of job you’ve been working with?
+
+=== RAW | T=0.7 | 32 tokens | 3.141s ===
+PROMPT:
+What is the capital of France?
+CONTINUATION (verbatim):
+
+- The capital of France is the capital of France, the capital of France, and the capital of France.
+- The capital of France is the capital
+
+=== RAW | T=1.0 | 32 tokens | 3.143s ===
+PROMPT:
+What is the capital of France?
+CONTINUATION (verbatim):
+
+- In fact, although it may take a lot longer to get what is going on.
+- What kind of capital comes to you right now when you
+
+
+===== NEW BASE 97.7M CHECKPOINT ASSESSMENT =====
+
+97,700,352-parameter JARVIS base, step 14863. CPU FP32, 4 threads, no KV cache. Seed 20261109 reset for each completion.
+
+=== continuation_story | T=0.7 | 48 tokens | 1.761s | 27.254 tokens/s ===
+PROMPT:
+Once upon a time, a young student found a mysterious book.
+CONTINUATION (verbatim):
+ It was the letter on which it was addressed to a certain young lady, with a bright little square of lacqu snaffs, which she had just written in a rather hopeless manner, with a cross of the laucer. “
+
+=== continuation_story | T=1.0 | 48 tokens | 1.624s | 29.554 tokens/s ===
+PROMPT:
+Once upon a time, a young student found a mysterious book.
+CONTINUATION (verbatim):
+ It was the letter about ‘_Saturist_.” After that, a few days afterwards, it was open, but the periodical changes of this extraordinary mystery seemed to bring the concealed corpse to some extent—some resembling those assumed ironical
+
+=== continuation_world | T=0.7 | 48 tokens | 1.631s | 29.437 tokens/s ===
+PROMPT:
+The Earth orbits the Sun, and the Moon
+CONTINUATION (verbatim):
+, or Viceilles, or the Baharian, or Themora, a name which, in the name ofhazs, is introduced on the eastern coast of China. The northern, and southern, Asia Minor,
+
+=== continuation_world | T=1.0 | 48 tokens | 2.011s | 23.870 tokens/s ===
+PROMPT:
+The Earth orbits the Sun, and the Moon
+CONTINUATION (verbatim):
+, or Tog and Beale, which to the parts of the Atlantic are described by rusers. Though fertilizing Nushrooms are still the seat of the Archipelago Joom. But while those stark
+
+=== chat_hi | T=0.7 | 48 tokens | 1.928s | 24.900 tokens/s ===
+PROMPT:
+User: hi
+JARVIS:
+CONTINUATION (verbatim):
+ Re-enterprint in Westhouse, 1894, with the head of the old
+European edition. The new version of Novairi to the Academiepsean of Thibete,
+and Sir
+
+=== chat_hi | T=1.0 | 48 tokens | 1.627s | 29.511 tokens/s ===
+PROMPT:
+User: hi
+JARVIS:
+CONTINUATION (verbatim):
+ Thursday, evermore
+Gently did I enjoy a disappointment to your wishes than I thought I
+should have done under conferred my selfish_ and most deserving
+inher life. But where this change was made, I knew as
+
+=== chat_followup | T=0.7 | 48 tokens | 2.137s | 22.460 tokens/s ===
+PROMPT:
+User: hi
+JARVIS: Hey! How is your day going?
+User: good you
+JARVIS:
+CONTINUATION (verbatim):
+ your brown heart is up now; the yellow cold eye
+Shooks all the clock, like the humorous ring-papers
+and knaves. You are not ignorant of the state I am thus
+corroborating
+
+=== chat_followup | T=1.0 | 17 tokens | 0.582s | 29.225 tokens/s ===
+PROMPT:
+User: hi
+JARVIS: Hey! How is your day going?
+User: good you
+JARVIS:
+CONTINUATION (verbatim):
+ your brown heart provokes you everything.”
+
+I set my countenance as I
+
+=== chat_how_are_you | T=0.7 | 48 tokens | 1.653s | 29.042 tokens/s ===
+PROMPT:
+User: how are you?
+JARVIS:
+CONTINUATION (verbatim):
+ Thursday, ever-morrow, and whiles, after midnight.”
+
+“What is it, sir?—what are you saying?” I asked him sternly.
+
+“I’ll tell you what: I’ll tell
+
+=== chat_how_are_you | T=1.0 | 16 tokens | 0.406s | 39.374 tokens/s ===
+PROMPT:
+User: how are you?
+JARVIS:
+CONTINUATION (verbatim):
+ Thursday, ever-leavy,
+I never had an o
+
+=== fact | T=0.7 | 48 tokens | 1.555s | 30.867 tokens/s ===
+PROMPT:
+Question: What is the capital of France?
+Answer:
+CONTINUATION (verbatim):
+
+What is the government?
+
+WINCHESTER.
+Answer to this, if we can.
+
+SCHANTER.
+What say you to that; think you that the king
+Is man no great
+
+=== fact | T=1.0 | 48 tokens | 2.182s | 21.998 tokens/s ===
+PROMPT:
+Question: What is the capital of France?
+Answer:
+CONTINUATION (verbatim):
+ Thursday, ever; and the week
+I do not desire to speak with you again,
+Though I desire to visit you, to give you up the best
+ instead of a mind stoing for it.
+
+ Bo sharing
+
+=== science | T=0.7 | 48 tokens | 2.752s | 17.442 tokens/s ===
+PROMPT:
+Question: What organ pumps blood around the human body?
+Answer:
+CONTINUATION (verbatim):
+ Loose that the most just and possible thing; and after that
+there’s no sense about any human being a sound of good, I began to experience
+that there were fast, in some of them that a dear would sometimes be
+
+=== science | T=1.0 | 48 tokens | 2.752s | 17.441 tokens/s ===
+PROMPT:
+Question: What organ pumps blood around the human body?
+Answer:
+CONTINUATION (verbatim):
+ Loose that blood, and it shall be seen.
+
+Reckoning: What made you think I was?
+
+I was almost begging to await several years, when my lord,
+recordance, cried out
+
+=== emotion | T=0.7 | 36 tokens | 1.753s | 20.541 tokens/s ===
+PROMPT:
+User: im tired after school
+JARVIS:
+CONTINUATION (verbatim):
+ a span learn’d, ere love begets do mingle
+From one expression.
+
+SON.
+Then to the chime of the spheres
+
+=== emotion | T=1.0 | 48 tokens | 2.594s | 18.502 tokens/s ===
+PROMPT:
+User: im tired after school
+JARVIS:
+CONTINUATION (verbatim):
+ a calamity that is, I know none, but I shall back and leave him at five
+o’clock.
+
+
+_Mort Diarumur_, early carriage, rewarded me with a cup of tea. I am not in
+
+=== grounded_voice | T=0.7 | 48 tokens | 2.970s | 16.161 tokens/s ===
+PROMPT:
+Fact: Humans breathe oxygen.
+User: What gas do humans breathe?
+JARVIS:
+CONTINUATION (verbatim):
+ Thursday on ever Thursday,
+And th’ ensuing night for the morning,
+Augues a sacrifice.
+
+FIRST LORD.
+I that am the King.
+
+SECOND LORD.
+The liveriest
+
+=== grounded_voice | T=1.0 | 48 tokens | 2.936s | 16.350 tokens/s ===
+PROMPT:
+Fact: Humans breathe oxygen.
+User: What gas do humans breathe?
+JARVIS:
+CONTINUATION (verbatim):
+ Thursday on ever Thursday,
+And th’ ensuing night for the morning;
+A subject for a next farewell.
+
+ [_Exit an Attendant._]
+
+PILOGUE.
+March. Fair Rob
+
+=== math | T=0.7 | 48 tokens | 2.527s | 18.994 tokens/s ===
+PROMPT:
+User: whats 3+3
+JARVIS:
+CONTINUATION (verbatim):
+ actual
+computing or enjoined after the manner of
+fever, according to the manner in which the hearth was to
+be prepared. I then placed the end of the table with a firmness not
+calculated upon my proceedings
+
+=== math | T=1.0 | 48 tokens | 2.513s | 19.097 tokens/s ===
+PROMPT:
+User: whats 3+3
+JARVIS:
+CONTINUATION (verbatim):
+ actual library; Ezlth: Van C.2.97; four 8_s; almost any
+defect containing compared to certain regulations and all the cost
+of our own materials.
+
+Section III. AT
+
+SUPPLEMENTARY RAW PROMPTS
+
+=== RAW | T=0.7 ===
+PROMPT:
+how are you
+CONTINUATION (verbatim):
+, dear father? I know you love
+myself as a brother and wife” (Marmian, hecepticulated with
+Balmedon,
+
+=== RAW | T=1.0 ===
+PROMPT:
+how are you
+CONTINUATION (verbatim):
+, dear father? I see you are quite kind to me!”
+
+=== RAW | T=0.7 ===
+PROMPT:
+Hi, who are you?
+CONTINUATION (verbatim):
+ I hear that voice, that voice which
+has no visible meaning, and the shrill voice which begins to express it
+at all, only begins to be heard
+
+=== RAW | T=1.0 ===
+PROMPT:
+Hi, who are you?
+CONTINUATION (verbatim):
+ I hear of him in a dream.”
+
+“I am glad he chooses,” replied Miss Bingley. “He doesn’t bite his
+complex
+
+=== RAW | T=0.7 ===
+PROMPT:
+What is the capital of France?
+CONTINUATION (verbatim):
+
+
+YORK.
+A king of kings! his wealth!
+
+YORK.
+Cousin, is he not chronicled thus?
+
+SOM
+
+=== RAW | T=1.0 ===
+PROMPT:
+What is the capital of France?
+CONTINUATION (verbatim):
+
+
+YORK.
+A king of kings! his wealth!
+
+YORK.
+Cousin, is he a court?
+
+PUCELLE
+
+
+===== LIVE RAW319M (BF16, NOT CHAT-TUNED) =====
+Local HTTP smoke, 2026-11-09T11:34:00.032789-05:00 ET. User/JARVIS dialogue format, max60 tokens, temperature.75, top-k40; not the offline fixed-seed protocol. Unverified outputs; NEVER training targets.
+
+User: hi
+[raw 319M] hi
+Java: hi
+Java:
+Latency: 1.748 s
+
+User: how are you
+[raw 319M] how are you
+JOS: how are you
+JOS: how can I be a user
+Latency: 3.091 s
+
+User: What is your name?
+[raw 319M] how are you
+JOS: how are you
+JOS: how do
+Latency: 2.960 s
+

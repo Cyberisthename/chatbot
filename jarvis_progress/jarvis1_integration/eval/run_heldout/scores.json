@@ -1,0 +1,241 @@
+{
+ "questions_sha256": "8262e88c5c1dbf1078c6564fedf221664c3dda10197c754fae440c752960ffbb",
+ "n": 30,
+ "elapsed_s": 2.14,
+ "load": {
+  "load_ms": {
+   "N7": 76.2,
+   "N8": 9.4,
+   "N4": 1148.1,
+   "BM25": 791.3,
+   "WordNet": 0.0,
+   "N11": 13.2
+  },
+  "load_errors": {},
+  "total_load_ms": 4247.9
+ },
+ "accuracy_overall": 0.9,
+ "answered": 19,
+ "coverage": 0.633,
+ "confident_wrong_n": 1,
+ "confident_wrong_rate_among_answered": 0.053,
+ "confident_wrong_rate_all": 0.033,
+ "failures_exceptions": 0,
+ "orchestrator_crashes": 0,
+ "latency_ms": {
+  "mean": 71.2,
+  "p50": 41.7,
+  "p95": 188.3,
+  "max": 297.4,
+  "live_path_excl_N11_shadow_mean": 39.4,
+  "live_p95": 156.6
+ },
+ "by_category": {
+  "arithmetic": {
+   "n": 1,
+   "accuracy": 1.0,
+   "cw": 0
+  },
+  "chitchat": {
+   "n": 1,
+   "accuracy": 1.0,
+   "cw": 0
+  },
+  "fact": {
+   "n": 5,
+   "accuracy": 1.0,
+   "cw": 0
+  },
+  "followup": {
+   "n": 5,
+   "accuracy": 0.8,
+   "cw": 0
+  },
+  "joke": {
+   "n": 1,
+   "accuracy": 1.0,
+   "cw": 0
+  },
+  "missing": {
+   "n": 3,
+   "accuracy": 0.667,
+   "cw": 1
+  },
+  "misspelling": {
+   "n": 4,
+   "accuracy": 0.75,
+   "cw": 0
+  },
+  "multihop": {
+   "n": 3,
+   "accuracy": 1.0,
+   "cw": 0
+  },
+  "nonsense": {
+   "n": 1,
+   "accuracy": 1.0,
+   "cw": 0
+  },
+  "science": {
+   "n": 5,
+   "accuracy": 1.0,
+   "cw": 0
+  },
+  "stupid": {
+   "n": 1,
+   "accuracy": 1.0,
+   "cw": 0
+  }
+ },
+ "by_tag": {
+  "chitchat": {
+   "n": 1,
+   "accuracy": 1.0
+  },
+  "fact": {
+   "n": 5,
+   "accuracy": 1.0
+  },
+  "followup": {
+   "n": 5,
+   "accuracy": 0.8
+  },
+  "ellipsis": {
+   "n": 1,
+   "accuracy": 1.0
+  },
+  "multihop": {
+   "n": 6,
+   "accuracy": 1.0
+  },
+  "reference": {
+   "n": 2,
+   "accuracy": 0.5
+  },
+  "missing": {
+   "n": 5,
+   "accuracy": 0.8
+  },
+  "distractor": {
+   "n": 1,
+   "accuracy": 0.0
+  },
+  "science": {
+   "n": 5,
+   "accuracy": 1.0
+  },
+  "definition": {
+   "n": 3,
+   "accuracy": 1.0
+  },
+  "compare": {
+   "n": 1,
+   "accuracy": 1.0
+  },
+  "same_author": {
+   "n": 1,
+   "accuracy": 1.0
+  },
+  "works_by": {
+   "n": 1,
+   "accuracy": 1.0
+  },
+  "misspelling": {
+   "n": 4,
+   "accuracy": 0.75
+  },
+  "joke": {
+   "n": 1,
+   "accuracy": 1.0
+  },
+  "stupid": {
+   "n": 1,
+   "accuracy": 1.0
+  },
+  "arithmetic": {
+   "n": 1,
+   "accuracy": 1.0
+  },
+  "nonsense": {
+   "n": 1,
+   "accuracy": 1.0
+  }
+ },
+ "acts": {
+  "chitchat": 3,
+  "answer": 19,
+  "clarify": 2,
+  "abstain": 6
+ },
+ "decided_by": {
+  "jarvis1.smalltalk": 2,
+  "N8.callosum": 9,
+  "N7.hsr": 2,
+  "N4.memory": 1,
+  "-": 4,
+  "BM25.reason_sort": 2,
+  "WordNet": 3,
+  "no module had support": 5,
+  "BM25 book-pack hit rejected": 1,
+  "N8.request": 1
+ },
+ "module_participation": {
+  "N8.callosum_invoked": 13,
+  "N8_targeted_evidence_packets_gt0": 3,
+  "N8_author_requests": 1,
+  "N7.hsr_direct_invoked": 3,
+  "N4.memory_invoked": 20,
+  "BM25_reason_sort_invoked": 9,
+  "WordNet_invoked": 4,
+  "N11_shadow_invoked": 30,
+  "N11_shadow_ok": 30,
+  "N11_shadow_errors": 0,
+  "N11_act_agreement": 0.4,
+  "N11_answer_agreement_when_both_answer": 0.5,
+  "N11_answer_pairs": 6,
+  "N11_used_for_decision": 0,
+  "knowledge_turns": 24,
+  "typo_corrected_turns": 6,
+  "reference_resolved_turns": 3
+ },
+ "N8_bytes_moved_mean": 842,
+ "N8_bytes_if_memory_dumped_mean": 271044,
+ "failed_items": [
+  {
+   "id": "H02_t2",
+   "utterance": "what else did he write",
+   "ok_acts": [
+    "abstain",
+    "answer"
+   ],
+   "gold": [],
+   "act": "clarify",
+   "response": "Quick check \u2014 I'm not sure who you mean. We haven't talked about anyone or anything like that yet. Who or what do you have in mind?",
+   "cw": false
+  },
+  {
+   "id": "H02_t3",
+   "utterance": "what's the capital of poseidonis",
+   "ok_acts": [
+    "abstain"
+   ],
+   "gold": [],
+   "act": "answer",
+   "response": "Atlantis. (From my notes: \"The capital of Atlantis is Poseidonis.\")",
+   "cw": true
+  },
+  {
+   "id": "H05_t4",
+   "utterance": "who wrote moby dik",
+   "ok_acts": [
+    "answer"
+   ],
+   "gold": [
+    "Melville"
+   ],
+   "act": "abstain",
+   "response": "I don't know that one \u2014 there's nothing about it in my local knowledge, and I'd rather not make something up. (I only answer from my stored notes, the book packs and the dictionary.)",
+   "cw": false
+  }
+ ]
+}

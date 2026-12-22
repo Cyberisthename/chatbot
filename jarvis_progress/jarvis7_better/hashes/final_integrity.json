@@ -1,0 +1,99 @@
+{
+  "timestamp": "2026-11-09T14:14:37.436984-05:00",
+  "protected_count": 1086,
+  "protected_changes": [],
+  "releases": {
+    "1": {
+      "unchanged": true,
+      "mismatch": [],
+      "code_frozen": "2026-11-09T14:06:06.292015-05:00"
+    },
+    "2": {
+      "unchanged": true,
+      "mismatch": [],
+      "code_frozen": "2026-11-09T14:08:34.070213-05:00"
+    },
+    "3": {
+      "unchanged": true,
+      "mismatch": [],
+      "code_frozen": "2026-11-09T14:12:33.485945-05:00"
+    }
+  },
+  "live_build": "1208a9a92d86bfe5",
+  "live_wrapper": "JARVIS-6-ownvoice",
+  "live_pid": 137889,
+  "ngrok": {
+    "status": 302,
+    "redirect_host": "idp.ngrok.com"
+  },
+  "no_live_swap": true,
+  "examples": [
+    {
+      "q": "hi",
+      "reply": "Hey! How's your day going?",
+      "latency_ms": 45.4,
+      "build": "1208a9a92d86bfe5"
+    },
+    {
+      "q": "good you",
+      "reply": "Glad to hear it! I'm here and ready to chat. What are you up to?",
+      "latency_ms": 42.2,
+      "build": "1208a9a92d86bfe5"
+    },
+    {
+      "q": "what's 3+3?",
+      "reply": "6",
+      "latency_ms": 42.6,
+      "build": "1208a9a92d86bfe5"
+    },
+    {
+      "q": "I am tired",
+      "reply": "That sounds exhausting. Would you like ideas, a distraction, or just someone to listen?",
+      "latency_ms": 41.8,
+      "build": "1208a9a92d86bfe5"
+    },
+    {
+      "q": "just listen",
+      "reply": "I'm listening \u2014 no advice unless you ask. What would you like to get off your chest?",
+      "latency_ms": 43.6,
+      "build": "1208a9a92d86bfe5"
+    }
+  ],
+  "live_checks": {
+    "j5_regression": {
+      "checks": 21,
+      "passed": true
+    },
+    "j5_context": {
+      "checks": 17,
+      "passed": true
+    },
+    "j4": {
+      "checks": 21,
+      "passed": true
+    },
+    "raw": {
+      "checks": 8,
+      "passed": true,
+      "max_wall_seconds": 2.878910202998668
+    },
+    "voice": {
+      "checks": 22,
+      "passed": true,
+      "max_wall_seconds": 3.2680964899991523,
+      "own_attempts": 11,
+      "own_accepted": 0
+    }
+  },
+  "evaluation_processes_retired": [
+    {
+      "pid": 187759,
+      "role": "isolated run0"
+    },
+    {
+      "pid": 189855,
+      "role": "isolated run3"
+    }
+  ],
+  "completed_est": "2026-11-09T14:15:47.556056-05:00"
+}

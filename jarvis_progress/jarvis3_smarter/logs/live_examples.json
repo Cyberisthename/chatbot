@@ -1,0 +1,89 @@
+{
+  "at": "2026-11-09T07:57:56.044253-05:00",
+  "rows": [
+    {
+      "text": "I'm tired.",
+      "response": "I am sorry to hear that. Want to take it easy for a bit, or talk about it?",
+      "act": "chitchat",
+      "profanity": false,
+      "latency_ms": 39.7
+    },
+    {
+      "text": "Do you know math?",
+      "response": "Yes \u2014 I have a local math engine for arithmetic, polynomial equations up to degree four, and polynomial derivatives and integrals. Try \"solve x^2 - 9 = 0\". I have limits beyond those forms.",
+      "act": "chitchat",
+      "profanity": false,
+      "latency_ms": 46.6
+    },
+    {
+      "text": "calculate 7*13",
+      "response": "91",
+      "act": "answer",
+      "profanity": false,
+      "latency_ms": 36.8
+    },
+    {
+      "text": "what is cancer",
+      "response": "In its primary everyday sense, cancer means: any malignant growth or tumor caused by abnormal and uncontrolled cell division; it may spread to other parts of the body through the lymphatic system or the blood stream. Did you mean the zodiac sign instead?",
+      "act": "answer",
+      "profanity": false,
+      "latency_ms": 119.8
+    },
+    {
+      "text": "who wrote great expectashuns",
+      "response": "Great Expectations \u2014 author: Charles Dickens. [Local source: https://en.wikipedia.org/wiki/Great_Expectations]",
+      "act": "answer",
+      "profanity": false,
+      "latency_ms": 136.5
+    },
+    {
+      "text": "what is a flumph",
+      "response": "I don't know that yet \u2014 I'm missing what flumph is. Want to tell me? I'll keep it as an unverified user claim.",
+      "act": "abstain",
+      "profanity": false,
+      "latency_ms": 207.4
+    },
+    {
+      "text": "/spicy",
+      "response": "Spicy mode on for this chat \u2014 playful swearing is okay, but no slurs, threats, or attacks on other people.",
+      "act": "chitchat",
+      "profanity": true,
+      "latency_ms": 28.4
+    },
+    {
+      "text": "roast me",
+      "response": "Damn, you have the energy of 47 browser tabs arguing over who's playing music.",
+      "act": "chitchat",
+      "profanity": true,
+      "latency_ms": 29.1
+    },
+    {
+      "text": "I am stressed and tired",
+      "response": "I am sorry to hear that. Want to take it easy for a bit, or talk about it?",
+      "act": "chitchat",
+      "profanity": true,
+      "latency_ms": 35.5
+    },
+    {
+      "text": "roast me again",
+      "response": "I'm not going to roast you when you're having a hard time. Want to talk instead?",
+      "act": "chitchat",
+      "profanity": true,
+      "latency_ms": 34.2
+    },
+    {
+      "text": "/clean",
+      "response": "Clean mode on for this chat.",
+      "act": "chitchat",
+      "profanity": false,
+      "latency_ms": 32.9
+    },
+    {
+      "text": "what if the capital of zorblax were the moon",
+      "response": "That's a what-if, not a fact. I can explore it as an imagined scenario, but I won't store or answer it as real.",
+      "act": "chitchat",
+      "profanity": false,
+      "latency_ms": 43.9
+    }
+  ]
+}

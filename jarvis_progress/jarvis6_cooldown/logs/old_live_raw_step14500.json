@@ -1,0 +1,128 @@
+{
+  "build": "1208a9a92d86bfe5",
+  "model": "own-medium-319M-step14500",
+  "sha256": "d402d319ba7a33ee1d23f0fcd4e0293b0a139d8c111b872a97291845628e1cff",
+  "turns": [
+    {
+      "q": "/raw",
+      "reply": "[raw 319M] Raw base-model mode enabled for this session. Not chat-trained; replies are unverified and may be nonsense. Type /jarvis to return to normal J5.",
+      "wall": 0.0028960560011910275,
+      "voice": {
+        "enabled": true,
+        "mode": "raw",
+        "attempted": false,
+        "used": false,
+        "reason": "session_control",
+        "model": "own-medium-319M-step14500"
+      }
+    },
+    {
+      "q": "hi",
+      "reply": "[raw 319M] hi\nJava: hi\nJava:",
+      "wall": 2.025431807000132,
+      "voice": {
+        "enabled": true,
+        "mode": "raw",
+        "attempted": true,
+        "used": true,
+        "model": "own-medium-319M-step14500",
+        "verified": false,
+        "generation_seconds": 2.011,
+        "tokens": 12,
+        "input_tokens": 7,
+        "stop": "repetition",
+        "dtype": "bf16",
+        "reason": "raw_unverified"
+      }
+    },
+    {
+      "q": "how are you",
+      "reply": "[raw 319M] how are you\nJOS: how are you\nJOS: how can I be a user",
+      "wall": 2.5275513060005323,
+      "voice": {
+        "enabled": true,
+        "mode": "raw",
+        "attempted": true,
+        "used": true,
+        "model": "own-medium-319M-step14500",
+        "verified": false,
+        "generation_seconds": 2.522,
+        "tokens": 22,
+        "input_tokens": 29,
+        "stop": "repetition",
+        "dtype": "bf16",
+        "reason": "raw_unverified"
+      }
+    },
+    {
+      "q": "What is your name?",
+      "reply": "[raw 319M] how are you\nJOS: how are you\nJOS: how do",
+      "wall": 2.5462695060014084,
+      "voice": {
+        "enabled": true,
+        "mode": "raw",
+        "attempted": true,
+        "used": true,
+        "model": "own-medium-319M-step14500",
+        "verified": false,
+        "generation_seconds": 2.539,
+        "tokens": 18,
+        "input_tokens": 63,
+        "stop": "repetition",
+        "dtype": "bf16",
+        "reason": "raw_unverified"
+      }
+    },
+    {
+      "q": "What color is the sky?",
+      "reply": "[raw 319M] how are you\nJOS: how are you\nJOS:",
+      "wall": 2.3619562550011324,
+      "voice": {
+        "enabled": true,
+        "mode": "raw",
+        "attempted": true,
+        "used": true,
+        "model": "own-medium-319M-step14500",
+        "verified": false,
+        "generation_seconds": 2.357,
+        "tokens": 16,
+        "input_tokens": 94,
+        "stop": "repetition",
+        "dtype": "bf16",
+        "reason": "raw_unverified"
+      }
+    },
+    {
+      "q": "whats 2+2",
+      "reply": "[raw 319M] how are you going\nJOS: how are you going\nJOS:",
+      "wall": 2.625707205999788,
+      "voice": {
+        "enabled": true,
+        "mode": "raw",
+        "attempted": true,
+        "used": true,
+        "model": "own-medium-319M-step14500",
+        "verified": false,
+        "generation_seconds": 2.621,
+        "tokens": 18,
+        "input_tokens": 102,
+        "stop": "repetition",
+        "dtype": "bf16",
+        "reason": "raw_unverified"
+      }
+    },
+    {
+      "q": "/jarvis",
+      "reply": "Own-model voice off. Normal J5 replies restored for this session.",
+      "wall": 0.0020044769989908673,
+      "voice": {
+        "enabled": false,
+        "mode": "off",
+        "attempted": false,
+        "used": false,
+        "reason": "session_control",
+        "model": "own-medium-319M-step14500"
+      }
+    }
+  ]
+}

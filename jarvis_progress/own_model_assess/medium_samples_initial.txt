@@ -1,0 +1,220 @@
+Existing own-model CPU assessment. Seed 20261109 reset before every generation; top-k 40; FP32; no KV cache.
+97.7M checkpoint not locally available; samples below are 319.1M only.
+
+=== continuation_story | T=0.7 | 17 tokens | 1.678s | 10.132 tokens/s ===
+PROMPT:
+Once upon a time, a young student found a mysterious book.
+CONTINUATION (verbatim):
+ It was a long and complicated book, but the story was very different.
+
+=== continuation_story | T=1.0 | 48 tokens | 6.243s | 7.689 tokens/s ===
+PROMPT:
+Once upon a time, a young student found a mysterious book.
+CONTINUATION (verbatim):
+ It was then on course that it was a game-challenging process for him to try to create a game that could be used to bring it up to the world.
+“The first thing that I have to do with play an
+
+=== continuation_world | T=0.7 | 48 tokens | 5.865s | 8.184 tokens/s ===
+PROMPT:
+The Earth orbits the Sun, and the Moon
+CONTINUATION (verbatim):
+.
+This is the largest Moon in the Solar System, where at least 13,000 years ago, the Solar System orbiter is the largest Moon with a gravity of about 200,000 kilomet
+
+=== continuation_world | T=1.0 | 48 tokens | 5.994s | 8.008 tokens/s ===
+PROMPT:
+The Earth orbits the Sun, and the Moon
+CONTINUATION (verbatim):
+.
+This is a program that uses a lot of data to monitor how much heat is being stored during the day to day temperature.
+The Earth is an animal that transits heat in a variety of ways as
+
+=== chat_hi | T=0.7 | 48 tokens | 5.728s | 8.379 tokens/s ===
+PROMPT:
+User: hi
+JARVIS:
+CONTINUATION (verbatim):
+ Movie Entry Music Music Music Music Music Music Music Music Music Music Music Music Music Music
+
+=== chat_hi | T=1.0 | 48 tokens | 5.538s | 8.667 tokens/s ===
+PROMPT:
+User: hi
+JARVIS:
+CONTINUATION (verbatim):
+ Movan University Musual
+- Central University of ISA: Central University, DC
+- Gateway University LLocation - JMC/IJ
+
+=== chat_followup | T=0.7 | 17 tokens | 2.191s | 7.761 tokens/s ===
+PROMPT:
+User: hi
+JARVIS: Hey! How is your day going?
+User: good you
+JARVIS:
+CONTINUATION (verbatim):
+ Thank you for your time
+Submitted by Submitted by Submit
+
+=== chat_followup | T=1.0 | 48 tokens | 6.711s | 7.153 tokens/s ===
+PROMPT:
+User: hi
+JARVIS: Hey! How is your day going?
+User: good you
+JARVIS:
+CONTINUATION (verbatim):
+ Thank you for making time for the job
+JEO! If you are at your disposal, just leave a blanket to you
+You are taking the time to visit your nurses in this program. You are doing as
+
+=== chat_how_are_you | T=0.7 | 48 tokens | 6.415s | 7.482 tokens/s ===
+PROMPT:
+User: how are you?
+JARVIS:
+CONTINUATION (verbatim):
+ Movies are a combination of the two countries. And that's what's happening in Japan. And that's how Japan gets things.
+Japan has a very good reputation - in a very good country,
+
+=== chat_how_are_you | T=1.0 | 48 tokens | 5.861s | 8.189 tokens/s ===
+PROMPT:
+User: how are you?
+JARVIS:
+CONTINUATION (verbatim):
+ Movies are more efficient because of their ability, capabilities, skills, technique capabilities, and the ability to work together. However, they are not the only types of machines that use them. A computer
+
+=== fact | T=0.7 | 48 tokens | 5.835s | 8.227 tokens/s ===
+PROMPT:
+Question: What is the capital of France?
+Answer:
+CONTINUATION (verbatim):
+ Maintaining a capital is a matter of life. It is an activity of capital, not capital. What kind of capital do we have to play?
+Answer: In the first place, the capital of France was considered an
+
+=== fact | T=1.0 | 48 tokens | 6.453s | 7.439 tokens/s ===
+PROMPT:
+Question: What is the capital of France?
+Answer:
+CONTINUATION (verbatim):
+ Maintaining capital was defined as the capital from which the capital comes from, and was created as a market capital. The capital from which the capital comes from is derived from the capital from the capital from the capital. This was the basis
+
+=== science | T=0.7 | 48 tokens | 5.901s | 8.134 tokens/s ===
+PROMPT:
+Question: What organ pumps blood around the human body?
+Answer:
+CONTINUATION (verbatim):
+ Maintaining a normal blood flow in the body, especially in the stomach, is not enough to keep blood flow in the body.
+Inflammation: The blood flow in the body is controlled by the liver as
+
+=== science | T=1.0 | 48 tokens | 5.561s | 8.632 tokens/s ===
+PROMPT:
+Question: What organ pumps blood around the human body?
+Answer:
+CONTINUATION (verbatim):
+ Mindfulness provides insight into the brain.
+Answer: Nausea, vomiting, depression, depression, and many others.
+Cognition: Resting awareness, emotional aware
+
+=== emotion | T=0.7 | 48 tokens | 5.546s | 8.655 tokens/s ===
+PROMPT:
+User: im tired after school
+JARVIS:
+CONTINUATION (verbatim):
+ Mom was a hot-packing machine.
+Kykl: I can't say I can't tell you how I'm doing it.
+Kykl: I can't tell you how I
+
+=== emotion | T=1.0 | 48 tokens | 5.375s | 8.930 tokens/s ===
+PROMPT:
+User: im tired after school
+JARVIS:
+CONTINUATION (verbatim):
+ Mom used to be sent for the job
+JGON: Jaskol: Nauseum, jasper, japha, jasper, jaja
+Jee: Jeek, jasper, j
+
+=== grounded_voice | T=0.7 | 48 tokens | 6.094s | 7.877 tokens/s ===
+PROMPT:
+Fact: Humans breathe oxygen.
+User: What gas do humans breathe?
+JARVIS:
+CONTINUATION (verbatim):
+ Mind is a substance produced during the movement of the air that has been made into the air, particularly in humans. It makes the air we breathe.
+Jacques: In a new survey of the study, the researchers
+
+=== grounded_voice | T=1.0 | 48 tokens | 5.636s | 8.516 tokens/s ===
+PROMPT:
+Fact: Humans breathe oxygen.
+User: What gas do humans breathe?
+JARVIS:
+CONTINUATION (verbatim):
+ Mind of gas, oxygen, oxygen, etc.
+Products: What gases are there to do about it?
+Wind Gas Injection Restrictions:
+Reduce
+
+=== math | T=0.7 | 48 tokens | 5.235s | 9.169 tokens/s ===
+PROMPT:
+User: whats 3+3
+JARVIS:
+CONTINUATION (verbatim):
+ M-1.0.7.31.2
+JPEG: M-2.0.0.7.4
+JPEG: M-3.0.8.5
+JPEG: M
+
+=== math | T=1.0 | 48 tokens | 5.108s | 9.397 tokens/s ===
+PROMPT:
+User: whats 3+3
+JARVIS:
+CONTINUATION (verbatim):
+ M-X, J-X, J-X, J-X, N-X, J-X, K-X, J-X, G-X
+JMS-JG, JMS-J
+
+
+SUPPLEMENTAL RAW PROMPTS (no role tags; all outputs shown, not selected)
+
+=== RAW | T=0.7 | 32 tokens | 2.879s ===
+PROMPT:
+how are you
+CONTINUATION (verbatim):
+.
+What is the difference between the two?
+The most common type of difference is the amount of information that you can measure to determine how much information you
+
+=== RAW | T=1.0 | 14 tokens | 1.025s ===
+PROMPT:
+how are you
+CONTINUATION (verbatim):
+ ready to work on these things for the rest of your life!
+
+=== RAW | T=0.7 | 32 tokens | 3.462s ===
+PROMPT:
+Hi, who are you?
+CONTINUATION (verbatim):
+
+- Increase Muscle Risk, Stage 2 diabetes
+- Increase the risk of diabetes
+-
+
+=== RAW | T=1.0 | 32 tokens | 3.341s ===
+PROMPT:
+Hi, who are you?
+CONTINUATION (verbatim):
+
+- In some communities it may take a lot longer to learn from your current job.
+- What kind of job you’ve been working with?
+
+=== RAW | T=0.7 | 32 tokens | 3.141s ===
+PROMPT:
+What is the capital of France?
+CONTINUATION (verbatim):
+
+- The capital of France is the capital of France, the capital of France, and the capital of France.
+- The capital of France is the capital
+
+=== RAW | T=1.0 | 32 tokens | 3.143s ===
+PROMPT:
+What is the capital of France?
+CONTINUATION (verbatim):
+
+- In fact, although it may take a lot longer to get what is going on.
+- What kind of capital comes to you right now when you

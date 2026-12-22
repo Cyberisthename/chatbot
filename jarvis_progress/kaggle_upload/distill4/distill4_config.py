@@ -1,0 +1,29 @@
+RUN_TRAINING = True  # Preflight ALWAYS runs first and fails closed.
+LOCAL_CPU_PREFLIGHT = False  # box smoke only; can never train on CPU.
+INPUT_ROOT = Path("/kaggle/input")
+OUTPUT = Path("/kaggle/working/jarvis_distill4_output")
+HOURS = 3.75  # hard global wall incl. preflight + final tests (Kaggle limit 12 h)
+SEED = 4545
+LR = 2e-4  # fresh depth-pruned init from the SFT3 teacher (same peak as DISTILL-1; DISTILL-2's 1e-4 was for a already-trained student)
+LR_FLOOR_FRAC = 0.10
+WARMUP_STEPS = 150
+WEIGHT_DECAY = 0.01
+MICRO = 8
+GROUPS_R1 = 2  # 2 micro-batches of round-1 replay per optimizer step (50% of rows)
+GROUPS_R2 = 2  # 2 micro-batches of round-2 per optimizer step; effective batch 32 rows as before
+CTX = 512
+BATCH = 2  # only used by the unchanged helper evaluate()
+EVAL_EVERY = 500
+PATIENCE = 6  # evals without a new best (= 3000 steps)
+W_CE = {'r2': 1.0, 'r1': 0.5}   # human-target CE weight per source
+W_KLA = {'r2': 1.0, 'r1': 2.0}  # KL(teacher||student) on assistant positions
+W_KLP = {'r2': 0.5, 'r1': 1.0}  # KL on prompt / FACTS / HISTORY positions
+KL_TEMP = 1.0
+SEL_W_R2 = 0.3
+SEL_W_R1 = 0.7
+R1_VAL_SLACK = 0.10  # E2: r1_test_ce <= SFT-800 r1_test_ce + 0.10 (unchanged)
+STUDENTS = [('D12', [0, 2, 4, 6, 8, 10, 13, 15, 17, 19, 21, 23], 165 * 60, 168015872)]  # train cap 2 h 45 min
+FINAL_RESERVE_SECONDS = 15 * 60
+PREREG_SHA = '__PREREG_SHA_FILLED_BY_BUILD__'
+VOICE_ITEMS_SHA = '9e3d51d83e0a0b41b0337f666c1d077f2fd396d34b461aa5ef5404754b2677f9'
+VOICE_ITEMS_JSON = r'''__VOICE_ITEMS_FILLED_BY_BUILD__'''

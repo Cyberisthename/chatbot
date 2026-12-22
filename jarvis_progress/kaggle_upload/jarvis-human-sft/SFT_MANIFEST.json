@@ -1,0 +1,225 @@
+{
+  "name": "jarvis-human-sft",
+  "created_by": "mechanical selection only; no generated targets",
+  "format": "FACTS / optional HISTORY / USER / JARVIS; ordinary own-BPE delimiters",
+  "context": 512,
+  "stored_width": 513,
+  "tokenizer_sha256": "56eb09d8cb3f92eeac8594cebb2c9c033381728fb7d45f74f0b7e1dcede50492",
+  "no_external_model_used": true,
+  "persona_examples_included": 0,
+  "unanswerables_included": 0,
+  "reserved_fair_ids": [
+    "dlg-01b84f27-acff-4977-9304-d31d6eb66661",
+    "dlg-0dabb09e-21de-4f56-9d9e-508ce71d0c20",
+    "dlg-14098240-d80b-4767-9502-1ddcf5269635",
+    "dlg-18136f21-148b-4493-94cf-014a29029a0d",
+    "dlg-232cfebe-0274-476f-9f80-c2ef4323f2ee",
+    "dlg-35205b57-e882-424e-ad5f-4531d60ec6f1",
+    "dlg-410d3613-a98f-4239-8b5b-a2b613422198",
+    "dlg-4a868a31-989f-4625-b297-af6dedc01178",
+    "dlg-4b2e1829-7f80-4372-ba28-321367cc199d",
+    "dlg-4c1c02e1-1c52-4b7f-b839-9750c2678a7b",
+    "dlg-5118cf79-3552-49ac-b838-1267a4b4e32a",
+    "dlg-55e24e9d-1d32-4924-846d-ed394dc27418",
+    "dlg-5b52b274-74dc-46e0-9a6b-ae5c60d23ed8",
+    "dlg-5ca61449-4d2b-4722-becd-64a0bbc0d8e0",
+    "dlg-5e54ebf3-a9e8-43de-b429-f07b942d33bf",
+    "dlg-61c5f4a5-6b0a-4f14-9335-f6d0a93e61b6",
+    "dlg-74016aad-b2f5-4254-a224-4dd84398f54a",
+    "dlg-78d7b67d-f45e-456a-9557-e78b2b7a4ff8",
+    "dlg-8277cc07-2da6-446c-842b-453b0f2500fc",
+    "dlg-83d8bbc7-1690-4a04-b455-eb2ee73d1948",
+    "dlg-855c830e-eefb-486c-ab44-b14ebce6bb1d",
+    "dlg-89a3c0fc-550a-4b2b-8a6e-038cc8913952",
+    "dlg-89b1ae53-bf8d-4cf9-8389-3f53e4e39f38",
+    "dlg-a12a94e5-944e-4202-9396-42daab8d7ca2",
+    "dlg-bd6bf2d4-badf-4a81-93bc-48c730e56b63",
+    "dlg-bde55003-0124-44d6-bb78-ccd4c13fea6f",
+    "dlg-c2bace98-d5f0-4d99-9ff3-54d5f7b1706f",
+    "dlg-ceff4760-5f01-45b9-b31f-f958ab874823",
+    "dlg-d7f24a4e-cfad-45dd-b501-17af8fd4d6a7",
+    "dlg-d923ea95-49fd-4fe5-b76f-b78feda56401",
+    "dlg-e55fecb7-883d-4ae6-aea8-f66263d5fb6e",
+    "dlg-e5c22e42-a7f1-435b-aed5-a5f78963c2cf"
+  ],
+  "filters": {
+    "oasst1:length": 4179,
+    "oasst:quality_or_rank": 16272,
+    "oasst:excluded_nonhuman_or_unknown_ancestor": 7824,
+    "oasst1:kept": 3087,
+    "oasst1:safety_or_false_action": 691,
+    "oasst1:tokenizer_lossy": 9,
+    "oasst1:duplicate": 1,
+    "taskmaster1_self:kept": 66039,
+    "taskmaster1_self:safety_or_false_action": 4279,
+    "taskmaster1_self:length": 21,
+    "taskmaster1_self:duplicate": 1411,
+    "dolly:nonextractive_or_long": 2854,
+    "dolly15k_grounded:length": 26,
+    "dolly15k_grounded:kept": 381,
+    "dolly15k_grounded:safety_or_false_action": 14,
+    "dolly15k_grounded:tokenizer_lossy": 3,
+    "dolly15k_grounded:duplicate": 1,
+    "squad:unanswerable_skipped_no_human_abstention_prose": 43498,
+    "squad2_grounded:kept": 2949,
+    "squad2_grounded:safety_or_false_action": 49,
+    "squad2_grounded:tokenizer_lossy": 2
+  },
+  "source_caps": {
+    "oasst1": 20000,
+    "taskmaster1_self": 8000,
+    "dolly15k_grounded": 2000,
+    "squad2_grounded": 3000
+  },
+  "sources": [
+    {
+      "file": "oasst1_ready.trees.jsonl.gz",
+      "url": "https://huggingface.co/datasets/OpenAssistant/oasst1/resolve/main/2023-04-12_oasst_ready.trees.jsonl.gz",
+      "sha256": "2a9a8fd343e9b28e04a895a669d3253f82d93e9c174d440199ae19d5fafbdff7",
+      "bytes": 34145252,
+      "license": "Apache-2.0"
+    },
+    {
+      "file": "taskmaster1_self.json",
+      "url": "https://raw.githubusercontent.com/google-research-datasets/Taskmaster/master/TM-1-2019/self-dialogs.json",
+      "sha256": "1e590ed0ccee279e40c2fb9e083d3b9417477c6bfe35ce5b2277167698dd858d",
+      "bytes": 65748638,
+      "license": "CC-BY-4.0"
+    },
+    {
+      "file": "dolly15k.jsonl",
+      "url": "https://huggingface.co/datasets/databricks/databricks-dolly-15k/resolve/main/databricks-dolly-15k.jsonl",
+      "sha256": "2df9083338b4abd6bceb5635764dab5d833b393b55759dffb0959b6fcbf794ec",
+      "bytes": 13085339,
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "file": "squad2_train.json",
+      "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/train-v2.0.json",
+      "sha256": "68dcfbb971bd3e96d5b46c7177b16c1a4e7d4bdef19fb204502738552dede002",
+      "bytes": 42123633,
+      "license": "CC-BY-SA-4.0"
+    }
+  ],
+  "splits": {
+    "train": {
+      "examples": 12977,
+      "input_tokens_real": 2070572,
+      "input_tokens_padded": 6644224,
+      "assistant_loss_tokens": 394437,
+      "grounded_examples": 2971,
+      "by_source": {
+        "taskmaster1_self": 7258,
+        "oasst1": 2748,
+        "dolly15k_grounded": 337,
+        "squad2_grounded": 2634
+      }
+    },
+    "val": {
+      "examples": 697,
+      "input_tokens_real": 117741,
+      "input_tokens_padded": 356864,
+      "assistant_loss_tokens": 21115,
+      "grounded_examples": 206,
+      "by_source": {
+        "taskmaster1_self": 351,
+        "oasst1": 140,
+        "squad2_grounded": 183,
+        "dolly15k_grounded": 23
+      }
+    },
+    "test": {
+      "examples": 743,
+      "input_tokens_real": 120534,
+      "input_tokens_padded": 380416,
+      "assistant_loss_tokens": 25769,
+      "grounded_examples": 153,
+      "by_source": {
+        "taskmaster1_self": 391,
+        "oasst1": 199,
+        "dolly15k_grounded": 21,
+        "squad2_grounded": 132
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "examples.jsonl.gz",
+      "bytes": 5051252,
+      "sha256": "3b00956e49618a7d684dbd57661ae4c3da5bd8320740adc29fe3ddb74eff9250"
+    },
+    {
+      "file": "train_ids.npy",
+      "bytes": 13314530,
+      "sha256": "fe848210305d3ea4df491045ec2f0c6e6163eb547ae3b4abb0384b2ea20c7f44"
+    },
+    {
+      "file": "train_mask.npy",
+      "bytes": 6657329,
+      "sha256": "489752e65f710e0900cef6b4af058b5cbe0ca4150b61b86385af2f086e777499"
+    },
+    {
+      "file": "val_ids.npy",
+      "bytes": 715250,
+      "sha256": "1921c8e65f5366f3bb9934dbc81695364552f19fe023f4f5949a3c69f075506f"
+    },
+    {
+      "file": "val_mask.npy",
+      "bytes": 357689,
+      "sha256": "74c6d7a959a9258c54c11853242635e6116506f9d7bf8e31b4f411186d3bf6f3"
+    },
+    {
+      "file": "test_ids.npy",
+      "bytes": 762446,
+      "sha256": "7d9e019d11250ab67e8b10affa2bff5178781a64987e4fdcff0d4e4f715aa466"
+    },
+    {
+      "file": "test_mask.npy",
+      "bytes": 381287,
+      "sha256": "95468d99821f9b92fc77cf8fcae4f50c7d6e9dd7da1637c1464ff7e088b7a346"
+    },
+    {
+      "file": "OASST1_README.md",
+      "bytes": 10168,
+      "sha256": "68483ac2fcc2f3f7779f453352363827678070ef35b6d746ccb2ca6958540fff"
+    },
+    {
+      "file": "DOLLY15K_README.md",
+      "bytes": 8199,
+      "sha256": "db06c60090a11b20e79d1933b2f316f781605f07761ff2ae2795d6523e3e960b"
+    },
+    {
+      "file": "APACHE_2_0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "file": "TASKMASTER_LICENSE_README.md",
+      "bytes": 8046,
+      "sha256": "05e1bc05724716ca7905f567a2ec30d99c8d2f5f58e926c2ca7d9da116002446"
+    },
+    {
+      "file": "LICENSES.md",
+      "bytes": 2823,
+      "sha256": "605ecbb5951e956f50374da1b070d5a40c002e78b41b4fcdb9f18f0567a540f3"
+    },
+    {
+      "file": "README.md",
+      "bytes": 1396,
+      "sha256": "4688c4b2247b6ba949e51c9d2cfe0ea34ffd816ae285d7b1638d40ef416f6599"
+    },
+    {
+      "file": "PERSONA_HUMAN_INSTRUCTIONS.md",
+      "bytes": 509,
+      "sha256": "3efde81a7be434bc40908e35d5d27d1f10ed2d2f4dbf5f3e3d8d85dbadfe18fe"
+    }
+  ],
+  "limitations": [
+    "OASST metadata and visible text filters cannot prove no contributor pasted unmarked machine prose; spot review remains advisable.",
+    "Split by full tree/conversation/article plus exact normalized duplicate-input components. Approximate semantic near-duplicate clustering is NOT claimed.",
+    "No synthetic persona, refusal, counterfactual or paraphrase targets. No model outputs, raw-mode logs or research reports are training data.",
+    "Only exact-substring grounded targets are retained; no invented full-sentence expansions.",
+    "New persona/style examples require independently human-authored targets."
+  ],
+  "curation_script_sha256": "34ed9a336596936656841e3f6c4379f00c6f2e56674fd5ce3c6ad5aaad2cd62f"
+}

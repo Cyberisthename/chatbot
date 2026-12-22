@@ -1,0 +1,3 @@
+{"voice": {"enabled": true, "mode": "raw", "attempted": true, "used": false, "model": "own-medium-319M-sft800", "verified": false, "reason": "worker_TimeoutError"}, "raw_output": null, "reply": "[raw 319M] Model worker unavailable. Type /jarvis for normal J5."}
+{"voice": {"enabled": true, "mode": "raw", "attempted": true, "used": false, "model": "own-medium-319M-sft800", "verified": false, "reason": "worker_HTTPError"}, "raw_output": null, "reply": "[raw 319M] Model worker unavailable. Type /jarvis for normal J5."}
+{"voice": {"enabled": true, "mode": "raw", "attempted": true, "used": false, "model": "own-medium-319M-sft800", "verified": false, "reason": "worker_HTTPError"}, "raw_output": null, "reply": "[raw 319M] Model worker unavailable. Type /jarvis for normal J5."}

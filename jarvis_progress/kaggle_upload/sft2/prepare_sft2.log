@@ -1,0 +1,67 @@
+OASST2 {'oasst2_general': 820, 'oasst2_smalltalk': 154, 'oasst2_feelings': 2}
+TOPICALCHAT {'opening': 2481, 'closing': 3584}
+WOW {'adds_unsupported': 53538, 'no_passage': 4852, 'traintrain.json': 9000, 'copy_or_empty': 95, 'valvalid_random_split.json': 500, 'testtest_random_split.json': 300, 'testtest_topic_split.json': 300}
+ED {'train': 35371, 'val': 5022, 'test': 4526}
+{
+ "splits": {
+  "train": {
+   "examples": 24371,
+   "input_tokens_real": 2584774,
+   "input_tokens_padded": 12477952,
+   "assistant_loss_tokens": 481535,
+   "grounded_examples": 9000,
+   "by_category": {
+    "ed_followup": 3000,
+    "wow_grounded": 9000,
+    "topicalchat_closing": 2500,
+    "ed_empathy": 7000,
+    "oasst2_smalltalk": 138,
+    "topicalchat_opening": 1979,
+    "oasst2_general": 752,
+    "oasst2_feelings": 2
+   }
+  },
+  "val": {
+   "examples": 1860,
+   "input_tokens_real": 170253,
+   "input_tokens_padded": 952320,
+   "assistant_loss_tokens": 33931,
+   "grounded_examples": 400,
+   "by_category": {
+    "topicalchat_opening": 253,
+    "ed_empathy": 400,
+    "wow_grounded": 400,
+    "ed_followup": 400,
+    "topicalchat_closing": 364,
+    "oasst2_general": 32,
+    "oasst2_smalltalk": 11
+   }
+  },
+  "test": {
+   "examples": 1807,
+   "input_tokens_real": 172585,
+   "input_tokens_padded": 925184,
+   "assistant_loss_tokens": 33817,
+   "grounded_examples": 400,
+   "by_category": {
+    "topicalchat_closing": 317,
+    "ed_followup": 400,
+    "ed_empathy": 400,
+    "oasst2_general": 36,
+    "wow_grounded": 400,
+    "topicalchat_opening": 249,
+    "oasst2_smalltalk": 5
+   }
+  }
+ },
+ "counts": {
+  "ed_empathy": 7800,
+  "ed_followup": 3800,
+  "oasst2_feelings": 2,
+  "oasst2_general": 820,
+  "oasst2_smalltalk": 154,
+  "topicalchat_closing": 3181,
+  "topicalchat_opening": 2481,
+  "wow_grounded": 9800
+ }
+}

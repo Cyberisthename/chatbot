@@ -1,0 +1,42 @@
+LOAD base_14863
+RESUME base_14863 {"optimizer_load_success": true, "optimizer_parameter_states": 148, "bad_shapes": [], "nonfinite_moments": [], "adam_step_values": [14860.0], "lr": 0.0003, "betas": [0.9, 0.95], "weight_decay": 0.1, "scaler_state_load_success_cpu_validation_only": true, "scaler": {"scale": 524288.0, "growth_factor": 2.0, "backoff_factor": 0.5, "growth_interval": 2000, "_growth_tracker": 1501}, "scheduler_saved": false, "rng_saved": false, "exact_stochastic_resume": false}
+SCORED base_14863 8
+SCORED base_14863 16
+SCORED base_14863 24
+SCORED base_14863 32
+FAIR_SCORE base_14863 {"nll_sum": 84235.86848449707, "tokens": 10163, "utf8_bytes": 30680, "nll_per_token": 8.28848455028014, "perplexity": 3977.801466420194, "bits_per_byte": 3.961103967651853, "wall_seconds": 8.243561385999783}
+BASE_SAMPLE continuation_story 0.7 ' It was the letter on which it was addressed to a certain young lady, with a bright little square of lacqu snaffs, which she had just written in a rather hopeless manner, with a cross of the laucer. “'
+BASE_SAMPLE continuation_story 1.0 ' It was the letter about ‘_Saturist_.” After that, a few days afterwards, it was open, but the periodical changes of this extraordinary mystery seemed to bring the concealed corpse to some extent—some resembling those assumed ironical'
+BASE_SAMPLE continuation_world 0.7 ', or Viceilles, or the Baharian, or Themora, a name which, in the name ofhazs, is introduced on the eastern coast of China. The northern, and southern, Asia Minor,'
+BASE_SAMPLE continuation_world 1.0 ', or Tog and Beale, which to the parts of the Atlantic are described by rusers. Though fertilizing Nushrooms are still the seat of the Archipelago Joom. But while those stark'
+BASE_SAMPLE chat_hi 0.7 ' Re-enterprint in Westhouse, 1894, with the head of the old\nEuropean edition. The new version of Novairi to the Academiepsean of Thibete,\nand Sir'
+BASE_SAMPLE chat_hi 1.0 ' Thursday, evermore\nGently did I enjoy a disappointment to your wishes than I thought I\nshould have done under conferred my selfish_ and most deserving\ninher life. But where this change was made, I knew as'
+BASE_SAMPLE chat_followup 0.7 ' your brown heart is up now; the yellow cold eye\nShooks all the clock, like the humorous ring-papers\nand knaves. You are not ignorant of the state I am thus\ncorroborating'
+BASE_SAMPLE chat_followup 1.0 ' your brown heart provokes you everything.”\n\nI set my countenance as I'
+BASE_SAMPLE chat_how_are_you 0.7 ' Thursday, ever-morrow, and whiles, after midnight.”\n\n“What is it, sir?—what are you saying?” I asked him sternly.\n\n“I’ll tell you what: I’ll tell'
+BASE_SAMPLE chat_how_are_you 1.0 ' Thursday, ever-leavy,\nI never had an o'
+BASE_SAMPLE fact 0.7 '\nWhat is the government?\n\nWINCHESTER.\nAnswer to this, if we can.\n\nSCHANTER.\nWhat say you to that; think you that the king\nIs man no great'
+BASE_SAMPLE fact 1.0 ' Thursday, ever; and the week\nI do not desire to speak with you again,\nThough I desire to visit you, to give you up the best\n instead of a mind stoing for it.\n\n Bo sharing'
+BASE_SAMPLE science 0.7 ' Loose that the most just and possible thing; and after that\nthere’s no sense about any human being a sound of good, I began to experience\nthat there were fast, in some of them that a dear would sometimes be'
+BASE_SAMPLE science 1.0 ' Loose that blood, and it shall be seen.\n\nReckoning: What made you think I was?\n\nI was almost begging to await several years, when my lord,\nrecordance, cried out'
+BASE_SAMPLE emotion 0.7 ' a span learn’d, ere love begets do mingle\nFrom one expression.\n\nSON.\nThen to the chime of the spheres'
+BASE_SAMPLE emotion 1.0 ' a calamity that is, I know none, but I shall back and leave him at five\no’clock.\n\n\n_Mort Diarumur_, early carriage, rewarded me with a cup of tea. I am not in'
+BASE_SAMPLE grounded_voice 0.7 ' Thursday on ever Thursday,\nAnd th’ ensuing night for the morning,\nAugues a sacrifice.\n\nFIRST LORD.\nI that am the King.\n\nSECOND LORD.\nThe liveriest'
+BASE_SAMPLE grounded_voice 1.0 ' Thursday on ever Thursday,\nAnd th’ ensuing night for the morning;\nA subject for a next farewell.\n\n [_Exit an Attendant._]\n\nPILOGUE.\nMarch. Fair Rob'
+BASE_SAMPLE math 0.7 ' actual\ncomputing or enjoined after the manner of\nfever, according to the manner in which the hearth was to\nbe prepared. I then placed the end of the table with a firmness not\ncalculated upon my proceedings'
+BASE_SAMPLE math 1.0 ' actual library; Ezlth: Van C.2.97; four 8_s; almost any\ndefect containing compared to certain regulations and all the cost\nof our own materials.\n\nSection III. AT'
+LOAD medium_best_14500
+RESUME medium_best_14500 {}
+SCORED medium_best_14500 8
+SCORED medium_best_14500 16
+SCORED medium_best_14500 24
+SCORED medium_best_14500 32
+FAIR_SCORE medium_best_14500 {"nll_sum": 35313.62650680542, "tokens": 10163, "utf8_bytes": 30680, "nll_per_token": 3.474724639063802, "perplexity": 32.288936200664835, "bits_per_byte": 1.6605865005597533, "wall_seconds": 23.404024359999312}
+LOAD medium_latest_14681
+RESUME medium_latest_14681 {"optimizer_load_success": true, "optimizer_parameter_states": 292, "bad_shapes": [], "nonfinite_moments": [], "adam_step_values": [14679.0], "lr": 0.00015, "betas": [0.9, 0.95], "weight_decay": 0.1, "scaler_state_load_success_cpu_validation_only": true, "scaler": {"scale": 2097152.0, "growth_factor": 2.0, "backoff_factor": 0.5, "growth_interval": 2000, "_growth_tracker": 85}, "scheduler_saved": false, "rng_saved": false, "exact_stochastic_resume": false}
+SCORED medium_latest_14681 8
+SCORED medium_latest_14681 16
+SCORED medium_latest_14681 24
+SCORED medium_latest_14681 32
+FAIR_SCORE medium_latest_14681 {"nll_sum": 35369.69751739502, "tokens": 10163, "utf8_bytes": 30680, "nll_per_token": 3.480241810232709, "perplexity": 32.46757211788462, "bits_per_byte": 1.663223181424005, "wall_seconds": 24.497734761000174}
+DONE [{"comparison": "medium_best_14500 minus base_14863", "bits_per_byte_delta": -2.3005174670920994, "paired_document_bootstrap_95_interval": [-2.3556679866845456, -2.2424772820694177], "documents_medium_lower_nll": 32, "n_documents": 32, "warning": "Sampling uncertainty across these 32 human dialogues only; not a general-purpose intelligence or chat-quality guarantee."}, {"comparison": "medium_latest_14681 minus base_14863", "bits_per_byte_delta": -2.297880786227848, "paired_document_bootstrap_95_interval": [-2.3557587922073044, -2.2373618202442906], "documents_medium_lower_nll": 32, "n_documents": 32, "warning": "Sampling uncertainty across these 32 human dialogues only; not a general-purpose intelligence or chat-quality guarantee."}]

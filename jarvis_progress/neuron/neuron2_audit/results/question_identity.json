@@ -1,0 +1,34 @@
+{
+  "fpA": "b380a97eab45992310d638071356545e55b3da92db4ac3f1a22deedcb341b793",
+  "fpB": "b380a97eab45992310d638071356545e55b3da92db4ac3f1a22deedcb341b793",
+  "identical": true,
+  "corpus_A": {
+    "orig_n_files": 130,
+    "new_n_files": 130,
+    "orig_n_mem": 1036,
+    "new_n_mem": 1036,
+    "orig_n_facts": 32,
+    "new_n_facts": 32,
+    "orig_n_edges": 69,
+    "new_n_edges": 69,
+    "files_match": true,
+    "only_orig": [],
+    "only_new": [],
+    "ok": true
+  },
+  "corpus_B": {
+    "orig_n_files": 130,
+    "new_n_files": 130,
+    "orig_n_mem": 1036,
+    "new_n_mem": 1036,
+    "orig_n_facts": 32,
+    "new_n_facts": 32,
+    "orig_n_edges": 69,
+    "new_n_edges": 69,
+    "files_match": true,
+    "only_orig": [],
+    "only_new": [],
+    "ok": true
+  },
+  "n_test_total": 55
+}

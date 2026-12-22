@@ -1,0 +1,264 @@
+{
+  "at": "2026-11-09T08:24:26.217353-05:00",
+  "rows": [
+    {
+      "q": "whats 3+3",
+      "session": "a57612a33a",
+      "reply": "I don't know that yet \u2014 I'm missing what 3+3 is. Want to tell me? I'll keep it as an unverified user claim.",
+      "diagnostics": {
+        "version": "JARVIS-3",
+        "act": "abstain",
+        "intent": "j3:gap",
+        "status": "unknown",
+        "decided_by": "J3.j3:gap",
+        "latency_ms": 205.1,
+        "provenance": [
+          {
+            "module": "jarvis1.calc",
+            "source": "local arithmetic (not a NEURON module)"
+          }
+        ],
+        "n11_shadow": {
+          "ok": true,
+          "n11_act": "abstain",
+          "n11_answer": null,
+          "live_act": "abstain",
+          "act_agree": true,
+          "answer_agree": null,
+          "n11_clarify_target": null,
+          "n11_validator": "handoff_ready",
+          "n11_intents": [
+            "ask_fact"
+          ],
+          "n11_unknowns": [],
+          "used_for_decision": false,
+          "n11_input": "j2_normalized"
+        },
+        "profanity": false,
+        "opinion_experiment": false
+      }
+    },
+    {
+      "q": "3+3 is 6",
+      "session": "a57612a33a",
+      "reply": "I don't have a reliable local source for that one. Want to teach me?",
+      "diagnostics": {
+        "version": "JARVIS-3",
+        "act": "abstain",
+        "intent": "j3:gap",
+        "status": "unknown",
+        "decided_by": "J3.j3:gap",
+        "latency_ms": 441.0,
+        "provenance": [],
+        "n11_shadow": {
+          "ok": true,
+          "n11_act": "abstain",
+          "n11_answer": null,
+          "live_act": "abstain",
+          "act_agree": true,
+          "answer_agree": null,
+          "n11_clarify_target": null,
+          "n11_validator": "handoff_ready",
+          "n11_intents": [
+            "ask_fact"
+          ],
+          "n11_unknowns": [],
+          "used_for_decision": false,
+          "n11_input": "j2_normalized"
+        },
+        "profanity": false,
+        "opinion_experiment": false
+      }
+    },
+    {
+      "q": "I just did",
+      "session": "a57612a33a",
+      "reply": "I'm following. What happened next?",
+      "diagnostics": {
+        "version": "JARVIS-3",
+        "act": "chitchat",
+        "intent": "j3:dialogue:personal",
+        "status": "n/a",
+        "decided_by": "J3.j3:dialogue:personal",
+        "latency_ms": 35.5,
+        "provenance": [
+          {
+            "source": "session:user"
+          }
+        ],
+        "n11_shadow": {
+          "ok": true,
+          "n11_act": "abstain",
+          "n11_answer": null,
+          "live_act": "chitchat",
+          "act_agree": false,
+          "answer_agree": null,
+          "n11_clarify_target": null,
+          "n11_validator": "handoff_ready",
+          "n11_intents": [
+            "ask_fact"
+          ],
+          "n11_unknowns": [],
+          "used_for_decision": false,
+          "n11_input": "j2_normalized"
+        },
+        "profanity": false,
+        "opinion_experiment": false
+      }
+    },
+    {
+      "q": "I'm tired",
+      "session": "a57612a33a",
+      "reply": "I am sorry to hear that. Want to take it easy for a bit, or talk about it?",
+      "diagnostics": {
+        "version": "JARVIS-3",
+        "act": "chitchat",
+        "intent": "j3:dialogue:empathy",
+        "status": "n/a",
+        "decided_by": "J3.j3:dialogue:empathy",
+        "latency_ms": 34.7,
+        "provenance": [
+          {
+            "text": "I am sorry to hear that.",
+            "emotion": "angry",
+            "source_id": "hit:4_conv:8:2",
+            "source": "EmpatheticDialogues train",
+            "license": "CC-BY-NC-4.0",
+            "mood": "negative"
+          }
+        ],
+        "n11_shadow": {
+          "ok": true,
+          "n11_act": "abstain",
+          "n11_answer": null,
+          "live_act": "chitchat",
+          "act_agree": false,
+          "answer_agree": null,
+          "n11_clarify_target": null,
+          "n11_validator": "handoff_ready",
+          "n11_intents": [
+            "ask_fact"
+          ],
+          "n11_unknowns": [],
+          "used_for_decision": false,
+          "n11_input": "j2_normalized"
+        },
+        "profanity": false,
+        "opinion_experiment": false
+      }
+    },
+    {
+      "q": "im tired",
+      "session": "a57612a33a",
+      "reply": "I'm sorry to hear that. Would a quiet chat help, or would you rather rest?",
+      "diagnostics": {
+        "version": "JARVIS-3",
+        "act": "chitchat",
+        "intent": "j3:dialogue:empathy",
+        "status": "n/a",
+        "decided_by": "J3.j3:dialogue:empathy",
+        "latency_ms": 32.9,
+        "provenance": [
+          {
+            "text": "I'm sorry to hear that.",
+            "emotion": "disappointed",
+            "source_id": "hit:23_conv:46:2",
+            "source": "EmpatheticDialogues train",
+            "license": "CC-BY-NC-4.0",
+            "mood": "negative"
+          }
+        ],
+        "n11_shadow": {
+          "ok": true,
+          "n11_act": "abstain",
+          "n11_answer": null,
+          "live_act": "chitchat",
+          "act_agree": false,
+          "answer_agree": null,
+          "n11_clarify_target": null,
+          "n11_validator": "handoff_ready",
+          "n11_intents": [
+            "ask_fact"
+          ],
+          "n11_unknowns": [],
+          "used_for_decision": false,
+          "n11_input": "j2_normalized"
+        },
+        "profanity": false,
+        "opinion_experiment": false
+      }
+    },
+    {
+      "q": "Do you know math?",
+      "session": "a57612a33a",
+      "reply": "Yes \u2014 I have a local math engine for arithmetic, polynomial equations up to degree four, and polynomial derivatives and integrals. Try \"solve x^2 - 9 = 0\". I have limits beyond those forms.",
+      "diagnostics": {
+        "version": "JARVIS-3",
+        "act": "chitchat",
+        "intent": "j3:dialogue:capability",
+        "status": "n/a",
+        "decided_by": "J3.j3:dialogue:capability",
+        "latency_ms": 34.4,
+        "provenance": [
+          {
+            "source": "J3 self-capability registry; math_engine.py executed locally"
+          }
+        ],
+        "n11_shadow": {
+          "ok": true,
+          "n11_act": "abstain",
+          "n11_answer": null,
+          "live_act": "chitchat",
+          "act_agree": false,
+          "answer_agree": null,
+          "n11_clarify_target": null,
+          "n11_validator": "handoff_ready",
+          "n11_intents": [
+            "ask_fact"
+          ],
+          "n11_unknowns": [],
+          "used_for_decision": false,
+          "n11_input": "j2_normalized"
+        },
+        "profanity": false,
+        "opinion_experiment": false
+      }
+    },
+    {
+      "q": "How are you?",
+      "session": "a57612a33a",
+      "reply": "I'm here and ready to talk. How are things with you?",
+      "diagnostics": {
+        "version": "JARVIS-3",
+        "act": "chitchat",
+        "intent": "j3:dialogue:howareyou",
+        "status": "n/a",
+        "decided_by": "J3.j3:dialogue:howareyou",
+        "latency_ms": 36.7,
+        "provenance": [
+          {
+            "source": "J3 authored dialogue policy"
+          }
+        ],
+        "n11_shadow": {
+          "ok": true,
+          "n11_act": "abstain",
+          "n11_answer": null,
+          "live_act": "chitchat",
+          "act_agree": false,
+          "answer_agree": null,
+          "n11_clarify_target": null,
+          "n11_validator": "handoff_ready",
+          "n11_intents": [
+            "ask_fact"
+          ],
+          "n11_unknowns": [],
+          "used_for_decision": false,
+          "n11_input": "j2_normalized"
+        },
+        "profanity": false,
+        "opinion_experiment": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "main_accuracy_improved": true,
+  "cwr_answered_not_worse": true,
+  "cwr_overall_not_worse": true,
+  "tests_25_of_25": true,
+  "protected_changed": [],
+  "frozen_changed": [],
+  "opinions_live": false,
+  "style_passed": true,
+  "deploy_main": true
+}

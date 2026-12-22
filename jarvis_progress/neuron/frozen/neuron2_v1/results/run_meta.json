@@ -1,0 +1,13 @@
+{
+ "script_sha256": "5f3beb4880b9bca0d4c157761941cd9fd60dd3a9ab0c2aef03646636be318cae",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "when_et": "2026-11-05T09:48:27.959374-05:00",
+ "when_local": "2026-11-05T14:48:27.959453",
+ "prereg": "PREREG.md"
+}

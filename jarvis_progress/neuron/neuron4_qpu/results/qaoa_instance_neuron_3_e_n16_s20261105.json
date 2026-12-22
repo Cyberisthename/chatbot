@@ -1,0 +1,169 @@
+{
+  "instance": "problems/instance_neuron_3_e_n16_s20261105.json",
+  "pilot": "NEURON-3-E",
+  "n": 16,
+  "qaoa": {
+    "p1": {
+      "p": 1,
+      "success": true,
+      "nfev": 36,
+      "n_restarts": 4,
+      "gammas": [
+        -0.6791637625635999
+      ],
+      "betas": [
+        2.3550212602125895
+      ],
+      "exp_Q": -13.846693030689378,
+      "best_bitstring_sv": "1100111100001111",
+      "best_Q_sv": -16.0,
+      "best_bitstring_shots4096": "1100111100001111",
+      "best_Q_shots4096": -16.0,
+      "hist_len": 0,
+      "circuit_depth_logical": 6,
+      "circuit_depth_decomposed": 12,
+      "n_qubits": 16,
+      "n_params": 2,
+      "n_2q_rzz": 3,
+      "wall_s": 118.16686916351318,
+      "metrics": {
+        "objective_score": 16.0,
+        "qubo_Q": -16.0,
+        "boundary_accuracy": 1.0,
+        "confident_wrong_rate": 0.030303030303030304,
+        "coverage": 0.5689655172413793,
+        "storage_cost_bytes": 29259,
+        "eval_detail": {
+          "coverage": 0.5689655172413793,
+          "confident_wrong_rate": 0.030303030303030304,
+          "n_eval": 58,
+          "n_answered": 33,
+          "n_wrong": 1,
+          "n_abstain": 25,
+          "note": "pilot proxy using E_boundary reference outcomes + mask safety adjustments"
+        },
+        "bitstring": "1100111100001111",
+        "n_kept": 10
+      },
+      "metrics_sv": {
+        "objective_score": 16.0,
+        "qubo_Q": -16.0,
+        "boundary_accuracy": 1.0,
+        "confident_wrong_rate": 0.030303030303030304,
+        "coverage": 0.5689655172413793,
+        "storage_cost_bytes": 29259,
+        "eval_detail": {
+          "coverage": 0.5689655172413793,
+          "confident_wrong_rate": 0.030303030303030304,
+          "n_eval": 58,
+          "n_answered": 33,
+          "n_wrong": 1,
+          "n_abstain": 25,
+          "note": "pilot proxy using E_boundary reference outcomes + mask safety adjustments"
+        },
+        "bitstring": "1100111100001111",
+        "n_kept": 10
+      }
+    },
+    "p2": {
+      "p": 2,
+      "success": false,
+      "nfev": 60,
+      "n_restarts": 4,
+      "gammas": [
+        0.6874357588911347,
+        1.45946253584131
+      ],
+      "betas": [
+        0.9256749680739513,
+        3.4021111423216945
+      ],
+      "exp_Q": -15.066368903320408,
+      "best_bitstring_sv": "1100111100001111",
+      "best_Q_sv": -16.0,
+      "best_bitstring_shots4096": "1100111100001111",
+      "best_Q_shots4096": -16.0,
+      "hist_len": 0,
+      "circuit_depth_logical": 11,
+      "circuit_depth_decomposed": 23,
+      "n_qubits": 16,
+      "n_params": 4,
+      "n_2q_rzz": 6,
+      "wall_s": 210.46517729759216,
+      "metrics": {
+        "objective_score": 16.0,
+        "qubo_Q": -16.0,
+        "boundary_accuracy": 1.0,
+        "confident_wrong_rate": 0.030303030303030304,
+        "coverage": 0.5689655172413793,
+        "storage_cost_bytes": 29259,
+        "eval_detail": {
+          "coverage": 0.5689655172413793,
+          "confident_wrong_rate": 0.030303030303030304,
+          "n_eval": 58,
+          "n_answered": 33,
+          "n_wrong": 1,
+          "n_abstain": 25,
+          "note": "pilot proxy using E_boundary reference outcomes + mask safety adjustments"
+        },
+        "bitstring": "1100111100001111",
+        "n_kept": 10
+      },
+      "metrics_sv": {
+        "objective_score": 16.0,
+        "qubo_Q": -16.0,
+        "boundary_accuracy": 1.0,
+        "confident_wrong_rate": 0.030303030303030304,
+        "coverage": 0.5689655172413793,
+        "storage_cost_bytes": 29259,
+        "eval_detail": {
+          "coverage": 0.5689655172413793,
+          "confident_wrong_rate": 0.030303030303030304,
+          "n_eval": 58,
+          "n_answered": 33,
+          "n_wrong": 1,
+          "n_abstain": 25,
+          "note": "pilot proxy using E_boundary reference outcomes + mask safety adjustments"
+        },
+        "bitstring": "1100111100001111",
+        "n_kept": 10
+      }
+    }
+  },
+  "hardware_plan": {
+    "p1": {
+      "n_qubits": 16,
+      "p": 1,
+      "shots": 4096,
+      "n_circuits": 1,
+      "n_rzz_per_layer": 3,
+      "est_circuit_s": 8.588000000000001e-05,
+      "est_qpu_seconds": 3.352,
+      "est_pessimistic_seconds": 8.0,
+      "cap_seconds": 40.0,
+      "balance_seconds": 345.0,
+      "reserve_required": 90.0,
+      "passes_gate": true,
+      "backend_preference": "least-busy backend with \u2265n qubits at submit time",
+      "submit": false,
+      "note": "Estimate only. No IBM job submitted. Token never loaded or printed."
+    },
+    "p2": {
+      "n_qubits": 16,
+      "p": 2,
+      "shots": 4096,
+      "n_circuits": 1,
+      "n_rzz_per_layer": 3,
+      "est_circuit_s": 9.176e-05,
+      "est_qpu_seconds": 3.376,
+      "est_pessimistic_seconds": 10.0,
+      "cap_seconds": 40.0,
+      "balance_seconds": 345.0,
+      "reserve_required": 90.0,
+      "passes_gate": true,
+      "backend_preference": "least-busy backend with \u2265n qubits at submit time",
+      "submit": false,
+      "note": "Estimate only. No IBM job submitted. Token never loaded or printed."
+    }
+  }
+}

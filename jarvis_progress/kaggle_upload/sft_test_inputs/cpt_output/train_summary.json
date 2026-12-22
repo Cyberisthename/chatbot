@@ -1,0 +1,24 @@
+{
+  "stage": "cpt_cooldown",
+  "status": "LOCAL_FIXTURE_NO_TRAINING",
+  "local_fixture": true,
+  "inputs": {
+    "checkpoint_sha256": "ac37e296cd69afb18dea58b9f2678f3bf9a110f598283d62bf02705fa21bf918",
+    "training_arrays_sha256": {
+      "train_tokens.npy": {
+        "sha256": "38da3650ebd1e99b08ffcedff3acdf64b8b6e23b7a08c7e7f0b9c44f28c49d1c",
+        "bytes": 391999618
+      },
+      "val_tokens.npy": {
+        "sha256": "3a3925d9e38633fc487adef36a808a99084bacbcf63556b1a1d2a07f1a2597bb",
+        "bytes": 7999618
+      },
+      "tokenizer.json": {
+        "sha256": "56eb09d8cb3f92eeac8594cebb2c9c033381728fb7d45f74f0b7e1dcede50492",
+        "bytes": 1113950
+      }
+    }
+  },
+  "best_val_loss": 3.2063471913337707,
+  "best_checkpoint_sha256": "d402d319ba7a33ee1d23f0fcd4e0293b0a139d8c111b872a97291845628e1cff"
+}

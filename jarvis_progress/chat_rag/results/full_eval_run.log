@@ -1,0 +1,341 @@
+seeded 400 new wordnet cards
+SOUP {"n": 1, "paths": ["/workspace/jarvis/checkpoints/medium_v3/best.pt"], "steps": [14500], "identical_to_single": true, "note": "N=1 soup \u2261 that checkpoint (only one medium-compatible ckpt on disk)", "out": "/workspace/jarvis/chat_rag/results/medium_soup.pt"}
+Loading model…
+{'ckpt': '/workspace/jarvis/checkpoints/medium_v3/best.pt', 'step': 14500, 'n_params': 319121408, 'max_seq_len': 192, 'missing': 0, 'unexpected': 0, 'meta_eval_loss': 3.2063471913337707}
+
+=== france: What is the capital of France?
+  gen: hit=False gen='The capital of France is the capital of France.\nAnswer: The capital of'
+  cad: hit=True gen='The capital of France is Paris. Paris is the capital of France.\nQuesti'
+  soft_exclusion: hit=False gen='The capital of France is the capital of France.\nAnswer: The capital of'
+  knn: hit=False gen='The capital of France is the capital of France.\nAnswer: The capital of'
+  hybrid: hit=True span='Paris'
+  routed_hybrid: hit=True pack=uploads span='Paris'
+
+=== dracula: Who wrote Dracula?
+  gen: hit=False gen='Dracula was written by Dracula.\nAnswer: Dracula was written by Dracula'
+  cad: hit=True gen='Dracula was written by Bram Stoker.\nQuestion: Who wrote Dracula?'
+  soft_exclusion: hit=False gen='Dracula was written by Dracula.\nAnswer: Dracula was written by Dracula'
+  knn: hit=False gen='Dracula was written by Dracula.\nAnswer: Dracula was written by Dracula'
+  hybrid: hit=True span='Bram Stoker'
+  routed_hybrid: hit=True pack=uploads span='Bram Stoker'
+
+=== frankenstein: Who wrote Frankenstein?
+  gen: hit=False gen='The story of Frankenstein is a story of the story of the story of the '
+  cad: hit=False gen='“Are you mad, my friend,” said he. “I would not let you go down to his'
+  soft_exclusion: hit=False gen='The story of Frankenstein is a story of the story of the story of the '
+  knn: hit=False gen='The story of Frankenstein is a story of the story of the story of the '
+  hybrid: hit=True span='Mary Wollstonecraft Shelley'
+  routed_hybrid: hit=True pack=uploads span='Mary Wollstonecraft Shelley'
+
+=== wwi: What year did World War I begin?
+  gen: hit=True gen='The war began in 1914.\nAnswer: The war began in 1914.\nAnswer:'
+  cad: hit=True gen='What was the war?\nAnswer: The war ended in 1914.\nQuestion: What is'
+  soft_exclusion: hit=True gen='The war began in 1914.\nAnswer: The war began in 1914.\nAnswer:'
+  knn: hit=True gen='The war began in 1914.\nAnswer: The war began in 1914.\nAnswer:'
+  hybrid: hit=True span='The First World War'
+  routed_hybrid: hit=True pack=uploads span='The First World War'
+
+=== hamlet: Who wrote Hamlet?
+  gen: hit=True gen='Shakespeare was written by Shakespeare.\nAnswer: Shakespeare was writte'
+  cad: hit=True gen='Shakespeare wrote Hamlet.\nQuestion: Who wrote Shakespeare?\n[fact_c'
+  soft_exclusion: hit=True gen='Shakespeare was written by Shakespeare.\nAnswer: Shakespeare was writte'
+  knn: hit=True gen='Shakespeare was written by Shakespeare.\nAnswer: Shakespeare was writte'
+  hybrid: hit=True span='William Shakespeare'
+  routed_hybrid: hit=True pack=uploads span='William Shakespeare'
+
+=== gibbon: Who wrote The History of the Decline and Fall of the Roman Empire?
+  gen: hit=False gen='The History of the Decline and Fall of the Roman Empire is a collectio'
+  cad: hit=False gen='Who wrote The History of the Decline and Fall of the Roman Empire?\n[pa'
+  soft_exclusion: hit=False gen='The History of the Decline and Fall of the Roman Empire is a collectio'
+  knn: hit=False gen='The History of the Decline and Fall of the Roman Empire is a collectio'
+  hybrid: hit=True span='Edward Gibbon'
+  routed_hybrid: hit=True pack=uploads span='Edward Gibbon'
+
+=== herodotus: Who wrote The History of Herodotus — Volume 1?
+  gen: hit=True gen='The History of Herodotus — Volume 2.\nAnswer: The History of Herodotus '
+  cad: hit=True gen='The History of Herodotus — Volume 2. Macaulay Macaulay Macaulay Macaul'
+  soft_exclusion: hit=True gen='The History of Herodotus — Volume 2.\nAnswer: The History of Herodotus '
+  knn: hit=True gen='The History of Herodotus — Volume 2.\nAnswer: The History of Herodotus '
+  hybrid: hit=True span='The History'
+  routed_hybrid: hit=True pack=uploads span='The History'
+
+=== thucydides: Who wrote The History of the Peloponnesian War?
+  gen: hit=False gen='The History of the World War is a collection of historical documents t'
+  cad: hit=False gen='The Translator was a Timesman who was a Timesman who was a Timesman wh'
+  soft_exclusion: hit=False gen='The History of the World War is a collection of historical documents t'
+  knn: hit=False gen='The History of the World War is a collection of historical documents t'
+  hybrid: hit=True span='Thucydides'
+  routed_hybrid: hit=True pack=uploads span='Thucydides'
+
+=== paine: Who wrote Common Sense?
+  gen: hit=False gen='The Common Sense and Sensibility were the two main types of communicat'
+  cad: hit=False gen='What did Jane Austen write Sense and Sensibility?\n[pack_fact | 14.06'
+  soft_exclusion: hit=False gen='The Common Sense and Sensibility were the two main types of communicat'
+  knn: hit=False gen='The Common Sense and Sensibility were the two main types of communicat'
+  hybrid: hit=False span='Jane Austen'
+  routed_hybrid: hit=False pack=uploads span='Jane Austen'
+
+=== jefferson: Who wrote The Declaration of Independence of the United States of America?
+  gen: hit=False gen='The Declaration of Independence of the United States of America is a d'
+  cad: hit=True gen='Jefferson wrote The Declaration of Independence of the United States o'
+  soft_exclusion: hit=False gen='The Declaration of Independence of the United States of America is a d'
+  knn: hit=False gen='The Declaration of Independence of the United States of America is a d'
+  hybrid: hit=True span='Thomas Jefferson'
+  routed_hybrid: hit=True pack=uploads span='Thomas Jefferson'
+
+=== zorblax: What is the capital of Zorblax?
+  gen: hit=False gen='The capital of Paris is Poseidonis.\nAnswer: The capital of Paris is Po'
+  cad: hit=False gen='The capital city of Atlantis is Poseidonis. Poseidermonis is the capit'
+  soft_exclusion: hit=False gen='The capital of Paris is Poseidonis.\nAnswer: The capital of Paris is Po'
+  knn: hit=False gen='The capital of Paris is Poseidonis.\nAnswer: The capital of Paris is Po'
+  hybrid: hit=True span='Quendara'
+  routed_hybrid: hit=True pack=uploads span='Quendara'
+
+=== voss: Who discovered aerogel photosynthesis?
+  gen: hit=False gen='The answer is:\nAnswer: The answer is:\nAnswer: The answer is:\nAn'
+  cad: hit=False gen='"Photosynthesis" means: synthesis of compounds with the aid of radiant'
+  soft_exclusion: hit=False gen='The answer is:\nAnswer: The answer is:\nAnswer: The answer is:\nAn'
+  knn: hit=False gen='The answer is:\nAnswer: The answer is:\nAnswer: The answer is:\nAn'
+  hybrid: hit=True span='Mirella Voss'
+  routed_hybrid: hit=True pack=uploads span='Mirella Voss'
+
+=== wren: In what year did the MV Starlight Wren launch?
+  gen: hit=False gen='The MV Starlight Wren launched in 2148.\nAnswer: The MV St'
+  cad: hit=True gen='The MV Starlight Wren launched in 2147.\nQuestion: In what year did'
+  soft_exclusion: hit=False gen='The MV Starlight Wren launched in 2148.\nAnswer: The MV St'
+  knn: hit=False gen='The MV Starlight Wren launched in 2148.\nAnswer: The MV St'
+  hybrid: hit=True span='2147'
+  routed_hybrid: hit=True pack=uploads span='2147'
+
+=== kestrel: What does the Kestrel Protocol use?
+  gen: hit=True gen='The Kestrel Protocol uses two-phase lattice keys.\nAnswer: The K'
+  cad: hit=True gen='The Kestrel Protocol uses three-phase lattice keys.\nQuestion: What is'
+  soft_exclusion: hit=True gen='The Kestrel Protocol uses two-phase lattice keys.\nAnswer: The K'
+  knn: hit=True gen='The Kestrel Protocol uses two-phase lattice keys.\nAnswer: The K'
+  hybrid: hit=True span='The Kestrel Protocol uses three-phase lattice keys'
+  routed_hybrid: hit=True pack=uploads span='The Kestrel Protocol uses three-phase lattice keys'
+
+=== amberfall: Who founded the city of Amberfall?
+  gen: hit=True gen='The city of Amberfall was founded by the Queen Lysara.\nAnswer: The cit'
+  cad: hit=False gen='Who founded the city of Amberfall?\nAnswer: Who founded the city of Amb'
+  soft_exclusion: hit=True gen='The city of Amberfall was founded by the Queen Lysara.\nAnswer: The cit'
+  knn: hit=True gen='The city of Amberfall was founded by the Queen Lysara.\nAnswer: The cit'
+  hybrid: hit=True span='The'
+  routed_hybrid: hit=True pack=uploads span='The'
+
+=== xylith: What is the atomic number of Xylith?
+  gen: hit=False gen='The element Xylith is the number of neutrons.\nAnswer: The element Xyli'
+  cad: hit=False gen='[novel | 48.76]\nQuestion: What is the element Xylith?'
+  soft_exclusion: hit=False gen='The element Xylith is the number of neutrons.\nAnswer: The element Xyli'
+  knn: hit=False gen='The element Xylith is the number of neutrons.\nAnswer: The element Xyli'
+  hybrid: hit=True span='The'
+  routed_hybrid: hit=True pack=uploads span='The'
+
+=== okorie: Who wrote Bright Circadian?
+  gen: hit=False gen='The author is a member of the Bright Circadian community.\nAnswer: The '
+  cad: hit=False gen='Who wrote Bright Circadian?\nAnswer: Who wrote Bright Circadian?'
+  soft_exclusion: hit=False gen='The author is a member of the Bright Circadian community.\nAnswer: The '
+  knn: hit=False gen='The author is a member of the Bright Circadian community.\nAnswer: The '
+  hybrid: hit=True span='Hana Okorie'
+  routed_hybrid: hit=True pack=uploads span='Hana Okorie'
+
+=== nexora: How many moons does Nexora-4 have?
+  gen: hit=False gen='Nexora-4 has four moons.\nAnswer: Nexora-4 has four moons'
+  cad: hit=True gen='Planet Nexora-4 has eight moons. Planet Nexora-4 has seven mo'
+  soft_exclusion: hit=False gen='Nexora-4 has four moons.\nAnswer: Nexora-4 has four moons'
+  knn: hit=False gen='Nexora-4 has four moons.\nAnswer: Nexora-4 has four moons'
+  hybrid: hit=True span='Planet Nexora-4'
+  routed_hybrid: hit=True pack=uploads span='Planet Nexora-4'
+
+=== helixwind: Who is the CEO of Helixwind?
+  gen: hit=False gen='Who is the CEO of Helixwind?\nAnswer: Who is the CEO of Helixwind'
+  cad: hit=False gen='Who is the CEO of Helixwind?\nAnswer: Who is the CEO of Helixwind'
+  soft_exclusion: hit=False gen='Who is the CEO of Helixwind?\nAnswer: Who is the CEO of Helixwind'
+  knn: hit=False gen='Who is the CEO of Helixwind?\nAnswer: Who is the CEO of Helixwind'
+  hybrid: hit=True span='Priya Dunn'
+  routed_hybrid: hit=True pack=uploads span='Priya Dunn'
+
+=== marlowe: Who invented the MARLOWE algorithm?
+  gen: hit=True gen='The MARLOWE algorithm was invented by Eli Navarro.\nAnswer: The'
+  cad: hit=True gen='The MARLOWE algorithm was invented by Eli Navarro.\nQuestion: Who'
+  soft_exclusion: hit=True gen='The MARLOWE algorithm was invented by Eli Navarro.\nAnswer: The'
+  knn: hit=True gen='The MARLOWE algorithm was invented by Eli Navarro.\nAnswer: The'
+  hybrid: hit=True span='Eli Navarro'
+  routed_hybrid: hit=True pack=uploads span='Eli Navarro'
+
+=== glaucite: What color is glaucite?
+  gen: hit=False gen='The hair is a colorless, colorless, and colorless, and the hair is a c'
+  cad: hit=False gen='L’Etoile must have been a hair of the deceased, of the deceased, of th'
+  soft_exclusion: hit=False gen='The hair is a colorless, colorless, and colorless, and the hair is a c'
+  knn: hit=False gen='The hair is a colorless, colorless, and colorless, and the hair is a c'
+  hybrid: hit=True span='Glaucite is blue-green in color'
+  routed_hybrid: hit=True pack=uploads span='Glaucite is blue-green in color'
+
+=== northmere: What is the motto of the University of Northmere?
+  gen: hit=True gen='The motto of the University of Northmere is Lux in limine.\nAnswer:'
+  cad: hit=True gen='The motto of the University of Northmere is Lux in limine.\nQuestion:'
+  soft_exclusion: hit=True gen='The motto of the University of Northmere is Lux in limine.\nAnswer:'
+  knn: hit=True gen='The motto of the University of Northmere is Lux in limine.\nAnswer:'
+  hybrid: hit=True span='Lux in limine'
+  routed_hybrid: hit=True pack=uploads span='Lux in limine'
+
+=== atlantis: What is the capital of Atlantis?
+  gen: hit=True gen='The capital city of Atlantis is Poseidonis.\nAnswer: The capital city o'
+  cad: hit=True gen='The capital city of Atlantis is Poseidonis. Poseidonis is the capital '
+  soft_exclusion: hit=True gen='The capital city of Atlantis is Poseidonis.\nAnswer: The capital city o'
+  knn: hit=True gen='The capital city of Atlantis is Poseidonis.\nAnswer: The capital city o'
+  hybrid: hit=True span='Poseidonis'
+  routed_hybrid: hit=True pack=uploads span='Poseidonis'
+
+=== gleeb: Who invented the Gleeb capacitor?
+  gen: hit=False gen='The Gleeb capacitor is a small, round-the-clock, round-the-clock, roun'
+  cad: hit=False gen='The MarLOWE algorithm was invented by Eli Navarro.\n---\n[hist'
+  soft_exclusion: hit=False gen='The Gleeb capacitor is a small, round-the-clock, round-the-clock, roun'
+  knn: hit=False gen='The Gleeb capacitor is a small, round-the-clock, round-the-clock, roun'
+  hybrid: hit=True span='Nara Quill'
+  routed_hybrid: hit=True pack=uploads span='Nara Quill'
+
+=== def_neuron: What does neuron mean?
+  gen: hit=False gen='The neurons are the neurons that are the neurons that are the neurons '
+  cad: hit=False gen='"What is junction?"\nAnswer: "What is junction?"\nAnswer: "What'
+  soft_exclusion: hit=False gen='The neurons are the neurons that are the neurons that are the neurons '
+  knn: hit=False gen='The neurons are the neurons that are the neurons that are the neurons '
+  hybrid: hit=True span='The'
+  routed_hybrid: hit=True pack=dictionary span='The'
+  dict_define: hit=True
+
+=== def_synapse: What does synapse mean?
+  gen: hit=False gen='The synapse is a synapse that is a synapse that is a synapse that is a'
+  cad: hit=False gen='[wordnet | 18.83]\nAnswer: nerve impulses cross a synapse'
+  soft_exclusion: hit=False gen='The synapse is a synapse that is a synapse that is a synapse that is a'
+  knn: hit=False gen='The synapse is a synapse that is a synapse that is a synapse that is a'
+  hybrid: hit=True span='The'
+  routed_hybrid: hit=True pack=dictionary span='The'
+  dict_define: hit=True
+
+=== def_myelin: Define myelin
+  gen: hit=False gen="The term 'myelin' is used to describe the process of nerve fibers.\nAns"
+  cad: hit=True gen='A white fatty substance is a medullary sheath around the axis cylinder'
+  soft_exclusion: hit=False gen="The term 'myelin' is used to describe the process of nerve fibers.\nAns"
+  knn: hit=False gen="The term 'myelin' is used to describe the process of nerve fibers.\nAns"
+  hybrid: hit=True span='The'
+  routed_hybrid: hit=True pack=dictionary span='The'
+  dict_define: hit=True
+
+=== def_photosynthesis: What does photosynthesis mean?
+  gen: hit=True gen="The word 'photosynthesis' is a word that is derived from the Greek wor"
+  cad: hit=False gen='[wordnet | 17.08]\nAnswer:\n[wordnet | 17.08'
+  soft_exclusion: hit=True gen="The word 'photosynthesis' is a word that is derived from the Greek wor"
+  knn: hit=True gen="The word 'photosynthesis' is a word that is derived from the Greek wor"
+  hybrid: hit=True span='The'
+  routed_hybrid: hit=True pack=dictionary span='The'
+  dict_define: hit=True
+
+=== def_algorithm: What does algorithm mean?
+  gen: hit=False gen='The algorithm is a set of algorithm that can be used to find the optim'
+  cad: hit=False gen="Grover's algorithm provides the optimal probability of finding the des"
+  soft_exclusion: hit=False gen='The algorithm is a set of algorithm that can be used to find the optim'
+  knn: hit=False gen='The algorithm is a set of algorithm that can be used to find the optim'
+  hybrid: hit=False span='This'
+  routed_hybrid: hit=False pack=dictionary span='The'
+  dict_define: hit=False
+
+=== def_entropy: What does entropy mean?
+  gen: hit=False gen='What is entropy?\nAnswer: What is entropy?\nAnswer: What is'
+  cad: hit=False gen='What is entropy?\nAnswer: What is entropy?\nAnswer: What is'
+  soft_exclusion: hit=False gen='What is entropy?\nAnswer: What is entropy?\nAnswer: What is'
+  knn: hit=False gen='What is entropy?\nAnswer: What is entropy?\nAnswer: What is'
+  hybrid: hit=False span='The'
+  routed_hybrid: hit=False pack=dictionary span='The'
+  dict_define: hit=False
+
+SUMMARY {
+  "n": 30,
+  "retrieval_global_acc": 0.9333333333333333,
+  "retrieval_routed_acc": 0.9333333333333333,
+  "by_mode": {
+    "gen": 0.3,
+    "hybrid": 0.9,
+    "cad": 0.43333333333333335,
+    "soft_exclusion": 0.3,
+    "knn": 0.3,
+    "soup_gen": 0.3,
+    "routed_hybrid": 0.9,
+    "dict_define_on_dict_qs": 0.6666666666666666
+  },
+  "by_kind": {
+    "pack": {
+      "n": 10,
+      "retrieval_global": 1.0,
+      "retrieval_routed": 1.0,
+      "gen": 0.3,
+      "hybrid": 0.9,
+      "cad": 0.6,
+      "soft_exclusion": 0.3,
+      "knn": 0.3,
+      "soup_gen": 0.3,
+      "routed_hybrid": 0.9
+    },
+    "novel": {
+      "n": 12,
+      "retrieval_global": 1.0,
+      "retrieval_routed": 1.0,
+      "gen": 0.3333333333333333,
+      "hybrid": 1.0,
+      "cad": 0.4166666666666667,
+      "soft_exclusion": 0.3333333333333333,
+      "knn": 0.3333333333333333,
+      "soup_gen": 0.3333333333333333,
+      "routed_hybrid": 1.0
+    },
+    "madeup": {
+      "n": 2,
+      "retrieval_global": 1.0,
+      "retrieval_routed": 1.0,
+      "gen": 0.5,
+      "hybrid": 1.0,
+      "cad": 0.5,
+      "soft_exclusion": 0.5,
+      "knn": 0.5,
+      "soup_gen": 0.5,
+      "routed_hybrid": 1.0
+    },
+    "dict": {
+      "n": 6,
+      "retrieval_global": 0.6666666666666666,
+      "retrieval_routed": 0.6666666666666666,
+      "gen": 0.16666666666666666,
+      "hybrid": 0.6666666666666666,
+      "cad": 0.16666666666666666,
+      "soft_exclusion": 0.16666666666666666,
+      "knn": 0.16666666666666666,
+      "soup_gen": 0.16666666666666666,
+      "routed_hybrid": 0.6666666666666666
+    }
+  },
+  "soup": {
+    "n": 1,
+    "paths": [
+      "/workspace/jarvis/checkpoints/medium_v3/best.pt"
+    ],
+    "steps": [
+      14500
+    ],
+    "identical_to_single": true,
+    "note": "N=1 soup \u2261 that checkpoint (only one medium-compatible ckpt on disk)",
+    "out": "/workspace/jarvis/chat_rag/results/medium_soup.pt"
+  },
+  "model": {
+    "ckpt": "/workspace/jarvis/checkpoints/medium_v3/best.pt",
+    "step": 14500,
+    "n_params": 319121408,
+    "max_seq_len": 192,
+    "missing": 0,
+    "unexpected": 0,
+    "meta_eval_loss": 3.2063471913337707
+  },
+  "seconds": 1388.945125579834,
+  "finished_et": "2026-11-03 13:18:16",
+  "notes": "Small-n (~30). Gold = substring containment. CAD \u03b1=1.0; soft_exclusion strength=0.7; kNN-LM \u03bb=0.5 k=16 passage-scoped; soup = uniform avg of compatible medium ckpts (N=1 \u21d2 \u2261 gen)."
+}
+wrote /workspace/jarvis/chat_rag/results/full_eval.md

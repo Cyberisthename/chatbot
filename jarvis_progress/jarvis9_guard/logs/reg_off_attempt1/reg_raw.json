@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/jarvis/jarvis6_cooldown/tests/raw_http.py", line 15, in <module>
+    assert sum(x['diagnostics'].get('own_voice',{}).get('used',False) for x in rows)>=1,'raw worker returned no generated text'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: raw worker returned no generated text

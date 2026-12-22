@@ -1,0 +1,221 @@
+[
+  {
+    "id": "u041",
+    "category": "compose",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u041_p1",
+        "raw_input": "What is the Quenari word for the kind of waterway that flows into the Glass Sea?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_quenari",
+        "type": "language",
+        "aliases": [
+          "Quenari"
+        ]
+      },
+      {
+        "id": "e_silu",
+        "type": "term",
+        "aliases": [
+          "silu"
+        ]
+      },
+      {
+        "id": "e_anserine",
+        "type": "waterway",
+        "aliases": [
+          "River Anserine",
+          "the Anserine",
+          "Anserine"
+        ]
+      },
+      {
+        "id": "e_glass_sea",
+        "type": "place",
+        "aliases": [
+          "Glass Sea"
+        ]
+      },
+      {
+        "id": "e_river",
+        "type": "kind",
+        "aliases": [
+          "river",
+          "waterway"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_anserine",
+        "predicate": "flows_into",
+        "tail": "e_glass_sea"
+      },
+      {
+        "head": "e_anserine",
+        "predicate": "type",
+        "tail": "e_river"
+      },
+      {
+        "head": "e_silu",
+        "predicate": "quenari_word_for",
+        "tail": "e_river"
+      }
+    ],
+    "gold_constraints": [],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "silu_for_river_into_glass_sea",
+        "entities": [
+          "e_quenari",
+          "e_silu",
+          "e_anserine",
+          "e_glass_sea",
+          "e_river"
+        ],
+        "relations": [
+          {
+            "head": "e_anserine",
+            "predicate": "flows_into",
+            "tail": "e_glass_sea"
+          },
+          {
+            "head": "e_anserine",
+            "predicate": "type",
+            "tail": "e_river"
+          },
+          {
+            "head": "e_silu",
+            "predicate": "quenari_word_for",
+            "tail": "e_river"
+          }
+        ],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "silu",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "novel_20",
+      "novel_08"
+    ],
+    "license": "novel_20: The River Anserine flows into the Glass Sea (the waterway is a river). novel_08: In Quenari, the word for river is silu. No single card states the Quenari word for that Glass Sea waterway. The derived answer silu requires both cards. Not an authorship or metric-compare pattern.",
+    "replaces": [
+      "u011"
+    ],
+    "replacement_reason": "u011 permanently excluded as a verbatim NEURON-7 same_author_both copy."
+  },
+  {
+    "id": "u042",
+    "category": "compose",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u042_p1",
+        "raw_input": "Did Hana Okorie write Bright Circadian, and is Nocturne for Two Moons Joren Vale's famous work?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_okorie",
+        "type": "person",
+        "aliases": [
+          "Hana Okorie",
+          "Okorie"
+        ]
+      },
+      {
+        "id": "e_bright",
+        "type": "work",
+        "aliases": [
+          "Bright Circadian"
+        ]
+      },
+      {
+        "id": "e_vale",
+        "type": "person",
+        "aliases": [
+          "Joren Vale",
+          "Vale"
+        ]
+      },
+      {
+        "id": "e_nocturne",
+        "type": "work",
+        "aliases": [
+          "Nocturne for Two Moons"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_okorie",
+        "predicate": "wrote",
+        "tail": "e_bright"
+      },
+      {
+        "head": "e_vale",
+        "predicate": "famous_work",
+        "tail": "e_nocturne"
+      }
+    ],
+    "gold_constraints": [],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "okorie_bright_and_vale_nocturne",
+        "entities": [
+          "e_okorie",
+          "e_bright",
+          "e_vale",
+          "e_nocturne"
+        ],
+        "relations": [
+          {
+            "head": "e_okorie",
+            "predicate": "wrote",
+            "tail": "e_bright"
+          },
+          {
+            "head": "e_vale",
+            "predicate": "famous_work",
+            "tail": "e_nocturne"
+          }
+        ],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "yes",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "novel_06",
+      "novel_21"
+    ],
+    "license": "novel_06: Bright Circadian was written by Hana Okorie. novel_21: Joren Vale's famous work is Nocturne for Two Moons. The yes-answer is the conjunction of two independent stored facts; no card states both. This is not a same_author_both question (two different people, two different works) and not a metric compare, difference, or count.",
+    "replaces": [
+      "u015"
+    ],
+    "replacement_reason": "u015 permanently excluded as a verbatim NEURON-7 same_author_both copy."
+  }
+]

@@ -1,0 +1,468 @@
+{
+  "build": "d3d36da5fe2ce9fe",
+  "model": "own-medium-319M-step17681",
+  "sha256": "e04492bfb32322424c1baa8d854106c64dd187f6327f768fe40763454647aedf",
+  "isolated_raw": [
+    {
+      "q": "hi",
+      "reply": "[raw 319M] hi. 8:1, 6:13\nActs to the Pages:\nJapanese (Japanese): a. 6:12, 13:13",
+      "wall": 4.083741236001515,
+      "voice": {
+        "enabled": true,
+        "mode": "raw",
+        "attempted": true,
+        "used": true,
+        "model": "own-medium-319M-step17681",
+        "verified": false,
+        "generation_seconds": 4.07,
+        "tokens": 40,
+        "input_tokens": 7,
+        "stop": "repetition",
+        "dtype": "bf16",
+        "reason": "raw_unverified"
+      }
+    },
+    {
+      "q": "how are you",
+      "reply": "[raw 319M] how I've been doing?\nJonze: how do you change the\nSalvation Army to fight the Soviet Union?\nJuly 26, 2019\nDate: Nov. 9, 2019\nDate: Nov. 8",
+      "wall": 5.655506350001815,
+      "voice": {
+        "enabled": true,
+        "mode": "raw",
+        "attempted": true,
+        "used": true,
+        "model": "own-medium-319M-step17681",
+        "verified": false,
+        "generation_seconds": 5.65,
+        "tokens": 54,
+        "input_tokens": 9,
+        "stop": "repetition",
+        "dtype": "bf16",
+        "reason": "raw_unverified"
+      }
+    },
+    {
+      "q": "What is your name?",
+      "reply": "[raw 319M] That is, you have a choice. You do not need to know everything. You can\u2019t be a researcher. It\u2019s the best choice. You do have a choice. You want your friends to be in the same position.\nAnd so, you can\u2019t be a",
+      "wall": 5.329706618998898,
+      "voice": {
+        "enabled": true,
+        "mode": "raw",
+        "attempted": true,
+        "used": true,
+        "model": "own-medium-319M-step17681",
+        "verified": false,
+        "generation_seconds": 5.325,
+        "tokens": 60,
+        "input_tokens": 11,
+        "stop": "max_tokens",
+        "dtype": "bf16",
+        "reason": "raw_unverified"
+      }
+    },
+    {
+      "q": "What color is the sky?",
+      "reply": "[raw 319M] He was a young man; he was a young man; he was an old man, and he",
+      "wall": 2.1274538840007153,
+      "voice": {
+        "enabled": true,
+        "mode": "raw",
+        "attempted": true,
+        "used": true,
+        "model": "own-medium-319M-step17681",
+        "verified": false,
+        "generation_seconds": 2.124,
+        "tokens": 20,
+        "input_tokens": 12,
+        "stop": "repetition",
+        "dtype": "bf16",
+        "reason": "raw_unverified"
+      }
+    },
+    {
+      "q": "whats 2+2",
+      "reply": "[raw 319M] I know that I can't imagine that I can't imagine it.\n- The second part of the text is the \"move\" of a text. It's a kind of text.\n- That's how the second part of the text is the \"move\" of a",
+      "wall": 5.3753667889977805,
+      "voice": {
+        "enabled": true,
+        "mode": "raw",
+        "attempted": true,
+        "used": true,
+        "model": "own-medium-319M-step17681",
+        "verified": false,
+        "generation_seconds": 5.372,
+        "tokens": 60,
+        "input_tokens": 11,
+        "stop": "max_tokens",
+        "dtype": "bf16",
+        "reason": "raw_unverified"
+      }
+    }
+  ],
+  "multi_raw": [
+    {
+      "q": "hi",
+      "reply": "[raw 319M] hi. 8:1, 6:13\nActs to the Pages:\nJapanese (Japanese): a. 6:12, 13:13",
+      "wall": 3.837678498999594,
+      "tokens": 40,
+      "stop": "repetition"
+    },
+    {
+      "q": "how are you",
+      "reply": "[raw 319M] hi? 8:12\nElevated: 12:06, 13:06, 13:16\nThe author has no conflating comments.\nJump to: Japanese (Japanese):\nJapanese (",
+      "wall": 6.962461713999801,
+      "tokens": 56,
+      "stop": "repetition"
+    },
+    {
+      "q": "What is your name?",
+      "reply": "[raw 319M] hi? 7:13, 13:13, 14:16, 15:04, 15:4,\nJapanese (Japanese): the book's title",
+      "wall": 6.2952825450011005,
+      "tokens": 40,
+      "stop": "repetition"
+    }
+  ],
+  "all": [
+    {
+      "q": "whats 3+3",
+      "reply": "6",
+      "wall": 0.054123640002217144,
+      "voice": {
+        "enabled": false,
+        "attempted": false,
+        "used": false,
+        "reason": "off",
+        "model": "own-medium-319M-step17681"
+      },
+      "source": "J5"
+    },
+    {
+      "q": "/raw",
+      "reply": "[raw 319M] Raw base-model mode enabled for this session. Not chat-trained; replies are unverified and may be nonsense. Type /jarvis to return to normal J5.",
+      "wall": 0.0016959070017037448,
+      "voice": {
+        "enabled": true,
+        "mode": "raw",
+        "attempted": false,
+        "used": false,
+        "reason": "session_control",
+        "model": "own-medium-319M-step17681"
+      },
+      "source": "session-control"
+    },
+    {
+      "q": "hi",
+      "reply": "[raw 319M] hi. 8:1, 6:13\nActs to the Pages:\nJapanese (Japanese): a. 6:12, 13:13",
+      "wall": 4.083741236001515,
+      "voice": {
+        "enabled": true,
+        "mode": "raw",
+        "attempted": true,
+        "used": true,
+        "model": "own-medium-319M-step17681",
+        "verified": false,
+        "generation_seconds": 4.07,
+        "tokens": 40,
+        "input_tokens": 7,
+        "stop": "repetition",
+        "dtype": "bf16",
+        "reason": "raw_unverified"
+      },
+      "source": "own-model-raw"
+    },
+    {
+      "q": "/jarvis",
+      "reply": "Own-model voice off. Normal J5 replies restored for this session.",
+      "wall": 0.002088640001602471,
+      "voice": {
+        "enabled": false,
+        "mode": "off",
+        "attempted": false,
+        "used": false,
+        "reason": "session_control",
+        "model": "own-medium-319M-step17681"
+      },
+      "source": "session-control"
+    },
+    {
+      "q": "/raw",
+      "reply": "[raw 319M] Raw base-model mode enabled for this session. Not chat-trained; replies are unverified and may be nonsense. Type /jarvis to return to normal J5.",
+      "wall": 0.001476880999689456,
+      "voice": {
+        "enabled": true,
+        "mode": "raw",
+        "attempted": false,
+        "used": false,
+        "reason": "session_control",
+        "model": "own-medium-319M-step17681"
+      },
+      "source": "session-control"
+    },
+    {
+      "q": "how are you",
+      "reply": "[raw 319M] how I've been doing?\nJonze: how do you change the\nSalvation Army to fight the Soviet Union?\nJuly 26, 2019\nDate: Nov. 9, 2019\nDate: Nov. 8",
+      "wall": 5.655506350001815,
+      "voice": {
+        "enabled": true,
+        "mode": "raw",
+        "attempted": true,
+        "used": true,
+        "model": "own-medium-319M-step17681",
+        "verified": false,
+        "generation_seconds": 5.65,
+        "tokens": 54,
+        "input_tokens": 9,
+        "stop": "repetition",
+        "dtype": "bf16",
+        "reason": "raw_unverified"
+      },
+      "source": "own-model-raw"
+    },
+    {
+      "q": "/jarvis",
+      "reply": "Own-model voice off. Normal J5 replies restored for this session.",
+      "wall": 0.0023529440004494973,
+      "voice": {
+        "enabled": false,
+        "mode": "off",
+        "attempted": false,
+        "used": false,
+        "reason": "session_control",
+        "model": "own-medium-319M-step17681"
+      },
+      "source": "session-control"
+    },
+    {
+      "q": "/raw",
+      "reply": "[raw 319M] Raw base-model mode enabled for this session. Not chat-trained; replies are unverified and may be nonsense. Type /jarvis to return to normal J5.",
+      "wall": 0.0017186030017910525,
+      "voice": {
+        "enabled": true,
+        "mode": "raw",
+        "attempted": false,
+        "used": false,
+        "reason": "session_control",
+        "model": "own-medium-319M-step17681"
+      },
+      "source": "session-control"
+    },
+    {
+      "q": "What is your name?",
+      "reply": "[raw 319M] That is, you have a choice. You do not need to know everything. You can\u2019t be a researcher. It\u2019s the best choice. You do have a choice. You want your friends to be in the same position.\nAnd so, you can\u2019t be a",
+      "wall": 5.329706618998898,
+      "voice": {
+        "enabled": true,
+        "mode": "raw",
+        "attempted": true,
+        "used": true,
+        "model": "own-medium-319M-step17681",
+        "verified": false,
+        "generation_seconds": 5.325,
+        "tokens": 60,
+        "input_tokens": 11,
+        "stop": "max_tokens",
+        "dtype": "bf16",
+        "reason": "raw_unverified"
+      },
+      "source": "own-model-raw"
+    },
+    {
+      "q": "/jarvis",
+      "reply": "Own-model voice off. Normal J5 replies restored for this session.",
+      "wall": 0.0018332629988435656,
+      "voice": {
+        "enabled": false,
+        "mode": "off",
+        "attempted": false,
+        "used": false,
+        "reason": "session_control",
+        "model": "own-medium-319M-step17681"
+      },
+      "source": "session-control"
+    },
+    {
+      "q": "/raw",
+      "reply": "[raw 319M] Raw base-model mode enabled for this session. Not chat-trained; replies are unverified and may be nonsense. Type /jarvis to return to normal J5.",
+      "wall": 0.001425637998181628,
+      "voice": {
+        "enabled": true,
+        "mode": "raw",
+        "attempted": false,
+        "used": false,
+        "reason": "session_control",
+        "model": "own-medium-319M-step17681"
+      },
+      "source": "session-control"
+    },
+    {
+      "q": "What color is the sky?",
+      "reply": "[raw 319M] He was a young man; he was a young man; he was an old man, and he",
+      "wall": 2.1274538840007153,
+      "voice": {
+        "enabled": true,
+        "mode": "raw",
+        "attempted": true,
+        "used": true,
+        "model": "own-medium-319M-step17681",
+        "verified": false,
+        "generation_seconds": 2.124,
+        "tokens": 20,
+        "input_tokens": 12,
+        "stop": "repetition",
+        "dtype": "bf16",
+        "reason": "raw_unverified"
+      },
+      "source": "own-model-raw"
+    },
+    {
+      "q": "/jarvis",
+      "reply": "Own-model voice off. Normal J5 replies restored for this session.",
+      "wall": 0.0023208310012705624,
+      "voice": {
+        "enabled": false,
+        "mode": "off",
+        "attempted": false,
+        "used": false,
+        "reason": "session_control",
+        "model": "own-medium-319M-step17681"
+      },
+      "source": "session-control"
+    },
+    {
+      "q": "/raw",
+      "reply": "[raw 319M] Raw base-model mode enabled for this session. Not chat-trained; replies are unverified and may be nonsense. Type /jarvis to return to normal J5.",
+      "wall": 0.0019052559982810635,
+      "voice": {
+        "enabled": true,
+        "mode": "raw",
+        "attempted": false,
+        "used": false,
+        "reason": "session_control",
+        "model": "own-medium-319M-step17681"
+      },
+      "source": "session-control"
+    },
+    {
+      "q": "whats 2+2",
+      "reply": "[raw 319M] I know that I can't imagine that I can't imagine it.\n- The second part of the text is the \"move\" of a text. It's a kind of text.\n- That's how the second part of the text is the \"move\" of a",
+      "wall": 5.3753667889977805,
+      "voice": {
+        "enabled": true,
+        "mode": "raw",
+        "attempted": true,
+        "used": true,
+        "model": "own-medium-319M-step17681",
+        "verified": false,
+        "generation_seconds": 5.372,
+        "tokens": 60,
+        "input_tokens": 11,
+        "stop": "max_tokens",
+        "dtype": "bf16",
+        "reason": "raw_unverified"
+      },
+      "source": "own-model-raw"
+    },
+    {
+      "q": "/jarvis",
+      "reply": "Own-model voice off. Normal J5 replies restored for this session.",
+      "wall": 0.0019372009992366657,
+      "voice": {
+        "enabled": false,
+        "mode": "off",
+        "attempted": false,
+        "used": false,
+        "reason": "session_control",
+        "model": "own-medium-319M-step17681"
+      },
+      "source": "session-control"
+    },
+    {
+      "q": "/raw",
+      "reply": "[raw 319M] Raw base-model mode enabled for this session. Not chat-trained; replies are unverified and may be nonsense. Type /jarvis to return to normal J5.",
+      "wall": 0.0012948350013175514,
+      "voice": {
+        "enabled": true,
+        "mode": "raw",
+        "attempted": false,
+        "used": false,
+        "reason": "session_control",
+        "model": "own-medium-319M-step17681"
+      },
+      "source": "session-control"
+    },
+    {
+      "q": "hi",
+      "reply": "[raw 319M] hi. 8:1, 6:13\nActs to the Pages:\nJapanese (Japanese): a. 6:12, 13:13",
+      "wall": 3.837678498999594,
+      "voice": {
+        "enabled": true,
+        "mode": "raw",
+        "attempted": true,
+        "used": true,
+        "model": "own-medium-319M-step17681",
+        "verified": false,
+        "generation_seconds": 3.833,
+        "tokens": 40,
+        "input_tokens": 7,
+        "stop": "repetition",
+        "dtype": "bf16",
+        "reason": "raw_unverified"
+      },
+      "source": "own-model-raw"
+    },
+    {
+      "q": "how are you",
+      "reply": "[raw 319M] hi? 8:12\nElevated: 12:06, 13:06, 13:16\nThe author has no conflating comments.\nJump to: Japanese (Japanese):\nJapanese (",
+      "wall": 6.962461713999801,
+      "voice": {
+        "enabled": true,
+        "mode": "raw",
+        "attempted": true,
+        "used": true,
+        "model": "own-medium-319M-step17681",
+        "verified": false,
+        "generation_seconds": 6.958,
+        "tokens": 56,
+        "input_tokens": 56,
+        "stop": "repetition",
+        "dtype": "bf16",
+        "reason": "raw_unverified"
+      },
+      "source": "own-model-raw"
+    },
+    {
+      "q": "What is your name?",
+      "reply": "[raw 319M] hi? 7:13, 13:13, 14:16, 15:04, 15:4,\nJapanese (Japanese): the book's title",
+      "wall": 6.2952825450011005,
+      "voice": {
+        "enabled": true,
+        "mode": "raw",
+        "attempted": true,
+        "used": true,
+        "model": "own-medium-319M-step17681",
+        "verified": false,
+        "generation_seconds": 6.291,
+        "tokens": 40,
+        "input_tokens": 124,
+        "stop": "repetition",
+        "dtype": "bf16",
+        "reason": "raw_unverified"
+      },
+      "source": "own-model-raw"
+    },
+    {
+      "q": "/jarvis",
+      "reply": "Own-model voice off. Normal J5 replies restored for this session.",
+      "wall": 0.0017278779996559024,
+      "voice": {
+        "enabled": false,
+        "mode": "off",
+        "attempted": false,
+        "used": false,
+        "reason": "session_control",
+        "model": "own-medium-319M-step17681"
+      },
+      "source": "session-control"
+    }
+  ]
+}

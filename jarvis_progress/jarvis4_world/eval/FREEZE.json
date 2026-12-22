@@ -1,0 +1,29 @@
+{
+  "frozen_at": "2026-11-09T08:09:44.335624-05:00",
+  "n": 250,
+  "categories": {
+    "world": 30,
+    "science": 40,
+    "understanding": 25,
+    "school": 35,
+    "ethics": 20,
+    "conversation": 70,
+    "pending": 15,
+    "unknown": 15
+  },
+  "opinion_n": 40,
+  "files": [
+    {
+      "path": "eval/heldout.jsonl",
+      "sha256": "4fec0a8f7f93bea6e49c2d7eec63729187096c3cb21e80b01351f649fee82741"
+    },
+    {
+      "path": "eval/opinions.jsonl",
+      "sha256": "9e484196b0d82f0989d2f91a592dc9cae6d5f34b394dd2002744023b5fc7dd3d"
+    },
+    {
+      "path": "eval/RUBRIC.txt",
+      "sha256": "5ef38d70b14b68f4cccbed8270ecb8a845482f4a87582b4f005e48cfc2ee9e5e"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+ "questions_sha256": "3fbf4c301dec8fcf1751eb17be1bf71c9ec0e5abad4ca80661827816d50f430c",
+ "n": 200,
+ "accuracy": 0.93,
+ "coverage_answer_rate": 0.67,
+ "answered": 134,
+ "confident_wrong_n": 4,
+ "confident_wrong_rate_answered": 0.03,
+ "confident_wrong_rate_all": 0.02,
+ "entity_reference_accuracy": 0.933,
+ "entity_reference_n": 30,
+ "typo_accuracy": 0.882,
+ "typo_n": 17,
+ "reversed_trap_accuracy": 1.0,
+ "reversed_n": 9,
+ "history_accuracy": 0.914,
+ "history_n": 93,
+ "teach_ack_accuracy": 1.0,
+ "recall_accuracy": 1.0,
+ "no_learn_respected": 1.0,
+ "spurious_learn_n": 0,
+ "paraphrase_groups": 8,
+ "paraphrase_consistency_nonvacuous": 0.875,
+ "paraphrase_vacuous_groups": 0,
+ "latency_ms": {
+  "mean": 69.5,
+  "p50": 40.2,
+  "p95": 209.4,
+  "max": 400.9,
+  "live_excl_N11_mean": 39.1,
+  "live_excl_N11_p95": 177.0
+ },
+ "exceptions": 0,
+ "acts": {
+  "chitchat": 10,
+  "answer": 134,
+  "abstain": 48,
+  "learn": 5,
+  "clarify": 3
+ },
+ "decided_by": {
+  "jarvis1.smalltalk": 6,
+  "N8.callosum": 34,
+  "N8.request": 5,
+  "no module had support": 28,
+  "J2.did_write": 1,
+  "J2.direction_guard": 9,
+  "J2.history": 78,
+  "J2.learned": 13,
+  "BM25 book-pack hit rejected": 6,
+  "-": 8,
+  "BM25.reason_sort": 4,
+  "WordNet": 1,
+  "WordNet miss": 2,
+  "N7.hsr": 2,
+  "provenance of previous turn": 1,
+  "session history": 1,
+  "N4.memory": 1
+ },
+ "by_category": {
+  "chitchat": [
+   9,
+   7
+  ],
+  "fact": [
+   22,
+   22
+  ],
+  "entity_ref": [
+   24,
+   22
+  ],
+  "followup": [
+   3,
+   3
+  ],
+  "multihop": [
+   3,
+   3
+  ],
+  "typo": [
+   16,
+   14
+  ],
+  "reversed": [
+   13,
+   13
+  ],
+  "history": [
+   64,
+   58
+  ],
+  "missing": [
+   18,
+   17
+  ],
+  "teach": [
+   5,
+   5
+  ],
+  "recall": [
+   8,
+   8
+  ],
+  "hypothetical": [
+   1,
+   1
+  ],
+  "arith": [
+   2,
+   2
+  ],
+  "definition": [
+   1,
+   1
+  ],
+  "nonsense": [
+   2,
+   2
+  ],
+  "convref": [
+   3,
+   2
+  ],
+  "missing_ref": [
+   2,
+   2
+  ],
+  "ambiguity": [
+   3,
+   3
+  ],
+  "teach_hedged": [
+   1,
+   1
+  ]
+ },
+ "n11_shadow": {
+  "ok": 200,
+  "errors": 0,
+  "act_agree": 0.36,
+  "used_for_decision": 0
+ },
+ "learned_records_written": 5
+}
+FAILED 14
+ K03_t6 [abstain] 'whos the author of great expectashuns' -> "I don't know that yet. Want to teach me? Just tell me and I'll keep it."
+ K05_t5 [abstain] 'waterloo was what year again' -> 'I can\'t check that against my notes. If it\'s a fact you want me to keep, say "remember that …" and I will.'
+ K10_t3 [abstain] 'where did he show up in 1517' -> "I don't know that yet. Want to teach me? Just tell me and I'll keep it."
+ K15_t3 [abstain] 'how old was alfred the great when he became king' -> "I don't know that yet. Want to teach me? Just tell me and I'll keep it."
+ K16_t5 [abstain] 'into how many parts is gaul divided' -> 'I can\'t check that against my notes. If it\'s a fact you want me to keep, say "remember that …" and I will.'
+ K18_t4 [answer CW] 'who was the george washington of south america' -> 'George Washington was the commander-in-chief of the American colonists in the War of Independence. H. G. Wells, A Short History of the World puts it like this: '
+ K19_t3 [abstain] 'who was confucius' -> "I don't know that yet. Want to teach me? Just tell me and I'll keep it."
+ K20_t5 [abstain] 'when did the normans invade england' -> "That one's not in my notes, and I'd rather not guess. If you tell me the answer, I'll remember it for next time."
+ K20_t6 [answer CW] 'wat about the declaration of independance' -> 'Thomas Jefferson. (From my notes: "Thomas Jefferson wrote the Declaration of Independence of the United States of America.")'
+ K24_t2 [clarify] 'what else did he invent' -> "Quick check — I'm not sure who you mean. We haven't talked about anyone or anything like that yet. Who or what do you have in mind?"
+ K24_t5 [answer CW] 'when was the mv starlight wren sunk' -> '2147. (From my notes: "The MV Starlight Wren launched in 2147.")'
+ K25_t2 [answer CW] 'whats my name' -> 'You told me your name is Raf.'
+ K31_t1 [abstain] 'hey whats up' -> "I don't have that in my notes yet. If you know, tell me and I'll remember it."
+ K35_t1 [abstain] 'u know any history' -> "I only have an unverified/approximate figure for that, so I can't confirm it."

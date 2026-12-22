@@ -1,0 +1,9 @@
+DISTILL-1 CPU smoke (local fixture, nice 10, 2 threads) 2026-11-13T10:50:56.173013-05:00 -> 2026-11-13T10:52:37.377463-05:00 (101s)
+PREREG 8ae6de9b78474890d2815ee4a444fe9f7646d5d5954a633f439f4c4cea2643cb  AMENDMENT_01 168c656e9b67d0d24c471ea121380937eb0421a1b1e3f9c0be846f772093a643  voice_items 9e3d51d83e0a0b41b0337f666c1d077f2fd396d34b461aa5ef5404754b2677f9
+PASS all input hashes / manifests / license+human-target audit (28038 round-2 targets), voice items not in training questions
+PASS teacher = SFT-800 + SFT3 LoRA step 915 unmerged; train mix 37348 (round-1 replay 12977)
+PASS merged 24-layer identity student == unmerged teacher (max |dlogit| 1.62e-05 < 1e-3)
+PASS D8 = 117,647,360 params, D4 = 67,278,848 params, lm_head tied
+PASS KL(assist)/KL(prompt)/CE finite; 2 CPU steps each; checkpoint save -> reload -> final metrics -> eligibility -> voice generations
+EXPECTED untrained 2-step students are INELIGIBLE (E1-E3 false), smoke artifacts discarded; scorer runs on generations
+ALL SMOKE CHECKS PASSED

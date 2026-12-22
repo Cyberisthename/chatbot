@@ -1,0 +1,56 @@
+{
+  "model": "own-medium-319M-step14681",
+  "checkpoint": "/workspace/jarvis/checkpoints/medium_v3/step_14681/step_14681.pt",
+  "turns": [
+    {
+      "text": "I had just got this news. You have a PDF to know about it. What's up on the world? I can't get a site for that. I have a PDF in my account.\nJustice: I'll have a TV show.",
+      "tokens": 60,
+      "input_tokens": 7,
+      "seconds": 5.6154725900014455,
+      "stop": "max_tokens",
+      "seed": 3864591794,
+      "q": "hi",
+      "prompt": "User: hi\nJARVIS:"
+    },
+    {
+      "text": "You must be\nJustice: You have\nJustice: You must be",
+      "tokens": 16,
+      "input_tokens": 9,
+      "seconds": 1.6422189520017128,
+      "stop": "repetition",
+      "seed": 3295455522,
+      "q": "how are you",
+      "prompt": "User: how are you\nJARVIS:"
+    },
+    {
+      "text": "That is, your name is your name. We have a common name for this term. We can use a name that will be used as the exact same thing as what's your name. For example, you may have a family member named Joseonur, a descendant of Joseon",
+      "tokens": 60,
+      "input_tokens": 11,
+      "seconds": 5.559823449999385,
+      "stop": "max_tokens",
+      "seed": 2076161754,
+      "q": "What is your name?",
+      "prompt": "User: What is your name?\nJARVIS:"
+    },
+    {
+      "text": "And if you\u2019re not using it, the sky has a different color. That\u2019s because the color is the same color, and vice versa.\nJupiter: And what color are your senses? How are your senses?\nJupiter: Do you see that the sky has the",
+      "tokens": 60,
+      "input_tokens": 12,
+      "seconds": 6.237129486999038,
+      "stop": "max_tokens",
+      "seed": 1968137398,
+      "q": "What color is the sky?",
+      "prompt": "User: What color is the sky?\nJARVIS:"
+    },
+    {
+      "text": "That\u2019s a big question, a question that I\u2019m trying to answer.\nJacques: And the question is\u2026\nJustice: That\u2019s a big question.\nJustice: The first question that I\u2019m on is that.",
+      "tokens": 53,
+      "input_tokens": 11,
+      "seconds": 5.636030435998691,
+      "stop": "repetition",
+      "seed": 1216930747,
+      "q": "whats 2+2",
+      "prompt": "User: whats 2+2\nJARVIS:"
+    }
+  ]
+}

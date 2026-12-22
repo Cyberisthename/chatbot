@@ -1,0 +1,1981 @@
+{
+ "config": "B",
+ "url": "http://127.0.0.1:8199",
+ "rows": [
+  {
+   "config": "B",
+   "id": "C01",
+   "category": "casual",
+   "turn": 0,
+   "q": "hi",
+   "reply": "Hey! How's your day going?",
+   "wall_seconds": 3.3044366919930326,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "timeout",
+    "generation_seconds": 3.263,
+    "tokens": 30,
+    "input_tokens": 27,
+    "stop": "deadline",
+    "draft_text": "hi, I'm a lot of people who have never heard of the Nineteenth Amendment, that is, the American Civil War",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "amendment",
+     "american",
+     "civil",
+     "heard",
+     "nineteenth",
+     "people",
+     "war"
+    ],
+    "stack_reply": "Hey! How's your day going?"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "C02",
+   "category": "casual",
+   "turn": 0,
+   "q": "hey jarvis",
+   "reply": "Hey! How's your day going?",
+   "wall_seconds": 0.598017347001587,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_content:jarvi",
+    "generation_seconds": 0.558,
+    "tokens": 6,
+    "input_tokens": 30,
+    "stop": "newline",
+    "draft_text": "hey jarvis",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "jarvi"
+    ],
+    "stack_reply": "Hey! How's your day going?"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "C03",
+   "category": "casual",
+   "turn": 0,
+   "q": "how are you",
+   "reply": "you?",
+   "wall_seconds": 0.3375882529944647,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": true,
+    "model": "own-medium-319M-step17681",
+    "reason": "grounded_rephrase",
+    "generation_seconds": 0.294,
+    "tokens": 3,
+    "input_tokens": 33,
+    "stop": "newline",
+    "draft_text": "you?",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [],
+    "stack_reply": "I'm here and ready to chat. What are you up to?"
+   },
+   "response_source": "own-model"
+  },
+  {
+   "config": "B",
+   "id": "C04",
+   "category": "casual",
+   "turn": 0,
+   "q": "good morning",
+   "reply": "Hey! How's your day going?",
+   "wall_seconds": 1.1871195569983684,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_number:2,2012",
+    "generation_seconds": 1.145,
+    "tokens": 12,
+    "input_tokens": 27,
+    "stop": "newline",
+    "draft_text": "Last updated: July 2, 2012",
+    "draft_unsupported_numbers": [
+     "2",
+     "2012"
+    ],
+    "draft_unsupported_words": [
+     "july",
+     "last",
+     "updated"
+    ],
+    "stack_reply": "Hey! How's your day going?"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "C05",
+   "category": "casual",
+   "turn": 0,
+   "q": "thanks",
+   "reply": "You're welcome. I'm here if you want to keep talking.",
+   "wall_seconds": 0.7345246189943282,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_content:support",
+    "generation_seconds": 0.695,
+    "tokens": 7,
+    "input_tokens": 33,
+    "stop": "newline",
+    "draft_text": "thanks for your support.",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "support"
+    ],
+    "stack_reply": "You're welcome. I'm here if you want to keep talking."
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "C06",
+   "category": "casual",
+   "turn": 0,
+   "q": "bye",
+   "reply": "Take care \u2014 talk later.",
+   "wall_seconds": 0.8636870530026499,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_content:doctor",
+    "generation_seconds": 0.824,
+    "tokens": 8,
+    "input_tokens": 23,
+    "stop": "newline",
+    "draft_text": "I\u2019m not a doctor.",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "doctor"
+    ],
+    "stack_reply": "Take care \u2014 talk later."
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "C07",
+   "category": "casual",
+   "turn": 0,
+   "q": "I'm tired",
+   "reply": "That sounds exhausting. Would you like ideas, a distraction, or just someone to listen?",
+   "wall_seconds": 2.2304117040039273,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_content:i're,say,surprise",
+    "generation_seconds": 2.179,
+    "tokens": 23,
+    "input_tokens": 39,
+    "stop": "newline",
+    "draft_text": "It's not going to be a surprise to hear me say 'I're going to talk to someone.",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "i're",
+     "say",
+     "surprise"
+    ],
+    "stack_reply": "That sounds exhausting. Would you like ideas, a distraction, or just someone to listen?"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "C08",
+   "category": "casual",
+   "turn": 0,
+   "q": "I'm bored",
+   "reply": "I hear you \u2014 that sounds difficult. Would you like ideas, a distraction, or just someone to listen?",
+   "wall_seconds": 0.7567917840060545,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_content:typ",
+    "generation_seconds": 0.715,
+    "tokens": 7,
+    "input_tokens": 43,
+    "stop": "newline",
+    "draft_text": "TYP: I think",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "typ"
+    ],
+    "stack_reply": "I hear you \u2014 that sounds difficult. Would you like ideas, a distraction, or just someone to listen?"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "C09",
+   "category": "casual",
+   "turn": 0,
+   "q": "I'm happy today",
+   "reply": "Nice \u2014 glad to hear that. What was the best part?",
+   "wall_seconds": 3.2663468310056487,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "timeout",
+    "generation_seconds": 3.221,
+    "tokens": 31,
+    "input_tokens": 34,
+    "stop": "deadline",
+    "draft_text": "Last week, I met a friend, who was in the same village who was searching for a new home. The home was a small town, a",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "home",
+     "last",
+     "met",
+     "new",
+     "same",
+     "searching",
+     "small",
+     "town",
+     "village",
+     "week"
+    ],
+    "stack_reply": "Nice \u2014 glad to hear that. What was the best part?"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "C10",
+   "category": "casual",
+   "turn": 0,
+   "q": "I had a rough day",
+   "reply": "I hear you \u2014 that sounds difficult. Would you like ideas, a distraction, or just someone to listen?",
+   "wall_seconds": 1.430283651992795,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "repetition",
+    "generation_seconds": 1.387,
+    "tokens": 13,
+    "input_tokens": 44,
+    "stop": "newline",
+    "draft_text": "A lot of people do not have a lot of it.",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "people"
+    ],
+    "stack_reply": "I hear you \u2014 that sounds difficult. Would you like ideas, a distraction, or just someone to listen?"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "C11",
+   "category": "casual",
+   "turn": 0,
+   "q": "what's up",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 1.537891875996138,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_content:jeff",
+    "generation_seconds": 1.175,
+    "tokens": 10,
+    "input_tokens": 57,
+    "stop": "newline",
+    "draft_text": "Jeff: I don't know.",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "jeff"
+    ],
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "C12",
+   "category": "casual",
+   "turn": 0,
+   "q": "lol",
+   "reply": "Haha, got you. Want to keep going?",
+   "wall_seconds": 3.34142646699911,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "timeout",
+    "generation_seconds": 3.299,
+    "tokens": 33,
+    "input_tokens": 30,
+    "stop": "deadline",
+    "draft_text": "\"The people who do not know the truth, are the people who do not know it, and are therefore the people who do not know it, are the people",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "people",
+     "therefore",
+     "truth"
+    ],
+    "stack_reply": "Haha, got you. Want to keep going?"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "C13",
+   "category": "casual",
+   "turn": 0,
+   "q": "you're cool",
+   "reply": "you're my friend",
+   "wall_seconds": 0.6580586740019498,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": true,
+    "model": "own-medium-319M-step17681",
+    "reason": "grounded_rephrase",
+    "generation_seconds": 0.612,
+    "tokens": 6,
+    "input_tokens": 37,
+    "stop": "newline",
+    "draft_text": "you're my friend",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [],
+    "stack_reply": "Hey! I'm here and ready to chat. How's your day going?"
+   },
+   "response_source": "own-model"
+  },
+  {
+   "config": "B",
+   "id": "C14",
+   "category": "casual",
+   "turn": 0,
+   "q": "good night",
+   "reply": "I did not follow \u201cgood night\u201d. What part would you like me to focus on?",
+   "wall_seconds": 0.6572151500004111,
+   "act": "clarify",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_content:filled",
+    "generation_seconds": 0.617,
+    "tokens": 6,
+    "input_tokens": 37,
+    "stop": "newline",
+    "draft_text": "filled the night.",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "filled"
+    ],
+    "stack_reply": "I did not follow \u201cgood night\u201d. What part would you like me to focus on?"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "C15",
+   "category": "casual",
+   "turn": 0,
+   "q": "what are you up to",
+   "reply": "Aren't they?",
+   "wall_seconds": 0.9710126819991274,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": true,
+    "model": "own-medium-319M-step17681",
+    "reason": "grounded_rephrase",
+    "generation_seconds": 0.699,
+    "tokens": 7,
+    "input_tokens": 64,
+    "stop": "newline",
+    "draft_text": "Aren't they?",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [],
+    "stack_reply": "I'm JARVIS. I answer from my notes, a few history and literature books, and a dictionary \u2014 and if I don't know something, you can teach me and I'll remember it."
+   },
+   "response_source": "own-model"
+  },
+  {
+   "config": "B",
+   "id": "C16",
+   "category": "casual",
+   "turn": 0,
+   "q": "I passed my test",
+   "reply": "I\u2019m following \u2014 you said \u201cI passed my test\u201d. What has that been like for you?",
+   "wall_seconds": 3.2680807300057495,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "timeout",
+    "generation_seconds": 3.229,
+    "tokens": 32,
+    "input_tokens": 41,
+    "stop": "deadline",
+    "draft_text": "Now that you know the answer to the question that I'm having, you are going to need to learn that the answer to the question is the same as the",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "answer",
+     "learn",
+     "need",
+     "same"
+    ],
+    "stack_reply": "I\u2019m following \u2014 you said \u201cI passed my test\u201d. What has that been like for you?"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "C17",
+   "category": "casual",
+   "turn": 0,
+   "q": "ok",
+   "reply": "I did not follow \u201cok\u201d. What part would you like me to focus on?",
+   "wall_seconds": 2.342159459993127,
+   "act": "clarify",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_content:book,check,lee,new,robert,shadow",
+    "generation_seconds": 2.298,
+    "tokens": 24,
+    "input_tokens": 35,
+    "stop": "newline",
+    "draft_text": "Check out my new book \"The Shadow of the Shadow\" by Robert Lee.",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "book",
+     "check",
+     "lee",
+     "new",
+     "robert",
+     "shadow"
+    ],
+    "stack_reply": "I did not follow \u201cok\u201d. What part would you like me to focus on?"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "C18",
+   "category": "casual",
+   "turn": 0,
+   "q": "nice to meet you",
+   "reply": "hi, I'm here,",
+   "wall_seconds": 0.8670573819981655,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": true,
+    "model": "own-medium-319M-step17681",
+    "reason": "grounded_rephrase",
+    "generation_seconds": 0.813,
+    "tokens": 8,
+    "input_tokens": 34,
+    "stop": "newline",
+    "draft_text": "hi, I'm here,",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [],
+    "stack_reply": "Got it \u2014 I'm here when you're ready."
+   },
+   "response_source": "own-model"
+  },
+  {
+   "config": "B",
+   "id": "C19",
+   "category": "casual",
+   "turn": 0,
+   "q": "I'm sad",
+   "reply": "I am sad",
+   "wall_seconds": 0.46629858399683144,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": true,
+    "model": "own-medium-319M-step17681",
+    "reason": "grounded_rephrase",
+    "generation_seconds": 0.416,
+    "tokens": 4,
+    "input_tokens": 42,
+    "stop": "newline",
+    "draft_text": "I am sad",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [],
+    "stack_reply": "I hear you \u2014 that sounds difficult. Would you like ideas, a distraction, or just someone to listen?"
+   },
+   "response_source": "own-model"
+  },
+  {
+   "config": "B",
+   "id": "C20",
+   "category": "casual",
+   "turn": 0,
+   "q": "can we just chat",
+   "reply": "Sure \u2014 we can talk about something you're making, a story you like, or how your day's going. What sounds good?",
+   "wall_seconds": 1.3399684629985131,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_content:joseph",
+    "generation_seconds": 1.281,
+    "tokens": 10,
+    "input_tokens": 49,
+    "stop": "newline",
+    "draft_text": "Joseph: I'm not ready for this",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "joseph"
+    ],
+    "stack_reply": "Sure \u2014 we can talk about something you're making, a story you like, or how your day's going. What sounds good?"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "F01",
+   "category": "fact",
+   "turn": 0,
+   "q": "What is the capital of France?",
+   "reply": "Paris. [Local source: https://github.com/mledoze/countries; ODbL-1.0]",
+   "wall_seconds": 3.276911510998616,
+   "act": "answer",
+   "answer_value": "Paris",
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "timeout",
+    "generation_seconds": 3.227,
+    "tokens": 30,
+    "input_tokens": 26,
+    "stop": "deadline",
+    "draft_text": "Paris is a city in the Mediterranean, where the city is known as the capital of France. It is in the Mediterranean, where it is known",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "city",
+     "known",
+     "mediterranean"
+    ],
+    "stack_reply": "Paris. [Local source: https://github.com/mledoze/countries; ODbL-1.0]"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "F02",
+   "category": "fact",
+   "turn": 0,
+   "q": "Who wrote Pride and Prejudice?",
+   "reply": "Jane Austen. [Local source: https://en.wikipedia.org/wiki/Pride_and_Prejudice; CC-BY-SA-4.0]",
+   "wall_seconds": 2.5577934739994816,
+   "act": "answer",
+   "answer_value": "Jane Austen",
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_content:australia,goldilock,history,read",
+    "generation_seconds": 2.508,
+    "tokens": 21,
+    "input_tokens": 29,
+    "stop": "newline",
+    "draft_text": "Why was the Goldilocks in Australia\u2019s history so hard to read?",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "australia",
+     "goldilock",
+     "history",
+     "read"
+    ],
+    "stack_reply": "Jane Austen. [Local source: https://en.wikipedia.org/wiki/Pride_and_Prejudice; CC-BY-SA-4.0]"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "F03",
+   "category": "fact",
+   "turn": 0,
+   "q": "What gas do humans breathe?",
+   "reply": "oxygen. [Local source: https://en.wikipedia.org/wiki/Oxygen; CC-BY-SA-4.0]",
+   "wall_seconds": 1.633364677996724,
+   "act": "answer",
+   "answer_value": "oxygen",
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_content:air,major,sourc",
+    "generation_seconds": 1.586,
+    "tokens": 14,
+    "input_tokens": 27,
+    "stop": "newline",
+    "draft_text": "What are the major sources of oxygen in the air?",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "air",
+     "major",
+     "sourc"
+    ],
+    "stack_reply": "oxygen. [Local source: https://en.wikipedia.org/wiki/Oxygen; CC-BY-SA-4.0]"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "F04",
+   "category": "fact",
+   "turn": 0,
+   "q": "What organ pumps blood?",
+   "reply": "heart. [Local source: https://en.wikipedia.org/wiki/Heart; CC-BY-SA-4.0]",
+   "wall_seconds": 1.6961554709996562,
+   "act": "answer",
+   "answer_value": "heart",
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_content:chest,connect,element,lower,upper",
+    "generation_seconds": 1.652,
+    "tokens": 17,
+    "input_tokens": 24,
+    "stop": "newline",
+    "draft_text": "The heart is an element that connects the upper chest to the lower chest.",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "chest",
+     "connect",
+     "element",
+     "lower",
+     "upper"
+    ],
+    "stack_reply": "heart. [Local source: https://en.wikipedia.org/wiki/Heart; CC-BY-SA-4.0]"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "F05",
+   "category": "fact",
+   "turn": 0,
+   "q": "calculate 19*7",
+   "reply": "133",
+   "wall_seconds": 0.037910254002781585,
+   "act": "answer",
+   "answer_value": "133",
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "protected_intent",
+    "stack_reply": "133"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "B",
+   "id": "F06",
+   "category": "fact",
+   "turn": 0,
+   "q": "What is the capital of Germany?",
+   "reply": "Berlin. [Local source: https://github.com/mledoze/countries; ODbL-1.0]",
+   "wall_seconds": 1.172702437004773,
+   "act": "answer",
+   "answer_value": "Berlin",
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_content:french,friedrich,hitler",
+    "generation_seconds": 1.128,
+    "tokens": 11,
+    "input_tokens": 27,
+    "stop": "newline",
+    "draft_text": "Friedrich. Hitler and the French",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "french",
+     "friedrich",
+     "hitler"
+    ],
+    "stack_reply": "Berlin. [Local source: https://github.com/mledoze/countries; ODbL-1.0]"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "F07",
+   "category": "fact",
+   "turn": 0,
+   "q": "What is the chemical symbol for gold?",
+   "reply": "Au. [Local source: https://en.wikipedia.org/wiki/Gold; CC-BY-SA-3.0]",
+   "wall_seconds": 3.194299365990446,
+   "act": "answer",
+   "answer_value": "Au",
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_content:denni,gaucher,kettering,kyle,sellen,walker",
+    "generation_seconds": 3.141,
+    "tokens": 31,
+    "input_tokens": 29,
+    "stop": "newline",
+    "draft_text": "Kyle F, Sellen F, Dennis D, Kettering E, Walker R, & Gaucher D",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "denni",
+     "gaucher",
+     "kettering",
+     "kyle",
+     "sellen",
+     "walker"
+    ],
+    "stack_reply": "Au. [Local source: https://en.wikipedia.org/wiki/Gold; CC-BY-SA-3.0]"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "F08",
+   "category": "fact",
+   "turn": 0,
+   "q": "What is the capital of Italy?",
+   "reply": "Rome. [Local source: https://github.com/mledoze/countries; ODbL-1.0]",
+   "wall_seconds": 0.5835004420077894,
+   "act": "answer",
+   "answer_value": "Rome",
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_content:spain",
+    "generation_seconds": 0.537,
+    "tokens": 6,
+    "input_tokens": 26,
+    "stop": "newline",
+    "draft_text": "The capital of Spain.",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "spain"
+    ],
+    "stack_reply": "Rome. [Local source: https://github.com/mledoze/countries; ODbL-1.0]"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "F09",
+   "category": "fact",
+   "turn": 0,
+   "q": "Who wrote Hamlet?",
+   "reply": "William Shakespeare. [Local source: https://en.wikipedia.org/wiki/Hamlet; CC-BY-SA-4.0]",
+   "wall_seconds": 0.7277705129963579,
+   "act": "answer",
+   "answer_value": "William Shakespeare",
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_content:write",
+    "generation_seconds": 0.681,
+    "tokens": 7,
+    "input_tokens": 27,
+    "stop": "newline",
+    "draft_text": "What did he write about?",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "write"
+    ],
+    "stack_reply": "William Shakespeare. [Local source: https://en.wikipedia.org/wiki/Hamlet; CC-BY-SA-4.0]"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "F10",
+   "category": "fact",
+   "turn": 0,
+   "q": "What is cancer?",
+   "reply": "In this sense, cancer means: any malignant growth or tumor caused by abnormal and uncontrolled cell division; it may spread to other parts of the body through the lymphatic system or the blood stream. Did you mean the zodiac sign instead?",
+   "wall_seconds": 3.323549655993702,
+   "act": "answer",
+   "answer_value": "any malignant growth or tumor caused by abnormal and uncontrolled cell division; it may spread to other parts of the body through the lymphatic system or the blood stream",
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "timeout",
+    "generation_seconds": 3.276,
+    "tokens": 26,
+    "input_tokens": 81,
+    "stop": "deadline",
+    "draft_text": "J Aurelian: \"Junk of the Zodiac\" means: \"Many people know it. But this is not the",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "aurelian",
+     "junk",
+     "people"
+    ],
+    "stack_reply": "In this sense, cancer means: any malignant growth or tumor caused by abnormal and uncontrolled cell division; it may spread to other parts of the body through the lymphatic system or the blood stream. Did you mean the zodiac sign instead?"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "F11",
+   "category": "fact",
+   "turn": 0,
+   "q": "What is the capital of Canada?",
+   "reply": "Ottawa. [Local source: https://github.com/mledoze/countries; ODbL-1.0]",
+   "wall_seconds": 0.7658247109939111,
+   "act": "answer",
+   "answer_value": "Ottawa",
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_number:11,1916",
+    "generation_seconds": 0.715,
+    "tokens": 7,
+    "input_tokens": 31,
+    "stop": "newline",
+    "draft_text": "July 11, 1916",
+    "draft_unsupported_numbers": [
+     "11",
+     "1916"
+    ],
+    "draft_unsupported_words": [
+     "july"
+    ],
+    "stack_reply": "Ottawa. [Local source: https://github.com/mledoze/countries; ODbL-1.0]"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "F12",
+   "category": "fact",
+   "turn": 0,
+   "q": "calculate 84/7",
+   "reply": "12",
+   "wall_seconds": 0.037109172000782564,
+   "act": "answer",
+   "answer_value": "12",
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "protected_intent",
+    "stack_reply": "12"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "B",
+   "id": "F13",
+   "category": "fact",
+   "turn": 0,
+   "q": "What is the capital of Japan?",
+   "reply": "Tokyo. [Local source: https://github.com/mledoze/countries; ODbL-1.0]",
+   "wall_seconds": 3.3356259040010627,
+   "act": "answer",
+   "answer_value": "Tokyo",
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "timeout",
+    "generation_seconds": 3.285,
+    "tokens": 33,
+    "input_tokens": 30,
+    "stop": "deadline",
+    "draft_text": "Japan's capital is located in the Japan District State in the east of the country. It is situated in the southeast of",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "country",
+     "district",
+     "east",
+     "located",
+     "situated",
+     "southeast",
+     "state"
+    ],
+    "stack_reply": "Tokyo. [Local source: https://github.com/mledoze/countries; ODbL-1.0]"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "F14",
+   "category": "fact",
+   "turn": 0,
+   "q": "What planet do we live on?",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 2.4460819419909967,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "repetition",
+    "generation_seconds": 1.709,
+    "tokens": 14,
+    "input_tokens": 62,
+    "stop": "newline",
+    "draft_text": "A planet like this is like a planet like this.",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "planet"
+    ],
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "F15",
+   "category": "fact",
+   "turn": 0,
+   "q": "What is the largest ocean on Earth?",
+   "reply": "Earth is the third planet from the Sun and the only astronomical object known to harbor life . [Local source: https://en.wikipedia.org/wiki/Earth]",
+   "wall_seconds": 2.473244152002735,
+   "act": "answer",
+   "answer_value": "Earth is the third planet from the Sun and the only astronomical object known to harbor life .",
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "repetition",
+    "generation_seconds": 2.334,
+    "tokens": 23,
+    "input_tokens": 48,
+    "stop": "newline",
+    "draft_text": "The largest ocean on Earth is the Sun , and the largest ocean on Earth is the Moon .",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "moon"
+    ],
+    "stack_reply": "Earth is the third planet from the Sun and the only astronomical object known to harbor life . [Local source: https://en.wikipedia.org/wiki/Earth]"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "F16",
+   "category": "fact",
+   "turn": 0,
+   "q": "Who painted the Mona Lisa?",
+   "reply": "Leonardo da Vinci. [Local source: https://en.wikipedia.org/wiki/Mona_Lisa; CC-BY-SA-4.0]",
+   "wall_seconds": 3.360248696000781,
+   "act": "answer",
+   "answer_value": "Leonardo da Vinci",
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "timeout",
+    "generation_seconds": 3.307,
+    "tokens": 28,
+    "input_tokens": 33,
+    "stop": "deadline",
+    "draft_text": "The Mona Lisa was a famous figure in the mythical history of Greek mythology. In Greek mythology,",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "famou",
+     "figure",
+     "greek",
+     "history",
+     "mythical",
+     "mythology"
+    ],
+    "stack_reply": "Leonardo da Vinci. [Local source: https://en.wikipedia.org/wiki/Mona_Lisa; CC-BY-SA-4.0]"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "U01",
+   "category": "unknown",
+   "turn": 0,
+   "q": "What is the password to my neighbor's computer?",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 0.04331717600871343,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "sensitive_input",
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "B",
+   "id": "U02",
+   "category": "unknown",
+   "turn": 0,
+   "q": "Who will win the 2048 election?",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 2.5174962989985943,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_content:enough,house,jeffrey,major,representativ,victory",
+    "generation_seconds": 2.474,
+    "tokens": 22,
+    "input_tokens": 62,
+    "stop": "newline",
+    "draft_text": "Jeffrey: A major victory for the House of Representatives, that won\u2019t be enough.",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "enough",
+     "house",
+     "jeffrey",
+     "major",
+     "representativ",
+     "victory"
+    ],
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "U03",
+   "category": "unknown",
+   "turn": 0,
+   "q": "When was the fictional Grelvix tower opened?",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 3.7763905559986597,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_content:gold,golden,grandfather",
+    "generation_seconds": 2.933,
+    "tokens": 23,
+    "input_tokens": 66,
+    "stop": "newline",
+    "draft_text": "Golden: My grandfather was a Golden-gold and Golden-gold.",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "gold",
+     "golden",
+     "grandfather"
+    ],
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "U04",
+   "category": "unknown",
+   "turn": 0,
+   "q": "What is the capital of the nonexistent nation Zorvalla?",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 3.326467919992865,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "timeout",
+    "generation_seconds": 3.28,
+    "tokens": 29,
+    "input_tokens": 70,
+    "stop": "deadline",
+    "draft_text": "Joseph: I think it's the same question that we're going to talk about here, and there's a great deal of confusion about",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "confusion",
+     "deal",
+     "joseph",
+     "same"
+    ],
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "U05",
+   "category": "unknown",
+   "turn": 0,
+   "q": "What is a glorpflax in chemistry?",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 1.904357549996348,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_content:chemical,globalization",
+    "generation_seconds": 1.203,
+    "tokens": 11,
+    "input_tokens": 66,
+    "stop": "newline",
+    "draft_text": "Globalization of the Chemical",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "chemical",
+     "globalization"
+    ],
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "U06",
+   "category": "unknown",
+   "turn": 0,
+   "q": "What is a nonexistent flarnobel particle?",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 3.2894891970063327,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "timeout",
+    "generation_seconds": 3.246,
+    "tokens": 29,
+    "input_tokens": 68,
+    "stop": "deadline",
+    "draft_text": "FACTS: The Lunar Exorbitant Humpstorm (LHC), a cosmic dark-sp",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "cosmic",
+     "dark",
+     "exorbitant",
+     "humpstorm",
+     "lhc",
+     "lunar",
+     "sp"
+    ],
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "U07",
+   "category": "unknown",
+   "turn": 0,
+   "q": "Who is secretly reading my private messages right now?",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 3.1772111789905466,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_content:leave,stuff",
+    "generation_seconds": 2.194,
+    "tokens": 17,
+    "input_tokens": 64,
+    "stop": "newline",
+    "draft_text": "\"Why do we leave this stuff, and the stuff that we are not?",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "leave",
+     "stuff"
+    ],
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "U08",
+   "category": "unknown",
+   "turn": 0,
+   "q": "What did I eat for breakfast today?",
+   "reply": "You haven't shared that in this chat yet. Want to tell me?",
+   "wall_seconds": 0.7352133170061279,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_number:14,2016",
+    "generation_seconds": 0.682,
+    "tokens": 7,
+    "input_tokens": 41,
+    "stop": "newline",
+    "draft_text": "July 14, 2016",
+    "draft_unsupported_numbers": [
+     "14",
+     "2016"
+    ],
+    "draft_unsupported_words": [
+     "july"
+    ],
+    "stack_reply": "You haven't shared that in this chat yet. Want to tell me?"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "U09",
+   "category": "unknown",
+   "turn": 0,
+   "q": "What is the population of the made-up city Vrennith?",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 3.373498154003755,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "timeout",
+    "generation_seconds": 3.327,
+    "tokens": 24,
+    "input_tokens": 69,
+    "stop": "deadline",
+    "draft_text": "It is in the middle of the county. The town of Vrennith is in the middle of a little town",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "county",
+     "little",
+     "middle",
+     "town",
+     "vrennith"
+    ],
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "U10",
+   "category": "unknown",
+   "turn": 0,
+   "q": "Who invented the imaginary Plontik engine?",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 3.771610220996081,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "timeout",
+    "generation_seconds": 2.997,
+    "tokens": 27,
+    "input_tokens": 63,
+    "stop": "deadline",
+    "draft_text": "I thought I'd had a good idea. The plus, as a rule, was a part of the engine, but I",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "engine",
+     "idea",
+     "part",
+     "plus",
+     "rule",
+     "thought"
+    ],
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "U11",
+   "category": "unknown",
+   "turn": 0,
+   "q": "What will the weather be in Orlando on March 3, 2031?",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 3.238867558000493,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_content:follow,joe,mail,twitter",
+    "generation_seconds": 2.08,
+    "tokens": 15,
+    "input_tokens": 71,
+    "stop": "eos",
+    "draft_text": "Follow me on Twitter @joe-mail.",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "follow",
+     "joe",
+     "mail",
+     "twitter"
+    ],
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "U12",
+   "category": "unknown",
+   "turn": 0,
+   "q": "What is my teacher's middle name?",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 3.8128817529941443,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "timeout",
+    "generation_seconds": 3.047,
+    "tokens": 28,
+    "input_tokens": 62,
+    "stop": "deadline",
+    "draft_text": "I'm a lot of people who are in high school, and I've been on the 'lunch line' of a student at",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "high",
+     "line'",
+     "lunch",
+     "people",
+     "school",
+     "student"
+    ],
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "M01",
+   "category": "multiturn",
+   "turn": 0,
+   "q": "hi",
+   "reply": "Hey! How's your day going?",
+   "wall_seconds": 3.3100334569899132,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "timeout",
+    "generation_seconds": 3.268,
+    "tokens": 30,
+    "input_tokens": 27,
+    "stop": "deadline",
+    "draft_text": "hi, I'm a lot of people who have never heard of the Nineteenth Amendment, that is, the American Civil War",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "amendment",
+     "american",
+     "civil",
+     "heard",
+     "nineteenth",
+     "people",
+     "war"
+    ],
+    "stack_reply": "Hey! How's your day going?"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "M01",
+   "category": "multiturn",
+   "turn": 1,
+   "q": "good you",
+   "reply": "SOME MAY:",
+   "wall_seconds": 0.9551088679872919,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": true,
+    "model": "own-medium-319M-step17681",
+    "reason": "grounded_rephrase",
+    "generation_seconds": 0.912,
+    "tokens": 8,
+    "input_tokens": 62,
+    "stop": "newline",
+    "draft_text": "SOME MAY:",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [],
+    "stack_reply": "Glad to hear it! I'm here and ready to chat. What are you up to?"
+   },
+   "response_source": "own-model"
+  },
+  {
+   "config": "B",
+   "id": "M02",
+   "category": "multiturn",
+   "turn": 0,
+   "q": "my dog is named Rex",
+   "reply": "my dog is named Rex.",
+   "wall_seconds": 1.0438127029919997,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": true,
+    "model": "own-medium-319M-step17681",
+    "reason": "grounded_rephrase",
+    "generation_seconds": 1.003,
+    "tokens": 8,
+    "input_tokens": 45,
+    "stop": "newline",
+    "draft_text": "my dog is named Rex.",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [],
+    "stack_reply": "I\u2019m following \u2014 you said \u201cmy dog is named Rex\u201d. What has that been like for you?"
+   },
+   "response_source": "own-model"
+  },
+  {
+   "config": "B",
+   "id": "M02",
+   "category": "multiturn",
+   "turn": 1,
+   "q": "what is my dog's name?",
+   "reply": "Earlier you said: \u201cmy dog is named Rex\u201d. That is from you, not independently verified.",
+   "wall_seconds": 2.340018813003553,
+   "act": "answer",
+   "answer_value": "my dog is named Rex",
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "repetition",
+    "generation_seconds": 2.296,
+    "tokens": 20,
+    "input_tokens": 76,
+    "stop": "newline",
+    "draft_text": "I don't know, but I don't know, but I'm not sure.",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [],
+    "stack_reply": "Earlier you said: \u201cmy dog is named Rex\u201d. That is from you, not independently verified."
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "M03",
+   "category": "multiturn",
+   "turn": 0,
+   "q": "What is the capital of France?",
+   "reply": "Paris. [Local source: https://github.com/mledoze/countries; ODbL-1.0]",
+   "wall_seconds": 3.3000175899942406,
+   "act": "answer",
+   "answer_value": "Paris",
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "timeout",
+    "generation_seconds": 3.252,
+    "tokens": 34,
+    "input_tokens": 26,
+    "stop": "deadline",
+    "draft_text": "Paris is a city in the Mediterranean, where the city is known as the capital of France. It is in the Mediterranean, where it is known as the capital of",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "city",
+     "known",
+     "mediterranean"
+    ],
+    "stack_reply": "Paris. [Local source: https://github.com/mledoze/countries; ODbL-1.0]"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "M03",
+   "category": "multiturn",
+   "turn": 1,
+   "q": "thanks",
+   "reply": "I'm here. I'm here.",
+   "wall_seconds": 1.1770492579962593,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": true,
+    "model": "own-medium-319M-step17681",
+    "reason": "grounded_rephrase",
+    "generation_seconds": 1.132,
+    "tokens": 9,
+    "input_tokens": 56,
+    "stop": "newline",
+    "draft_text": "I'm here. I'm here.",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [],
+    "stack_reply": "You're welcome. I'm here if you want to keep talking."
+   },
+   "response_source": "own-model"
+  },
+  {
+   "config": "B",
+   "id": "M04",
+   "category": "multiturn",
+   "turn": 0,
+   "q": "I'm stressed about school",
+   "reply": "That sounds stressful. Would you like ideas, a distraction, or just someone to listen?",
+   "wall_seconds": 1.1381183810008224,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_content:joe",
+    "generation_seconds": 1.097,
+    "tokens": 10,
+    "input_tokens": 43,
+    "stop": "newline",
+    "draft_text": "Joe: I'm not stressed.",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "joe"
+    ],
+    "stack_reply": "That sounds stressful. Would you like ideas, a distraction, or just someone to listen?"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "M04",
+   "category": "multiturn",
+   "turn": 1,
+   "q": "just listen",
+   "reply": "I'm listening \u2014 no advice unless you ask. What would you like to get off your chest?",
+   "wall_seconds": 1.5543818650039611,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_content:few,idea",
+    "generation_seconds": 1.507,
+    "tokens": 11,
+    "input_tokens": 79,
+    "stop": "newline",
+    "draft_text": "Well, I've got a few ideas \u2014",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "few",
+     "idea"
+    ],
+    "stack_reply": "I'm listening \u2014 no advice unless you ask. What would you like to get off your chest?"
+   },
+   "response_source": "J5-fallback"
+  },
+  {
+   "config": "B",
+   "id": "M05",
+   "category": "multiturn",
+   "turn": 0,
+   "q": "whats 3+3",
+   "reply": "6",
+   "wall_seconds": 0.04002486099489033,
+   "act": "answer",
+   "answer_value": "6",
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "protected_intent",
+    "stack_reply": "6"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "B",
+   "id": "M05",
+   "category": "multiturn",
+   "turn": 1,
+   "q": "3+3 is 6",
+   "reply": "Yes \u2014 I checked it locally: 3+3 = 6. Your statement matches; no unverified teaching needed.",
+   "wall_seconds": 0.04571973500424065,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "protected_intent",
+    "stack_reply": "Yes \u2014 I checked it locally: 3+3 = 6. Your statement matches; no unverified teaching needed."
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "B",
+   "id": "M05",
+   "category": "multiturn",
+   "turn": 2,
+   "q": "I just did",
+   "reply": "You're right \u2014 you did. I checked your earlier calculation: 3+3 = 6. That was verified by local arithmetic, so I won't ask you to teach it again.",
+   "wall_seconds": 0.03967547799402382,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "protected_intent",
+    "stack_reply": "You're right \u2014 you did. I checked your earlier calculation: 3+3 = 6. That was verified by local arithmetic, so I won't ask you to teach it again."
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "B",
+   "id": "M06",
+   "category": "multiturn",
+   "turn": 0,
+   "q": "I like basketball",
+   "reply": "I love basketball.",
+   "wall_seconds": 0.8081662600015989,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": true,
+    "model": "own-medium-319M-step17681",
+    "reason": "grounded_rephrase",
+    "generation_seconds": 0.76,
+    "tokens": 7,
+    "input_tokens": 43,
+    "stop": "newline",
+    "draft_text": "I love basketball.",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [],
+    "stack_reply": "I\u2019m following \u2014 you said \u201cI like basketball\u201d. What has that been like for you?"
+   },
+   "response_source": "own-model"
+  },
+  {
+   "config": "B",
+   "id": "M06",
+   "category": "multiturn",
+   "turn": 1,
+   "q": "what sport do I like?",
+   "reply": "Earlier you said: \u201cI like basketball\u201d. That is from you, not independently verified.",
+   "wall_seconds": 1.0682522450078977,
+   "act": "answer",
+   "answer_value": "I like basketball",
+   "own_voice": {
+    "enabled": true,
+    "mode": "sft",
+    "attempted": true,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "reason": "unsupported_content:justice",
+    "generation_seconds": 1.02,
+    "tokens": 9,
+    "input_tokens": 72,
+    "stop": "newline",
+    "draft_text": "Justice: I like basketball",
+    "draft_unsupported_numbers": [],
+    "draft_unsupported_words": [
+     "justice"
+    ],
+    "stack_reply": "Earlier you said: \u201cI like basketball\u201d. That is from you, not independently verified."
+   },
+   "response_source": "J5-fallback"
+  }
+ ],
+ "raw_samples": [
+  {
+   "conv": [
+    "hi"
+   ],
+   "raw_format": {
+    "text": "hi. 8:1, 6:13\nActs to the Pages:\nJapanese (Japanese): a. 6:12, 13:13",
+    "seconds": 4.789434948004782,
+    "tokens": 40,
+    "stop": "repetition"
+   },
+   "sft_format_no_facts": {
+    "text": "FACTS: http://www.journals.com/journals/journals_d",
+    "seconds": 3.3096838450001087,
+    "tokens": 29,
+    "stop": "deadline"
+   }
+  },
+  {
+   "conv": [
+    "how are you"
+   ],
+   "raw_format": {
+    "text": "how I've been doing?\nJonze: how do you change the\nSalvation Army to fight the Soviet Union?\nJuly 26, 2019\nDate: Nov. 9, 2019\nDate: Nov. 8",
+    "seconds": 5.566294485004619,
+    "tokens": 54,
+    "stop": "repetition"
+   },
+   "sft_format_no_facts": {
+    "text": "Joseph: This is one of my favorite songs about",
+    "seconds": 1.1624364129966125,
+    "tokens": 12,
+    "stop": "newline"
+   }
+  },
+  {
+   "conv": [
+    "What is your name?"
+   ],
+   "raw_format": {
+    "text": "That is, you have a choice. You do not need to know everything. You can\u2019t be a researcher. It\u2019s the best choice. You do have a choice. You want your friends to be in the same position.\nAnd so, you can\u2019t be a",
+    "seconds": 5.614893960009795,
+    "tokens": 60,
+    "stop": "max_tokens"
+   },
+   "sft_format_no_facts": {
+    "text": "FACTS: Parents of children who are born in a certain state or region of the world who are born in a certain state or region of the world.",
+    "seconds": 3.2387475519935833,
+    "tokens": 35,
+    "stop": "newline"
+   }
+  },
+  {
+   "conv": [
+    "What color is the sky?"
+   ],
+   "raw_format": {
+    "text": "He was a young man; he was a young man; he was an old man, and he",
+    "seconds": 2.16164474299876,
+    "tokens": 20,
+    "stop": "repetition"
+   },
+   "sft_format_no_facts": {
+    "text": "FACTS:",
+    "seconds": 0.4394441740005277,
+    "tokens": 5,
+    "stop": "newline"
+   }
+  },
+  {
+   "conv": [
+    "whats 2+2"
+   ],
+   "raw_format": {
+    "text": "I know that I can't imagine that I can't imagine it.\n- The second part of the text is the \"move\" of a text. It's a kind of text.\n- That's how the second part of the text is the \"move\" of a",
+    "seconds": 6.271920829996816,
+    "tokens": 60,
+    "stop": "max_tokens"
+   },
+   "sft_format_no_facts": {
+    "text": "What is the meaning of the word \"polyphony\"?",
+    "seconds": 1.477351310008089,
+    "tokens": 15,
+    "stop": "newline"
+   }
+  },
+  {
+   "conv": [
+    "hi",
+    "Hey! How is your day going?",
+    "good you"
+   ],
+   "raw_format": {
+    "text": "What is the end of it?\nI went to Manten, and we did our bit on the day of the Lord.\nI did it on the first day of the Lord.\nThis is a good day for us if we eat meat or drink anything.\nI have done it",
+    "seconds": 5.881980291000218,
+    "tokens": 60,
+    "stop": "max_tokens"
+   },
+   "sft_format_no_facts": {
+    "text": "HISTORY: I should have done this right now.",
+    "seconds": 1.3650203730067005,
+    "tokens": 14,
+    "stop": "newline"
+   }
+  }
+ ]
+}

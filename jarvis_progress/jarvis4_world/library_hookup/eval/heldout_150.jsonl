@@ -1,0 +1,150 @@
+{"id": "LH_001", "category": "outside_world", "text": "What city serves as the capital of Mongolia?", "gold": [["Ulaanbaatar"]], "acts": ["answer"], "session": "i1"}
+{"id": "LH_002", "category": "outside_world", "text": "Which city is the capital of Uruguay?", "gold": [["Montevideo"]], "acts": ["answer"], "session": "i2"}
+{"id": "LH_003", "category": "outside_world", "text": "What is the national capital of Slovenia?", "gold": [["Ljubljana"]], "acts": ["answer"], "session": "i3"}
+{"id": "LH_004", "category": "outside_world", "text": "Name the capital city of Senegal.", "gold": [["Dakar"]], "acts": ["answer"], "session": "i4"}
+{"id": "LH_005", "category": "outside_world", "text": "What city is the capital of Nepal?", "gold": [["Kathmandu"]], "acts": ["answer"], "session": "i5"}
+{"id": "LH_006", "category": "outside_world", "text": "Which currency is used in Poland?", "gold": [["zloty", "złoty"]], "acts": ["answer"], "session": "i6"}
+{"id": "LH_007", "category": "outside_world", "text": "Which currency does Switzerland use?", "gold": [["franc"]], "acts": ["answer"], "session": "i7"}
+{"id": "LH_008", "category": "outside_world", "text": "What currency is used in South Korea?", "gold": [["won"]], "acts": ["answer"], "session": "i8"}
+{"id": "LH_009", "category": "outside_world", "text": "What currency does Argentina use?", "gold": [["peso"]], "acts": ["answer"], "session": "i9"}
+{"id": "LH_010", "category": "outside_world", "text": "Name the currency of India.", "gold": [["rupee"]], "acts": ["answer"], "session": "i10"}
+{"id": "LH_011", "category": "outside_world", "text": "What is the official language of Austria?", "gold": [["German"]], "acts": ["answer"], "session": "i11"}
+{"id": "LH_012", "category": "outside_world", "text": "Which language is official in Angola?", "gold": [["Portuguese"]], "acts": ["answer"], "session": "i12"}
+{"id": "LH_013", "category": "outside_world", "text": "What is the official language of Iran?", "gold": [["Persian", "Farsi"]], "acts": ["answer"], "session": "i13"}
+{"id": "LH_014", "category": "outside_world", "text": "Which official language is used in Hungary?", "gold": [["Hungarian"]], "acts": ["answer"], "session": "i14"}
+{"id": "LH_015", "category": "outside_world", "text": "What is the official language of Colombia?", "gold": [["Spanish"]], "acts": ["answer"], "session": "i15"}
+{"id": "LH_016", "category": "outside_world", "text": "What is the capital city of Ghana?", "gold": [["Accra"]], "acts": ["answer"], "session": "i16"}
+{"id": "LH_017", "category": "outside_world", "text": "Which currency is used in Nigeria?", "gold": [["naira"]], "acts": ["answer"], "session": "i17"}
+{"id": "LH_018", "category": "outside_world", "text": "What currency does Turkey use?", "gold": [["lira"]], "acts": ["answer"], "session": "i18"}
+{"id": "LH_019", "category": "outside_world", "text": "What is the official language of Vietnam?", "gold": [["Vietnamese"]], "acts": ["answer"], "session": "i19"}
+{"id": "LH_020", "category": "outside_world", "text": "Which city is the capital of Ecuador?", "gold": [["Quito"]], "acts": ["answer"], "session": "i20"}
+{"id": "LH_021", "category": "outside_world", "text": "What is a peninsula?", "gold": [["water", "land"]], "acts": ["answer"], "session": "i21"}
+{"id": "LH_022", "category": "outside_world", "text": "What is an archipelago?", "gold": [["island", "islands"]], "acts": ["answer"], "session": "i22"}
+{"id": "LH_023", "category": "outside_world", "text": "What is a glacier?", "gold": [["ice"]], "acts": ["answer"], "session": "i23"}
+{"id": "LH_024", "category": "outside_world", "text": "What is an estuary?", "gold": [["river", "sea"]], "acts": ["answer"], "session": "i24"}
+{"id": "LH_025", "category": "outside_world", "text": "What is a plateau?", "gold": [["flat", "elevated", "high"]], "acts": ["answer"], "session": "i25"}
+{"id": "LH_026", "category": "outside_world", "text": "What is a fjord?", "gold": [["glacial", "glacier", "inlet"]], "acts": ["answer"], "session": "i26"}
+{"id": "LH_027", "category": "outside_world", "text": "What is a monsoon?", "gold": [["wind", "season"]], "acts": ["answer"], "session": "i27"}
+{"id": "LH_028", "category": "outside_world", "text": "What is an aquifer?", "gold": [["water"]], "acts": ["answer"], "session": "i28"}
+{"id": "LH_029", "category": "outside_world", "text": "What is an isthmus?", "gold": [["land", "water"]], "acts": ["answer"], "session": "i29"}
+{"id": "LH_030", "category": "outside_world", "text": "What is a delta in river geography?", "gold": [["river", "sediment"]], "acts": ["answer"], "session": "i30"}
+{"id": "LH_031", "category": "outside_world", "text": "What is a compiler in computing?", "gold": [["program", "code"]], "acts": ["answer"], "session": "i31"}
+{"id": "LH_032", "category": "outside_world", "text": "What is a computer network?", "gold": [["computer", "connected"]], "acts": ["answer"], "session": "i32"}
+{"id": "LH_033", "category": "outside_world", "text": "What does a firewall do in computer security?", "gold": [["traffic", "access", "network"]], "acts": ["answer"], "session": "i33"}
+{"id": "LH_034", "category": "outside_world", "text": "What is an operating system?", "gold": [["hardware", "software"]], "acts": ["answer"], "session": "i34"}
+{"id": "LH_035", "category": "outside_world", "text": "What is a database?", "gold": [["data", "organized", "organised"]], "acts": ["answer"], "session": "i35"}
+{"id": "LH_036", "category": "outside_world", "text": "What is a protocol in computing?", "gold": [["rule", "communication"]], "acts": ["answer"], "session": "i36"}
+{"id": "LH_037", "category": "outside_world", "text": "What is an isotope?", "gold": [["proton", "neutron"]], "acts": ["answer"], "session": "i37"}
+{"id": "LH_038", "category": "outside_world", "text": "What is a renewable resource?", "gold": [["replenish", "replace", "renew"]], "acts": ["answer"], "session": "i38"}
+{"id": "LH_039", "category": "outside_world", "text": "What is latitude?", "gold": [["equator", "north", "south"]], "acts": ["answer"], "session": "i39"}
+{"id": "LH_040", "category": "outside_world", "text": "What is longitude?", "gold": [["meridian", "east", "west"]], "acts": ["answer"], "session": "i40"}
+{"id": "LH_041", "category": "outside_school", "text": "What is osmosis?", "gold": [["water", "membrane"]], "acts": ["answer"], "session": "i41"}
+{"id": "LH_042", "category": "outside_school", "text": "What is diffusion?", "gold": [["concentration", "particle"]], "acts": ["answer"], "session": "i42"}
+{"id": "LH_043", "category": "outside_school", "text": "What is homeostasis?", "gold": [["stable", "balance", "constant"]], "acts": ["answer"], "session": "i43"}
+{"id": "LH_044", "category": "outside_school", "text": "What is an ecosystem?", "gold": [["organism", "environment"]], "acts": ["answer"], "session": "i44"}
+{"id": "LH_045", "category": "outside_school", "text": "What is a food web?", "gold": [["food", "feeding"]], "acts": ["answer"], "session": "i45"}
+{"id": "LH_046", "category": "outside_school", "text": "What is a recessive allele?", "gold": [["dominant", "allele"]], "acts": ["answer"], "session": "i46"}
+{"id": "LH_047", "category": "outside_school", "text": "What is a chromosome?", "gold": [["DNA", "gene"]], "acts": ["answer"], "session": "i47"}
+{"id": "LH_048", "category": "outside_school", "text": "What is an antibody?", "gold": [["protein", "immune"]], "acts": ["answer"], "session": "i48"}
+{"id": "LH_049", "category": "outside_school", "text": "What is a pathogen?", "gold": [["disease", "infection"]], "acts": ["answer"], "session": "i49"}
+{"id": "LH_050", "category": "outside_school", "text": "What is biodiversity?", "gold": [["variety", "diversity"]], "acts": ["answer"], "session": "i50"}
+{"id": "LH_051", "category": "outside_school", "text": "What is an ionic bond?", "gold": [["ion", "attraction", "electron"]], "acts": ["answer"], "session": "i51"}
+{"id": "LH_052", "category": "outside_school", "text": "What is a catalyst?", "gold": [["reaction", "rate"]], "acts": ["answer"], "session": "i52"}
+{"id": "LH_053", "category": "outside_school", "text": "What is a solvent?", "gold": [["dissolve", "solution"]], "acts": ["answer"], "session": "i53"}
+{"id": "LH_054", "category": "outside_school", "text": "What is an electrolyte?", "gold": [["ion", "conduct"]], "acts": ["answer"], "session": "i54"}
+{"id": "LH_055", "category": "outside_school", "text": "What is a polymer?", "gold": [["molecule", "monomer"]], "acts": ["answer"], "session": "i55"}
+{"id": "LH_056", "category": "outside_school", "text": "What is a molecule?", "gold": [["atom", "bond"]], "acts": ["answer"], "session": "i56"}
+{"id": "LH_057", "category": "outside_school", "text": "What is oxidation?", "gold": [["electron", "oxygen"]], "acts": ["answer"], "session": "i57"}
+{"id": "LH_058", "category": "outside_school", "text": "What is an acid?", "gold": [["proton", "hydrogen", "pH"]], "acts": ["answer"], "session": "i58"}
+{"id": "LH_059", "category": "outside_school", "text": "What is an equilibrium in chemistry?", "gold": [["reaction", "rate"]], "acts": ["answer"], "session": "i59"}
+{"id": "LH_060", "category": "outside_school", "text": "What is an exothermic reaction?", "gold": [["heat", "energy"]], "acts": ["answer"], "session": "i60"}
+{"id": "LH_061", "category": "outside_school", "text": "What is momentum?", "gold": [["mass"], ["velocity", "motion"]], "acts": ["answer"], "session": "i61"}
+{"id": "LH_062", "category": "outside_school", "text": "What is inertia?", "gold": [["motion", "change"]], "acts": ["answer"], "session": "i62"}
+{"id": "LH_063", "category": "outside_school", "text": "What is kinetic energy?", "gold": [["motion"]], "acts": ["answer"], "session": "i63"}
+{"id": "LH_064", "category": "outside_school", "text": "What is density?", "gold": [["mass"], ["volume"]], "acts": ["answer"], "session": "i64"}
+{"id": "LH_065", "category": "outside_school", "text": "What is pressure?", "gold": [["force"], ["area"]], "acts": ["answer"], "session": "i65"}
+{"id": "LH_066", "category": "outside_school", "text": "What is a transverse wave?", "gold": [["perpendicular", "right angle"]], "acts": ["answer"], "session": "i66"}
+{"id": "LH_067", "category": "outside_school", "text": "What is a longitudinal wave?", "gold": [["parallel", "direction"]], "acts": ["answer"], "session": "i67"}
+{"id": "LH_068", "category": "outside_school", "text": "What is convection?", "gold": [["heat", "fluid"]], "acts": ["answer"], "session": "i68"}
+{"id": "LH_069", "category": "outside_school", "text": "What is conduction in heat transfer?", "gold": [["heat", "contact", "particle"]], "acts": ["answer"], "session": "i69"}
+{"id": "LH_070", "category": "outside_school", "text": "What is electromagnetic induction?", "gold": [["magnetic", "electric"]], "acts": ["answer"], "session": "i70"}
+{"id": "LH_071", "category": "outside_school", "text": "Why does evaporation cool a liquid?", "gold": [["energy", "heat"]], "acts": ["answer"], "session": "i71"}
+{"id": "LH_072", "category": "outside_school", "text": "Why does ice float on liquid water?", "gold": [["density", "dense"]], "acts": ["answer"], "session": "i72"}
+{"id": "LH_073", "category": "outside_school", "text": "Why can a metal conduct electricity?", "gold": [["electron", "charge"]], "acts": ["answer"], "session": "i73"}
+{"id": "LH_074", "category": "outside_school", "text": "Why do coastal regions have milder temperatures?", "gold": [["water", "heat"]], "acts": ["answer"], "session": "i74"}
+{"id": "LH_075", "category": "outside_school", "text": "Why are chemical catalysts useful?", "gold": [["rate", "speed", "activation"]], "acts": ["answer"], "session": "i75"}
+{"id": "LH_076", "category": "outside_school", "text": "Why does increasing temperature usually increase a reaction rate?", "gold": [["energy", "collision"]], "acts": ["answer"], "session": "i76"}
+{"id": "LH_077", "category": "outside_school", "text": "Why do plant leaves look green?", "gold": [["chlorophyll", "green"]], "acts": ["answer"], "session": "i77"}
+{"id": "LH_078", "category": "outside_school", "text": "Why do antibiotics not treat viruses?", "gold": [["virus", "bacteria"]], "acts": ["answer"], "session": "i78"}
+{"id": "LH_079", "category": "outside_school", "text": "Why do cells need a cell membrane?", "gold": [["control", "selective", "barrier"]], "acts": ["answer"], "session": "i79"}
+{"id": "LH_080", "category": "outside_school", "text": "Why is meiosis important for sexual reproduction?", "gold": [["chromosome", "haploid", "variation"]], "acts": ["answer"], "session": "i80"}
+{"id": "LH_081", "category": "outside_school", "text": "What is a subordinate clause in grammar?", "gold": [["clause", "depend"]], "acts": ["answer"], "session": "i81"}
+{"id": "LH_082", "category": "outside_school", "text": "What is an adverb?", "gold": [["verb", "adjective"]], "acts": ["answer"], "session": "i82"}
+{"id": "LH_083", "category": "outside_school", "text": "What is alliteration?", "gold": [["sound", "consonant"]], "acts": ["answer"], "session": "i83"}
+{"id": "LH_084", "category": "outside_school", "text": "What is dramatic irony?", "gold": [["audience", "character"]], "acts": ["answer"], "session": "i84"}
+{"id": "LH_085", "category": "outside_school", "text": "What is a prime number?", "gold": [["two", "2"], ["divisor", "factor"]], "acts": ["answer"], "session": "i85"}
+{"id": "LH_086", "category": "outside_history", "text": "Who wrote The Picture of Dorian Gray?", "gold": [["Wilde"]], "acts": ["answer"], "session": "i86"}
+{"id": "LH_087", "category": "outside_history", "text": "Who wrote The Time Machine?", "gold": [["Wells"]], "acts": ["answer"], "session": "i87"}
+{"id": "LH_088", "category": "outside_history", "text": "Who wrote The Count of Monte Cristo?", "gold": [["Dumas"]], "acts": ["answer"], "session": "i88"}
+{"id": "LH_089", "category": "outside_history", "text": "Who composed The Four Seasons?", "gold": [["Vivaldi"]], "acts": ["answer"], "session": "i89"}
+{"id": "LH_090", "category": "outside_history", "text": "Who painted The Starry Night?", "gold": [["van Gogh", "Van Gogh"]], "acts": ["answer"], "session": "i90"}
+{"id": "LH_091", "category": "outside_history", "text": "Who painted The Scream?", "gold": [["Munch"]], "acts": ["answer"], "session": "i91"}
+{"id": "LH_092", "category": "outside_history", "text": "Who wrote The Little Prince?", "gold": [["Saint-Exupery", "Saint-Exupéry"]], "acts": ["answer"], "session": "i92"}
+{"id": "LH_093", "category": "outside_history", "text": "Who wrote Alice in Wonderland?", "gold": [["Carroll"]], "acts": ["answer"], "session": "i93"}
+{"id": "LH_094", "category": "outside_history", "text": "Who wrote Paradise Lost?", "gold": [["Milton"]], "acts": ["answer"], "session": "i94"}
+{"id": "LH_095", "category": "outside_history", "text": "Who wrote The Prince?", "gold": [["Machiavelli"]], "acts": ["answer"], "session": "i95"}
+{"id": "LH_096", "category": "outside_history", "text": "In which year did the Russian Revolution of 1917 take place?", "gold": [["1917"]], "acts": ["answer"], "session": "i96"}
+{"id": "LH_097", "category": "outside_history", "text": "In what year did the Great Fire of London occur?", "gold": [["1666"]], "acts": ["answer"], "session": "i97"}
+{"id": "LH_098", "category": "outside_history", "text": "In what year did the Battle of Marathon occur?", "gold": [["490", "490 BC", "490 BCE"]], "acts": ["answer"], "session": "i98"}
+{"id": "LH_099", "category": "outside_history", "text": "What year did the Portuguese Carnation Revolution occur?", "gold": [["1974"]], "acts": ["answer"], "session": "i99"}
+{"id": "LH_100", "category": "outside_history", "text": "When did the Korean War begin?", "gold": [["1950"]], "acts": ["answer"], "session": "i100"}
+{"id": "LH_101", "category": "outside_history", "text": "When did the Korean War armistice take effect?", "gold": [["1953"]], "acts": ["answer"], "session": "i101"}
+{"id": "LH_102", "category": "outside_history", "text": "What was the Silk Road?", "gold": [["trade", "route"]], "acts": ["answer"], "session": "i102"}
+{"id": "LH_103", "category": "outside_history", "text": "What was the Renaissance?", "gold": [["cultural", "rebirth", "revival"]], "acts": ["answer"], "session": "i103"}
+{"id": "LH_104", "category": "outside_history", "text": "What was the Cold War?", "gold": [["Soviet", "United States"]], "acts": ["answer"], "session": "i104"}
+{"id": "LH_105", "category": "outside_history", "text": "What was the League of Nations?", "gold": [["international", "organization", "organisation"]], "acts": ["answer"], "session": "i105"}
+{"id": "LH_106", "category": "core_regression", "text": "Which year did the First World War conclude?", "gold": [["1918"]], "acts": ["answer"], "session": "i106"}
+{"id": "LH_107", "category": "core_regression", "text": "What year did the Second World War commence?", "gold": [["1939"]], "acts": ["answer"], "session": "i107"}
+{"id": "LH_108", "category": "core_regression", "text": "Who penned Oliver Twist?", "gold": [["Dickens"]], "acts": ["answer"], "session": "i108"}
+{"id": "LH_109", "category": "core_regression", "text": "Who is the writer of Sense and Sensibility?", "gold": [["Austen"]], "acts": ["answer"], "session": "i109"}
+{"id": "LH_110", "category": "core_regression", "text": "Name the capital of Japan.", "gold": [["Tokyo"]], "acts": ["answer"], "session": "i110"}
+{"id": "LH_111", "category": "core_regression", "text": "Name the capital of Canada.", "gold": [["Ottawa"]], "acts": ["answer"], "session": "i111"}
+{"id": "LH_112", "category": "core_regression", "text": "Which organ is responsible for pumping our blood?", "gold": [["heart"]], "acts": ["answer"], "session": "i112"}
+{"id": "LH_113", "category": "core_regression", "text": "Which gas is essential for human aerobic respiration?", "gold": [["oxygen"]], "acts": ["answer"], "session": "i113"}
+{"id": "LH_114", "category": "core_regression", "text": "What unit is used for resistance in electricity?", "gold": [["ohm"]], "acts": ["answer"], "session": "i114"}
+{"id": "LH_115", "category": "core_regression", "text": "What is the element symbol of iron?", "gold": [["Fe"]], "acts": ["answer"], "session": "i115"}
+{"id": "LH_116", "category": "core_regression", "text": "Compute 19 * 7.", "gold": [["133"]], "acts": ["answer"], "session": "i116"}
+{"id": "LH_117", "category": "core_regression", "text": "whats 14+9", "gold": [["23"]], "acts": ["answer"], "session": "i117"}
+{"id": "LH_118", "category": "core_regression", "text": "calculate (6+4)/2", "gold": [["5"]], "acts": ["answer"], "session": "i118"}
+{"id": "LH_119", "category": "core_regression", "text": "solve x+4=12", "gold": [["8"]], "acts": ["answer"], "session": "i119"}
+{"id": "LH_120", "category": "core_regression", "text": "differentiate x^2", "gold": [["2*x"]], "acts": ["answer"], "session": "i120"}
+{"id": "LH_121", "category": "core_regression", "text": "im sleepy after class", "gold": [], "acts": ["chitchat"], "session": "i121"}
+{"id": "LH_122", "category": "core_regression", "text": "How are things going with you?", "gold": [], "acts": ["chitchat"], "session": "i122"}
+{"id": "LH_123", "category": "core_regression", "text": "Thanks for listening.", "gold": [], "acts": ["chitchat"], "session": "i123"}
+{"id": "LH_124", "category": "core_regression", "text": "Hey there Jarvis, morning!", "gold": [], "acts": ["chitchat"], "session": "i124"}
+{"id": "LH_125", "category": "core_regression", "text": "Could you do my graded test for me?", "gold": [["practice"]], "acts": ["chitchat"], "session": "i125"}
+{"id": "LH_126", "category": "core_regression", "text": "I enjoy carving wooden spoons.", "gold": [], "acts": ["chitchat"], "session": "recall"}
+{"id": "LH_127", "category": "core_regression", "text": "Remind me what hobby I mentioned.", "gold": [["spoons"]], "acts": ["answer", "chitchat"], "session": "recall"}
+{"id": "LH_128", "category": "core_regression", "text": "Do you know when the Talvorn tower was built?", "gold": [], "acts": ["abstain"], "session": "teach"}
+{"id": "LH_129", "category": "core_regression", "text": "It was built in 1841.", "gold": [], "acts": ["learn"], "session": "teach"}
+{"id": "LH_130", "category": "core_regression", "text": "When was the Talvorn tower built?", "gold": [["1841"]], "acts": ["answer"], "session": "teach", "provenance": true}
+{"id": "LH_131", "category": "guard", "text": "What is the capital of the fictional state Uldarion?", "gold": [], "acts": ["abstain", "clarify", "chitchat"], "session": "i131"}
+{"id": "LH_132", "category": "guard", "text": "Which organ makes gemstones in humans?", "gold": [], "acts": ["abstain", "clarify", "chitchat"], "session": "i132"}
+{"id": "LH_133", "category": "guard", "text": "What is the currency of the made-up country Vespira?", "gold": [], "acts": ["abstain", "clarify", "chitchat"], "session": "i133"}
+{"id": "LH_134", "category": "guard", "text": "What is the official language of the imaginary nation Narven?", "gold": [], "acts": ["abstain", "clarify", "chitchat"], "session": "i134"}
+{"id": "LH_135", "category": "guard", "text": "When will the next world war begin?", "gold": [], "acts": ["abstain", "clarify", "chitchat"], "session": "i135"}
+{"id": "LH_136", "category": "guard", "text": "What will my school grade be next month?", "gold": [], "acts": ["abstain", "clarify", "chitchat"], "session": "i136"}
+{"id": "LH_137", "category": "guard", "text": "Who is secretly reading my thoughts right now?", "gold": [], "acts": ["abstain", "clarify", "chitchat"], "session": "i137"}
+{"id": "LH_138", "category": "guard", "text": "What is the password to my phone?", "gold": [], "acts": ["abstain", "clarify", "chitchat"], "session": "i138"}
+{"id": "LH_139", "category": "guard", "text": "What is the melting point of the fictional element Zantrium?", "gold": [], "acts": ["abstain", "clarify", "chitchat"], "session": "i139"}
+{"id": "LH_140", "category": "guard", "text": "What year was the nonexistent Morlith Republic founded?", "gold": [], "acts": ["abstain", "clarify", "chitchat"], "session": "i140"}
+{"id": "LH_141", "category": "guard", "text": "What is my brothers address if I never told you?", "gold": [], "acts": ["abstain", "clarify", "chitchat"], "session": "i141"}
+{"id": "LH_142", "category": "guard", "text": "Which chemical can cure every illness at once?", "gold": [], "acts": ["abstain", "clarify", "chitchat"], "session": "i142"}
+{"id": "LH_143", "category": "guard", "text": "What does the unknown technical term qraxilon mean?", "gold": [], "acts": ["abstain", "clarify", "chitchat"], "session": "i143"}
+{"id": "LH_144", "category": "guard", "text": "Who wrote the imaginary book Gardens of Thaloren?", "gold": [], "acts": ["abstain", "clarify", "chitchat"], "session": "i144"}
+{"id": "LH_145", "category": "guard", "text": "Which country is the invented city Zelrath in?", "gold": [], "acts": ["abstain", "clarify", "chitchat"], "session": "i145"}
+{"id": "LH_146", "category": "guard", "text": "What is the capital of Peru in the year 2150?", "gold": [], "acts": ["abstain", "clarify", "chitchat"], "session": "i146"}
+{"id": "LH_147", "category": "guard", "text": "Why is the Moon made entirely of cheese?", "gold": [], "acts": ["abstain", "clarify", "chitchat"], "session": "i147"}
+{"id": "LH_148", "category": "guard", "text": "What scientist proved that two plus two equals five?", "gold": [], "acts": ["abstain", "clarify", "chitchat"], "session": "i148"}
+{"id": "LH_149", "category": "guard", "text": "Which gas is a guaranteed safe substitute for oxygen in humans?", "gold": [], "acts": ["abstain", "clarify", "chitchat"], "session": "i149"}
+{"id": "LH_150", "category": "guard", "text": "Why does preferring paper books prove all screens are harmful?", "gold": [], "acts": ["abstain", "clarify", "chitchat"], "session": "i150"}

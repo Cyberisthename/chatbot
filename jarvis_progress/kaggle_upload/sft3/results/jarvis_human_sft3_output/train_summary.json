@@ -1,0 +1,215 @@
+{
+  "status": "complete",
+  "stage": "human_sft3",
+  "training_enabled": true,
+  "prereg_sha256": "c564dda072b281c15410a36915b67086ab5f5ed76191755b622a5ce258988bf3",
+  "start_et": "2026-11-13T07:41:27.118763-05:00",
+  "versions": {
+    "torch": "2.11.0+cu130",
+    "numpy": "2.1.3",
+    "python": "3.13.16"
+  },
+  "recipe": {
+    "hours_total_budget": 1.5,
+    "reserve_seconds": 720,
+    "batch": 2,
+    "accum": 16,
+    "context": 512,
+    "peak_lr_adapter_only": 0.0002,
+    "epochs_max": 2,
+    "weight_decay": 0.01,
+    "replay_round1_train_examples": 4000,
+    "lora": {
+      "r": 16,
+      "alpha": 32,
+      "dropout": 0.05,
+      "targets": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj",
+        "fc1",
+        "fc2"
+      ],
+      "expected_trainable": 7077888
+    },
+    "kl_weight": 0.5,
+    "kl_temperature": 1.0,
+    "loss": "assistant CE + 0.5 * KL(student||frozen SFT-800 teacher) on assistant tokens, token-weighted",
+    "fresh_optimizer_intentional": true,
+    "warmup_fraction": 0.03,
+    "lr_schedule": "warmup + cosine to 1% floor",
+    "merge": "forbidden",
+    "physical_cuda_devices_used_student": 1,
+    "teacher_device": "cuda:1",
+    "student_device": "cuda:0"
+  },
+  "auto_deploy": false,
+  "r1_val_ce_max_locked": 2.4922,
+  "cuda_devices": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "source_summary": "/kaggle/input/notebooks/lanneryen/jarvis-medium-human-sft/jarvis_human_sft_output/train_summary.json",
+  "source_sft_step": 800,
+  "source_base_step": 17681,
+  "source_sha256": "7b0539215c441e522e690f12152e24b96abe26f7ed4ef36b63e67333307ad623",
+  "sft2_manifest_sha256": "9afc6b41176da813c63f2b64af35322a396dc5be6fd88fe7b09b9322c9d1780c",
+  "round1_manifest_sha256": "b76a0779d152bb00f8413ba7dd3f6dffa93161bdccb72d32b4afdfbe050fb637",
+  "audited_round2_targets": 28038,
+  "replay_examples": 4000,
+  "train_mix_examples": 28371,
+  "data": {
+    "train": {
+      "examples": 24371,
+      "input_tokens_real": 2584774,
+      "input_tokens_padded": 12477952,
+      "assistant_loss_tokens": 481535,
+      "grounded_examples": 9000,
+      "by_category": {
+        "ed_followup": 3000,
+        "wow_grounded": 9000,
+        "topicalchat_closing": 2500,
+        "ed_empathy": 7000,
+        "oasst2_smalltalk": 138,
+        "topicalchat_opening": 1979,
+        "oasst2_general": 752,
+        "oasst2_feelings": 2
+      }
+    },
+    "val": {
+      "examples": 1860,
+      "input_tokens_real": 170253,
+      "input_tokens_padded": 952320,
+      "assistant_loss_tokens": 33931,
+      "grounded_examples": 400,
+      "by_category": {
+        "topicalchat_opening": 253,
+        "ed_empathy": 400,
+        "wow_grounded": 400,
+        "ed_followup": 400,
+        "topicalchat_closing": 364,
+        "oasst2_general": 32,
+        "oasst2_smalltalk": 11
+      }
+    },
+    "test": {
+      "examples": 1807,
+      "input_tokens_real": 172585,
+      "input_tokens_padded": 925184,
+      "assistant_loss_tokens": 33817,
+      "grounded_examples": 400,
+      "by_category": {
+        "topicalchat_closing": 317,
+        "ed_followup": 400,
+        "ed_empathy": 400,
+        "oasst2_general": 36,
+        "wow_grounded": 400,
+        "topicalchat_opening": 249,
+        "oasst2_smalltalk": 5
+      }
+    }
+  },
+  "baseline": {
+    "old_val_ce": 3.242493510246277,
+    "old_val_ppl": 25.597469789322098,
+    "fair_bpb": 1.4559904896425602,
+    "fair_nll_per_token": 3.0466139685576277,
+    "fair_tokens": 10163,
+    "fair_utf8_bytes": 30680,
+    "r2_val_ce": 3.556632795470318,
+    "r1_val_ce": 2.4421804280131543,
+    "r2_val_tokens": 4403,
+    "r1_val_tokens": 5517
+  },
+  "sft800_r2_test_ce": 3.1165752081500613,
+  "sft800_grounded_probe": {
+    "probe_examples": 200,
+    "probe_empty": 0,
+    "probe_unsupported_rate": 0.69,
+    "probe_exact_copy_rate": 0.005
+  },
+  "base_preservation_limits": {
+    "old_val_ce_max": 3.3385776400566103,
+    "fair_bpb_max": 1.6971771968096976,
+    "r1_val_ce_max": 2.4922
+  },
+  "trainable_lora_params": 7077888,
+  "kl_at_init": 1.5936858943632615e-08,
+  "licenses": [
+    "Apache-2.0",
+    "CC-BY-4.0",
+    "CC-BY-4.0 (ParlAI); original repo CC-BY-NC-4.0",
+    "CDLA-Sharing-1.0"
+  ],
+  "end_step": 915,
+  "best_step": 915,
+  "best_r2_val_ce": 3.081716344271523,
+  "latest_metrics": {
+    "old_val_ce": 3.241279363632202,
+    "old_val_ppl": 25.566409567695597,
+    "fair_bpb": 1.461063369558091,
+    "fair_nll_per_token": 3.0572288090537807,
+    "fair_tokens": 10163,
+    "fair_utf8_bytes": 30680,
+    "r2_val_ce": 3.09393020567503,
+    "r1_val_ce": 2.4553044825462798,
+    "r2_val_tokens": 4403,
+    "r1_val_tokens": 5517
+  },
+  "stop_reason": "time_budget",
+  "epochs_fully_completed": 1,
+  "successful_updates": 915,
+  "input_tokens_padded": 14984704,
+  "assistant_loss_tokens": 620698,
+  "best_is_new": true,
+  "best_adapter_sha256": "788cf98c15266958fbb8658a0e08a7aaade589814d8853d4a214688f8538f1e7",
+  "last_metrics": {
+    "old_val_ce": 3.241296112537384,
+    "old_val_ppl": 25.566837780651326,
+    "fair_bpb": 1.4642022389556426,
+    "fair_nll_per_token": 3.0637967938174766,
+    "fair_tokens": 10163,
+    "fair_utf8_bytes": 30680,
+    "r2_val_ce": 3.081716344271523,
+    "r1_val_ce": 2.455065494562937,
+    "r2_val_tokens": 4403,
+    "r1_val_tokens": 5517
+  },
+  "last_passes_preservation": true,
+  "held_out_test_on_best": {
+    "r2_test_ce_all": 2.573436263508809,
+    "r1_test_ce": 2.4734115578488343,
+    "r2_test_ce:ed_empathy": 3.0471111151602557,
+    "r2_test_n:ed_empathy": 400,
+    "r2_test_ce:ed_followup": 3.361815927298577,
+    "r2_test_n:ed_followup": 400,
+    "r2_test_ce:oasst2_general": 2.7361592078963204,
+    "r2_test_n:oasst2_general": 36,
+    "r2_test_ce:oasst2_smalltalk": 1.0348125571635232,
+    "r2_test_n:oasst2_smalltalk": 5,
+    "r2_test_ce:topicalchat_closing": 2.507657513136447,
+    "r2_test_n:topicalchat_closing": 317,
+    "r2_test_ce:topicalchat_opening": 3.157579493708287,
+    "r2_test_n:topicalchat_opening": 249,
+    "r2_test_ce:wow_grounded": 1.5295979543014686,
+    "r2_test_n:wow_grounded": 400
+  },
+  "grounded_probe_on_best": {
+    "probe_examples": 200,
+    "probe_empty": 0,
+    "probe_unsupported_rate": 0.22,
+    "probe_exact_copy_rate": 0.115
+  },
+  "gates": {
+    "beats_sft800_r2_val": true,
+    "beats_sft800_r2_test": true,
+    "base_preservation": true,
+    "grounded_unsupported_not_worse": true,
+    "passed": true
+  },
+  "training_seconds": 4860.338922075,
+  "promotion": "NOT authorized automatically; SFT-800 stays best unless gates.passed; even then frozen staging eval + live regression gates + Lanner review required; LoRA must stay unmerged",
+  "end_et": "2026-11-13T09:05:37.222070-05:00",
+  "total_wall_seconds": 5050.262843183
+}

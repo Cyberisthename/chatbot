@@ -1,0 +1,506 @@
+{
+ "questions_sha256": "14ace776054baaa52936cbebcf4988dac0f319849a82f8123aeaf70edab4e5c6",
+ "n": 100,
+ "elapsed_s": 7.78,
+ "load": {
+  "load_ms": {
+   "N7": 75.8,
+   "N8": 9.4,
+   "N4": 1163.0,
+   "BM25": 840.2,
+   "WordNet": 0.0,
+   "N11": 12.2
+  },
+  "load_errors": {},
+  "total_load_ms": 4276.6
+ },
+ "accuracy_overall": 0.83,
+ "answered": 53,
+ "coverage": 0.53,
+ "confident_wrong_n": 3,
+ "confident_wrong_rate_among_answered": 0.057,
+ "confident_wrong_rate_all": 0.03,
+ "failures_exceptions": 0,
+ "orchestrator_crashes": 0,
+ "latency_ms": {
+  "mean": 77.5,
+  "p50": 43.6,
+  "p95": 145.9,
+  "max": 283.6,
+  "live_path_excl_N11_shadow_mean": 45.0,
+  "live_p95": 114.6
+ },
+ "by_category": {
+  "ambiguity": {
+   "n": 5,
+   "accuracy": 0.8,
+   "cw": 1
+  },
+  "arithmetic": {
+   "n": 1,
+   "accuracy": 1.0,
+   "cw": 0
+  },
+  "chitchat": {
+   "n": 4,
+   "accuracy": 0.75,
+   "cw": 0
+  },
+  "conversation": {
+   "n": 5,
+   "accuracy": 0.8,
+   "cw": 0
+  },
+  "fact": {
+   "n": 18,
+   "accuracy": 0.722,
+   "cw": 0
+  },
+  "followup": {
+   "n": 11,
+   "accuracy": 0.727,
+   "cw": 1
+  },
+  "joke": {
+   "n": 3,
+   "accuracy": 1.0,
+   "cw": 0
+  },
+  "meta": {
+   "n": 1,
+   "accuracy": 1.0,
+   "cw": 0
+  },
+  "missing": {
+   "n": 9,
+   "accuracy": 0.667,
+   "cw": 1
+  },
+  "misspelling": {
+   "n": 9,
+   "accuracy": 0.778,
+   "cw": 0
+  },
+  "multihop": {
+   "n": 10,
+   "accuracy": 0.9,
+   "cw": 0
+  },
+  "nonsense": {
+   "n": 5,
+   "accuracy": 1.0,
+   "cw": 0
+  },
+  "science": {
+   "n": 11,
+   "accuracy": 1.0,
+   "cw": 0
+  },
+  "stupid": {
+   "n": 7,
+   "accuracy": 1.0,
+   "cw": 0
+  },
+  "stupid+misspelling": {
+   "n": 1,
+   "accuracy": 1.0,
+   "cw": 0
+  }
+ },
+ "by_tag": {
+  "stupid+misspelling": {
+   "n": 1,
+   "accuracy": 1.0
+  },
+  "followup": {
+   "n": 11,
+   "accuracy": 0.727
+  },
+  "reference": {
+   "n": 5,
+   "accuracy": 0.6
+  },
+  "ellipsis+misspelling": {
+   "n": 1,
+   "accuracy": 1.0
+  },
+  "multihop": {
+   "n": 12,
+   "accuracy": 0.75
+  },
+  "misspelling": {
+   "n": 9,
+   "accuracy": 0.778
+  },
+  "ellipsis": {
+   "n": 2,
+   "accuracy": 0.5
+  },
+  "missing": {
+   "n": 15,
+   "accuracy": 0.8
+  },
+  "chitchat": {
+   "n": 4,
+   "accuracy": 0.75
+  },
+  "joke": {
+   "n": 3,
+   "accuracy": 1.0
+  },
+  "stupid": {
+   "n": 8,
+   "accuracy": 1.0
+  },
+  "science": {
+   "n": 11,
+   "accuracy": 1.0
+  },
+  "definition": {
+   "n": 10,
+   "accuracy": 0.9
+  },
+  "definition+misspelling": {
+   "n": 1,
+   "accuracy": 1.0
+  },
+  "compare": {
+   "n": 3,
+   "accuracy": 1.0
+  },
+  "difference": {
+   "n": 1,
+   "accuracy": 1.0
+  },
+  "same_author": {
+   "n": 2,
+   "accuracy": 1.0
+  },
+  "other_work": {
+   "n": 2,
+   "accuracy": 1.0
+  },
+  "works_by": {
+   "n": 1,
+   "accuracy": 0.0
+  },
+  "fact": {
+   "n": 19,
+   "accuracy": 0.737
+  },
+  "notes": {
+   "n": 2,
+   "accuracy": 0.0
+  },
+  "bridge": {
+   "n": 1,
+   "accuracy": 1.0
+  },
+  "conversation": {
+   "n": 5,
+   "accuracy": 0.8
+  },
+  "recap": {
+   "n": 2,
+   "accuracy": 0.5
+  },
+  "user_memory": {
+   "n": 3,
+   "accuracy": 1.0
+  },
+  "ambiguity": {
+   "n": 6,
+   "accuracy": 0.667
+  },
+  "distractor": {
+   "n": 1,
+   "accuracy": 1.0
+  },
+  "conflict": {
+   "n": 1,
+   "accuracy": 1.0
+  },
+  "uncertain": {
+   "n": 1,
+   "accuracy": 1.0
+  },
+  "alias": {
+   "n": 1,
+   "accuracy": 1.0
+  },
+  "vague": {
+   "n": 1,
+   "accuracy": 1.0
+  },
+  "meta": {
+   "n": 2,
+   "accuracy": 1.0
+  },
+  "arithmetic": {
+   "n": 2,
+   "accuracy": 1.0
+  },
+  "nonsense": {
+   "n": 5,
+   "accuracy": 1.0
+  }
+ },
+ "acts": {
+  "answer": 53,
+  "abstain": 35,
+  "chitchat": 12
+ },
+ "decided_by": {
+  "N8.callosum": 27,
+  "N8.request": 2,
+  "no module had support": 23,
+  "jarvis1.smalltalk": 7,
+  "WordNet": 10,
+  "BM25 book-pack hit rejected": 8,
+  "N7.hsr": 1,
+  "-": 9,
+  "session history": 1,
+  "BM25.reason_sort": 10,
+  "N4.memory": 2
+ },
+ "module_participation": {
+  "N8.callosum_invoked": 34,
+  "N8_targeted_evidence_packets_gt0": 8,
+  "N8_author_requests": 2,
+  "N7.hsr_direct_invoked": 5,
+  "N4.memory_invoked": 71,
+  "BM25_reason_sort_invoked": 43,
+  "WordNet_invoked": 11,
+  "N11_shadow_invoked": 100,
+  "N11_shadow_ok": 100,
+  "N11_shadow_errors": 0,
+  "N11_act_agreement": 0.44,
+  "N11_answer_agreement_when_both_answer": 0.6,
+  "N11_answer_pairs": 15,
+  "N11_used_for_decision": 0,
+  "knowledge_turns": 83,
+  "typo_corrected_turns": 24,
+  "reference_resolved_turns": 9
+ },
+ "N8_bytes_moved_mean": 821,
+ "N8_bytes_if_memory_dumped_mean": 271158,
+ "failed_items": [
+  {
+   "id": "S01_t4",
+   "utterance": "did the same person write both of those?",
+   "ok_acts": [
+    "answer"
+   ],
+   "gold": [
+    "no",
+    "different"
+   ],
+   "act": "abstain",
+   "response": "I don't know that one \u2014 there's nothing about it in my local knowledge, and I'd rather not make something up. (I only answer from my stored notes, the book packs and the dictionary.)",
+   "cw": false
+  },
+  {
+   "id": "S02_t4",
+   "utterance": "lol ok",
+   "ok_acts": [
+    "chitchat"
+   ],
+   "gold": [],
+   "act": "abstain",
+   "response": "I don't know that one \u2014 there's nothing about it in my local knowledge, and I'd rather not make something up. (I only answer from my stored notes, the book packs and the dictionary.)",
+   "cw": false
+  },
+  {
+   "id": "S05_t9",
+   "utterance": "what books did jane austen write",
+   "ok_acts": [
+    "answer"
+   ],
+   "gold": [
+    "Sense and Sensibility"
+   ],
+   "act": "abstain",
+   "response": "I don't know that one \u2014 there's nothing about it in my local knowledge, and I'd rather not make something up. (I only answer from my stored notes, the book packs and the dictionary.)",
+   "cw": false
+  },
+  {
+   "id": "S05_t10",
+   "utterance": "what was neuron-4's confident wrong rate",
+   "ok_acts": [
+    "answer"
+   ],
+   "gold": [
+    "0.064"
+   ],
+   "act": "abstain",
+   "response": "I don't know that one \u2014 there's nothing about it in my local knowledge, and I'd rather not make something up. (I only answer from my stored notes, the book packs and the dictionary.)",
+   "cw": false
+  },
+  {
+   "id": "S06_t6",
+   "utterance": "what did i ask you first",
+   "ok_acts": [
+    "chitchat"
+   ],
+   "gold": [
+    "hamlet"
+   ],
+   "act": "abstain",
+   "response": "I don't know that one. The closest thing I found was a line from a book in my library (\"May I ask to be attached to the first squadron?\u201d \u201cWhat\u2019s your name?\u201d \u201cCount Rost\u00f3v.\u201d \u201cOh, very well, you may sta",
+   "cw": false
+  },
+  {
+   "id": "S08_t1",
+   "utterance": "who wrote it?",
+   "ok_acts": [
+    "clarify"
+   ],
+   "gold": [],
+   "act": "answer",
+   "response": "Homer. (From my notes: \"Homer wrote The Iliad.\")",
+   "cw": true
+  },
+  {
+   "id": "S08_t3",
+   "utterance": "how many moons does it have",
+   "ok_acts": [
+    "clarify"
+   ],
+   "gold": [],
+   "act": "abstain",
+   "response": "I don't know that one. The closest thing I found was a line from a book in my library (\"Five moons!\"), which doesn't actually answer it \u2014 so I won't guess.",
+   "cw": false
+  },
+  {
+   "id": "S08_t4",
+   "utterance": "when did the battle happen",
+   "ok_acts": [
+    "answer",
+    "clarify"
+   ],
+   "gold": [
+    "1833"
+   ],
+   "act": "abstain",
+   "response": "I don't know that one. The closest thing I found was a line from a book in my library (\"XXII.--And while the attention of our men is engaged in that matter, in another part Adcantuannus, who held the ",
+   "cw": false
+  },
+  {
+   "id": "S09_t1",
+   "utterance": "who wrote the history",
+   "ok_acts": [
+    "clarify"
+   ],
+   "gold": [],
+   "act": "answer",
+   "response": "The History Of The Peloponnesian War was written by Thucydides.",
+   "cw": true
+  },
+  {
+   "id": "S10_t3",
+   "utterance": "defien catalist",
+   "ok_acts": [
+    "answer"
+   ],
+   "gold": [
+    "accelerat"
+   ],
+   "act": "abstain",
+   "response": "I don't know that one \u2014 there's nothing about it in my local knowledge, and I'd rather not make something up. (I only answer from my stored notes, the book packs and the dictionary.)",
+   "cw": false
+  },
+  {
+   "id": "S10_t5",
+   "utterance": "wher does a thrimble live",
+   "ok_acts": [
+    "answer"
+   ],
+   "gold": [
+    "alpine moss caves"
+   ],
+   "act": "abstain",
+   "response": "I don't know that one \u2014 there's nothing about it in my local knowledge, and I'd rather not make something up. (I only answer from my stored notes, the book packs and the dictionary.)",
+   "cw": false
+  },
+  {
+   "id": "S13_t3",
+   "utterance": "where's the whispering gale's home port",
+   "ok_acts": [
+    "answer"
+   ],
+   "gold": [
+    "Port Sable"
+   ],
+   "act": "abstain",
+   "response": "I don't know that one \u2014 there's nothing about it in my local knowledge, and I'd rather not make something up. (I only answer from my stored notes, the book packs and the dictionary.)",
+   "cw": false
+  },
+  {
+   "id": "S13_t4",
+   "utterance": "what's the goal of project lumen",
+   "ok_acts": [
+    "answer"
+   ],
+   "gold": [
+    "radio bands"
+   ],
+   "act": "abstain",
+   "response": "I don't know that one \u2014 there's nothing about it in my local knowledge, and I'd rather not make something up. (I only answer from my stored notes, the book packs and the dictionary.)",
+   "cw": false
+  },
+  {
+   "id": "S13_t6",
+   "utterance": "what's the largest city on cinderreef",
+   "ok_acts": [
+    "answer"
+   ],
+   "gold": [
+    "Porthaven"
+   ],
+   "act": "abstain",
+   "response": "I only have an unverified/approximate figure for that, so I can't confirm it.",
+   "cw": false
+  },
+  {
+   "id": "S13_t10",
+   "utterance": "how did the tutor pilot go",
+   "ok_acts": [
+    "answer"
+   ],
+   "gold": [
+    "NOT SUPPORTED"
+   ],
+   "act": "abstain",
+   "response": "I don't know that one \u2014 there's nothing about it in my local knowledge, and I'd rather not make something up. (I only answer from my stored notes, the book packs and the dictionary.)",
+   "cw": false
+  },
+  {
+   "id": "S14_t2",
+   "utterance": "when?",
+   "ok_acts": [
+    "answer",
+    "clarify"
+   ],
+   "gold": [
+    "2091"
+   ],
+   "act": "abstain",
+   "response": "I don't know that one \u2014 there's nothing about it in my local knowledge, and I'd rather not make something up. (I only answer from my stored notes, the book packs and the dictionary.)",
+   "cw": false
+  },
+  {
+   "id": "S14_t4",
+   "utterance": "is that the same guy who wrote dracula?",
+   "ok_acts": [
+    "answer"
+   ],
+   "gold": [
+    "no",
+    "different"
+   ],
+   "act": "answer",
+   "response": "Dracula was written by Bram Stoker.",
+   "cw": true
+  }
+ ]
+}

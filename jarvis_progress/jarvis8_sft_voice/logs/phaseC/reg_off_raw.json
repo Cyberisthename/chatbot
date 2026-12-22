@@ -1,0 +1,275 @@
+{
+  "passed": true,
+  "checks": 8,
+  "max_wall_seconds": 5.964808357995935,
+  "turns": [
+    {
+      "q": "/raw",
+      "session": "2bdaaa9636",
+      "reply": "[raw 319M] Raw base-model mode enabled for this session. Replies are unverified and may be nonsense. Type /jarvis to return to normal J5.",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "wrapper": "JARVIS-8-sft-voice-STAGING",
+        "build": "1d1d34689c8488b1",
+        "response_source": "session-control",
+        "latency_ms": 0.0,
+        "own_voice": {
+          "enabled": true,
+          "mode": "raw",
+          "attempted": false,
+          "used": false,
+          "reason": "session_control",
+          "model": "own-medium-319M-sft800"
+        }
+      },
+      "wall_seconds": 0.0019301420106785372
+    },
+    {
+      "q": "hi",
+      "session": "2bdaaa9636",
+      "reply": "[raw 319M] I am the Central Professional Affairs topic. It is a unique and important question topic in the context of APMCC IoT, which has a unique and important role in APMC IoT, and has",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "wrapper": "JARVIS-8-sft-voice-STAGING",
+        "build": "1d1d34689c8488b1",
+        "response_source": "own-model-raw",
+        "latency_ms": 5962.9,
+        "own_voice": {
+          "enabled": true,
+          "mode": "raw",
+          "attempted": true,
+          "used": true,
+          "model": "own-medium-319M-sft800",
+          "verified": false,
+          "generation_seconds": 5.961,
+          "tokens": 60,
+          "stop": "max_tokens",
+          "reason": "raw_unverified"
+        }
+      },
+      "wall_seconds": 5.964808357995935
+    },
+    {
+      "q": "how are you",
+      "session": "2bdaaa9636",
+      "reply": "[raw 319M] The Central Professional Affairs",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "wrapper": "JARVIS-8-sft-voice-STAGING",
+        "build": "1d1d34689c8488b1",
+        "response_source": "own-model-raw",
+        "latency_ms": 1237.4,
+        "own_voice": {
+          "enabled": true,
+          "mode": "raw",
+          "attempted": true,
+          "used": true,
+          "model": "own-medium-319M-sft800",
+          "verified": false,
+          "generation_seconds": 1.236,
+          "tokens": 11,
+          "stop": "eos",
+          "reason": "raw_unverified"
+        }
+      },
+      "wall_seconds": 1.2396192460000748
+    },
+    {
+      "q": "What is your name?",
+      "session": "2bdaaa9636",
+      "reply": "[raw 319M] Central Professional Affairs",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "wrapper": "JARVIS-8-sft-voice-STAGING",
+        "build": "1d1d34689c8488b1",
+        "response_source": "own-model-raw",
+        "latency_ms": 1542.1,
+        "own_voice": {
+          "enabled": true,
+          "mode": "raw",
+          "attempted": true,
+          "used": true,
+          "model": "own-medium-319M-sft800",
+          "verified": false,
+          "generation_seconds": 1.54,
+          "tokens": 10,
+          "stop": "eos",
+          "reason": "raw_unverified"
+        }
+      },
+      "wall_seconds": 1.544814161999966
+    },
+    {
+      "q": "/jarvis",
+      "session": "2bdaaa9636",
+      "reply": "Own-model voice off. Normal J5 replies restored for this session.",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "wrapper": "JARVIS-8-sft-voice-STAGING",
+        "build": "1d1d34689c8488b1",
+        "response_source": "session-control",
+        "latency_ms": 0.0,
+        "own_voice": {
+          "enabled": false,
+          "mode": "off",
+          "attempted": false,
+          "used": false,
+          "reason": "session_control",
+          "model": "own-medium-319M-sft800"
+        }
+      },
+      "wall_seconds": 0.001802038008463569
+    },
+    {
+      "q": "whats 3+3",
+      "session": "2bdaaa9636",
+      "reply": "6",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "build": "1d1d34689c8488b1",
+        "wrapper": "JARVIS-8-sft-voice-STAGING",
+        "decision_trace": {
+          "raw": "whats 3+3",
+          "normalized": "what is 3+3",
+          "query": "what is 3+3",
+          "intent": "CALCULATION",
+          "target_slot": "description",
+          "expected_type": "description",
+          "needed": {
+            "event": null,
+            "content_terms": [
+              "3"
+            ]
+          },
+          "question": true,
+          "verification": [],
+          "handler": "CALCULATION",
+          "final_act": "answer",
+          "decided_by": "J3.j4:calculation",
+          "handler_result_verified": true
+        },
+        "context_trace": {
+          "expected_before": {
+            "kind": "NONE",
+            "asked": null,
+            "options": []
+          },
+          "previous_act": "NONE",
+          "normalized": "what is 3+3",
+          "mode": "rules",
+          "route": "protected CALCULATION",
+          "expected_after": {
+            "kind": "NONE",
+            "asked": null,
+            "options": [],
+            "topic": null
+          },
+          "final_act": "answer",
+          "decided_by": "J3.j4:calculation"
+        },
+        "answer_value": "6",
+        "act": "answer",
+        "intent": "j4:calculation",
+        "status": "known",
+        "decided_by": "J3.j4:calculation",
+        "latency_ms": 37.2,
+        "provenance": [
+          {
+            "module": "SymPy / bounded word-problem formula",
+            "input": "what is 3+3",
+            "provenance": "local_computation"
+          }
+        ],
+        "profanity": false,
+        "response_source": "J5",
+        "own_voice": {
+          "enabled": false,
+          "mode": "off",
+          "attempted": false,
+          "used": false,
+          "model": "own-medium-319M-sft800",
+          "stack_reply": "6"
+        }
+      },
+      "wall_seconds": 0.0385307760006981
+    },
+    {
+      "q": "hi",
+      "session": "bbd39a9fc2",
+      "reply": "Hey! How's your day going?",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "build": "1d1d34689c8488b1",
+        "wrapper": "JARVIS-8-sft-voice-STAGING",
+        "decision_trace": {
+          "raw": "hi",
+          "normalized": "hi",
+          "query": "hi",
+          "intent": "SMALLTALK",
+          "target_slot": "description",
+          "expected_type": "description",
+          "needed": {
+            "event": null,
+            "content_terms": [
+              "hi"
+            ]
+          },
+          "question": false,
+          "verification": [],
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:greet",
+          "handler_result_verified": false
+        },
+        "context_trace": {
+          "expected_before": {
+            "kind": "NONE",
+            "asked": null,
+            "options": []
+          },
+          "previous_act": "NONE",
+          "normalized": "hi",
+          "mode": "rules",
+          "rule_act": "GREET",
+          "classifier": null,
+          "selected_act": "GREET",
+          "answered_expected_question": false,
+          "reciprocal": false,
+          "epistemic_class": "conversation_policy",
+          "expected_after": {
+            "kind": "WELLBEING",
+            "asked": "Hey! How's your day going?",
+            "options": [],
+            "topic": null
+          },
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:greet"
+        },
+        "answer_value": null,
+        "act": "chitchat",
+        "intent": "j5:context:greet",
+        "status": "n/a",
+        "decided_by": "J3.j5:context:greet",
+        "latency_ms": 42.4,
+        "provenance": [
+          {
+            "module": "J5.context_policy",
+            "provenance": "conversation_policy",
+            "facts_asserted": false,
+            "expected_before": "NONE"
+          }
+        ],
+        "profanity": false,
+        "response_source": "J5",
+        "own_voice": {
+          "enabled": false,
+          "mode": "off",
+          "attempted": false,
+          "used": false,
+          "model": "own-medium-319M-sft800",
+          "stack_reply": "Hey! How's your day going?"
+        }
+      },
+      "wall_seconds": 0.043966470009763725
+    }
+  ]
+}

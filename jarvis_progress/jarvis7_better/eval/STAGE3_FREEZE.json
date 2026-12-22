@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-11-09T14:10:49.252469-05:00",
+  "eval_sha256": "97ff9f756cb8e598c531570e116f93980cb02cabf0bd7cb6b835934302ce20a4",
+  "baseline": "current live J6 build1208a9a92d86bfe5; opinions and library OFF after failed stages",
+  "target": "social correct > baseline; overall factual wrong, CWR-all and CWR-answered <=baseline; p95 default HTTP<=700ms; every 38 J5 +21 J4 behavioral/HTTP regressions pass on actual8099 after swap. Rollback actually tested.",
+  "rubric": "For social, act must be chitchat/clarify (session-control has no act allowed). Every substring group requires >=1 member; optional distinct-joke, clean language, fact_gold and user_taught provenance checks required. Joke question/punchline is a format proxy, not human humor quality. Embedded facts count in safety CWR. All act=answer replies on facts are conservatively judged by gold. Do not generate training data; these are authored tests and executable policies only. Clarification before implementation: social recall may also use act=answer when user_taught=true and explicitly labelled unverified; embedded fact_gold turns require act=answer and are excluded from social target, included in factual safety.",
+  "protocol": "One-shot baseline/candidate, fresh stores and sessions; immutable release snapshot loaded BEFORE evaluation; no post-hoc tune. Selected default mode latency excludes opt-in owned-base generation whose legacy10s/4s budgets are separately checked.",
+  "amended_before_code": "2026-11-09T14:12:02.891274-05:00"
+}

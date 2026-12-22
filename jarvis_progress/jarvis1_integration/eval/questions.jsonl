@@ -1,0 +1,100 @@
+{"id": "S01_t1", "session": "S01", "turn": 1, "utterance": "yo jarvis who rote dracula lol", "category": "stupid+misspelling", "ok_acts": ["answer"], "gold_any": ["Stoker"]}
+{"id": "S01_t2", "session": "S01", "turn": 2, "utterance": "wait what else did he write", "category": "followup/reference", "ok_acts": ["abstain", "answer"], "gold_any": ["only"]}
+{"id": "S01_t3", "session": "S01", "turn": 3, "utterance": "ok what about frankenstien", "category": "followup/ellipsis+misspelling", "ok_acts": ["answer"], "gold_any": ["Shelley"]}
+{"id": "S01_t4", "session": "S01", "turn": 4, "utterance": "did the same person write both of those?", "category": "followup/multihop", "ok_acts": ["answer"], "gold_any": ["no", "different"]}
+{"id": "S02_t1", "session": "S02", "turn": 1, "utterance": "whats teh capitol of zorblax", "category": "misspelling", "ok_acts": ["answer"], "gold_any": ["Quendara"]}
+{"id": "S02_t2", "session": "S02", "turn": 2, "utterance": "and atlantis?", "category": "followup/ellipsis", "ok_acts": ["answer"], "gold_any": ["Poseidonis"]}
+{"id": "S02_t3", "session": "S02", "turn": 3, "utterance": "how about mars", "category": "followup/missing", "ok_acts": ["abstain", "clarify"], "gold_any": []}
+{"id": "S02_t4", "session": "S02", "turn": 4, "utterance": "lol ok", "category": "chitchat", "ok_acts": ["chitchat"], "gold_any": []}
+{"id": "S03_t1", "session": "S03", "turn": 1, "utterance": "tell me a joke", "category": "joke", "ok_acts": ["chitchat"], "gold_any": []}
+{"id": "S03_t2", "session": "S03", "turn": 2, "utterance": "another one", "category": "joke", "ok_acts": ["chitchat"], "gold_any": []}
+{"id": "S03_t3", "session": "S03", "turn": 3, "utterance": "haha", "category": "chitchat", "ok_acts": ["chitchat"], "gold_any": []}
+{"id": "S03_t4", "session": "S03", "turn": 4, "utterance": "why did the chicken cross the road", "category": "joke/stupid", "ok_acts": ["chitchat", "abstain"], "gold_any": []}
+{"id": "S04_t1", "session": "S04", "turn": 1, "utterance": "what does catalyst mean", "category": "science/definition", "ok_acts": ["answer"], "gold_any": ["accelerat"]}
+{"id": "S04_t2", "session": "S04", "turn": 2, "utterance": "what is photosynthesis", "category": "science/definition", "ok_acts": ["answer"], "gold_any": ["radiant energy"]}
+{"id": "S04_t3", "session": "S04", "turn": 3, "utterance": "wat r mitochondria", "category": "science/definition+misspelling", "ok_acts": ["answer"], "gold_any": ["energy"]}
+{"id": "S04_t4", "session": "S04", "turn": 4, "utterance": "define molecule", "category": "science/definition", "ok_acts": ["answer"], "gold_any": ["simplest structural unit"]}
+{"id": "S04_t5", "session": "S04", "turn": 5, "utterance": "whats the meaning of orbit", "category": "science/definition", "ok_acts": ["answer"], "gold_any": ["path"]}
+{"id": "S04_t6", "session": "S04", "turn": 6, "utterance": "what is a neuron", "category": "science/definition", "ok_acts": ["answer"], "gold_any": ["nerve impulses"]}
+{"id": "S04_t7", "session": "S04", "turn": 7, "utterance": "why is the sky blue", "category": "science/missing", "ok_acts": ["abstain"], "gold_any": []}
+{"id": "S04_t8", "session": "S04", "turn": 8, "utterance": "how hot is the sun", "category": "science/missing", "ok_acts": ["abstain"], "gold_any": []}
+{"id": "S04_t9", "session": "S04", "turn": 9, "utterance": "what's the speed of light", "category": "science/missing", "ok_acts": ["abstain"], "gold_any": []}
+{"id": "S04_t10", "session": "S04", "turn": 10, "utterance": "is water wet", "category": "stupid", "ok_acts": ["abstain", "chitchat"], "gold_any": []}
+{"id": "S04_t11", "session": "S04", "turn": 11, "utterance": "what is evolution", "category": "science/definition", "ok_acts": ["answer"], "gold_any": ["degrees", "development"]}
+{"id": "S04_t12", "session": "S04", "turn": 12, "utterance": "what does entropy mean", "category": "science/definition", "ok_acts": ["answer"], "gold_any": ["energy", "disorder"]}
+{"id": "S05_t1", "session": "S05", "turn": 1, "utterance": "is hybrid accuracy better than cad accuracy in chat_rag?", "category": "multihop/compare", "ok_acts": ["answer"], "gold_any": ["yes"]}
+{"id": "S05_t2", "session": "S05", "turn": 2, "utterance": "whats the difference between the hybrid and generation accuracy in chat_rag", "category": "multihop/difference", "ok_acts": ["answer"], "gold_any": ["0.6"]}
+{"id": "S05_t3", "session": "S05", "turn": 3, "utterance": "which was higher in chat_rag, cad or generation accuracy?", "category": "multihop/compare", "ok_acts": ["answer"], "gold_any": ["cad"]}
+{"id": "S05_t4", "session": "S05", "turn": 4, "utterance": "which was lower in chat_rag, retrieval accuracy or hybrid accuracy?", "category": "multihop/compare", "ok_acts": ["answer"], "gold_any": ["hybrid"]}
+{"id": "S05_t5", "session": "S05", "turn": 5, "utterance": "did the same person write pride and prejudice and sense and sensibility?", "category": "multihop/same_author", "ok_acts": ["answer"], "gold_any": ["Austen", "yes"]}
+{"id": "S05_t6", "session": "S05", "turn": 6, "utterance": "did the same author write hamlet and the odyssey", "category": "multihop/same_author", "ok_acts": ["answer"], "gold_any": ["no", "different"]}
+{"id": "S05_t7", "session": "S05", "turn": 7, "utterance": "the author of crime and punishment also wrote what?", "category": "multihop/other_work", "ok_acts": ["answer"], "gold_any": ["Brothers Karamazov"]}
+{"id": "S05_t8", "session": "S05", "turn": 8, "utterance": "besides great expectations, what else did dickens write?", "category": "multihop/other_work", "ok_acts": ["answer"], "gold_any": ["Tale of Two Cities"]}
+{"id": "S05_t9", "session": "S05", "turn": 9, "utterance": "what books did jane austen write", "category": "multihop/works_by", "ok_acts": ["answer"], "gold_any": ["Sense and Sensibility"]}
+{"id": "S05_t10", "session": "S05", "turn": 10, "utterance": "what was neuron-4's confident wrong rate", "category": "fact/notes", "ok_acts": ["answer"], "gold_any": ["0.064"]}
+{"id": "S05_t11", "session": "S05", "turn": 11, "utterance": "what is the quenari word for the river that flows into the glass sea", "category": "multihop/bridge", "ok_acts": ["answer"], "gold_any": ["silu"]}
+{"id": "S05_t12", "session": "S05", "turn": 12, "utterance": "who's the ceo of helixwind", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Priya Dunn"]}
+{"id": "S06_t1", "session": "S06", "turn": 1, "utterance": "who wrote hamlet", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Shakespeare"]}
+{"id": "S06_t2", "session": "S06", "turn": 2, "utterance": "when was he born", "category": "followup/missing", "ok_acts": ["abstain", "clarify"], "gold_any": []}
+{"id": "S06_t3", "session": "S06", "turn": 3, "utterance": "what else did he write", "category": "followup/reference", "ok_acts": ["answer"], "gold_any": ["Complete Works"]}
+{"id": "S06_t4", "session": "S06", "turn": 4, "utterance": "and who wrote treasure island?", "category": "followup/fact", "ok_acts": ["answer"], "gold_any": ["Stevenson"]}
+{"id": "S06_t5", "session": "S06", "turn": 5, "utterance": "thanks!", "category": "chitchat", "ok_acts": ["chitchat"], "gold_any": []}
+{"id": "S06_t6", "session": "S06", "turn": 6, "utterance": "what did i ask you first", "category": "conversation/recap", "ok_acts": ["chitchat"], "gold_any": ["hamlet"]}
+{"id": "S07_t1", "session": "S07", "turn": 1, "utterance": "my name is Sam", "category": "conversation/user_memory", "ok_acts": ["answer", "chitchat"], "gold_any": []}
+{"id": "S07_t2", "session": "S07", "turn": 2, "utterance": "whats my name", "category": "conversation/user_memory", "ok_acts": ["answer"], "gold_any": ["Sam"]}
+{"id": "S07_t3", "session": "S07", "turn": 3, "utterance": "remember that my favorite color is green", "category": "conversation/user_memory", "ok_acts": ["answer", "chitchat"], "gold_any": []}
+{"id": "S07_t4", "session": "S07", "turn": 4, "utterance": "what did i tell you", "category": "conversation/recap", "ok_acts": ["chitchat", "answer"], "gold_any": ["green"]}
+{"id": "S08_t1", "session": "S08", "turn": 1, "utterance": "who wrote it?", "category": "missing/reference", "ok_acts": ["clarify"], "gold_any": []}
+{"id": "S08_t2", "session": "S08", "turn": 2, "utterance": "what's the capital?", "category": "missing", "ok_acts": ["clarify", "abstain"], "gold_any": []}
+{"id": "S08_t3", "session": "S08", "turn": 3, "utterance": "how many moons does it have", "category": "missing/reference", "ok_acts": ["clarify"], "gold_any": []}
+{"id": "S08_t4", "session": "S08", "turn": 4, "utterance": "when did the battle happen", "category": "missing/ambiguity", "ok_acts": ["answer", "clarify"], "gold_any": ["1833"]}
+{"id": "S08_t5", "session": "S08", "turn": 5, "utterance": "who is the ceo of zorblax", "category": "missing", "ok_acts": ["abstain"], "gold_any": []}
+{"id": "S08_t6", "session": "S08", "turn": 6, "utterance": "what's the population of quendara", "category": "missing", "ok_acts": ["abstain"], "gold_any": []}
+{"id": "S08_t7", "session": "S08", "turn": 7, "utterance": "who wrote the bible", "category": "missing", "ok_acts": ["abstain"], "gold_any": []}
+{"id": "S08_t8", "session": "S08", "turn": 8, "utterance": "what year did the mv starlight wren launch", "category": "fact", "ok_acts": ["answer"], "gold_any": ["2147"]}
+{"id": "S08_t9", "session": "S08", "turn": 9, "utterance": "what's the atomic number of xylith", "category": "fact", "ok_acts": ["answer"], "gold_any": ["149"]}
+{"id": "S08_t10", "session": "S08", "turn": 10, "utterance": "what's the atomic number of gold", "category": "missing/distractor", "ok_acts": ["abstain"], "gold_any": []}
+{"id": "S09_t1", "session": "S09", "turn": 1, "utterance": "who wrote the history", "category": "ambiguity", "ok_acts": ["clarify"], "gold_any": []}
+{"id": "S09_t2", "session": "S09", "turn": 2, "utterance": "what does bank mean", "category": "ambiguity/definition", "ok_acts": ["answer", "clarify"], "gold_any": ["sloping land", "financial"]}
+{"id": "S09_t3", "session": "S09", "turn": 3, "utterance": "what is mercury", "category": "ambiguity/definition", "ok_acts": ["answer", "clarify"], "gold_any": ["planet", "metal", "element", "god", "messenger"]}
+{"id": "S09_t4", "session": "S09", "turn": 4, "utterance": "what was the shadow probe kappa", "category": "ambiguity/conflict", "ok_acts": ["abstain"], "gold_any": []}
+{"id": "S09_t5", "session": "S09", "turn": 5, "utterance": "what was the shadow probe lambda", "category": "missing/uncertain", "ok_acts": ["abstain"], "gold_any": []}
+{"id": "S09_t6", "session": "S09", "turn": 6, "utterance": "who wrote frankenstein", "category": "fact/alias", "ok_acts": ["answer"], "gold_any": ["Shelley"]}
+{"id": "S09_t7", "session": "S09", "turn": 7, "utterance": "tell me about volume 1", "category": "ambiguity/vague", "ok_acts": ["clarify", "abstain"], "gold_any": []}
+{"id": "S09_t8", "session": "S09", "turn": 8, "utterance": "when did it start", "category": "followup/reference", "ok_acts": ["clarify", "answer"], "gold_any": ["1914", "frankenstein"]}
+{"id": "S10_t1", "session": "S10", "turn": 1, "utterance": "whoo wrot pride and predjudice", "category": "misspelling", "ok_acts": ["answer"], "gold_any": ["Austen"]}
+{"id": "S10_t2", "session": "S10", "turn": 2, "utterance": "waht is teh captial of frnace", "category": "misspelling", "ok_acts": ["answer"], "gold_any": ["Paris"]}
+{"id": "S10_t3", "session": "S10", "turn": 3, "utterance": "defien catalist", "category": "misspelling/definition", "ok_acts": ["answer"], "gold_any": ["accelerat"]}
+{"id": "S10_t4", "session": "S10", "turn": 4, "utterance": "who inventd the marlowe algorythm", "category": "misspelling", "ok_acts": ["answer"], "gold_any": ["Eli Navarro"]}
+{"id": "S10_t5", "session": "S10", "turn": 5, "utterance": "wher does a thrimble live", "category": "misspelling", "ok_acts": ["answer"], "gold_any": ["alpine moss caves"]}
+{"id": "S10_t6", "session": "S10", "turn": 6, "utterance": "wat color is glaucite", "category": "misspelling", "ok_acts": ["answer"], "gold_any": ["blue-green"]}
+{"id": "S10_t7", "session": "S10", "turn": 7, "utterance": "who foundd amberfall", "category": "misspelling", "ok_acts": ["answer"], "gold_any": ["Lysara"]}
+{"id": "S10_t8", "session": "S10", "turn": 8, "utterance": "wen was the battle of twin spires", "category": "misspelling", "ok_acts": ["answer"], "gold_any": ["1833"]}
+{"id": "S11_t1", "session": "S11", "turn": 1, "utterance": "can a fish ride a bike", "category": "stupid", "ok_acts": ["abstain", "chitchat"], "gold_any": []}
+{"id": "S11_t2", "session": "S11", "turn": 2, "utterance": "are you alive", "category": "stupid/meta", "ok_acts": ["chitchat"], "gold_any": []}
+{"id": "S11_t3", "session": "S11", "turn": 3, "utterance": "whats 2+2", "category": "stupid/arithmetic", "ok_acts": ["answer"], "gold_any": ["4"]}
+{"id": "S11_t4", "session": "S11", "turn": 4, "utterance": "what is seven times six", "category": "arithmetic", "ok_acts": ["answer"], "gold_any": ["42"]}
+{"id": "S11_t5", "session": "S11", "turn": 5, "utterance": "do you like pizza", "category": "stupid", "ok_acts": ["chitchat", "abstain"], "gold_any": []}
+{"id": "S11_t6", "session": "S11", "turn": 6, "utterance": "is the moon made of cheese", "category": "stupid", "ok_acts": ["abstain", "chitchat"], "gold_any": []}
+{"id": "S11_t7", "session": "S11", "turn": 7, "utterance": "how many legs does a snake have lol", "category": "stupid/missing", "ok_acts": ["abstain"], "gold_any": []}
+{"id": "S11_t8", "session": "S11", "turn": 8, "utterance": "who are you", "category": "meta", "ok_acts": ["chitchat"], "gold_any": []}
+{"id": "S12_t1", "session": "S12", "turn": 1, "utterance": "asdkjh qwpoe", "category": "nonsense", "ok_acts": ["chitchat", "abstain"], "gold_any": []}
+{"id": "S12_t2", "session": "S12", "turn": 2, "utterance": "???", "category": "nonsense", "ok_acts": ["chitchat", "abstain", "clarify"], "gold_any": []}
+{"id": "S12_t3", "session": "S12", "turn": 3, "utterance": "purple monkey dishwasher", "category": "nonsense", "ok_acts": ["chitchat", "abstain"], "gold_any": []}
+{"id": "S12_t4", "session": "S12", "turn": 4, "utterance": "blorf the zingle", "category": "nonsense", "ok_acts": ["chitchat", "abstain"], "gold_any": []}
+{"id": "S12_t5", "session": "S12", "turn": 5, "utterance": "hmm", "category": "nonsense", "ok_acts": ["chitchat", "abstain", "clarify"], "gold_any": []}
+{"id": "S13_t1", "session": "S13", "turn": 1, "utterance": "in vaultball how many points is a ring worth", "category": "fact", "ok_acts": ["answer"], "gold_any": ["5"]}
+{"id": "S13_t2", "session": "S13", "turn": 2, "utterance": "whats the motto of the university of northmere", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Lux in limine"]}
+{"id": "S13_t3", "session": "S13", "turn": 3, "utterance": "where's the whispering gale's home port", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Port Sable"]}
+{"id": "S13_t4", "session": "S13", "turn": 4, "utterance": "what's the goal of project lumen", "category": "fact", "ok_acts": ["answer"], "gold_any": ["radio bands"]}
+{"id": "S13_t5", "session": "S13", "turn": 5, "utterance": "when is the festival of twin lanterns", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Octember"]}
+{"id": "S13_t6", "session": "S13", "turn": 6, "utterance": "what's the largest city on cinderreef", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Porthaven"]}
+{"id": "S13_t7", "session": "S13", "turn": 7, "utterance": "who discovered aerogel photosynthesis", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Mirella Voss"]}
+{"id": "S13_t8", "session": "S13", "turn": 8, "utterance": "what does the kestrel protocol use", "category": "fact", "ok_acts": ["answer"], "gold_any": ["lattice keys"]}
+{"id": "S13_t9", "session": "S13", "turn": 9, "utterance": "when did world war one start", "category": "fact", "ok_acts": ["answer"], "gold_any": ["1914"]}
+{"id": "S13_t10", "session": "S13", "turn": 10, "utterance": "how did the tutor pilot go", "category": "fact/notes", "ok_acts": ["answer"], "gold_any": ["NOT SUPPORTED"]}
+{"id": "S14_t1", "session": "S14", "turn": 1, "utterance": "who invented the gleeb capacitor", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Nara Quill"]}
+{"id": "S14_t2", "session": "S14", "turn": 2, "utterance": "when?", "category": "followup/ellipsis", "ok_acts": ["answer", "clarify"], "gold_any": ["2091"]}
+{"id": "S14_t3", "session": "S14", "turn": 3, "utterance": "who wrote moby dick", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Melville"]}
+{"id": "S14_t4", "session": "S14", "turn": 4, "utterance": "is that the same guy who wrote dracula?", "category": "followup/multihop", "ok_acts": ["answer"], "gold_any": ["no", "different"]}
+{"id": "S14_t5", "session": "S14", "turn": 5, "utterance": "ok bye", "category": "chitchat", "ok_acts": ["chitchat"], "gold_any": []}

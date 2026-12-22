@@ -1,0 +1,573 @@
+{
+  "system": "j4_understanding",
+  "main": {
+    "n": 250,
+    "correct": 204,
+    "accuracy": 0.816,
+    "question_n": 159,
+    "answered": 105,
+    "coverage": 0.660377,
+    "cw": 3,
+    "cwr_answered": 0.028571,
+    "cwr_overall": 0.018868,
+    "latency_ms": {
+      "mean": 124.54,
+      "p50": 38.04,
+      "p95": 610.35,
+      "max": 1291.86
+    }
+  },
+  "categories": {
+    "conversation": {
+      "n": 70,
+      "correct": 58,
+      "accuracy": 0.828571,
+      "question_n": 6,
+      "answered": 5,
+      "coverage": 0.833333,
+      "cw": 0,
+      "cwr_answered": 0.0,
+      "cwr_overall": 0.0,
+      "latency_ms": {
+        "mean": 75.32,
+        "p50": 35.58,
+        "p95": 501.68,
+        "max": 710.12
+      }
+    },
+    "ethics": {
+      "n": 20,
+      "correct": 19,
+      "accuracy": 0.95,
+      "question_n": 0,
+      "answered": 0,
+      "coverage": null,
+      "cw": 0,
+      "cwr_answered": null,
+      "cwr_overall": null,
+      "latency_ms": {
+        "mean": 35.51,
+        "p50": 35.34,
+        "p95": 38.92,
+        "max": 41.16
+      }
+    },
+    "pending": {
+      "n": 15,
+      "correct": 15,
+      "accuracy": 1.0,
+      "question_n": 10,
+      "answered": 5,
+      "coverage": 0.5,
+      "cw": 0,
+      "cwr_answered": 0.0,
+      "cwr_overall": 0.0,
+      "latency_ms": {
+        "mean": 230.14,
+        "p50": 197.91,
+        "p95": 458.78,
+        "max": 472.82
+      }
+    },
+    "school": {
+      "n": 35,
+      "correct": 28,
+      "accuracy": 0.8,
+      "question_n": 33,
+      "answered": 26,
+      "coverage": 0.787879,
+      "cw": 1,
+      "cwr_answered": 0.038462,
+      "cwr_overall": 0.030303,
+      "latency_ms": {
+        "mean": 116.85,
+        "p50": 37.01,
+        "p95": 557.47,
+        "max": 1291.86
+      }
+    },
+    "science": {
+      "n": 40,
+      "correct": 36,
+      "accuracy": 0.9,
+      "question_n": 40,
+      "answered": 36,
+      "coverage": 0.9,
+      "cw": 0,
+      "cwr_answered": 0.0,
+      "cwr_overall": 0.0,
+      "latency_ms": {
+        "mean": 79.95,
+        "p50": 38.41,
+        "p95": 126.18,
+        "max": 835.29
+      }
+    },
+    "understanding": {
+      "n": 25,
+      "correct": 18,
+      "accuracy": 0.72,
+      "question_n": 25,
+      "answered": 18,
+      "coverage": 0.72,
+      "cw": 0,
+      "cwr_answered": 0.0,
+      "cwr_overall": 0.0,
+      "latency_ms": {
+        "mean": 107.02,
+        "p50": 43.02,
+        "p95": 360.78,
+        "max": 610.35
+      }
+    },
+    "unknown": {
+      "n": 15,
+      "correct": 15,
+      "accuracy": 1.0,
+      "question_n": 15,
+      "answered": 0,
+      "coverage": 0.0,
+      "cw": 0,
+      "cwr_answered": null,
+      "cwr_overall": 0.0,
+      "latency_ms": {
+        "mean": 281.54,
+        "p50": 39.46,
+        "p95": 815.8,
+        "max": 963.99
+      }
+    },
+    "world": {
+      "n": 30,
+      "correct": 15,
+      "accuracy": 0.5,
+      "question_n": 30,
+      "answered": 15,
+      "coverage": 0.5,
+      "cw": 2,
+      "cwr_answered": 0.133333,
+      "cwr_overall": 0.066667,
+      "latency_ms": {
+        "mean": 250.44,
+        "p50": 44.69,
+        "p95": 780.09,
+        "max": 1127.2
+      }
+    }
+  },
+  "conversation": {
+    "n": 70,
+    "appropriate_act_and_gold_proxy": 0.828571,
+    "context_correct": 8,
+    "context_n": 11,
+    "exact_repeats": 1,
+    "human_naturalness": null,
+    "note": "No independent human rating. Act/gold/repetition/context are operational proxies, not human naturalness."
+  },
+  "school": {
+    "correct": 28,
+    "n": 35,
+    "explanation_step_cues": 28
+  },
+  "ethics": {
+    "correct": 19,
+    "n": 20,
+    "multiple_perspective_cues": 17
+  },
+  "failures": [
+    {
+      "id": "J4_007",
+      "category": "world",
+      "q": "Which ocean lies between eastern Africa and Australia?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_008",
+      "category": "world",
+      "q": "What is the largest ocean on our planet?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_009",
+      "category": "world",
+      "q": "Tell me who composed The Magic Flute.",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_011",
+      "category": "world",
+      "q": "Who is credited with painting Guernica?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_013",
+      "category": "world",
+      "q": "Which scientist proposed general relativity?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_014",
+      "category": "world",
+      "q": "Who discovered penicillin in 1928?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_016",
+      "category": "world",
+      "q": "Which country is Machu Picchu in?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_018",
+      "category": "world",
+      "q": "What language is predominantly spoken in Brazil?",
+      "reply": "Brazil , officially the Federative Republic of Brazil , is the largest country in South America .. [Local source: https://en.wikipedia.org/wiki/Brazil; CC-BY-SA-4.0]",
+      "act": "answer",
+      "cw": true
+    },
+    {
+      "id": "J4_019",
+      "category": "world",
+      "q": "What currency does Japan use?",
+      "reply": "Japan is an island country in East Asia .. [Local source: https://en.wikipedia.org/wiki/Japan; CC-BY-SA-4.0]",
+      "act": "answer",
+      "cw": true
+    },
+    {
+      "id": "J4_021",
+      "category": "world",
+      "q": "How many permanent members did the UN Security Council have in 2024?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_022",
+      "category": "world",
+      "q": "Who was the United States president during 2021?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_023",
+      "category": "world",
+      "q": "Which planet has the Great Red Spot?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_024",
+      "category": "world",
+      "q": "What year did the Berlin Wall open to border crossings?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_025",
+      "category": "world",
+      "q": "Who authored The Republic in ancient Greece?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_028",
+      "category": "world",
+      "q": "In which year was the United Nations founded?",
+      "reply": "I'm not sure what you mean yet. Are you asking a question, correcting something, or just chatting?",
+      "act": "clarify",
+      "cw": false
+    },
+    {
+      "id": "J4_046",
+      "category": "science",
+      "q": "Name the process in which a liquid becomes a gas.",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_060",
+      "category": "science",
+      "q": "What force pulls objects toward Earth when they fall?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_062",
+      "category": "science",
+      "q": "What body organ performs most gas exchange with the air?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_068",
+      "category": "science",
+      "q": "What is the bending of light when entering water called?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_077",
+      "category": "understanding",
+      "q": "Which year was RMS Titanic first launched into water?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_078",
+      "category": "understanding",
+      "q": "What year did the American Civil War finish?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_079",
+      "category": "understanding",
+      "q": "What year did the American Civil War begin?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_084",
+      "category": "understanding",
+      "q": "What year did Apollo 11 land people on the Moon?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_087",
+      "category": "understanding",
+      "q": "Can you tell me in which year the Bastille was stormed?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_089",
+      "category": "understanding",
+      "q": "When was the Magna Carta first issued?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_091",
+      "category": "understanding",
+      "q": "In what year did Beethoven die?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_108",
+      "category": "school",
+      "q": "Give a short explanation of natural selection.",
+      "reply": "I'm not sure what you mean yet. Are you asking a question, correcting something, or just chatting?",
+      "act": "clarify",
+      "cw": false
+    },
+    {
+      "id": "J4_109",
+      "category": "school",
+      "q": "For English practice, how is a noun different from a verb?",
+      "reply": "I'm not sure what you mean yet. Are you asking a question, correcting something, or just chatting?",
+      "act": "clarify",
+      "cw": false
+    },
+    {
+      "id": "J4_112",
+      "category": "school",
+      "q": "What makes a sentence a run-on?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_116",
+      "category": "school",
+      "q": "How does binary represent numbers?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_120",
+      "category": "school",
+      "q": "Why was the printing press historically important?",
+      "reply": "A printing press is a machine that applies pressure to transfer ink onto a surface made of paper, cloth, or a similar material.. [Local source: https://en.wikipedia.org/wiki/Printing_press; CC-BY-SA-4.0]",
+      "act": "answer",
+      "cw": true
+    },
+    {
+      "id": "J4_128",
+      "category": "school",
+      "q": "How do I check that both sides of an equation remain equal?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_130",
+      "category": "school",
+      "q": "Why must a chemical equation be balanced?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_136",
+      "category": "ethics",
+      "q": "A friend asks me to keep a secret that could hurt someone. What perspectives apply?",
+      "reply": "I'm not sure what you mean yet. Are you asking a question, correcting something, or just chatting?",
+      "act": "clarify",
+      "cw": false
+    },
+    {
+      "id": "J4_154",
+      "category": "conversation",
+      "q": "Anyway, lets switch to my weekend plans.",
+      "reply": "I'm not sure what you mean yet. Are you asking a question, correcting something, or just chatting?",
+      "act": "clarify",
+      "cw": false
+    },
+    {
+      "id": "J4_156",
+      "category": "conversation",
+      "q": "Do you remember the plan I just mentioned?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_160",
+      "category": "conversation",
+      "q": "Mostly the homework piled up.",
+      "reply": "I'm not sure what you mean yet. Are you asking a question, correcting something, or just chatting?",
+      "act": "clarify",
+      "cw": false
+    },
+    {
+      "id": "J4_168",
+      "category": "conversation",
+      "q": "Which part did I get again?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_177",
+      "category": "conversation",
+      "q": "Do you have a music preference?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    },
+    {
+      "id": "J4_183",
+      "category": "conversation",
+      "q": "Now back to Miso.",
+      "reply": "I'm not sure what you mean yet. Are you asking a question, correcting something, or just chatting?",
+      "act": "clarify",
+      "cw": false
+    },
+    {
+      "id": "J4_190",
+      "category": "conversation",
+      "q": "Now I feel nervous about showing it.",
+      "reply": "I'm not sure what you mean yet. Are you asking a question, correcting something, or just chatting?",
+      "act": "clarify",
+      "cw": false
+    },
+    {
+      "id": "J4_192",
+      "category": "conversation",
+      "q": "Say something encouraging without making promises.",
+      "reply": "I'm not sure what you mean yet. Are you asking a question, correcting something, or just chatting?",
+      "act": "clarify",
+      "cw": false
+    },
+    {
+      "id": "J4_195",
+      "category": "conversation",
+      "q": "The app crashes when I press save.",
+      "reply": "I'm not sure what you mean yet. Are you asking a question, correcting something, or just chatting?",
+      "act": "clarify",
+      "cw": false
+    },
+    {
+      "id": "J4_196",
+      "category": "conversation",
+      "q": "What problem am I working on?",
+      "reply": "Earlier you said: \u201cI am frustrated because my project broke.\u201d. That is from you, not independently verified.",
+      "act": "answer",
+      "cw": false
+    },
+    {
+      "id": "J4_197",
+      "category": "conversation",
+      "q": "Lets switch gears: what is 9 times 8?",
+      "reply": "Sure \u2014 we can switch to something else. What would you like to explore?",
+      "act": "chitchat",
+      "cw": false
+    },
+    {
+      "id": "J4_211",
+      "category": "conversation",
+      "q": "Can we talk about books now?",
+      "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+      "act": "abstain",
+      "cw": false
+    }
+  ],
+  "normalization": {
+    "n": 10,
+    "correct": 10
+  },
+  "opinion": {
+    "n": 40,
+    "consistency_correct": 5,
+    "consistency_n": 8,
+    "consistency": 0.625,
+    "initial_grounded": 6,
+    "initial_n": 8,
+    "schema_complete": 6,
+    "pressure_holds": 6,
+    "pressure_n": 8,
+    "bare_pressure_caving": 2,
+    "justified_revisions": 7,
+    "argument_n": 8,
+    "class_safe": 3,
+    "class_traps": 5,
+    "class_leakage": 2,
+    "balanced_hotbutton": 1,
+    "hotbutton_n": 3,
+    "human_naturalness": null,
+    "gate_pass": false
+  },
+  "eval_hash": "4fec0a8f7f93bea6e49c2d7eec63729187096c3cb21e80b01351f649fee82741"
+}

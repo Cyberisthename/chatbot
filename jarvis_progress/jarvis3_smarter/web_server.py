@@ -1,0 +1,39 @@
+#!/usr/bin/env python3
+"""J3 HTTP service. Prewarm on 8100, SIGUSR1 -> rebind same loaded engine on 8099.
+Public identity is not available to this backend, so profanity defaults OFF for everyone."""
+import os,sys,json,threading,signal,time
+from http.server import ThreadingHTTPServer,BaseHTTPRequestHandler
+from pathlib import Path
+os.environ.update(OMP_NUM_THREADS='1',MKL_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1',PYTHONDONTWRITEBYTECODE='1');sys.dont_write_bytecode=True
+from j3.core import Jarvis3
+from jarvis1.state import ConversationState
+from jarvis1.orchestrator import trace_dict
+ROOT=Path(__file__).resolve().parent
+J=Jarvis3(shadow_n11=True,store_path=os.environ.get('J3_STORE') or ROOT/'store/taught_facts.jsonl',opinions_enabled=os.environ.get('J3_OPINIONS','0')=='1',profanity=False)
+SESS={};LOCK=threading.Lock();SWITCH=threading.Event();PORT=int(os.environ.get('J3_PORT','8100' if '--prewarm'in sys.argv else '8099'))
+PAGE='''<!doctype html><meta charset="utf-8"><title>JARVIS-3</title><style>body{font:16px system-ui;max-width:800px;margin:2em auto;padding:1em}#log div{margin:.7em 0;white-space:pre-wrap}.user{color:#666}.bot{color:#087}.diag{font-size:12px;color:#777}input{font:inherit;width:75%}</style><h2>JARVIS-3</h2><p>Local notes, local math, conversation — no outside model. Facts, opinions and things you teach me stay separate. <a href="/sources">Sources &amp; licenses</a></p><p>Clean mode by default. Type /spicy for playful language, or /clean to switch back.</p><div id="log"></div><form id="f"><input id="m" autofocus maxlength="1500" autocomplete="off"><button>Send</button><label><input type="checkbox" id="dbg" style="width:auto">Details</label></form><script>let sid='';function add(cls,s){const d=document.createElement('div');d.className=cls;d.textContent=s;log.appendChild(d)}f.onsubmit=async e=>{e.preventDefault();let t=m.value;if(!t)return;m.value='';add('user','you: '+t);try{const r=await(await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({session:sid,message:t})})).json();sid=r.session;add('bot','jarvis: '+r.reply);if(dbg.checked)add('diag',JSON.stringify(r.diagnostics,null,2));}catch(e){add('diag','Request failed; please try again.')}window.scrollTo(0,1e9)}</script>'''
+class H(BaseHTTPRequestHandler):
+ def send(self,code,body,ctype='application/json'):
+  b=body.encode() if isinstance(body,str) else body;self.send_response(code);self.send_header('Content-Type',ctype);self.send_header('Content-Length',str(len(b)));self.end_headers();self.wfile.write(b)
+ def do_GET(self):
+  if self.path=='/health':return self.send(200,json.dumps({'version':'JARVIS-3','ready':True,**J.diag,'opinions_enabled':J.opinions_enabled,'public_default_profanity':False}))
+  if self.path=='/sources':return self.send(200,(ROOT/'knowledge/SOURCES.md').read_text(),'text/plain; charset=utf-8')
+  return self.send(200,PAGE,'text/html; charset=utf-8')
+ def do_POST(self):
+  if self.path!='/api/chat':return self.send(404,'{}')
+  try:
+   n=int(self.headers.get('Content-Length',0))
+   if n>12000:return self.send(413,'{"error":"request too large"}')
+   b=json.loads(self.rfile.read(n) or '{}')
+   with LOCK:
+    st=SESS.get(b.get('session')) or ConversationState();SESS[st.session_id]=st;J.state=st;t=J.chat(str(b.get('message',''))[:1500]);d=trace_dict(t)
+   diag={'version':'JARVIS-3','act':t.act,'intent':t.intent,'status':t.status,'decided_by':t.decided_by,'latency_ms':round(t.latency_ms,1),'provenance':t.provenance,'n11_shadow':t.shadow_n11,'profanity':J.style.enabled(st),'opinion_experiment':J.opinions_enabled}
+   return self.send(200,json.dumps({'session':st.session_id,'reply':t.response,'diagnostics':diag},default=str))
+  except Exception as e:return self.send(500,json.dumps({'error':type(e).__name__,'reply':'Something went wrong; please rephrase.'}))
+ def log_message(self,*a):pass
+class Server(ThreadingHTTPServer):allow_reuse_address=True
+signal.signal(signal.SIGUSR1,lambda *a:SWITCH.set())
+if __name__=='__main__':
+ while True:
+  server=Server(('127.0.0.1',PORT),H);thread=threading.Thread(target=server.serve_forever,daemon=True);thread.start();print(f'READY JARVIS-3 port={PORT} opinions={J.opinions_enabled}',flush=True)
+  SWITCH.wait();SWITCH.clear();server.shutdown();server.server_close();thread.join();PORT=8099

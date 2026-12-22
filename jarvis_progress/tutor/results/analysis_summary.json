@@ -1,0 +1,153 @@
+{
+  "arms": {
+    "tutor": {
+      "n_seeds": 5,
+      "primary_mean": 0.0,
+      "primary_std": 0.0,
+      "held_len_mean": 0.0,
+      "id_mean": 0.03333333333333334,
+      "final_slice_mean": 0.0,
+      "star_keep_rate_mean": null
+    },
+    "no_expl": {
+      "n_seeds": 5,
+      "primary_mean": 0.04,
+      "primary_std": 0.06519202405202648,
+      "held_len_mean": 0.0,
+      "id_mean": 0.14583333333333334,
+      "final_slice_mean": 1.0,
+      "star_keep_rate_mean": null
+    },
+    "shuffled": {
+      "n_seeds": 5,
+      "primary_mean": 0.0925,
+      "primary_std": 0.0710413611919141,
+      "held_len_mean": 0.0,
+      "id_mean": 0.020833333333333332,
+      "final_slice_mean": null,
+      "star_keep_rate_mean": null
+    },
+    "star": {
+      "n_seeds": 5,
+      "primary_mean": 0.01,
+      "primary_std": 0.022360679774997897,
+      "held_len_mean": 0.0,
+      "id_mean": 0.0125,
+      "final_slice_mean": 1.0,
+      "star_keep_rate_mean": 0.0038250503716151596
+    }
+  },
+  "contrasts": {
+    "tutor-no_expl": {
+      "contrast": "tutor-no_expl",
+      "mean": -0.04,
+      "p": 0.1596,
+      "ci": [
+        -0.1,
+        0.0
+      ],
+      "raw_diff_per_seed": [
+        -0.15,
+        0.0,
+        0.0,
+        0.0,
+        -0.05
+      ],
+      "p_holm": 0.1596
+    },
+    "tutor-shuffled": {
+      "contrast": "tutor-shuffled",
+      "mean": -0.0925,
+      "p": 0.0004,
+      "ci": [
+        -0.14500000000000002,
+        -0.0425
+      ],
+      "raw_diff_per_seed": [
+        -0.1125,
+        -0.05,
+        0.0,
+        -0.1875,
+        -0.1125
+      ],
+      "p_holm": 0.0008
+    },
+    "star-shuffled": {
+      "mean": -0.08249999999999999,
+      "p": 0.0148,
+      "ci": [
+        -0.14250000000000002,
+        -0.0225
+      ],
+      "p_holm": null,
+      "exploratory": true,
+      "raw_diff_per_seed": [
+        -0.1125,
+        0.0,
+        0.0,
+        -0.1875,
+        -0.1125
+      ]
+    },
+    "tutor-star": {
+      "mean": -0.01,
+      "p": 0.662,
+      "ci": [
+        -0.030000000000000006,
+        0.0
+      ],
+      "p_holm": null,
+      "exploratory": true,
+      "raw_diff_per_seed": [
+        0.0,
+        -0.05,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "tutor-no_expl_held_len": {
+      "mean": 0.0,
+      "p": 1.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "exploratory_secondary": true
+    },
+    "tutor-shuffled_held_len": {
+      "mean": 0.0,
+      "p": 1.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "exploratory_secondary": true
+    },
+    "tutor-no_expl_id": {
+      "mean": -0.1125,
+      "p": 0.0124,
+      "ci": [
+        -0.16666666666666669,
+        -0.033229166666668176
+      ],
+      "exploratory_secondary": true
+    },
+    "tutor-shuffled_id": {
+      "mean": 0.012500000000000002,
+      "p": 0.6408,
+      "ci": [
+        -0.020833333333333332,
+        0.07083333333333333
+      ],
+      "exploratory_secondary": true
+    }
+  },
+  "decision": {
+    "H1": "NOT SUPPORTED H1",
+    "H2_exploratory": "not supported",
+    "H3_exploratory": "not supported",
+    "worth_scaling_319M": false,
+    "scaling_note": "Do not scale to 319M yet; fix curriculum/capacity on the pilot first or accept null."
+  }
+}

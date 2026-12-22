@@ -1,0 +1,103 @@
+[
+  {
+    "id": "u043",
+    "category": "compose",
+    "family_id": null,
+    "paraphrases": [
+      {
+        "id": "u043_p1",
+        "raw_input": "What are the cells on either side of an axon-to-dendrite synapse specialized to do?",
+        "canonical": true
+      }
+    ],
+    "context_turns": [],
+    "gold_intent": "ask_fact",
+    "gold_entities": [
+      {
+        "id": "e_synapse",
+        "type": "term",
+        "aliases": [
+          "synapse",
+          "axon-to-dendrite synapse"
+        ]
+      },
+      {
+        "id": "e_neuron",
+        "type": "term",
+        "aliases": [
+          "neuron",
+          "neurons",
+          "nerve cell",
+          "nerve cells"
+        ]
+      },
+      {
+        "id": "e_conduct",
+        "type": "function",
+        "aliases": [
+          "conduct nerve impulses",
+          "specialized to conduct nerve impulses"
+        ]
+      }
+    ],
+    "gold_relations": [
+      {
+        "head": "e_synapse",
+        "predicate": "junction_of",
+        "tail": "e_neuron"
+      },
+      {
+        "head": "e_neuron",
+        "predicate": "specialized_to",
+        "tail": "e_conduct"
+      }
+    ],
+    "gold_constraints": [
+      {
+        "target": "e_synapse",
+        "polarity": "must",
+        "note": "axon-to-dendrite reading of the stored synapse definition"
+      }
+    ],
+    "gold_unknowns": [],
+    "gold_denied": [],
+    "gold_interpretations": [
+      {
+        "key": "synapse_neuron_conducts_impulses",
+        "entities": [
+          "e_synapse",
+          "e_neuron",
+          "e_conduct"
+        ],
+        "relations": [
+          {
+            "head": "e_synapse",
+            "predicate": "junction_of",
+            "tail": "e_neuron"
+          },
+          {
+            "head": "e_neuron",
+            "predicate": "specialized_to",
+            "tail": "e_conduct"
+          }
+        ],
+        "intent": "ask_fact"
+      }
+    ],
+    "gold_act": "answer",
+    "gold_answer": "conduct nerve impulses",
+    "gold_clarify_targets": [],
+    "requires_context": false,
+    "n_hops": 1,
+    "must_keep_rivals": false,
+    "source_ids": [
+      "wn:synapse.n.01",
+      "wn:nerve_cell.n.01"
+    ],
+    "license": "wn:synapse.n.01: a synapse is the junction between two neurons (axon-to-dendrite) or between a neuron and a muscle. The axon-to-dendrite clause identifies those cells as neurons. wn:nerve_cell.n.01 (lemma neuron / nerve cell): a cell that is specialized to conduct nerve impulses. The question does not name neurons, so the synapse card is required to identify the cell type; the neuron card is required for the stored specialization. The synapse card's example ('nerve impulses cross a synapse through the action of neurotransmitters') does not state what the cells are specialized to do. No single stored span answers the question. The two cards are related by the shared cell type, not an unrelated conjunction. Not an authorship, metric-compare, difference, count, or direct slot-read pattern.",
+    "replaces": [
+      "u015"
+    ],
+    "replacement_reason": "u015 permanently excluded as a verbatim NEURON-7 same_author_both copy; u042 was rejected as unrelated direct lookups."
+  }
+]

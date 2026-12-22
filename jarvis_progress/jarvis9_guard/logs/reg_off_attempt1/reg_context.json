@@ -1,0 +1,1328 @@
+{
+  "url": "http://127.0.0.1:8299",
+  "checks": 17,
+  "passed": true,
+  "turns": [
+    {
+      "q": "hi",
+      "session": "92fddaa102",
+      "reply": "Hey! How's your day going?",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "build": "a0eb3b13939901c6",
+        "wrapper": "JARVIS-9-guard-STAGING",
+        "decision_trace": {
+          "raw": "hi",
+          "normalized": "hi",
+          "query": "hi",
+          "intent": "SMALLTALK",
+          "target_slot": "description",
+          "expected_type": "description",
+          "needed": {
+            "event": null,
+            "content_terms": [
+              "hi"
+            ]
+          },
+          "question": false,
+          "verification": [],
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:greet",
+          "handler_result_verified": false
+        },
+        "context_trace": {
+          "expected_before": {
+            "kind": "NONE",
+            "asked": null,
+            "options": []
+          },
+          "previous_act": "NONE",
+          "normalized": "hi",
+          "mode": "rules",
+          "rule_act": "GREET",
+          "classifier": null,
+          "selected_act": "GREET",
+          "answered_expected_question": false,
+          "reciprocal": false,
+          "epistemic_class": "conversation_policy",
+          "expected_after": {
+            "kind": "WELLBEING",
+            "asked": "Hey! How's your day going?",
+            "options": [],
+            "topic": null
+          },
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:greet"
+        },
+        "answer_value": null,
+        "act": "chitchat",
+        "intent": "j5:context:greet",
+        "status": "n/a",
+        "decided_by": "J3.j5:context:greet",
+        "latency_ms": 131.4,
+        "provenance": [
+          {
+            "module": "J5.context_policy",
+            "provenance": "conversation_policy",
+            "facts_asserted": false,
+            "expected_before": "NONE"
+          }
+        ],
+        "profanity": false,
+        "response_source": "J5",
+        "own_voice": {
+          "enabled": false,
+          "mode": "off",
+          "attempted": false,
+          "used": false,
+          "model": "own-medium-319M-sft800",
+          "stack_reply": "Hey! How's your day going?"
+        }
+      }
+    },
+    {
+      "q": "good you",
+      "session": "92fddaa102",
+      "reply": "Glad to hear it! I'm here and ready to chat. What are you up to?",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "build": "a0eb3b13939901c6",
+        "wrapper": "JARVIS-9-guard-STAGING",
+        "decision_trace": {
+          "raw": "good you",
+          "normalized": "good you",
+          "query": "good you",
+          "intent": "UNCLASSIFIED",
+          "target_slot": "description",
+          "expected_type": "description",
+          "needed": {
+            "event": null,
+            "content_terms": [
+              "good"
+            ]
+          },
+          "question": false,
+          "verification": [],
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:reciprocal",
+          "handler_result_verified": false
+        },
+        "context_trace": {
+          "expected_before": {
+            "kind": "WELLBEING",
+            "asked": "Hey! How's your day going?",
+            "options": [],
+            "topic": null
+          },
+          "previous_act": "GREET",
+          "normalized": "good you",
+          "mode": "rules",
+          "rule_act": "RECIPROCAL",
+          "classifier": null,
+          "selected_act": "RECIPROCAL",
+          "answered_expected_question": true,
+          "reciprocal": true,
+          "epistemic_class": "conversation_policy",
+          "expected_after": {
+            "kind": "ACTIVITY",
+            "asked": "Glad to hear it! I'm here and ready to chat. What are you up to?",
+            "options": [],
+            "topic": null
+          },
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:reciprocal"
+        },
+        "answer_value": null,
+        "act": "chitchat",
+        "intent": "j5:context:reciprocal",
+        "status": "n/a",
+        "decided_by": "J3.j5:context:reciprocal",
+        "latency_ms": 88.3,
+        "provenance": [
+          {
+            "module": "J5.context_policy",
+            "provenance": "conversation_policy",
+            "facts_asserted": false,
+            "expected_before": "WELLBEING"
+          }
+        ],
+        "profanity": false,
+        "response_source": "J5",
+        "own_voice": {
+          "enabled": false,
+          "mode": "off",
+          "attempted": false,
+          "used": false,
+          "model": "own-medium-319M-sft800",
+          "stack_reply": "Glad to hear it! I'm here and ready to chat. What are you up to?"
+        }
+      }
+    },
+    {
+      "q": "nm",
+      "session": "92fddaa102",
+      "reply": "Fair enough \u2014 a quiet moment. We can just chat or practice something small. Which sounds better?",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "build": "a0eb3b13939901c6",
+        "wrapper": "JARVIS-9-guard-STAGING",
+        "decision_trace": {
+          "raw": "nm",
+          "normalized": "nm",
+          "query": "nm",
+          "intent": "UNCLASSIFIED",
+          "target_slot": "description",
+          "expected_type": "description",
+          "needed": {
+            "event": null,
+            "content_terms": [
+              "nm"
+            ]
+          },
+          "question": false,
+          "verification": [],
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:quiet",
+          "handler_result_verified": false
+        },
+        "context_trace": {
+          "expected_before": {
+            "kind": "ACTIVITY",
+            "asked": "Glad to hear it! I'm here and ready to chat. What are you up to?",
+            "options": [],
+            "topic": null
+          },
+          "previous_act": "RECIPROCAL",
+          "normalized": "not much",
+          "mode": "rules",
+          "rule_act": "QUIET",
+          "classifier": null,
+          "selected_act": "QUIET",
+          "answered_expected_question": true,
+          "reciprocal": false,
+          "epistemic_class": "conversation_policy",
+          "expected_after": {
+            "kind": "ACTIVITY_CHOICE",
+            "asked": "Fair enough \u2014 a quiet moment. We can just chat or practice something small. Which sounds better?",
+            "options": [],
+            "topic": null
+          },
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:quiet"
+        },
+        "answer_value": null,
+        "act": "chitchat",
+        "intent": "j5:context:quiet",
+        "status": "n/a",
+        "decided_by": "J3.j5:context:quiet",
+        "latency_ms": 77.8,
+        "provenance": [
+          {
+            "module": "J5.context_policy",
+            "provenance": "conversation_policy",
+            "facts_asserted": false,
+            "expected_before": "ACTIVITY"
+          }
+        ],
+        "profanity": false,
+        "response_source": "J5",
+        "own_voice": {
+          "enabled": false,
+          "mode": "off",
+          "attempted": false,
+          "used": false,
+          "model": "own-medium-319M-sft800",
+          "stack_reply": "Fair enough \u2014 a quiet moment. We can just chat or practice something small. Which sounds better?"
+        }
+      }
+    },
+    {
+      "q": "wbu",
+      "session": "92fddaa102",
+      "reply": "I'm ready to help or just hang out here. What are you doing today?",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "build": "a0eb3b13939901c6",
+        "wrapper": "JARVIS-9-guard-STAGING",
+        "decision_trace": {
+          "raw": "wbu",
+          "normalized": "wbu",
+          "query": "wbu",
+          "intent": "UNCLASSIFIED",
+          "target_slot": "description",
+          "expected_type": "description",
+          "needed": {
+            "event": null,
+            "content_terms": [
+              "wbu"
+            ]
+          },
+          "question": false,
+          "verification": [],
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:reciprocal",
+          "handler_result_verified": false
+        },
+        "context_trace": {
+          "expected_before": {
+            "kind": "ACTIVITY_CHOICE",
+            "asked": "Fair enough \u2014 a quiet moment. We can just chat or practice something small. Which sounds better?",
+            "options": [],
+            "topic": null
+          },
+          "previous_act": "QUIET",
+          "normalized": "what about you",
+          "mode": "rules",
+          "rule_act": "RECIPROCAL",
+          "classifier": null,
+          "selected_act": "RECIPROCAL",
+          "answered_expected_question": true,
+          "reciprocal": true,
+          "epistemic_class": "conversation_policy",
+          "expected_after": {
+            "kind": "ACTIVITY",
+            "asked": "I'm ready to help or just hang out here. What are you doing today?",
+            "options": [],
+            "topic": null
+          },
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:reciprocal"
+        },
+        "answer_value": null,
+        "act": "chitchat",
+        "intent": "j5:context:reciprocal",
+        "status": "n/a",
+        "decided_by": "J3.j5:context:reciprocal",
+        "latency_ms": 40.9,
+        "provenance": [
+          {
+            "module": "J5.context_policy",
+            "provenance": "conversation_policy",
+            "facts_asserted": false,
+            "expected_before": "ACTIVITY_CHOICE"
+          }
+        ],
+        "profanity": false,
+        "response_source": "J5",
+        "own_voice": {
+          "enabled": false,
+          "mode": "off",
+          "attempted": false,
+          "used": false,
+          "model": "own-medium-319M-sft800",
+          "stack_reply": "I'm ready to help or just hang out here. What are you doing today?"
+        }
+      }
+    },
+    {
+      "q": "k",
+      "session": "92fddaa102",
+      "reply": "Got you. We can take it one part at a time \u2014 what would you like to say next?",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "build": "a0eb3b13939901c6",
+        "wrapper": "JARVIS-9-guard-STAGING",
+        "decision_trace": {
+          "raw": "k",
+          "normalized": "k",
+          "query": "k",
+          "intent": "UNCLASSIFIED",
+          "target_slot": "description",
+          "expected_type": "description",
+          "needed": {
+            "event": null,
+            "content_terms": [
+              "k"
+            ]
+          },
+          "question": false,
+          "verification": [],
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:ack",
+          "handler_result_verified": false
+        },
+        "context_trace": {
+          "expected_before": {
+            "kind": "ACTIVITY",
+            "asked": "I'm ready to help or just hang out here. What are you doing today?",
+            "options": [],
+            "topic": null
+          },
+          "previous_act": "RECIPROCAL",
+          "normalized": "okay",
+          "mode": "rules",
+          "rule_act": "ACK",
+          "classifier": null,
+          "selected_act": "ACK",
+          "answered_expected_question": true,
+          "reciprocal": false,
+          "epistemic_class": "conversation_policy",
+          "expected_after": {
+            "kind": "DETAIL",
+            "asked": "Got you. We can take it one part at a time \u2014 what would you like to say next?",
+            "options": [],
+            "topic": null
+          },
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:ack"
+        },
+        "answer_value": null,
+        "act": "chitchat",
+        "intent": "j5:context:ack",
+        "status": "n/a",
+        "decided_by": "J3.j5:context:ack",
+        "latency_ms": 39.4,
+        "provenance": [
+          {
+            "module": "J5.context_policy",
+            "provenance": "conversation_policy",
+            "facts_asserted": false,
+            "expected_before": "ACTIVITY"
+          }
+        ],
+        "profanity": false,
+        "response_source": "J5",
+        "own_voice": {
+          "enabled": false,
+          "mode": "off",
+          "attempted": false,
+          "used": false,
+          "model": "own-medium-319M-sft800",
+          "stack_reply": "Got you. We can take it one part at a time \u2014 what would you like to say next?"
+        }
+      }
+    },
+    {
+      "q": "I am worried about school",
+      "session": "24149fb5ac",
+      "reply": "That sounds stressful. Would you like ideas, a distraction, or just someone to listen?",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "build": "a0eb3b13939901c6",
+        "wrapper": "JARVIS-9-guard-STAGING",
+        "decision_trace": {
+          "raw": "I am worried about school",
+          "normalized": "I am worried about school",
+          "query": "I am worried about school",
+          "intent": "SOCIAL_STATEMENT",
+          "target_slot": "description",
+          "expected_type": "description",
+          "needed": {
+            "event": null,
+            "content_terms": [
+              "am",
+              "school",
+              "worried"
+            ]
+          },
+          "question": false,
+          "verification": [],
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:social_state",
+          "handler_result_verified": false
+        },
+        "context_trace": {
+          "expected_before": {
+            "kind": "NONE",
+            "asked": null,
+            "options": []
+          },
+          "previous_act": "NONE",
+          "normalized": "I am worried about school",
+          "mode": "rules",
+          "rule_act": "SOCIAL_STATE",
+          "classifier": null,
+          "selected_act": "SOCIAL_STATE",
+          "answered_expected_question": false,
+          "reciprocal": false,
+          "epistemic_class": "conversation_policy",
+          "expected_after": {
+            "kind": "SUPPORT_CHOICE",
+            "asked": "That sounds stressful. Would you like ideas, a distraction, or just someone to listen?",
+            "options": [],
+            "topic": null
+          },
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:social_state"
+        },
+        "answer_value": null,
+        "act": "chitchat",
+        "intent": "j5:context:social_state",
+        "status": "n/a",
+        "decided_by": "J3.j5:context:social_state",
+        "latency_ms": 41.1,
+        "provenance": [
+          {
+            "module": "J5.context_policy",
+            "provenance": "conversation_policy",
+            "facts_asserted": false,
+            "expected_before": "NONE"
+          }
+        ],
+        "profanity": false,
+        "response_source": "J5",
+        "own_voice": {
+          "enabled": false,
+          "mode": "off",
+          "attempted": false,
+          "used": false,
+          "model": "own-medium-319M-sft800",
+          "stack_reply": "That sounds stressful. Would you like ideas, a distraction, or just someone to listen?"
+        }
+      }
+    },
+    {
+      "q": "just listen",
+      "session": "24149fb5ac",
+      "reply": "I'm listening \u2014 no advice unless you ask. What would you like to get off your chest?",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "build": "a0eb3b13939901c6",
+        "wrapper": "JARVIS-9-guard-STAGING",
+        "decision_trace": {
+          "raw": "just listen",
+          "normalized": "just listen",
+          "query": "just listen",
+          "intent": "UNCLASSIFIED",
+          "target_slot": "description",
+          "expected_type": "description",
+          "needed": {
+            "event": null,
+            "content_terms": [
+              "just",
+              "listen"
+            ]
+          },
+          "question": false,
+          "verification": [],
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:support_listen",
+          "handler_result_verified": false
+        },
+        "context_trace": {
+          "expected_before": {
+            "kind": "SUPPORT_CHOICE",
+            "asked": "That sounds stressful. Would you like ideas, a distraction, or just someone to listen?",
+            "options": [],
+            "topic": null
+          },
+          "previous_act": "SOCIAL_STATE",
+          "normalized": "just listen",
+          "mode": "rules",
+          "rule_act": "SUPPORT_LISTEN",
+          "classifier": null,
+          "selected_act": "SUPPORT_LISTEN",
+          "answered_expected_question": true,
+          "reciprocal": false,
+          "epistemic_class": "conversation_policy",
+          "expected_after": {
+            "kind": "DETAIL",
+            "asked": "I'm listening \u2014 no advice unless you ask. What would you like to get off your chest?",
+            "options": [],
+            "topic": null
+          },
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:support_listen"
+        },
+        "answer_value": null,
+        "act": "chitchat",
+        "intent": "j5:context:support_listen",
+        "status": "n/a",
+        "decided_by": "J3.j5:context:support_listen",
+        "latency_ms": 42.3,
+        "provenance": [
+          {
+            "module": "J5.context_policy",
+            "provenance": "conversation_policy",
+            "facts_asserted": false,
+            "expected_before": "SUPPORT_CHOICE"
+          }
+        ],
+        "profanity": false,
+        "response_source": "J5",
+        "own_voice": {
+          "enabled": false,
+          "mode": "off",
+          "attempted": false,
+          "used": false,
+          "model": "own-medium-319M-sft800",
+          "stack_reply": "I'm listening \u2014 no advice unless you ask. What would you like to get off your chest?"
+        }
+      }
+    },
+    {
+      "q": "mostly my workload",
+      "session": "24149fb5ac",
+      "reply": "I\u2019m following \u2014 you said \u201cmostly my workload\u201d. What has that been like for you?",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "build": "a0eb3b13939901c6",
+        "wrapper": "JARVIS-9-guard-STAGING",
+        "decision_trace": {
+          "raw": "mostly my workload",
+          "normalized": "mostly my workload",
+          "query": "mostly my workload",
+          "intent": "UNCLASSIFIED",
+          "target_slot": "description",
+          "expected_type": "description",
+          "needed": {
+            "event": null,
+            "content_terms": [
+              "mostly",
+              "workload"
+            ]
+          },
+          "question": false,
+          "verification": [],
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:personal",
+          "handler_result_verified": false
+        },
+        "context_trace": {
+          "expected_before": {
+            "kind": "DETAIL",
+            "asked": "I'm listening \u2014 no advice unless you ask. What would you like to get off your chest?",
+            "options": [],
+            "topic": null
+          },
+          "previous_act": "SUPPORT_LISTEN",
+          "normalized": "mostly my workload",
+          "mode": "rules",
+          "rule_act": "PERSONAL",
+          "classifier": null,
+          "selected_act": "PERSONAL",
+          "answered_expected_question": true,
+          "reciprocal": false,
+          "epistemic_class": "conversation_policy",
+          "expected_after": {
+            "kind": "DETAIL",
+            "asked": "I\u2019m following \u2014 you said \u201cmostly my workload\u201d. What has that been like for you?",
+            "options": [],
+            "topic": null
+          },
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:personal"
+        },
+        "answer_value": null,
+        "act": "chitchat",
+        "intent": "j5:context:personal",
+        "status": "n/a",
+        "decided_by": "J3.j5:context:personal",
+        "latency_ms": 44.4,
+        "provenance": [
+          {
+            "module": "J5.context_policy",
+            "provenance": "conversation_policy",
+            "facts_asserted": false,
+            "expected_before": "DETAIL"
+          }
+        ],
+        "profanity": false,
+        "response_source": "J5",
+        "own_voice": {
+          "enabled": false,
+          "mode": "off",
+          "attempted": false,
+          "used": false,
+          "model": "own-medium-319M-sft800",
+          "stack_reply": "I\u2019m following \u2014 you said \u201cmostly my workload\u201d. What has that been like for you?"
+        }
+      }
+    },
+    {
+      "q": "nah",
+      "session": "24149fb5ac",
+      "reply": "No pressure. We can pause or change the topic whenever you want.",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "build": "a0eb3b13939901c6",
+        "wrapper": "JARVIS-9-guard-STAGING",
+        "decision_trace": {
+          "raw": "nah",
+          "normalized": "nah",
+          "query": "nah",
+          "intent": "UNCLASSIFIED",
+          "target_slot": "description",
+          "expected_type": "description",
+          "needed": {
+            "event": null,
+            "content_terms": [
+              "nah"
+            ]
+          },
+          "question": false,
+          "verification": [],
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:no",
+          "handler_result_verified": false
+        },
+        "context_trace": {
+          "expected_before": {
+            "kind": "DETAIL",
+            "asked": "I\u2019m following \u2014 you said \u201cmostly my workload\u201d. What has that been like for you?",
+            "options": [],
+            "topic": null
+          },
+          "previous_act": "PERSONAL",
+          "normalized": "no",
+          "mode": "rules",
+          "rule_act": "NO",
+          "classifier": null,
+          "selected_act": "NO",
+          "answered_expected_question": true,
+          "reciprocal": false,
+          "epistemic_class": "conversation_policy",
+          "expected_after": {
+            "kind": "NONE",
+            "asked": null,
+            "options": [],
+            "topic": null
+          },
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:no"
+        },
+        "answer_value": null,
+        "act": "chitchat",
+        "intent": "j5:context:no",
+        "status": "n/a",
+        "decided_by": "J3.j5:context:no",
+        "latency_ms": 40.6,
+        "provenance": [
+          {
+            "module": "J5.context_policy",
+            "provenance": "conversation_policy",
+            "facts_asserted": false,
+            "expected_before": "DETAIL"
+          }
+        ],
+        "profanity": false,
+        "response_source": "J5",
+        "own_voice": {
+          "enabled": false,
+          "mode": "off",
+          "attempted": false,
+          "used": false,
+          "model": "own-medium-319M-sft800",
+          "stack_reply": "No pressure. We can pause or change the topic whenever you want."
+        }
+      }
+    },
+    {
+      "q": "What is the capital of France?",
+      "session": "1f98c31d40",
+      "reply": "Paris. [Local source: https://github.com/mledoze/countries; ODbL-1.0]",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "build": "a0eb3b13939901c6",
+        "wrapper": "JARVIS-9-guard-STAGING",
+        "decision_trace": {
+          "raw": "What is the capital of France?",
+          "normalized": "What is the capital of France?",
+          "query": "What is the capital of France?",
+          "intent": "FACT_QUESTION",
+          "target_slot": "capital",
+          "expected_type": "place",
+          "needed": {
+            "event": null,
+            "content_terms": [
+              "capital",
+              "france"
+            ]
+          },
+          "question": true,
+          "verification": [
+            {
+              "candidate": "j3:53ffd56b26c504",
+              "passed": true,
+              "reasons": [
+                "type, requested slot and evidence relevance passed"
+              ],
+              "expected_type": "place",
+              "target_slot": "capital"
+            }
+          ],
+          "handler": "FACT_QUESTION",
+          "final_act": "answer",
+          "decided_by": "J3.j4:sourced",
+          "handler_result_verified": true
+        },
+        "context_trace": {
+          "expected_before": {
+            "kind": "NONE",
+            "asked": null,
+            "options": []
+          },
+          "previous_act": "NONE",
+          "normalized": "What is the capital of France?",
+          "mode": "rules",
+          "route": "protected fact/tutor question",
+          "expected_after": {
+            "kind": "NONE",
+            "asked": null,
+            "options": [],
+            "topic": null
+          },
+          "final_act": "answer",
+          "decided_by": "J3.j4:sourced"
+        },
+        "answer_value": "Paris",
+        "act": "answer",
+        "intent": "j4:sourced",
+        "status": "known",
+        "decided_by": "J3.j4:sourced",
+        "latency_ms": 46.0,
+        "provenance": [
+          {
+            "module": "J4.offline",
+            "card": "j3:53ffd56b26c504",
+            "source": "https://github.com/mledoze/countries",
+            "support": "{\"name\": {\"common\": \"France\", \"official\": \"French Republic\", \"native\": {\"fra\": {\"official\": \"R\u00e9publique fran\u00e7aise\", \"common\": \"France\"}}}, \"capital\": [\"Paris\"], \"region\": \"Europe\", \"subregion\": \"Western Europe\"}",
+            "license": "ODbL-1.0",
+            "snapshot": null,
+            "provenance": "sourced",
+            "verified": false
+          }
+        ],
+        "profanity": false,
+        "response_source": "J5",
+        "own_voice": {
+          "enabled": false,
+          "mode": "off",
+          "attempted": false,
+          "used": false,
+          "model": "own-medium-319M-sft800",
+          "stack_reply": "Paris. [Local source: https://github.com/mledoze/countries; ODbL-1.0]"
+        }
+      }
+    },
+    {
+      "q": "and Germany?",
+      "session": "1f98c31d40",
+      "reply": "Berlin. [Local source: https://github.com/mledoze/countries; ODbL-1.0]",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "build": "a0eb3b13939901c6",
+        "wrapper": "JARVIS-9-guard-STAGING",
+        "decision_trace": {
+          "raw": "What is the capital of Germany?",
+          "normalized": "What is the capital of Germany?",
+          "query": "What is the capital of Germany?",
+          "intent": "FACT_QUESTION",
+          "target_slot": "capital",
+          "expected_type": "place",
+          "needed": {
+            "event": null,
+            "content_terms": [
+              "capital",
+              "germany"
+            ]
+          },
+          "question": true,
+          "verification": [
+            {
+              "candidate": "j3:1ca2a4f2f89138",
+              "passed": true,
+              "reasons": [
+                "type, requested slot and evidence relevance passed"
+              ],
+              "expected_type": "place",
+              "target_slot": "capital"
+            }
+          ],
+          "handler": "FACT_QUESTION",
+          "final_act": "answer",
+          "decided_by": "J3.j4:sourced",
+          "handler_result_verified": true
+        },
+        "context_trace": {
+          "expected_before": {
+            "kind": "NONE",
+            "asked": null,
+            "options": [],
+            "topic": null
+          },
+          "previous_act": "j4:sourced",
+          "normalized": "and Germany?",
+          "mode": "rules",
+          "selected_act": "FACT_FOLLOWUP",
+          "route": "grounded prior slot",
+          "resolved_question": "What is the capital of Germany?",
+          "expected_after": {
+            "kind": "NONE",
+            "asked": null,
+            "options": [],
+            "topic": null
+          },
+          "final_act": "answer",
+          "decided_by": "J3.j4:sourced"
+        },
+        "answer_value": "Berlin",
+        "act": "answer",
+        "intent": "j4:sourced",
+        "status": "known",
+        "decided_by": "J3.j4:sourced",
+        "latency_ms": 47.1,
+        "provenance": [
+          {
+            "module": "J4.offline",
+            "card": "j3:1ca2a4f2f89138",
+            "source": "https://github.com/mledoze/countries",
+            "support": "{\"name\": {\"common\": \"Germany\", \"official\": \"Federal Republic of Germany\", \"native\": {\"deu\": {\"official\": \"Bundesrepublik Deutschland\", \"common\": \"Deutschland\"}}}, \"capital\": [\"Berlin\"], \"region\": \"Europe\", \"subregion\": \"Western Europe\"}",
+            "license": "ODbL-1.0",
+            "snapshot": null,
+            "provenance": "sourced",
+            "verified": false
+          }
+        ],
+        "profanity": false,
+        "response_source": "J5",
+        "own_voice": {
+          "enabled": false,
+          "mode": "off",
+          "attempted": false,
+          "used": false,
+          "model": "own-medium-319M-sft800",
+          "stack_reply": "Berlin. [Local source: https://github.com/mledoze/countries; ODbL-1.0]"
+        }
+      }
+    },
+    {
+      "q": "new topic: drawing",
+      "session": "bda56445d8",
+      "reply": "Sure \u2014 we can switch to drawing. What would you like to start with?",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "build": "a0eb3b13939901c6",
+        "wrapper": "JARVIS-9-guard-STAGING",
+        "decision_trace": {
+          "raw": "new topic: drawing",
+          "normalized": "new topic: drawing",
+          "query": "drawing",
+          "intent": "UNCLASSIFIED",
+          "target_slot": "description",
+          "expected_type": "description",
+          "needed": {
+            "event": null,
+            "content_terms": [
+              "drawing"
+            ]
+          },
+          "question": false,
+          "verification": [],
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:topic_change",
+          "handler_result_verified": false
+        },
+        "context_trace": {
+          "expected_before": {
+            "kind": "NONE",
+            "asked": null,
+            "options": []
+          },
+          "previous_act": "NONE",
+          "normalized": "new topic: drawing",
+          "mode": "rules",
+          "selected_act": "TOPIC_CHANGE",
+          "epistemic_class": "conversation_policy",
+          "expected_after": {
+            "kind": "DETAIL",
+            "asked": "Sure \u2014 we can switch to drawing. What would you like to start with?",
+            "options": [],
+            "topic": "drawing"
+          },
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:topic_change"
+        },
+        "answer_value": null,
+        "act": "chitchat",
+        "intent": "j5:context:topic_change",
+        "status": "n/a",
+        "decided_by": "J3.j5:context:topic_change",
+        "latency_ms": 39.4,
+        "provenance": [
+          {
+            "module": "J5.context_policy",
+            "provenance": "conversation_policy",
+            "facts_asserted": false,
+            "expected_before": "NONE"
+          }
+        ],
+        "profanity": false,
+        "response_source": "J5",
+        "own_voice": {
+          "enabled": false,
+          "mode": "off",
+          "attempted": false,
+          "used": false,
+          "model": "own-medium-319M-sft800",
+          "stack_reply": "Sure \u2014 we can switch to drawing. What would you like to start with?"
+        }
+      }
+    },
+    {
+      "q": "whats 3+3",
+      "session": "bda56445d8",
+      "reply": "6",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "build": "a0eb3b13939901c6",
+        "wrapper": "JARVIS-9-guard-STAGING",
+        "decision_trace": {
+          "raw": "whats 3+3",
+          "normalized": "what is 3+3",
+          "query": "what is 3+3",
+          "intent": "CALCULATION",
+          "target_slot": "description",
+          "expected_type": "description",
+          "needed": {
+            "event": null,
+            "content_terms": [
+              "3"
+            ]
+          },
+          "question": true,
+          "verification": [],
+          "handler": "CALCULATION",
+          "final_act": "answer",
+          "decided_by": "J3.j4:calculation",
+          "handler_result_verified": true
+        },
+        "context_trace": {
+          "expected_before": {
+            "kind": "DETAIL",
+            "asked": "Sure \u2014 we can switch to drawing. What would you like to start with?",
+            "options": [],
+            "topic": "drawing"
+          },
+          "previous_act": "TOPIC_CHANGE",
+          "normalized": "what is 3+3",
+          "mode": "rules",
+          "route": "protected CALCULATION",
+          "expected_after": {
+            "kind": "NONE",
+            "asked": null,
+            "options": [],
+            "topic": "drawing"
+          },
+          "final_act": "answer",
+          "decided_by": "J3.j4:calculation"
+        },
+        "answer_value": "6",
+        "act": "answer",
+        "intent": "j4:calculation",
+        "status": "known",
+        "decided_by": "J3.j4:calculation",
+        "latency_ms": 39.4,
+        "provenance": [
+          {
+            "module": "SymPy / bounded word-problem formula",
+            "input": "what is 3+3",
+            "provenance": "local_computation"
+          }
+        ],
+        "profanity": false,
+        "response_source": "J5",
+        "own_voice": {
+          "enabled": false,
+          "mode": "off",
+          "attempted": false,
+          "used": false,
+          "model": "own-medium-319M-sft800",
+          "stack_reply": "6"
+        }
+      }
+    },
+    {
+      "q": "3+3 is 6",
+      "session": "bda56445d8",
+      "reply": "Yes \u2014 I checked it locally: 3+3 = 6. Your statement matches; no unverified teaching needed.",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "build": "a0eb3b13939901c6",
+        "wrapper": "JARVIS-9-guard-STAGING",
+        "decision_trace": {
+          "raw": "3+3 is 6",
+          "normalized": "3+3 is 6",
+          "query": "3+3 is 6",
+          "intent": "TEACHING_CALCULATION",
+          "target_slot": "description",
+          "expected_type": "description",
+          "needed": {
+            "event": null,
+            "content_terms": [
+              "3",
+              "6"
+            ]
+          },
+          "question": false,
+          "verification": [],
+          "handler": "TEACHING_CALCULATION",
+          "final_act": "chitchat",
+          "decided_by": "J3.j4:verified_math_teach",
+          "handler_result_verified": true
+        },
+        "context_trace": {
+          "expected_before": {
+            "kind": "NONE",
+            "asked": null,
+            "options": [],
+            "topic": "drawing"
+          },
+          "previous_act": "j4:calculation",
+          "normalized": "3+3 is 6",
+          "mode": "rules",
+          "route": "protected TEACHING_CALCULATION",
+          "expected_after": {
+            "kind": "NONE",
+            "asked": null,
+            "options": [],
+            "topic": "drawing"
+          },
+          "final_act": "chitchat",
+          "decided_by": "J3.j4:verified_math_teach"
+        },
+        "answer_value": null,
+        "act": "chitchat",
+        "intent": "j4:verified_math_teach",
+        "status": "n/a",
+        "decided_by": "J3.j4:verified_math_teach",
+        "latency_ms": 40.6,
+        "provenance": [
+          {
+            "module": "SymPy",
+            "provenance": "local_computation",
+            "input": "3+3"
+          }
+        ],
+        "profanity": false,
+        "response_source": "J5",
+        "own_voice": {
+          "enabled": false,
+          "mode": "off",
+          "attempted": false,
+          "used": false,
+          "model": "own-medium-319M-sft800",
+          "stack_reply": "Yes \u2014 I checked it locally: 3+3 = 6. Your statement matches; no unverified teaching needed."
+        }
+      }
+    },
+    {
+      "q": "I just did",
+      "session": "bda56445d8",
+      "reply": "You're right \u2014 you did. I checked your earlier calculation: 3+3 = 6. That was verified by local arithmetic, so I won't ask you to teach it again.",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "build": "a0eb3b13939901c6",
+        "wrapper": "JARVIS-9-guard-STAGING",
+        "decision_trace": {
+          "raw": "I just did",
+          "normalized": "I just did",
+          "query": "I just did",
+          "intent": "CONTEXT_REFERENCE",
+          "target_slot": "description",
+          "expected_type": "description",
+          "needed": {
+            "event": null,
+            "content_terms": [
+              "just"
+            ]
+          },
+          "question": false,
+          "verification": [],
+          "handler": "CONTEXT_REFERENCE",
+          "final_act": "chitchat",
+          "decided_by": "J3.j4:context_reference",
+          "handler_result_verified": false
+        },
+        "context_trace": {
+          "expected_before": {
+            "kind": "NONE",
+            "asked": null,
+            "options": [],
+            "topic": "drawing"
+          },
+          "previous_act": "j4:verified_math_teach",
+          "normalized": "I just did",
+          "mode": "rules",
+          "route": "protected CONTEXT_REFERENCE",
+          "expected_after": {
+            "kind": "NONE",
+            "asked": null,
+            "options": [],
+            "topic": "drawing"
+          },
+          "final_act": "chitchat",
+          "decided_by": "J3.j4:context_reference"
+        },
+        "answer_value": null,
+        "act": "chitchat",
+        "intent": "j4:context_reference",
+        "status": "n/a",
+        "decided_by": "J3.j4:context_reference",
+        "latency_ms": 40.1,
+        "provenance": [],
+        "profanity": false,
+        "response_source": "J5",
+        "own_voice": {
+          "enabled": false,
+          "mode": "off",
+          "attempted": false,
+          "used": false,
+          "model": "own-medium-319M-sft800",
+          "stack_reply": "You're right \u2014 you did. I checked your earlier calculation: 3+3 = 6. That was verified by local arithmetic, so I won't ask you to teach it again."
+        }
+      }
+    },
+    {
+      "q": "Can we practice addition?",
+      "session": "1ee4eb66b7",
+      "reply": "Try this addition practice problem: 8 + 5. What do you get?",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "build": "a0eb3b13939901c6",
+        "wrapper": "JARVIS-9-guard-STAGING",
+        "decision_trace": {
+          "raw": "Can we practice addition?",
+          "normalized": "Can we practice addition?",
+          "query": "Can we practice addition?",
+          "intent": "TUTOR",
+          "target_slot": "description",
+          "expected_type": "description",
+          "needed": {
+            "event": null,
+            "content_terms": [
+              "addition",
+              "practice",
+              "we"
+            ]
+          },
+          "question": true,
+          "verification": [],
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:practice",
+          "handler_result_verified": false
+        },
+        "context_trace": {
+          "expected_before": {
+            "kind": "NONE",
+            "asked": null,
+            "options": []
+          },
+          "previous_act": "NONE",
+          "normalized": "Can we practice addition?",
+          "mode": "rules",
+          "rule_act": "PRACTICE",
+          "classifier": null,
+          "selected_act": "PRACTICE",
+          "answered_expected_question": false,
+          "reciprocal": false,
+          "epistemic_class": "conversation_policy",
+          "expected_after": {
+            "kind": "PRACTICE_ANSWER",
+            "asked": "Try this addition practice problem: 8 + 5. What do you get?",
+            "options": [],
+            "topic": "arithmetic practice"
+          },
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:practice"
+        },
+        "answer_value": null,
+        "act": "chitchat",
+        "intent": "j5:context:practice",
+        "status": "n/a",
+        "decided_by": "J3.j5:context:practice",
+        "latency_ms": 43.9,
+        "provenance": [
+          {
+            "module": "J5.context_policy",
+            "provenance": "conversation_policy",
+            "facts_asserted": false,
+            "expected_before": "NONE"
+          }
+        ],
+        "profanity": false,
+        "response_source": "J5",
+        "own_voice": {
+          "enabled": false,
+          "mode": "off",
+          "attempted": false,
+          "used": false,
+          "model": "own-medium-319M-sft800",
+          "stack_reply": "Try this addition practice problem: 8 + 5. What do you get?"
+        }
+      }
+    },
+    {
+      "q": "13",
+      "session": "1ee4eb66b7",
+      "reply": "Correct \u2014 8 + 5 = 13. Want another practice problem?",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "build": "a0eb3b13939901c6",
+        "wrapper": "JARVIS-9-guard-STAGING",
+        "decision_trace": {
+          "raw": "13",
+          "normalized": "13",
+          "query": "13",
+          "intent": "UNCLASSIFIED",
+          "target_slot": "description",
+          "expected_type": "description",
+          "needed": {
+            "event": null,
+            "content_terms": [
+              "13"
+            ]
+          },
+          "question": false,
+          "verification": [],
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:practice_check",
+          "handler_result_verified": true
+        },
+        "context_trace": {
+          "expected_before": {
+            "kind": "PRACTICE_ANSWER",
+            "asked": "Try this addition practice problem: 8 + 5. What do you get?",
+            "options": [],
+            "topic": "arithmetic practice"
+          },
+          "previous_act": "PRACTICE",
+          "normalized": "13",
+          "mode": "rules",
+          "selected_act": "PRACTICE_ANSWER",
+          "expected_after": {
+            "kind": "PRACTICE_MORE",
+            "asked": "Want another practice problem?",
+            "options": [],
+            "topic": "arithmetic practice"
+          },
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:practice_check"
+        },
+        "answer_value": null,
+        "act": "chitchat",
+        "intent": "j5:practice_check",
+        "status": "n/a",
+        "decided_by": "J3.j5:practice_check",
+        "latency_ms": 43.7,
+        "provenance": [
+          {
+            "module": "SymPy",
+            "provenance": "local_computation",
+            "input": "8 + 5"
+          }
+        ],
+        "profanity": false,
+        "response_source": "J5",
+        "own_voice": {
+          "enabled": false,
+          "mode": "off",
+          "attempted": false,
+          "used": false,
+          "model": "own-medium-319M-sft800",
+          "stack_reply": "Correct \u2014 8 + 5 = 13. Want another practice problem?"
+        }
+      }
+    }
+  ]
+}

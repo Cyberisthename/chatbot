@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/workspace/jarvis/jarvis4_world/web_server.py", line 39, in <module>
+    server=Server(('127.0.0.1',PORT),H);thread=threading.Thread(target=server.serve_forever,daemon=True);thread.start();print(f'READY JARVIS-4 port={PORT} opinions={J.opinions_enabled}',flush=True)
+  File "/usr/lib/python3.13/socketserver.py", line 457, in __init__
+    self.server_bind()
+    ~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/socketserver.py", line 478, in server_bind
+    self.socket.bind(self.server_address)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 98] Address already in use

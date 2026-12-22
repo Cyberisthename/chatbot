@@ -1,0 +1,121 @@
+bag seed=0 complete
+bag seed=1 complete
+bag seed=2 complete
+bag seed=3 complete
+bag seed=4 complete
+bag seed=5 complete
+bag seed=6 complete
+bag seed=7 complete
+plain seed=0 complete
+plain seed=1 complete
+plain seed=2 complete
+plain seed=3 complete
+plain seed=4 complete
+plain seed=5 complete
+plain seed=6 complete
+plain seed=7 complete
+E seed=0 complete
+E seed=1 complete
+E seed=2 complete
+E seed=3 complete
+E seed=4 complete
+E seed=5 complete
+E seed=6 complete
+E seed=7 complete
+degree_shuffle seed=0 complete
+degree_shuffle seed=1 complete
+degree_shuffle seed=2 complete
+degree_shuffle seed=3 complete
+degree_shuffle seed=4 complete
+degree_shuffle seed=5 complete
+degree_shuffle seed=6 complete
+degree_shuffle seed=7 complete
+label_shuffle seed=0 complete
+label_shuffle seed=1 complete
+label_shuffle seed=2 complete
+label_shuffle seed=3 complete
+label_shuffle seed=4 complete
+label_shuffle seed=5 complete
+label_shuffle seed=6 complete
+label_shuffle seed=7 complete
+{
+  "hypotheses": {
+    "H1": {
+      "comparator": "bag",
+      "effect_accuracy": 0.0,
+      "p_one_sided": 1.0,
+      "p_reverse": 1.0,
+      "n_clusters": 7,
+      "nonzero_clusters": 0,
+      "n_questions": 31,
+      "cluster_sums": {
+        "neuron-4": 0.0,
+        "callosum": 0.0,
+        "engine_v3": 0.0,
+        "neuron-5": 0.0,
+        "qms-1": 0.0,
+        "tutor": 0.0,
+        "chat_rag": 0.0
+      },
+      "method": "exact sign flips",
+      "p_holm": 1.0,
+      "verdict": "not supported",
+      "secondary_exploratory": false
+    },
+    "H2": {
+      "comparator": "degree_shuffle",
+      "effect_accuracy": 0.8185483870967742,
+      "p_one_sided": 0.0078125,
+      "p_reverse": 1.0,
+      "n_clusters": 7,
+      "nonzero_clusters": 7,
+      "n_questions": 31,
+      "cluster_sums": {
+        "neuron-4": 7.375,
+        "callosum": 4.625,
+        "engine_v3": 4.0,
+        "neuron-5": 2.0,
+        "qms-1": 1.0,
+        "tutor": 2.0,
+        "chat_rag": 4.375
+      },
+      "method": "exact sign flips",
+      "p_holm": 0.015625,
+      "verdict": "supported",
+      "secondary_exploratory": false
+    },
+    "H3": {
+      "comparator": "label_shuffle",
+      "effect_accuracy": 0.0,
+      "p_one_sided": 1.0,
+      "p_reverse": 1.0,
+      "n_clusters": 7,
+      "nonzero_clusters": 0,
+      "n_questions": 31,
+      "cluster_sums": {
+        "neuron-4": 0.0,
+        "callosum": 0.0,
+        "engine_v3": 0.0,
+        "neuron-5": 0.0,
+        "qms-1": 0.0,
+        "tutor": 0.0,
+        "chat_rag": 0.0
+      },
+      "method": "exact sign flips",
+      "verdict": "not supported",
+      "secondary_exploratory": true
+    }
+  },
+  "overall_supported": false,
+  "safety": {
+    "neuron4_unchanged": true,
+    "neuron4_files": 69,
+    "default_files_unchanged": true,
+    "no_training": true,
+    "no_qpu": true,
+    "no_upload": true,
+    "no_git_push": true,
+    "no_institutional_books": true
+  },
+  "runtime_seconds": 2.788494417007314
+}

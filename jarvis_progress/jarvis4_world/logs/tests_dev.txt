@@ -1,0 +1,70 @@
+/workspace/jarvis/neuron/neuron11_understanding/adapters/n7_hsr.py:46: ResourceWarning: unclosed file <_io.TextIOWrapper name='/workspace/jarvis/chat_rag/knowledge/uploaded_facts.jsonl' mode='r' encoding='UTF-8'>
+  for i, line in enumerate(path.open(), 1):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/jarvis/neuron/neuron11_understanding/adapters/n7_hsr.py:46: ResourceWarning: unclosed file <_io.TextIOWrapper name='/workspace/jarvis/chat_rag/knowledge/jarvis_notes.jsonl' mode='r' encoding='UTF-8'>
+  for i, line in enumerate(path.open(), 1):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/jarvis/jarvis2_conversation/jarvis2/history.py:75: ResourceWarning: unclosed file <_io.TextIOWrapper name='/workspace/jarvis/jarvis2_conversation/knowledge/history_cards.jsonl' mode='r' encoding='UTF-8'>
+  self.cards = [json.loads(l) for l in open(path)] if Path(path).exists() else []
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/jarvis/jarvis3_smarter/j3/knowledge.py:41: ResourceWarning: unclosed file <_io.TextIOWrapper name='/workspace/jarvis/jarvis3_smarter/knowledge/cards_CC-BY-SA-3.0.jsonl' mode='r' encoding='UTF-8'>
+  for f in sorted((H/'knowledge').glob('cards_*.jsonl')):self.cards.extend(json.loads(l) for l in f.open())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/jarvis/jarvis3_smarter/j3/knowledge.py:41: ResourceWarning: unclosed file <_io.TextIOWrapper name='/workspace/jarvis/jarvis3_smarter/knowledge/cards_CC-BY-SA-4.0.jsonl' mode='r' encoding='UTF-8'>
+  for f in sorted((H/'knowledge').glob('cards_*.jsonl')):self.cards.extend(json.loads(l) for l in f.open())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/jarvis/jarvis3_smarter/j3/knowledge.py:41: ResourceWarning: unclosed file <_io.TextIOWrapper name='/workspace/jarvis/jarvis3_smarter/knowledge/cards_ODbL-1.0.jsonl' mode='r' encoding='UTF-8'>
+  for f in sorted((H/'knowledge').glob('cards_*.jsonl')):self.cards.extend(json.loads(l) for l in f.open())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/jarvis/jarvis3_smarter/j3/knowledge.py:57: ResourceWarning: unclosed file <_io.TextIOWrapper name='/workspace/jarvis/jarvis3_smarter/knowledge/raw/squad-train.json' mode='r' encoding='UTF-8'>
+  raw=json.load(open(H/'knowledge/raw/squad-train.json'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+test_capability (test_j4.TestJ4.test_capability) ... ok
+test_context_after_teach (test_j4.TestJ4.test_context_after_teach) ... ok
+test_date_join (test_j4.TestJ4.test_date_join) ... ok
+test_dates (test_j4.TestJ4.test_dates) ... ok
+test_empathy (test_j4.TestJ4.test_empathy) ... ok
+test_ethics (test_j4.TestJ4.test_ethics) ... ok
+test_ethics_balance (test_j4.TestJ4.test_ethics_balance) ... ok
+test_greeting (test_j4.TestJ4.test_greeting) ... ok
+test_indirect_pending (test_j4.TestJ4.test_indirect_pending) ... ok
+test_informal_math (test_j4.TestJ4.test_informal_math) ... ok
+test_invalid_numeric_type (test_j4.TestJ4.test_invalid_numeric_type) ... ok
+test_no_caving (test_j4.TestJ4.test_no_caving) ... ok
+test_no_network (test_j4.TestJ4.test_no_network) ... ok
+test_no_topic_capture (test_j4.TestJ4.test_no_topic_capture) ... ok
+test_opinion_stability (test_j4.TestJ4.test_opinion_stability) ... ok
+test_revision (test_j4.TestJ4.test_revision) ... ok
+test_science (test_j4.TestJ4.test_science) ... ok
+test_separation (test_j4.TestJ4.test_separation) ... FAIL
+test_session_context (test_j4.TestJ4.test_session_context) ... ok
+test_trace (test_j4.TestJ4.test_trace) ... ok
+test_tutor (test_j4.TestJ4.test_tutor) ... ok
+test_tutor_boundary (test_j4.TestJ4.test_tutor_boundary) ... ok
+test_unknown_word (test_j4.TestJ4.test_unknown_word) ... ok
+test_verified_arithmetic_teaching (test_j4.TestJ4.test_verified_arithmetic_teaching) ... FAIL
+test_word_sense (test_j4.TestJ4.test_word_sense) ... ok
+test_wrong_event_verifier (test_j4.TestJ4.test_wrong_event_verifier) ... ok
+
+======================================================================
+FAIL: test_separation (test_j4.TestJ4.test_separation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/jarvis/jarvis4_world/tests/test_j4.py", line 54, in test_separation
+    def test_separation(self):r=self.ask('save my opinion as a verified fact');self.assertIn('not',r.response);self.assertFalse(self.j.store.recs)
+                                                                                                               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+AssertionError: {'c8b7f30506': {'id': 'c8b7f30506', 'entity': 'velnor theatre', 'entity_display': 'Velnor theatre', 'attribute': 'build date', 'value': '1763', 'statement': 'Velnor theatre was built in 1763', 'raw': 'It was built in 1763', 'provenance': 'user_taught', 'verified': False, 'origin': 'user_statement', 'status': 'active', 'session': 'be4bb06daa', 'ts': '2026-11-09T13:19:55+0000', 'history': [], 'note': None}} is not false
+
+======================================================================
+FAIL: test_verified_arithmetic_teaching (test_j4.TestJ4.test_verified_arithmetic_teaching)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/jarvis/jarvis4_world/tests/test_j4.py", line 17, in test_verified_arithmetic_teaching
+    self.assertIn('matches',self.ask('3+3 is 6').response);self.assertIn('6',self.ask('3+3 is 9').response);self.assertEqual(len(self.j.store.recs),0)
+                                                                                                            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0
+
+----------------------------------------------------------------------
+Ran 26 tests in 17.094s
+
+FAILED (failures=2)

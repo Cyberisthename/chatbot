@@ -1,0 +1,68 @@
+#!/usr/bin/env python3
+"""Loopback-only own-weight inference worker. No training, network calls, or external models."""
+import os,sys,json,time,threading,hashlib
+from pathlib import Path
+from http.server import ThreadingHTTPServer,BaseHTTPRequestHandler
+os.environ.update(OMP_NUM_THREADS='4',MKL_NUM_THREADS='4',OPENBLAS_NUM_THREADS='1',TOKENIZERS_PARALLELISM='false',PYTHONDONTWRITEBYTECODE='1')
+sys.dont_write_bytecode=True
+sys.path.insert(0,'/workspace/jarvis_kaggle')
+import torch
+from model.transformer import JarvisTransformer
+from model.bpe_tokenizer import BPETokenizer
+ROOT=Path(__file__).resolve().parent
+CKPT=Path('/workspace/jarvis/checkpoints/medium_v3/best.pt')
+HASH='d402d319ba7a33ee1d23f0fcd4e0293b0a139d8c111b872a97291845628e1cff'
+TOK=Path('/workspace/jarvis_kaggle/bundle_medium/tokenizer.json')
+with CKPT.open('rb') as f:assert hashlib.file_digest(f,'sha256').hexdigest()==HASH
+with TOK.open('rb') as f:assert hashlib.file_digest(f,'sha256').hexdigest()=='56eb09d8cb3f92eeac8594cebb2c9c033381728fb7d45f74f0b7e1dcede50492'
+torch.set_num_threads(4);torch.set_num_interop_threads(1)
+c=torch.load(CKPT,map_location='cpu',mmap=True,weights_only=True)
+assert c['step']==14500 and c['meta']['attn']=='plain'
+M=JarvisTransformer(vocab_size=16000,attn='plain',**c['meta']['arch']);M.load_state_dict(c['model'],strict=True);M.eval();del c
+T=BPETokenizer.load(str(TOK));BUSY=threading.Lock()
+DTYPE=os.environ.get('OWNVOICE_DTYPE','bf16');assert DTYPE in ['bf16','fp32']
+# One prewarm; BF16 only changes arithmetic precision on the same owned weights.
+with torch.inference_mode(),torch.autocast('cpu',dtype=torch.bfloat16,enabled=DTYPE=='bf16'):
+ out,_=M(torch.tensor([[1,10,20]],dtype=torch.long));assert torch.isfinite(out).all().item()
+print('READY own-medium step14500 dtype='+DTYPE,flush=True)
+
+def generate(b):
+ start=time.perf_counter();deadline=start+min(float(b.get('seconds',3.2)),3.2)
+ prompt=str(b['prompt'])[:2400];ids=T.encode(prompt,add_eos=False)[-128:] or [1]
+ x=torch.tensor([ids],dtype=torch.long);new=[];stop='max_tokens'
+ seed=int(hashlib.sha256(prompt.encode()).hexdigest()[:8],16);torch.manual_seed(seed)
+ with torch.inference_mode(),torch.autocast('cpu',dtype=torch.bfloat16,enabled=DTYPE=='bf16'):
+  for _ in range(min(int(b.get('max_new',40)),40)):
+   if time.perf_counter()>=deadline:stop='deadline';break
+   logits,_=M(x[:,-512:]);scores=logits[:,-1,:].float()/.65
+   scores[:,[0,2]]=float('-inf');v,_=torch.topk(scores,40);scores[scores<v[:,[-1]]]=float('-inf')
+   nxt=int(torch.multinomial(torch.softmax(scores,dim=-1),1).item())
+   if nxt==1:stop='eos';break
+   new.append(nxt);x=torch.cat([x,torch.tensor([[nxt]])],dim=1)
+   text=T.decode(new)
+   # End at a completed sentence; do not consume the whole 40-token budget unnecessarily.
+   if '\n' in text:stop='newline';break
+   if len(new)>=2 and text.rstrip().endswith(('.','!','?')):stop='sentence';break
+  text=T.decode(new).split('\n',1)[0].strip()
+ elapsed=time.perf_counter()-start
+ return {'text':text,'tokens':len(new),'input_tokens':len(ids),'seconds':elapsed,'stop':stop,'seed':seed,'dtype':DTYPE,'model':'own-medium-319M-step14500','sha256':HASH,'deadline_exceeded':elapsed>3.3 or stop=='deadline'}
+class H(BaseHTTPRequestHandler):
+ def send(self,code,obj):
+  s=json.dumps(obj).encode();self.send_response(code);self.send_header('Content-Type','application/json');self.send_header('Content-Length',str(len(s)));self.end_headers()
+  try:self.wfile.write(s)
+  except (BrokenPipeError,ConnectionResetError):pass
+ def do_GET(self):
+  if self.path!='/health':return self.send(404,{})
+  self.send(200,{'ready':True,'model':'own-medium-319M-step14500','sha256':HASH,'dtype':DTYPE,'max_new':40,'deadline_seconds':3.2,'busy':BUSY.locked()})
+ def do_POST(self):
+  if self.path!='/generate':return self.send(404,{})
+  n=int(self.headers.get('Content-Length',0))
+  if n>12000:return self.send(413,{})
+  if not BUSY.acquire(blocking=False):return self.send(429,{'error':'busy'})
+  try:
+   b=json.loads(self.rfile.read(n));self.send(200,generate(b))
+  except Exception as e:self.send(500,{'error':type(e).__name__})
+  finally:BUSY.release()
+ def log_message(self,*a):pass
+class Server(ThreadingHTTPServer):allow_reuse_address=True
+Server(('127.0.0.1',int(os.environ.get('OWNVOICE_WORKER_PORT','8105'))),H).serve_forever()

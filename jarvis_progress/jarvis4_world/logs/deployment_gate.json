@@ -1,0 +1,48 @@
+{
+  "at": "2026-11-09T08:31:40.854970-05:00",
+  "baseline": {
+    "n": 250,
+    "correct": 89,
+    "accuracy": 0.356,
+    "question_n": 159,
+    "answered": 43,
+    "coverage": 0.27044,
+    "cw": 16,
+    "cwr_answered": 0.372093,
+    "cwr_overall": 0.100629,
+    "latency_ms": {
+      "mean": 456.55,
+      "p50": 409.3,
+      "p95": 1055.57,
+      "max": 1459.65
+    }
+  },
+  "variants": {
+    "j4_understanding": {
+      "checks": {
+        "accuracy_up": true,
+        "coverage_up": true,
+        "cwr_answered_not_worse": true,
+        "cwr_overall_not_worse": true,
+        "p95_under_1500ms": true
+      },
+      "passes": true,
+      "opinion_gate": false
+    },
+    "j4_library": {
+      "checks": {
+        "accuracy_up": true,
+        "coverage_up": true,
+        "cwr_answered_not_worse": true,
+        "cwr_overall_not_worse": true,
+        "p95_under_1500ms": true
+      },
+      "passes": true,
+      "opinion_gate": false
+    }
+  },
+  "selected": "j4_understanding",
+  "selection": "highest correct count; then lower CWR; then lower p95",
+  "opinions_enabled": false,
+  "library_enabled": false
+}

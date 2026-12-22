@@ -1,0 +1,3 @@
+READY own-medium-319M-sft800
+{"checks": {"adapter_sha": "788cf98c15266958fbb8658a0e08a7aaade589814d8853d4a214688f8538f1e7", "base_sha": "7b0539215c441e522e690f12152e24b96abe26f7ed4ef36b63e67333307ad623", "lora_params": 7077888, "adapter_off_equals_base": true, "adapter_on_max_logit_diff": 2.5317}, "fingerprint": "7ffc28da16c53092f9308b477bcbc3c4652aa4ab8ef385231f465c1de8f20d26"}
+READY own-medium-319M-sft800+sft3-lora915

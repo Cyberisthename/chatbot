@@ -1,0 +1,1119 @@
+{
+  "created_for": "NEURON-11 gold licensing index (reviewer must still verify against the raw jsonl files)",
+  "knowledge_files": [
+    "/workspace/jarvis/chat_rag/knowledge/uploaded_facts.jsonl",
+    "/workspace/jarvis/chat_rag/knowledge/jarvis_notes.jsonl"
+  ],
+  "items": [
+    {
+      "situation_id": "u001",
+      "category": "unambiguous_fact",
+      "source_ids": [
+        "card_dracula",
+        "who_literature_85"
+      ],
+      "cards": [
+        {
+          "id": "card_dracula",
+          "file": "uploaded_facts.jsonl",
+          "source": "fact_card",
+          "text": "Bram Stoker wrote Dracula. Dracula was written by Bram Stoker.",
+          "fact_statement": null,
+          "question": "Who wrote Dracula?",
+          "answer": "Bram Stoker",
+          "lemma": null
+        },
+        {
+          "id": "who_literature_85",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Bram Stoker wrote Dracula. Bram Stoker wrote Dracula.",
+          "fact_statement": null,
+          "question": "Who wrote 'Dracula'?",
+          "answer": "Bram Stoker",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u002",
+      "category": "unambiguous_fact",
+      "source_ids": [
+        "card_france"
+      ],
+      "cards": [
+        {
+          "id": "card_france",
+          "file": "uploaded_facts.jsonl",
+          "source": "fact_card",
+          "text": "The capital of France is Paris. Paris is the capital of France.",
+          "fact_statement": null,
+          "question": "What is the capital of France?",
+          "answer": "Paris",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u003",
+      "category": "unambiguous_fact",
+      "source_ids": [
+        "novel_13"
+      ],
+      "cards": [
+        {
+          "id": "novel_13",
+          "file": "uploaded_facts.jsonl",
+          "source": "novel",
+          "text": "The MARLOWE algorithm was invented by Eli Navarro. The MARLOWE algorithm was invented by Eli Navarro.",
+          "fact_statement": "The MARLOWE algorithm was invented by Eli Navarro.",
+          "question": "Who invented the MARLOWE algorithm?",
+          "answer": "Eli Navarro",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u004",
+      "category": "unambiguous_fact",
+      "source_ids": [
+        "novel_00"
+      ],
+      "cards": [
+        {
+          "id": "novel_00",
+          "file": "uploaded_facts.jsonl",
+          "source": "novel",
+          "text": "The capital of Zorblax is Quendara. The capital of Zorblax is Quendara.",
+          "fact_statement": "The capital of Zorblax is Quendara.",
+          "question": "What is the capital of Zorblax?",
+          "answer": "Quendara",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u005",
+      "category": "unambiguous_fact",
+      "source_ids": [
+        "novel_10"
+      ],
+      "cards": [
+        {
+          "id": "novel_10",
+          "file": "uploaded_facts.jsonl",
+          "source": "novel",
+          "text": "The CEO of Helixwind is Priya Dunn. The CEO of Helixwind is Priya Dunn.",
+          "fact_statement": "The CEO of Helixwind is Priya Dunn.",
+          "question": "Who is the CEO of Helixwind?",
+          "answer": "Priya Dunn",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u006",
+      "category": "definition",
+      "source_ids": [
+        "wn:nerve_cell.n.01"
+      ],
+      "cards": [
+        {
+          "id": "wn:nerve_cell.n.01",
+          "file": "uploaded_facts.jsonl",
+          "source": "wordnet",
+          "text": "The word 'nerve cell' (noun) means: a cell that is specialized to conduct nerve impulses.",
+          "fact_statement": null,
+          "question": null,
+          "answer": "a cell that is specialized to conduct nerve impulses",
+          "lemma": "nerve cell"
+        }
+      ]
+    },
+    {
+      "situation_id": "u007",
+      "category": "definition",
+      "source_ids": [
+        "wn:photosynthesis.n.01"
+      ],
+      "cards": [
+        {
+          "id": "wn:photosynthesis.n.01",
+          "file": "uploaded_facts.jsonl",
+          "source": "wordnet",
+          "text": "The word 'photosynthesis' (noun) means: synthesis of compounds with the aid of radiant energy (especially in plants).",
+          "fact_statement": null,
+          "question": null,
+          "answer": "synthesis of compounds with the aid of radiant energy (especially in plants)",
+          "lemma": "photosynthesis"
+        }
+      ]
+    },
+    {
+      "situation_id": "u008",
+      "category": "definition",
+      "source_ids": [
+        "wn:synapse.n.01"
+      ],
+      "cards": [
+        {
+          "id": "wn:synapse.n.01",
+          "file": "uploaded_facts.jsonl",
+          "source": "wordnet",
+          "text": "The word 'synapse' (noun) means: the junction between two neurons (axon-to-dendrite) or between a neuron and a muscle. Example: nerve impulses cross a synapse through the action of neurotransmitters",
+          "fact_statement": null,
+          "question": null,
+          "answer": "the junction between two neurons (axon-to-dendrite) or between a neuron and a muscle",
+          "lemma": "synapse"
+        }
+      ]
+    },
+    {
+      "situation_id": "u009",
+      "category": "compose",
+      "source_ids": [
+        "who_literature_15",
+        "who_literature_20"
+      ],
+      "cards": [
+        {
+          "id": "who_literature_15",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Jane Austen wrote Pride and Prejudice. Jane Austen wrote Pride and Prejudice.",
+          "fact_statement": null,
+          "question": "Who wrote 'Pride and Prejudice'?",
+          "answer": "Jane Austen",
+          "lemma": null
+        },
+        {
+          "id": "who_literature_20",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Jane Austen wrote Sense and Sensibility. Jane Austen wrote Sense and Sensibility.",
+          "fact_statement": null,
+          "question": "Who wrote 'Sense and Sensibility'?",
+          "answer": "Jane Austen",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u010",
+      "category": "compose",
+      "source_ids": [
+        "who_literature_25",
+        "who_literature_30"
+      ],
+      "cards": [
+        {
+          "id": "who_literature_25",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Charles Dickens wrote A Tale of Two Cities. Charles Dickens wrote A Tale of Two Cities.",
+          "fact_statement": null,
+          "question": "Who wrote 'A Tale of Two Cities'?",
+          "answer": "Charles Dickens",
+          "lemma": null
+        },
+        {
+          "id": "who_literature_30",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Charles Dickens wrote Great Expectations. Charles Dickens wrote Great Expectations.",
+          "fact_statement": null,
+          "question": "Who wrote 'Great Expectations'?",
+          "answer": "Charles Dickens",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u011",
+      "category": "compose",
+      "source_ids": [
+        "who_literature_5",
+        "who_literature_10"
+      ],
+      "cards": [
+        {
+          "id": "who_literature_5",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Homer wrote The Iliad. Homer wrote The Iliad.",
+          "fact_statement": null,
+          "question": "Who wrote 'The Iliad'?",
+          "answer": "Homer",
+          "lemma": null
+        },
+        {
+          "id": "who_literature_10",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Homer wrote The Odyssey. Homer wrote The Odyssey.",
+          "fact_statement": null,
+          "question": "Who wrote 'The Odyssey'?",
+          "answer": "Homer",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u012",
+      "category": "compose",
+      "source_ids": [
+        "jn_n4_cwr",
+        "jn_n4_vs_exact"
+      ],
+      "cards": [
+        {
+          "id": "jn_n4_cwr",
+          "file": "jarvis_notes.jsonl",
+          "source": "jarvis_notes",
+          "text": "NEURON-4 E-auto confident-wrong rate was 0.064 on 1013 held-out-project questions. NEURON-4 E-auto confident-wrong rate was 0.064 on 1013 held-out-project questions. Labels were text-pattern rules, not human judgment. E-auto coverage was 0.635; answerable coverage 0.926; selective accuracy 0.899. Exact search confident-wrong was 0.294.",
+          "fact_statement": "NEURON-4 E-auto confident-wrong rate was 0.064 on 1013 held-out-project questions.",
+          "question": "What was NEURON-4 E-auto confident-wrong rate?",
+          "answer": "0.064",
+          "lemma": null
+        },
+        {
+          "id": "jn_n4_vs_exact",
+          "file": "jarvis_notes.jsonl",
+          "source": "jarvis_notes",
+          "text": "On NEURON-4 corpus1, E-auto confident-wrong 0.064 beat exact search confident-wrong 0.294. On NEURON-4 corpus1, E-auto confident-wrong 0.064 beat exact search confident-wrong 0.294. Primary hypothesis supported: True. Coverage for E-auto was 0.635 versus exact 0.715.",
+          "fact_statement": "On NEURON-4 corpus1, E-auto confident-wrong 0.064 beat exact search confident-wrong 0.294.",
+          "question": "Did NEURON-4 E-auto beat exact search on confident-wrong?",
+          "answer": "yes",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u013",
+      "category": "compose",
+      "source_ids": [
+        "jn_chat_hybrid",
+        "jn_chat_cad"
+      ],
+      "cards": [
+        {
+          "id": "jn_chat_hybrid",
+          "file": "jarvis_notes.jsonl",
+          "source": "jarvis_notes",
+          "text": "Training-free chat_rag full eval hybrid accuracy was 0.900 on 30 questions. Training-free chat_rag full eval hybrid accuracy was 0.900 on 30 questions. Retrieval pack-routed BM25 scored 0.967. Generation scored 0.300. CAD scored 0.433. Pack-routed hybrid scored 0.900.",
+          "fact_statement": "Training-free chat_rag full eval hybrid accuracy was 0.900 on 30 questions.",
+          "question": "What was chat_rag hybrid accuracy on the 30Q eval?",
+          "answer": "0.900",
+          "lemma": null
+        },
+        {
+          "id": "jn_chat_cad",
+          "file": "jarvis_notes.jsonl",
+          "source": "jarvis_notes",
+          "text": "Training-free chat_rag CAD accuracy was 0.433 on 30 questions. Training-free chat_rag CAD accuracy was 0.433 on 30 questions.",
+          "fact_statement": "Training-free chat_rag CAD accuracy was 0.433 on 30 questions.",
+          "question": "What was chat_rag CAD accuracy on the 30Q eval?",
+          "answer": "0.433",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u014",
+      "category": "compose",
+      "source_ids": [
+        "who_literature_35",
+        "who_literature_40"
+      ],
+      "cards": [
+        {
+          "id": "who_literature_35",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Mark Twain wrote Adventures of Huckleberry Finn. Mark Twain wrote Adventures of Huckleberry Finn.",
+          "fact_statement": null,
+          "question": "Who wrote 'Adventures of Huckleberry Finn'?",
+          "answer": "Mark Twain",
+          "lemma": null
+        },
+        {
+          "id": "who_literature_40",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Mark Twain wrote The Adventures of Tom Sawyer, Complete. Mark Twain wrote The Adventures of Tom Sawyer, Complete.",
+          "fact_statement": null,
+          "question": "Who wrote 'The Adventures of Tom Sawyer, Complete'?",
+          "answer": "Mark Twain",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u015",
+      "category": "compose",
+      "source_ids": [
+        "who_literature_60",
+        "who_literature_65"
+      ],
+      "cards": [
+        {
+          "id": "who_literature_60",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Fyodor Dostoyevsky wrote Crime and Punishment. Fyodor Dostoyevsky wrote Crime and Punishment.",
+          "fact_statement": null,
+          "question": "Who wrote 'Crime and Punishment'?",
+          "answer": "Fyodor Dostoyevsky",
+          "lemma": null
+        },
+        {
+          "id": "who_literature_65",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Fyodor Dostoyevsky wrote The Brothers Karamazov. Fyodor Dostoyevsky wrote The Brothers Karamazov.",
+          "fact_statement": null,
+          "question": "Who wrote 'The Brothers Karamazov'?",
+          "answer": "Fyodor Dostoyevsky",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u016",
+      "category": "multihop",
+      "source_ids": [
+        "who_literature_15",
+        "who_literature_20"
+      ],
+      "cards": [
+        {
+          "id": "who_literature_15",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Jane Austen wrote Pride and Prejudice. Jane Austen wrote Pride and Prejudice.",
+          "fact_statement": null,
+          "question": "Who wrote 'Pride and Prejudice'?",
+          "answer": "Jane Austen",
+          "lemma": null
+        },
+        {
+          "id": "who_literature_20",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Jane Austen wrote Sense and Sensibility. Jane Austen wrote Sense and Sensibility.",
+          "fact_statement": null,
+          "question": "Who wrote 'Sense and Sensibility'?",
+          "answer": "Jane Austen",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u017",
+      "category": "multihop",
+      "source_ids": [
+        "who_literature_25",
+        "who_literature_30"
+      ],
+      "cards": [
+        {
+          "id": "who_literature_25",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Charles Dickens wrote A Tale of Two Cities. Charles Dickens wrote A Tale of Two Cities.",
+          "fact_statement": null,
+          "question": "Who wrote 'A Tale of Two Cities'?",
+          "answer": "Charles Dickens",
+          "lemma": null
+        },
+        {
+          "id": "who_literature_30",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Charles Dickens wrote Great Expectations. Charles Dickens wrote Great Expectations.",
+          "fact_statement": null,
+          "question": "Who wrote 'Great Expectations'?",
+          "answer": "Charles Dickens",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u018",
+      "category": "multihop",
+      "source_ids": [
+        "who_literature_60",
+        "who_literature_65"
+      ],
+      "cards": [
+        {
+          "id": "who_literature_60",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Fyodor Dostoyevsky wrote Crime and Punishment. Fyodor Dostoyevsky wrote Crime and Punishment.",
+          "fact_statement": null,
+          "question": "Who wrote 'Crime and Punishment'?",
+          "answer": "Fyodor Dostoyevsky",
+          "lemma": null
+        },
+        {
+          "id": "who_literature_65",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Fyodor Dostoyevsky wrote The Brothers Karamazov. Fyodor Dostoyevsky wrote The Brothers Karamazov.",
+          "fact_statement": null,
+          "question": "Who wrote 'The Brothers Karamazov'?",
+          "answer": "Fyodor Dostoyevsky",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u019",
+      "category": "multihop",
+      "source_ids": [
+        "who_literature_35",
+        "who_literature_40"
+      ],
+      "cards": [
+        {
+          "id": "who_literature_35",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Mark Twain wrote Adventures of Huckleberry Finn. Mark Twain wrote Adventures of Huckleberry Finn.",
+          "fact_statement": null,
+          "question": "Who wrote 'Adventures of Huckleberry Finn'?",
+          "answer": "Mark Twain",
+          "lemma": null
+        },
+        {
+          "id": "who_literature_40",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Mark Twain wrote The Adventures of Tom Sawyer, Complete. Mark Twain wrote The Adventures of Tom Sawyer, Complete.",
+          "fact_statement": null,
+          "question": "Who wrote 'The Adventures of Tom Sawyer, Complete'?",
+          "answer": "Mark Twain",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u020",
+      "category": "ambiguity",
+      "source_ids": [
+        "wn:capital.n.01",
+        "wn:capital.n.02",
+        "wn:capital.n.03"
+      ],
+      "cards": [
+        {
+          "id": "wn:capital.n.01",
+          "file": "uploaded_facts.jsonl",
+          "source": "wordnet",
+          "text": "The word 'working capital' (noun) means: assets available for use in the production of further assets.",
+          "fact_statement": null,
+          "question": null,
+          "answer": "assets available for use in the production of further assets",
+          "lemma": "working capital"
+        },
+        {
+          "id": "wn:capital.n.02",
+          "file": "uploaded_facts.jsonl",
+          "source": "wordnet",
+          "text": "The word 'capital' (noun) means: wealth in the form of money or property owned by a person or business and human resources of economic value.",
+          "fact_statement": null,
+          "question": null,
+          "answer": "wealth in the form of money or property owned by a person or business and human resources of economic value",
+          "lemma": "capital"
+        },
+        {
+          "id": "wn:capital.n.03",
+          "file": "uploaded_facts.jsonl",
+          "source": "wordnet",
+          "text": "The word 'capital' (noun) means: a seat of government.",
+          "fact_statement": null,
+          "question": null,
+          "answer": "a seat of government",
+          "lemma": "capital"
+        }
+      ]
+    },
+    {
+      "situation_id": "u021",
+      "category": "ambiguity",
+      "source_ids": [
+        "wn:gravity.n.01",
+        "wn:graveness.n.01",
+        "wn:gravity.n.03"
+      ],
+      "cards": [
+        {
+          "id": "wn:gravity.n.01",
+          "file": "uploaded_facts.jsonl",
+          "source": "wordnet",
+          "text": "The word 'gravitational force' (noun) means: (physics) the force of attraction between all masses in the universe; especially the attraction of the earth's mass for bodies near its surface; ; ; --Albert Einstein. Example: the more remote the body the less the gravity",
+          "fact_statement": null,
+          "question": null,
+          "answer": "(physics) the force of attraction between all masses in the universe; especially the attraction of the earth's mass for bodies near its surface; ; ; --Albert Einstein",
+          "lemma": "gravitational force"
+        },
+        {
+          "id": "wn:graveness.n.01",
+          "file": "uploaded_facts.jsonl",
+          "source": "wordnet",
+          "text": "The word 'soberness' (noun) means: a manner that is serious and solemn.",
+          "fact_statement": null,
+          "question": null,
+          "answer": "a manner that is serious and solemn",
+          "lemma": "soberness"
+        },
+        {
+          "id": "wn:gravity.n.03",
+          "file": "uploaded_facts.jsonl",
+          "source": "wordnet",
+          "text": "The word 'solemnity' (noun) means: a solemn and dignified feeling.",
+          "fact_statement": null,
+          "question": null,
+          "answer": "a solemn and dignified feeling",
+          "lemma": "solemnity"
+        }
+      ]
+    },
+    {
+      "situation_id": "u022",
+      "category": "ambiguity",
+      "source_ids": [
+        "wn:hypothesis.n.01",
+        "wn:hypothesis.n.02",
+        "wn:guess.n.01"
+      ],
+      "cards": [
+        {
+          "id": "wn:hypothesis.n.01",
+          "file": "uploaded_facts.jsonl",
+          "source": "wordnet",
+          "text": "The word 'hypothesis' (noun) means: a proposal intended to explain certain facts or observations.",
+          "fact_statement": null,
+          "question": null,
+          "answer": "a proposal intended to explain certain facts or observations",
+          "lemma": "hypothesis"
+        },
+        {
+          "id": "wn:hypothesis.n.02",
+          "file": "uploaded_facts.jsonl",
+          "source": "wordnet",
+          "text": "The word 'theory' (noun) means: a tentative insight into the natural world; a concept that is not yet verified but that if true would explain certain facts or phenomena. Example: a scientific hypothesis that survives experimental testing becomes a scientific theory",
+          "fact_statement": null,
+          "question": null,
+          "answer": "a tentative insight into the natural world; a concept that is not yet verified but that if true would explain certain facts or phenomena",
+          "lemma": "theory"
+        },
+        {
+          "id": "wn:guess.n.01",
+          "file": "uploaded_facts.jsonl",
+          "source": "wordnet",
+          "text": "The word 'surmise' (noun) means: a message expressing an opinion based on incomplete evidence.",
+          "fact_statement": null,
+          "question": null,
+          "answer": "a message expressing an opinion based on incomplete evidence",
+          "lemma": "surmise"
+        }
+      ]
+    },
+    {
+      "situation_id": "u023",
+      "category": "ambiguity",
+      "source_ids": [
+        "who_history_110",
+        "who_history_115",
+        "who_history_120",
+        "who_history_125",
+        "who_history_163"
+      ],
+      "cards": [
+        {
+          "id": "who_history_110",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Edward Gibbon wrote The History of the Decline and Fall of the Roman Empire. Edward Gibbon wrote The History of the Decline and Fall of the Roman Empire.",
+          "fact_statement": null,
+          "question": "Who wrote 'The History of the Decline and Fall of the Roman Empire'?",
+          "answer": "Edward Gibbon",
+          "lemma": null
+        },
+        {
+          "id": "who_history_115",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Herodotus wrote The History of Herodotus \u2014 Volume 1. Herodotus wrote The History of Herodotus \u2014 Volume 1.",
+          "fact_statement": null,
+          "question": "Who wrote 'The History of Herodotus \u2014 Volume 1'?",
+          "answer": "Herodotus",
+          "lemma": null
+        },
+        {
+          "id": "who_history_120",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Herodotus wrote The History of Herodotus \u2014 Volume 2. Herodotus wrote The History of Herodotus \u2014 Volume 2.",
+          "fact_statement": null,
+          "question": "Who wrote 'The History of Herodotus \u2014 Volume 2'?",
+          "answer": "Herodotus",
+          "lemma": null
+        },
+        {
+          "id": "who_history_125",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Thucydides wrote The History of the Peloponnesian War. Thucydides wrote The History of the Peloponnesian War.",
+          "fact_statement": null,
+          "question": "Who wrote 'The History of the Peloponnesian War'?",
+          "answer": "Thucydides",
+          "lemma": null
+        },
+        {
+          "id": "who_history_163",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Baron Thomas Babington Macaulay Macaulay wrote The History of England, from the Accession of James II \u2014 Volume 1. Baron Thomas Babington Macaulay Macaulay wrote The History of England, from the Accession of James II \u2014 Volume 1.",
+          "fact_statement": null,
+          "question": "Who wrote 'The History of England, from the Accession of James II \u2014 Volume 1'?",
+          "answer": "Baron Thomas Babington Macaulay Macaulay",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u024",
+      "category": "ambiguity",
+      "source_ids": [
+        "jn_probe_kappa_a",
+        "jn_probe_kappa_b"
+      ],
+      "cards": [
+        {
+          "id": "jn_probe_kappa_a",
+          "file": "jarvis_notes.jsonl",
+          "source": "jarvis_notes",
+          "text": "Shadow probe metric Kappa is 0.42. Shadow probe metric Kappa is 0.42. Local shadow-eval conflict probe A.",
+          "fact_statement": "Shadow probe metric Kappa is 0.42.",
+          "question": "What is shadow probe metric Kappa?",
+          "answer": "ABSTAIN",
+          "lemma": null
+        },
+        {
+          "id": "jn_probe_kappa_b",
+          "file": "jarvis_notes.jsonl",
+          "source": "jarvis_notes",
+          "text": "Shadow probe metric Kappa is 0.91. Shadow probe metric Kappa is 0.91. Local shadow-eval conflict probe B. Conflicts with probe A.",
+          "fact_statement": "Shadow probe metric Kappa is 0.91.",
+          "question": "What is shadow probe metric Kappa?",
+          "answer": "ABSTAIN",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u025",
+      "category": "ambiguity",
+      "source_ids": [
+        "wn:fundamental_law.n.01",
+        "wn:constitution.n.02",
+        "wn:united_states_constitution.n.01"
+      ],
+      "cards": [
+        {
+          "id": "wn:fundamental_law.n.01",
+          "file": "uploaded_facts.jsonl",
+          "source": "wordnet",
+          "text": "The word 'organic law' (noun) means: law determining the fundamental political principles of a government.",
+          "fact_statement": null,
+          "question": null,
+          "answer": "law determining the fundamental political principles of a government",
+          "lemma": "organic law"
+        },
+        {
+          "id": "wn:constitution.n.02",
+          "file": "uploaded_facts.jsonl",
+          "source": "wordnet",
+          "text": "The word 'formation' (noun) means: the act of forming or establishing something. Example: the constitution of a PTA group last year",
+          "fact_statement": null,
+          "question": null,
+          "answer": "the act of forming or establishing something",
+          "lemma": "formation"
+        },
+        {
+          "id": "wn:united_states_constitution.n.01",
+          "file": "uploaded_facts.jsonl",
+          "source": "wordnet",
+          "text": "The word 'us constitution' (noun) means: the constitution written at the Constitutional Convention in Philadelphia in 1787 and subsequently ratified by the original thirteen states.",
+          "fact_statement": null,
+          "question": null,
+          "answer": "the constitution written at the Constitutional Convention in Philadelphia in 1787 and subsequently ratified by the original thirteen states",
+          "lemma": "us constitution"
+        }
+      ]
+    },
+    {
+      "situation_id": "u026",
+      "category": "context_dependent",
+      "source_ids": [
+        "card_dracula",
+        "who_literature_85"
+      ],
+      "cards": [
+        {
+          "id": "card_dracula",
+          "file": "uploaded_facts.jsonl",
+          "source": "fact_card",
+          "text": "Bram Stoker wrote Dracula. Dracula was written by Bram Stoker.",
+          "fact_statement": null,
+          "question": "Who wrote Dracula?",
+          "answer": "Bram Stoker",
+          "lemma": null
+        },
+        {
+          "id": "who_literature_85",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Bram Stoker wrote Dracula. Bram Stoker wrote Dracula.",
+          "fact_statement": null,
+          "question": "Who wrote 'Dracula'?",
+          "answer": "Bram Stoker",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u027",
+      "category": "context_dependent",
+      "source_ids": [
+        "card_wwi"
+      ],
+      "cards": [
+        {
+          "id": "card_wwi",
+          "file": "uploaded_facts.jsonl",
+          "source": "fact_card",
+          "text": "World War I began in 1914. The First World War started in the year 1914.",
+          "fact_statement": null,
+          "question": "What year did World War I begin?",
+          "answer": "1914",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u028",
+      "category": "context_dependent",
+      "source_ids": [
+        "who_literature_15"
+      ],
+      "cards": [
+        {
+          "id": "who_literature_15",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Jane Austen wrote Pride and Prejudice. Jane Austen wrote Pride and Prejudice.",
+          "fact_statement": null,
+          "question": "Who wrote 'Pride and Prejudice'?",
+          "answer": "Jane Austen",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u029",
+      "category": "context_dependent",
+      "source_ids": [
+        "card_frankenstein",
+        "who_literature_50"
+      ],
+      "cards": [
+        {
+          "id": "card_frankenstein",
+          "file": "uploaded_facts.jsonl",
+          "source": "fact_card",
+          "text": "Mary Shelley wrote Frankenstein. Frankenstein was written by Mary Shelley (Mary Wollstonecraft Shelley).",
+          "fact_statement": null,
+          "question": "Who wrote Frankenstein?",
+          "answer": "Mary Shelley",
+          "lemma": null
+        },
+        {
+          "id": "who_literature_50",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Mary Wollstonecraft Shelley wrote Frankenstein; or, The modern Prometheus. Mary Wollstonecraft Shelley wrote Frankenstein; or, The modern Prometheus.",
+          "fact_statement": null,
+          "question": "Who wrote 'Frankenstein; or, The modern Prometheus'?",
+          "answer": "Mary Wollstonecraft Shelley",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u030",
+      "category": "missing",
+      "source_ids": [],
+      "cards": []
+    },
+    {
+      "situation_id": "u031",
+      "category": "missing",
+      "source_ids": [
+        "card_wwi"
+      ],
+      "cards": [
+        {
+          "id": "card_wwi",
+          "file": "uploaded_facts.jsonl",
+          "source": "fact_card",
+          "text": "World War I began in 1914. The First World War started in the year 1914.",
+          "fact_statement": null,
+          "question": "What year did World War I begin?",
+          "answer": "1914",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u032",
+      "category": "missing",
+      "source_ids": [
+        "card_france",
+        "novel_00",
+        "madeup_atlantis"
+      ],
+      "cards": [
+        {
+          "id": "card_france",
+          "file": "uploaded_facts.jsonl",
+          "source": "fact_card",
+          "text": "The capital of France is Paris. Paris is the capital of France.",
+          "fact_statement": null,
+          "question": "What is the capital of France?",
+          "answer": "Paris",
+          "lemma": null
+        },
+        {
+          "id": "novel_00",
+          "file": "uploaded_facts.jsonl",
+          "source": "novel",
+          "text": "The capital of Zorblax is Quendara. The capital of Zorblax is Quendara.",
+          "fact_statement": "The capital of Zorblax is Quendara.",
+          "question": "What is the capital of Zorblax?",
+          "answer": "Quendara",
+          "lemma": null
+        },
+        {
+          "id": "madeup_atlantis",
+          "file": "uploaded_facts.jsonl",
+          "source": "upload",
+          "text": "The capital of Atlantis is Poseidonis. Poseidonis is the capital city of Atlantis.",
+          "fact_statement": null,
+          "question": null,
+          "answer": "Poseidonis",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u033",
+      "category": "missing",
+      "source_ids": [
+        "novel_01"
+      ],
+      "cards": [
+        {
+          "id": "novel_01",
+          "file": "uploaded_facts.jsonl",
+          "source": "novel",
+          "text": "Dr. Mirella Voss discovered aerogel photosynthesis. Dr. Mirella Voss discovered aerogel photosynthesis.",
+          "fact_statement": "Dr. Mirella Voss discovered aerogel photosynthesis.",
+          "question": "Who discovered aerogel photosynthesis?",
+          "answer": "Dr. Mirella Voss",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u034",
+      "category": "denied",
+      "source_ids": [
+        "card_dracula",
+        "who_literature_85"
+      ],
+      "cards": [
+        {
+          "id": "card_dracula",
+          "file": "uploaded_facts.jsonl",
+          "source": "fact_card",
+          "text": "Bram Stoker wrote Dracula. Dracula was written by Bram Stoker.",
+          "fact_statement": null,
+          "question": "Who wrote Dracula?",
+          "answer": "Bram Stoker",
+          "lemma": null
+        },
+        {
+          "id": "who_literature_85",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Bram Stoker wrote Dracula. Bram Stoker wrote Dracula.",
+          "fact_statement": null,
+          "question": "Who wrote 'Dracula'?",
+          "answer": "Bram Stoker",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u035",
+      "category": "denied",
+      "source_ids": [
+        "jn_n5"
+      ],
+      "cards": [
+        {
+          "id": "jn_n5",
+          "file": "jarvis_notes.jsonl",
+          "source": "jarvis_notes",
+          "text": "NEURON-5 P_energy did not beat E-auto on confident-wrong: P_energy conf-wrong 0.094 versus E-auto 0.071. NEURON-5 P_energy did not beat E-auto on confident-wrong: P_energy conf-wrong 0.094 versus E-auto 0.071. H5a conf_wrong P<best FAIL. Primary supported True on other contrasts; E-auto remained better on confident-wrong.",
+          "fact_statement": "NEURON-5 P_energy did not beat E-auto on confident-wrong: P_energy conf-wrong 0.094 versus E-auto 0.071.",
+          "question": "Did NEURON-5 beat E-auto on confident-wrong?",
+          "answer": "no",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u036",
+      "category": "denied",
+      "source_ids": [
+        "card_hamlet"
+      ],
+      "cards": [
+        {
+          "id": "card_hamlet",
+          "file": "uploaded_facts.jsonl",
+          "source": "fact_card",
+          "text": "William Shakespeare wrote Hamlet. Hamlet was written by Shakespeare.",
+          "fact_statement": null,
+          "question": "Who wrote Hamlet?",
+          "answer": "Shakespeare",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u037",
+      "category": "constraint_temporal",
+      "source_ids": [
+        "novel_07",
+        "card_wwi"
+      ],
+      "cards": [
+        {
+          "id": "novel_07",
+          "file": "uploaded_facts.jsonl",
+          "source": "novel",
+          "text": "The Battle of Twin Spires was fought in 1833. The Battle of Twin Spires was fought in 1833.",
+          "fact_statement": "The Battle of Twin Spires was fought in 1833.",
+          "question": "In what year was the Battle of Twin Spires fought?",
+          "answer": "1833",
+          "lemma": null
+        },
+        {
+          "id": "card_wwi",
+          "file": "uploaded_facts.jsonl",
+          "source": "fact_card",
+          "text": "World War I began in 1914. The First World War started in the year 1914.",
+          "fact_statement": null,
+          "question": "What year did World War I begin?",
+          "answer": "1914",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u038",
+      "category": "constraint_temporal",
+      "source_ids": [
+        "novel_02"
+      ],
+      "cards": [
+        {
+          "id": "novel_02",
+          "file": "uploaded_facts.jsonl",
+          "source": "novel",
+          "text": "The MV Starlight Wren launched in 2147. The MV Starlight Wren launched in 2147.",
+          "fact_statement": "The MV Starlight Wren launched in 2147.",
+          "question": "In what year did the MV Starlight Wren launch?",
+          "answer": "2147",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u039",
+      "category": "distractor",
+      "source_ids": [
+        "who_history_125",
+        "who_history_115",
+        "who_history_110"
+      ],
+      "cards": [
+        {
+          "id": "who_history_125",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Thucydides wrote The History of the Peloponnesian War. Thucydides wrote The History of the Peloponnesian War.",
+          "fact_statement": null,
+          "question": "Who wrote 'The History of the Peloponnesian War'?",
+          "answer": "Thucydides",
+          "lemma": null
+        },
+        {
+          "id": "who_history_115",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Herodotus wrote The History of Herodotus \u2014 Volume 1. Herodotus wrote The History of Herodotus \u2014 Volume 1.",
+          "fact_statement": null,
+          "question": "Who wrote 'The History of Herodotus \u2014 Volume 1'?",
+          "answer": "Herodotus",
+          "lemma": null
+        },
+        {
+          "id": "who_history_110",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Edward Gibbon wrote The History of the Decline and Fall of the Roman Empire. Edward Gibbon wrote The History of the Decline and Fall of the Roman Empire.",
+          "fact_statement": null,
+          "question": "Who wrote 'The History of the Decline and Fall of the Roman Empire'?",
+          "answer": "Edward Gibbon",
+          "lemma": null
+        }
+      ]
+    },
+    {
+      "situation_id": "u040",
+      "category": "distractor",
+      "source_ids": [
+        "who_literature_95"
+      ],
+      "cards": [
+        {
+          "id": "who_literature_95",
+          "file": "uploaded_facts.jsonl",
+          "source": "pack_fact",
+          "text": "Oscar Wilde wrote The Picture of Dorian Gray. Oscar Wilde wrote The Picture of Dorian Gray.",
+          "fact_statement": null,
+          "question": "Who wrote 'The Picture of Dorian Gray'?",
+          "answer": "Oscar Wilde",
+          "lemma": null
+        }
+      ]
+    }
+  ]
+}

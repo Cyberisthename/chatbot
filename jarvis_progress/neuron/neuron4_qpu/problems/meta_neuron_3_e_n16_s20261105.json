@@ -1,0 +1,20 @@
+{
+  "instance_json": "/workspace/jarvis/neuron/neuron4_qpu/problems/instance_neuron_3_e_n16_s20261105.json",
+  "qubo_npz": "/workspace/jarvis/neuron/neuron4_qpu/problems/qubo_neuron_3_e_n16_s20261105.npz",
+  "sha256_json": "2b38b6f4f6b3c039322c42bdb70846f9b4bfb9f054d46fa816886adac342b273",
+  "n": 16,
+  "pilot": "NEURON-3-E",
+  "type_counts": {
+    "contradicts": 5,
+    "proposed": 2,
+    "supersedes": 2,
+    "supported": 3,
+    "uncertain_source": 2,
+    "unrelated_similar": 2
+  },
+  "baselines_objective": {
+    "keep_all": 5.699999999999999,
+    "cut_all": -0.0,
+    "gold_mask": 16.0
+  }
+}

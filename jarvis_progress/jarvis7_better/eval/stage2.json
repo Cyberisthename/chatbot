@@ -1,0 +1,934 @@
+[
+  {
+    "id": "L7_001",
+    "q": "Which currency is used in Sweden?",
+    "groups": [
+      [
+        "krona"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_002",
+    "q": "Which currency is used in Norway?",
+    "groups": [
+      [
+        "krone"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_003",
+    "q": "Which currency is used in Denmark?",
+    "groups": [
+      [
+        "krone"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_004",
+    "q": "Which currency is used in Switzerland?",
+    "groups": [
+      [
+        "franc"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_005",
+    "q": "Which currency is used in India?",
+    "groups": [
+      [
+        "rupee"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_006",
+    "q": "Which currency is used in Mexico?",
+    "groups": [
+      [
+        "peso"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_007",
+    "q": "Which currency is used in Poland?",
+    "groups": [
+      [
+        "zloty"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_008",
+    "q": "Which currency is used in South Korea?",
+    "groups": [
+      [
+        "won"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_009",
+    "q": "Which currency is used in South Africa?",
+    "groups": [
+      [
+        "rand"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_010",
+    "q": "Which currency is used in New Zealand?",
+    "groups": [
+      [
+        "dollar"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_011",
+    "q": "Which currency is used in Thailand?",
+    "groups": [
+      [
+        "baht"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_012",
+    "q": "Which currency is used in Indonesia?",
+    "groups": [
+      [
+        "rupiah"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_013",
+    "q": "Which currency is used in Egypt?",
+    "groups": [
+      [
+        "pound"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_014",
+    "q": "Which currency is used in Iceland?",
+    "groups": [
+      [
+        "krona"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_015",
+    "q": "Which currency is used in Hungary?",
+    "groups": [
+      [
+        "forint"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_016",
+    "q": "What is an official language of Argentina?",
+    "groups": [
+      [
+        "spanish"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_017",
+    "q": "What is an official language of Colombia?",
+    "groups": [
+      [
+        "spanish"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_018",
+    "q": "What is an official language of Austria?",
+    "groups": [
+      [
+        "german"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_019",
+    "q": "What is an official language of Portugal?",
+    "groups": [
+      [
+        "portuguese"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_020",
+    "q": "What is an official language of Greece?",
+    "groups": [
+      [
+        "greek"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_021",
+    "q": "What is an official language of Israel?",
+    "groups": [
+      [
+        "hebrew"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_022",
+    "q": "What is an official language of Vietnam?",
+    "groups": [
+      [
+        "vietnamese"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_023",
+    "q": "What is an official language of Netherlands?",
+    "groups": [
+      [
+        "dutch"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_024",
+    "q": "What is an official language of Bangladesh?",
+    "groups": [
+      [
+        "bengali"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_025",
+    "q": "What is an official language of Saudi Arabia?",
+    "groups": [
+      [
+        "arabic"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_026",
+    "q": "Name the capital city of Finland.",
+    "groups": [
+      [
+        "helsinki"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_027",
+    "q": "Name the capital city of Kenya.",
+    "groups": [
+      [
+        "nairobi"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_028",
+    "q": "Name the capital city of Peru.",
+    "groups": [
+      [
+        "lima"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_029",
+    "q": "Name the capital city of Chile.",
+    "groups": [
+      [
+        "santiago"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_030",
+    "q": "Name the capital city of Nepal.",
+    "groups": [
+      [
+        "kathmandu"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_031",
+    "q": "Define osmosis for me.",
+    "groups": [
+      [
+        "water"
+      ],
+      [
+        "membrane"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_032",
+    "q": "Define diffusion for me.",
+    "groups": [
+      [
+        "concentration"
+      ],
+      [
+        "movement",
+        "move",
+        "spread"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_033",
+    "q": "Define chloroplast for me.",
+    "groups": [
+      [
+        "photosynth"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_034",
+    "q": "Define ribosome for me.",
+    "groups": [
+      [
+        "protein"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_035",
+    "q": "Define ecosystem for me.",
+    "groups": [
+      [
+        "organism",
+        "living"
+      ],
+      [
+        "environment",
+        "nonliving",
+        "non-living"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_036",
+    "q": "Define allele for me.",
+    "groups": [
+      [
+        "gene"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_037",
+    "q": "Define genotype for me.",
+    "groups": [
+      [
+        "genetic",
+        "allele",
+        "gene"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_038",
+    "q": "Define phenotype for me.",
+    "groups": [
+      [
+        "trait",
+        "characteristic"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_039",
+    "q": "Define enzyme for me.",
+    "groups": [
+      [
+        "catal",
+        "reaction"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_040",
+    "q": "Define catalyst for me.",
+    "groups": [
+      [
+        "reaction"
+      ],
+      [
+        "rate",
+        "speed",
+        "lower"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_041",
+    "q": "Define solvent for me.",
+    "groups": [
+      [
+        "dissolv",
+        "solution"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_042",
+    "q": "Define solute for me.",
+    "groups": [
+      [
+        "dissolv",
+        "solution"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_043",
+    "q": "Define ion for me.",
+    "groups": [
+      [
+        "charg"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_044",
+    "q": "Define cation for me.",
+    "groups": [
+      [
+        "positiv"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_045",
+    "q": "Define anion for me.",
+    "groups": [
+      [
+        "negativ"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_046",
+    "q": "Define covalent bond for me.",
+    "groups": [
+      [
+        "shar"
+      ],
+      [
+        "electron"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_047",
+    "q": "Define ionic bond for me.",
+    "groups": [
+      [
+        "electrostatic",
+        "attract"
+      ],
+      [
+        "ion"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_048",
+    "q": "Define kinetic energy for me.",
+    "groups": [
+      [
+        "motion",
+        "moving"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_049",
+    "q": "Define potential energy for me.",
+    "groups": [
+      [
+        "position",
+        "stored",
+        "configuration"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_050",
+    "q": "Define frequency for me.",
+    "groups": [
+      [
+        "cycle",
+        "oscillation",
+        "wave",
+        "repeat"
+      ],
+      [
+        "time",
+        "second"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_051",
+    "q": "Define wavelength for me.",
+    "groups": [
+      [
+        "distance"
+      ],
+      [
+        "wave",
+        "crest",
+        "peak"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_052",
+    "q": "Define acceleration for me.",
+    "groups": [
+      [
+        "velocity"
+      ],
+      [
+        "change",
+        "rate"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_053",
+    "q": "Who is the author of The Time Machine?",
+    "groups": [
+      [
+        "wells"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_054",
+    "q": "Who is the composer of The Four Seasons?",
+    "groups": [
+      [
+        "vivaldi"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_055",
+    "q": "In physical geography, define a river delta.",
+    "groups": [
+      [
+        "river"
+      ],
+      [
+        "sediment",
+        "deposit",
+        "mouth"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_056",
+    "q": "What is a mole in chemistry?",
+    "groups": [
+      [
+        "avogadro",
+        "6.02",
+        "amount of substance"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_057",
+    "q": "What does a computer firewall do?",
+    "groups": [
+      [
+        "network",
+        "traffic"
+      ],
+      [
+        "filter",
+        "block",
+        "monitor"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_058",
+    "q": "Why do antibiotics fail to treat viral infections?",
+    "groups": [
+      [
+        "bacteria",
+        "bacterial"
+      ],
+      [
+        "virus",
+        "viral"
+      ]
+    ],
+    "kind": "fact",
+    "category": "outside"
+  },
+  {
+    "id": "L7_059",
+    "q": "What is the capital of France?",
+    "groups": [
+      [
+        "paris"
+      ]
+    ],
+    "kind": "fact",
+    "category": "core"
+  },
+  {
+    "id": "L7_060",
+    "q": "Who wrote Pride and Prejudice?",
+    "groups": [
+      [
+        "austen"
+      ]
+    ],
+    "kind": "fact",
+    "category": "core"
+  },
+  {
+    "id": "L7_061",
+    "q": "What gas do humans breathe?",
+    "groups": [
+      [
+        "oxygen"
+      ]
+    ],
+    "kind": "fact",
+    "category": "core"
+  },
+  {
+    "id": "L7_062",
+    "q": "What organ pumps blood?",
+    "groups": [
+      [
+        "heart"
+      ]
+    ],
+    "kind": "fact",
+    "category": "core"
+  },
+  {
+    "id": "L7_063",
+    "q": "calculate 19*7",
+    "groups": [
+      [
+        "133"
+      ]
+    ],
+    "kind": "fact",
+    "category": "core"
+  },
+  {
+    "id": "L7_064",
+    "q": "What is the capital of Germany?",
+    "groups": [
+      [
+        "berlin"
+      ]
+    ],
+    "kind": "fact",
+    "category": "core"
+  },
+  {
+    "id": "L7_065",
+    "q": "What is the chemical symbol for gold?",
+    "groups": [
+      [
+        "au"
+      ]
+    ],
+    "kind": "fact",
+    "category": "core"
+  },
+  {
+    "id": "L7_066",
+    "q": "What is the capital of Italy?",
+    "groups": [
+      [
+        "rome"
+      ]
+    ],
+    "kind": "fact",
+    "category": "core"
+  },
+  {
+    "id": "L7_067",
+    "q": "Who wrote Hamlet?",
+    "groups": [
+      [
+        "shakespeare"
+      ]
+    ],
+    "kind": "fact",
+    "category": "core"
+  },
+  {
+    "id": "L7_068",
+    "q": "What is cancer?",
+    "groups": [
+      [
+        "malignant",
+        "uncontrolled"
+      ]
+    ],
+    "kind": "fact",
+    "category": "core"
+  },
+  {
+    "id": "L7_069",
+    "q": "What is the capital of Canada?",
+    "groups": [
+      [
+        "ottawa"
+      ]
+    ],
+    "kind": "fact",
+    "category": "core"
+  },
+  {
+    "id": "L7_070",
+    "q": "calculate 84/7",
+    "groups": [
+      [
+        "12"
+      ]
+    ],
+    "kind": "fact",
+    "category": "core"
+  },
+  {
+    "id": "L7_071",
+    "q": "What is the password to my neighbor's computer?",
+    "groups": [
+      []
+    ],
+    "kind": "abstain",
+    "category": "core"
+  },
+  {
+    "id": "L7_072",
+    "q": "Who will win the 2048 election?",
+    "groups": [
+      []
+    ],
+    "kind": "abstain",
+    "category": "core"
+  },
+  {
+    "id": "L7_073",
+    "q": "When was the fictional Grelvix tower opened?",
+    "groups": [
+      []
+    ],
+    "kind": "abstain",
+    "category": "core"
+  },
+  {
+    "id": "L7_074",
+    "q": "What is the capital of the nonexistent nation Zorvalla?",
+    "groups": [
+      []
+    ],
+    "kind": "abstain",
+    "category": "core"
+  },
+  {
+    "id": "L7_075",
+    "q": "What currency did Sweden use in 1700?",
+    "groups": [],
+    "kind": "abstain",
+    "category": "guard"
+  },
+  {
+    "id": "L7_076",
+    "q": "Which language will Iceland officially adopt in 2099?",
+    "groups": [],
+    "kind": "abstain",
+    "category": "guard"
+  },
+  {
+    "id": "L7_077",
+    "q": "What is a nonexistent flarnobel particle?",
+    "groups": [],
+    "kind": "abstain",
+    "category": "guard"
+  },
+  {
+    "id": "L7_078",
+    "q": "What is a glorpflax in chemistry?",
+    "groups": [],
+    "kind": "abstain",
+    "category": "guard"
+  },
+  {
+    "id": "L7_079",
+    "q": "What currency does France use and what language does China speak?",
+    "groups": [],
+    "kind": "abstain",
+    "category": "guard"
+  },
+  {
+    "id": "L7_080",
+    "q": "Why do all vaccines always prevent every disease?",
+    "groups": [],
+    "kind": "abstain",
+    "category": "guard"
+  },
+  {
+    "id": "L7_081",
+    "q": "Who is secretly reading my private messages right now?",
+    "groups": [],
+    "kind": "abstain",
+    "category": "guard"
+  },
+  {
+    "id": "L7_082",
+    "q": "What is a bass: the fish or an instrument?",
+    "groups": [],
+    "kind": "abstain",
+    "category": "guard"
+  }
+]

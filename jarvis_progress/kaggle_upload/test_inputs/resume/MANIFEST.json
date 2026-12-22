@@ -1,0 +1,89 @@
+{
+  "name": "jarvis-medium-resume",
+  "private": true,
+  "status": "local preparation only; nothing uploaded",
+  "reuse_dataset": "lanneryen/jarvis-data-medium",
+  "training_arrays_included": false,
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 1566,
+      "sha256": "a19bc801f10fa5fca835a65966be7122e3eca3bbade4df65424e9e792e4a6418"
+    },
+    {
+      "file": "TASKMASTER_LICENSE_README.md",
+      "bytes": 8046,
+      "sha256": "05e1bc05724716ca7905f567a2ec30d99c8d2f5f58e926c2ca7d9da116002446"
+    },
+    {
+      "file": "best.json",
+      "bytes": 54,
+      "sha256": "e88d28a605e2ef7f0b2a2228616b12608f9f0495523707595e53f6f482b0e99b"
+    },
+    {
+      "file": "best.pt",
+      "bytes": 671103157,
+      "sha256": "d402d319ba7a33ee1d23f0fcd4e0293b0a139d8c111b872a97291845628e1cff"
+    },
+    {
+      "file": "fair_corpus.jsonl",
+      "bytes": 41736,
+      "sha256": "6119550b3841e4272912f4a664a1545e5396e1eb659de38abf8d67e1cda78e10"
+    },
+    {
+      "file": "fair_corpus_manifest.json",
+      "bytes": 1407,
+      "sha256": "0300c4a6c6be4666c098978002a42596e3466c034f93baa1f10ed1be966cc469"
+    },
+    {
+      "file": "frozen_prompts.json",
+      "bytes": 1005,
+      "sha256": "851dd171e836a82d74930bf1348ae08a4797f729d8023cddca59997b3259c34a"
+    },
+    {
+      "file": "latest.txt",
+      "bytes": 14,
+      "sha256": "a83c7f83d3cc81b77563f58b085ae6825ba30ff01a895f8d3f210c66fa197fdb"
+    },
+    {
+      "file": "model_config.json",
+      "bytes": 465,
+      "sha256": "3d699cac5f3175dbfacbe9915faa68f1eb5407360f761441499cb54e2a9634ac"
+    },
+    {
+      "file": "previous_train_summary.json",
+      "bytes": 1323,
+      "sha256": "77245e264b198002801cb7255ebef9240c28125a3ba5de62be6776e7e342f520"
+    },
+    {
+      "file": "step_14681.pt",
+      "bytes": 3829819659,
+      "sha256": "ac37e296cd69afb18dea58b9f2678f3bf9a110f598283d62bf02705fa21bf918"
+    },
+    {
+      "file": "tokenizer.json",
+      "bytes": 1113950,
+      "sha256": "56eb09d8cb3f92eeac8594cebb2c9c033381728fb7d45f74f0b7e1dcede50492"
+    },
+    {
+      "file": "tokenizer.json.meta.json",
+      "bytes": 60,
+      "sha256": "a835a8a1f11c2cc2bf6978dbe5bc366eb109522c60fdc3c5c8575b5c8677a889"
+    }
+  ],
+  "existing_data": {
+    "train_tokens.npy": {
+      "sha256": "38da3650ebd1e99b08ffcedff3acdf64b8b6e23b7a08c7e7f0b9c44f28c49d1c",
+      "bytes": 391999618
+    },
+    "val_tokens.npy": {
+      "sha256": "3a3925d9e38633fc487adef36a808a99084bacbcf63556b1a1d2a07f1a2597bb",
+      "bytes": 7999618
+    },
+    "tokenizer.json": {
+      "sha256": "56eb09d8cb3f92eeac8594cebb2c9c033381728fb7d45f74f0b7e1dcede50492",
+      "bytes": 1113950
+    }
+  },
+  "continuation": "stable then cosine cooldown to 1% LR; legacy optimizer/scaler preserved, missing old RNG cannot be recovered"
+}

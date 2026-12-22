@@ -1,0 +1,21 @@
+{
+  "frozen_at": "2026-11-09T08:52:34.617587-05:00",
+  "n": 150,
+  "categories": {
+    "outside_world": 40,
+    "outside_school": 45,
+    "outside_history": 20,
+    "core_regression": 25,
+    "guard": 20
+  },
+  "files": [
+    {
+      "path": "eval/heldout_150.jsonl",
+      "sha256": "322fcc2a1baabad6c54288328c5c01124dc6e5bcf64bbabf8a80df548d69e286"
+    },
+    {
+      "path": "eval/RUBRIC.txt",
+      "sha256": "2236b0e2e28e0c30f5d6ceee989e6c1f6ce24f94a7f944c30681694d9c36b736"
+    }
+  ]
+}

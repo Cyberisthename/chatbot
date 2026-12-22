@@ -1,0 +1,50 @@
+[
+  {
+    "q": "Which currency is used in Poland?",
+    "reply": "The evidence says: Polish z\u0142oty. [Source: https://github.com/mledoze/countries/blob/master/countries.json; ODbL-1.0]",
+    "act": "answer",
+    "wall_ms": 128.7919989990769
+  },
+  {
+    "q": "Which currency is used in Iceland?",
+    "reply": "The evidence says: Icelandic kr\u00f3na. [Source: https://github.com/mledoze/countries/blob/master/countries.json; ODbL-1.0]",
+    "act": "answer",
+    "wall_ms": 100.14677599974675
+  },
+  {
+    "q": "Who is the author of The Time Machine?",
+    "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+    "act": "abstain",
+    "wall_ms": 1011.0398870019708
+  },
+  {
+    "q": "Who is the composer of The Four Seasons?",
+    "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+    "act": "abstain",
+    "wall_ms": 809.6097550005652
+  },
+  {
+    "q": "In physical geography, define a river delta.",
+    "reply": "I did not follow \u201cIn physical geography, define a river delta.\u201d. What part would you like me to focus on?",
+    "act": "clarify",
+    "wall_ms": 42.54359799961094
+  },
+  {
+    "q": "What does a computer firewall do?",
+    "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+    "act": "abstain",
+    "wall_ms": 607.9782919987338
+  },
+  {
+    "q": "Why do antibiotics fail to treat viral infections?",
+    "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+    "act": "abstain",
+    "wall_ms": 811.5310489993135
+  },
+  {
+    "q": "What is a bass: the fish or an instrument?",
+    "reply": "In this sense, bass means: the lowest part of the musical range. Did you mean another sense?",
+    "act": "answer",
+    "wall_ms": 57.10342499878607
+  }
+]

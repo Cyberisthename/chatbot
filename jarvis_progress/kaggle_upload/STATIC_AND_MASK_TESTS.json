@@ -1,0 +1,8 @@
+{
+  "masked_shift_and_zero_prefix_gradient": "PASS (tiny logits only, not owned-model training)",
+  "cooldown_formula": "PASS 1.5e-4 -> 1.5e-6 monotone",
+  "future_checkpoint_metadata_weights_only_load": "PASS tiny metadata roundtrip; no full CUDA save tested",
+  "jarvis_medium_continue.ipynb": "all cells compile, training interlock OFF",
+  "jarvis_medium_human_sft.ipynb": "all cells compile, training interlock OFF",
+  "cpt_near_end_early_stop_evaluation": "PASS eval can fire at extra2950 before3000 cap, preserving near-complete cooldown"
+}

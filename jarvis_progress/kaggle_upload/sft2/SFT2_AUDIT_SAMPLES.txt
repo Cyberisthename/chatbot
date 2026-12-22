@@ -1,0 +1,1633 @@
+{
+ "source": "ed",
+ "category": "ed_empathy",
+ "group": "ed:hit:2826_conv:5653",
+ "id": "hit:2826_conv:5653:2",
+ "split": "train",
+ "question": "I only have one semester left of college and the classes are going to be very difficult.",
+ "answer": "I am sure you will get used to them",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "CC-BY-4.0 (ParlAI distribution; original repo CC-BY-NC-4.0)",
+ "provenance": {
+  "source_file": "empatheticdialogues.tar.gz/train.csv",
+  "conv_id": "hit:2826_conv:5653",
+  "utterance_idx": 2,
+  "emotion": "confident",
+  "authorship": "human MTurk listener reply to human speaker"
+ },
+ "target_sha256": "7529b30c8116381c8bf57bb0f4ac6369c7c428b8b3de4121627c0730fd2ed772"
+}
+{
+ "source": "ed",
+ "category": "ed_empathy",
+ "group": "ed:hit:6930_conv:13861",
+ "id": "hit:6930_conv:13861:2",
+ "split": "train",
+ "question": "My buddy won first place at the triathlon. Couldn't even get him off the couch this same time last year.",
+ "answer": "man thats legit! i am so lazy lol",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "CC-BY-4.0 (ParlAI distribution; original repo CC-BY-NC-4.0)",
+ "provenance": {
+  "source_file": "empatheticdialogues.tar.gz/train.csv",
+  "conv_id": "hit:6930_conv:13861",
+  "utterance_idx": 2,
+  "emotion": "impressed",
+  "authorship": "human MTurk listener reply to human speaker"
+ },
+ "target_sha256": "40d5b9c96eb35be9a2d596b0413d1bc2d1e64564bc2c4ffc5abf64689ac0e5e8"
+}
+{
+ "source": "ed",
+ "category": "ed_empathy",
+ "group": "ed:hit:8676_conv:17352",
+ "id": "hit:8676_conv:17352:2",
+ "split": "train",
+ "question": "I just bought a battery pack charger for my car, and guess what happened to me today.",
+ "answer": "I have no idea. What happened?",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "CC-BY-4.0 (ParlAI distribution; original repo CC-BY-NC-4.0)",
+ "provenance": {
+  "source_file": "empatheticdialogues.tar.gz/train.csv",
+  "conv_id": "hit:8676_conv:17352",
+  "utterance_idx": 2,
+  "emotion": "prepared",
+  "authorship": "human MTurk listener reply to human speaker"
+ },
+ "target_sha256": "f450212e3ee5f5a48a59b1c72775fb95ef7a03577647df383f8352f7110a9abb"
+}
+{
+ "source": "ed",
+ "category": "ed_empathy",
+ "group": "ed:hit:9826_conv:19653",
+ "id": "hit:9826_conv:19653:2",
+ "split": "train",
+ "question": "I was surprised when my parents got me a car as my graduation present, it was not expected",
+ "answer": "That is so awesome. I hope you show them how grateful you are.",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "CC-BY-4.0 (ParlAI distribution; original repo CC-BY-NC-4.0)",
+ "provenance": {
+  "source_file": "empatheticdialogues.tar.gz/train.csv",
+  "conv_id": "hit:9826_conv:19653",
+  "utterance_idx": 2,
+  "emotion": "surprised",
+  "authorship": "human MTurk listener reply to human speaker"
+ },
+ "target_sha256": "661394b38c911e6ce98123d5c548bc0bbe2854e121df8b8b98ea57822e41d26b"
+}
+{
+ "source": "ed",
+ "category": "ed_empathy",
+ "group": "ed:hit:11560_conv:23121",
+ "id": "hit:11560_conv:23121:2",
+ "split": "train",
+ "question": "I got one thousand dollars from my father for my birthday.",
+ "answer": "WOW! That is really cool! What will you buy?",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "CC-BY-4.0 (ParlAI distribution; original repo CC-BY-NC-4.0)",
+ "provenance": {
+  "source_file": "empatheticdialogues.tar.gz/train.csv",
+  "conv_id": "hit:11560_conv:23121",
+  "utterance_idx": 2,
+  "emotion": "surprised",
+  "authorship": "human MTurk listener reply to human speaker"
+ },
+ "target_sha256": "7812d50a4d2f5b2c316a047fef74461393e1bacee4620ff46df230bae2e83c70"
+}
+{
+ "source": "ed",
+ "category": "ed_empathy",
+ "group": "ed:hit:11081_conv:22163",
+ "id": "hit:11081_conv:22163:2",
+ "split": "test",
+ "question": "I just got a bonus from my job. That money came at the perfect time!",
+ "answer": "Congratulations. Thats always a plus.",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "CC-BY-4.0 (ParlAI distribution; original repo CC-BY-NC-4.0)",
+ "provenance": {
+  "source_file": "empatheticdialogues.tar.gz/test.csv",
+  "conv_id": "hit:11081_conv:22163",
+  "utterance_idx": 2,
+  "emotion": "grateful",
+  "authorship": "human MTurk listener reply to human speaker"
+ },
+ "target_sha256": "0f61d998a8c8f1935181492dc091b6e4fbd7109300525cd60bff3bb81399e9e4"
+}
+{
+ "source": "ed",
+ "category": "ed_empathy",
+ "group": "ed:hit:1166_conv:2332",
+ "id": "hit:1166_conv:2332:2",
+ "split": "val",
+ "question": "I was thinking about my old neighborhood",
+ "answer": "Memories.. what state?",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "CC-BY-4.0 (ParlAI distribution; original repo CC-BY-NC-4.0)",
+ "provenance": {
+  "source_file": "empatheticdialogues.tar.gz/valid.csv",
+  "conv_id": "hit:1166_conv:2332",
+  "utterance_idx": 2,
+  "emotion": "nostalgic",
+  "authorship": "human MTurk listener reply to human speaker"
+ },
+ "target_sha256": "e3fc959a42036c526111ca148065209452c09742c3b5320ff19f2d662a9597c8"
+}
+{
+ "source": "ed",
+ "category": "ed_empathy",
+ "group": "ed:hit:2671_conv:5342",
+ "id": "hit:2671_conv:5342:2",
+ "split": "train",
+ "question": "Seeing that  my wife bought a white color when I  asked her  to buy green disgust me",
+ "answer": "I would be really frustrated with that as well. Did you exchange the colors?",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "CC-BY-4.0 (ParlAI distribution; original repo CC-BY-NC-4.0)",
+ "provenance": {
+  "source_file": "empatheticdialogues.tar.gz/train.csv",
+  "conv_id": "hit:2671_conv:5342",
+  "utterance_idx": 2,
+  "emotion": "disgusted",
+  "authorship": "human MTurk listener reply to human speaker"
+ },
+ "target_sha256": "40ac9e2d6b91e9975f084fef0213d57ab0602d39db8eb688503c0af67d0fcf0a"
+}
+{
+ "source": "ed",
+ "category": "ed_followup",
+ "group": "ed:hit:5410_conv:10821",
+ "id": "hit:5410_conv:10821:4",
+ "split": "train",
+ "question": "Yes, I had a bad feeling about him but I trusted him anyway, I want to find him and beat him up",
+ "answer": "Does he still have your car",
+ "facts": "",
+ "history": [
+  [
+   "USER",
+   "My best friend stole my car last week"
+  ],
+  [
+   "JARVIS",
+   "Are you serious"
+  ]
+ ],
+ "human_target": true,
+ "license": "CC-BY-4.0 (ParlAI distribution; original repo CC-BY-NC-4.0)",
+ "provenance": {
+  "source_file": "empatheticdialogues.tar.gz/train.csv",
+  "conv_id": "hit:5410_conv:10821",
+  "utterance_idx": 4,
+  "emotion": "furious",
+  "authorship": "human MTurk listener reply to human speaker"
+ },
+ "target_sha256": "e4723e9ce60372585d6e9f0635e99acc43c1829b2f3342ee56110f3ac993d04a"
+}
+{
+ "source": "ed",
+ "category": "ed_followup",
+ "group": "ed:hit:626_conv:1253",
+ "id": "hit:626_conv:1253:4",
+ "split": "train",
+ "question": "I was horrified! I do not want anything from him again, just the thought of the bacteria freaks me out.",
+ "answer": "oh really,its  sounds terrible.",
+ "facts": "",
+ "history": [
+  [
+   "USER",
+   "I could not believe my eyes this morning. I saw my neighbor who loves to send us cupcakes pick his nose and put his finger that he just put inside his nose into his mouth!"
+  ],
+  [
+   "JARVIS",
+   "this is so funny.i didn't hear it anywhere."
+  ]
+ ],
+ "human_target": true,
+ "license": "CC-BY-4.0 (ParlAI distribution; original repo CC-BY-NC-4.0)",
+ "provenance": {
+  "source_file": "empatheticdialogues.tar.gz/train.csv",
+  "conv_id": "hit:626_conv:1253",
+  "utterance_idx": 4,
+  "emotion": "disgusted",
+  "authorship": "human MTurk listener reply to human speaker"
+ },
+ "target_sha256": "befaf6ea68a95c2f30ebbcce42e3155454206836460d9b7923eec047781a0730"
+}
+{
+ "source": "ed",
+ "category": "ed_followup",
+ "group": "ed:hit:5086_conv:10173",
+ "id": "hit:5086_conv:10173:4",
+ "split": "train",
+ "question": "yea they keep us until we are done",
+ "answer": "You meant on time for home. That is good.",
+ "facts": "",
+ "history": [
+  [
+   "USER",
+   "i was glad to see i was able to get on time today"
+  ],
+  [
+   "JARVIS",
+   "Good, were you always late?"
+  ]
+ ],
+ "human_target": true,
+ "license": "CC-BY-4.0 (ParlAI distribution; original repo CC-BY-NC-4.0)",
+ "provenance": {
+  "source_file": "empatheticdialogues.tar.gz/train.csv",
+  "conv_id": "hit:5086_conv:10173",
+  "utterance_idx": 4,
+  "emotion": "excited",
+  "authorship": "human MTurk listener reply to human speaker"
+ },
+ "target_sha256": "eb4eaa670bd4ed554ce52ad3d09be691ed60836653ec11f896a4c6c08de792a0"
+}
+{
+ "source": "ed",
+ "category": "ed_followup",
+ "group": "ed:hit:60_conv:121",
+ "id": "hit:60_conv:121:4",
+ "split": "train",
+ "question": "She was very alarmed and rightfully so. I'm usually not a nice person, but I'm glad I did the right thing that time!",
+ "answer": "That is really cool of you to do, Did anyone else see it happen?",
+ "facts": "",
+ "history": [
+  [
+   "USER",
+   "I was able to save a blind lady from falling down an escalator."
+  ],
+  [
+   "JARVIS",
+   "Is she ok? Im glad you were close by!"
+  ]
+ ],
+ "human_target": true,
+ "license": "CC-BY-4.0 (ParlAI distribution; original repo CC-BY-NC-4.0)",
+ "provenance": {
+  "source_file": "empatheticdialogues.tar.gz/train.csv",
+  "conv_id": "hit:60_conv:121",
+  "utterance_idx": 4,
+  "emotion": "proud",
+  "authorship": "human MTurk listener reply to human speaker"
+ },
+ "target_sha256": "71d33c6e9df1f1c6e2953d79f2951279e2b80df02ea143d5143f1033a6c8fb7d"
+}
+{
+ "source": "ed",
+ "category": "ed_followup",
+ "group": "ed:hit:2593_conv:5187",
+ "id": "hit:2593_conv:5187:4",
+ "split": "test",
+ "question": "Yes, how could you forget? It was a nice surprise, but then he said.. \"happy anniversary.\"",
+ "answer": "Aha! Was it actually your anniversary today? Happy Anniversary!",
+ "facts": "",
+ "history": [
+  [
+   "USER",
+   "Robby got me flowers today."
+  ],
+  [
+   "JARVIS",
+   "Nice! Who's Robby? Is that your husband?"
+  ]
+ ],
+ "human_target": true,
+ "license": "CC-BY-4.0 (ParlAI distribution; original repo CC-BY-NC-4.0)",
+ "provenance": {
+  "source_file": "empatheticdialogues.tar.gz/test.csv",
+  "conv_id": "hit:2593_conv:5187",
+  "utterance_idx": 4,
+  "emotion": "ashamed",
+  "authorship": "human MTurk listener reply to human speaker"
+ },
+ "target_sha256": "4c29822246b51aa1c2ac80e059709bb99d61c293503be084e5a5140c1c9f6891"
+}
+{
+ "source": "ed",
+ "category": "ed_followup",
+ "group": "ed:hit:1030_conv:2061",
+ "id": "hit:1030_conv:2061:4",
+ "split": "train",
+ "question": "no, he dug a hole and ran away.",
+ "answer": "Oh... Interesting. A hole under the fence? I'm sorry to hear that.",
+ "facts": "",
+ "history": [
+  [
+   "USER",
+   "I got mad when I lost my dog"
+  ],
+  [
+   "JARVIS",
+   "Oh no! I would have too. Did you find him?"
+  ]
+ ],
+ "human_target": true,
+ "license": "CC-BY-4.0 (ParlAI distribution; original repo CC-BY-NC-4.0)",
+ "provenance": {
+  "source_file": "empatheticdialogues.tar.gz/train.csv",
+  "conv_id": "hit:1030_conv:2061",
+  "utterance_idx": 4,
+  "emotion": "angry",
+  "authorship": "human MTurk listener reply to human speaker"
+ },
+ "target_sha256": "a4bc00f43e3f3096e920bd5105c51fa8e11a72274348b1b1a59376526ce1c90e"
+}
+{
+ "source": "ed",
+ "category": "ed_followup",
+ "group": "ed:hit:10515_conv:21031",
+ "id": "hit:10515_conv:21031:4",
+ "split": "test",
+ "question": "I just have the small non dangerous type of wildlife that I like to help Birds, rabbits, squirrels and such. No big bad bears!",
+ "answer": "The squirrels keep stealing the feed in my birdfeeder, they do trapeze to get to it.",
+ "facts": "",
+ "history": [
+  [
+   "USER",
+   "I enjoy helping the wildlife in my area where I live. I give them a helping hand. I give them water, birdseed, my left over food. The animals love watermelon and cantaloupe."
+  ],
+  [
+   "JARVIS",
+   "That is so cool, my mother in law has bears come into her yard! I'd be happy with the hummingbirds, so pretty."
+  ]
+ ],
+ "human_target": true,
+ "license": "CC-BY-4.0 (ParlAI distribution; original repo CC-BY-NC-4.0)",
+ "provenance": {
+  "source_file": "empatheticdialogues.tar.gz/test.csv",
+  "conv_id": "hit:10515_conv:21031",
+  "utterance_idx": 4,
+  "emotion": "caring",
+  "authorship": "human MTurk listener reply to human speaker"
+ },
+ "target_sha256": "b820768e7f59113dcfc0db2428577db03a6956b95963dc9d09d5573ba3e9cd06"
+}
+{
+ "source": "ed",
+ "category": "ed_followup",
+ "group": "ed:hit:691_conv:1383",
+ "id": "hit:691_conv:1383:4",
+ "split": "train",
+ "question": "It is my favorite I really like Masterchef Junior though. Those kids are inspiring.",
+ "answer": "Yeah, Gordon can be pretty supportive too, and soft spoken, which is surprising.",
+ "facts": "",
+ "history": [
+  [
+   "USER",
+   "Do you watch Masterchef?"
+  ],
+  [
+   "JARVIS",
+   "I have a few times, my mom is really into cooking shows, so I watched them a lot growing up, and still catch a few now and then."
+  ]
+ ],
+ "human_target": true,
+ "license": "CC-BY-4.0 (ParlAI distribution; original repo CC-BY-NC-4.0)",
+ "provenance": {
+  "source_file": "empatheticdialogues.tar.gz/train.csv",
+  "conv_id": "hit:691_conv:1383",
+  "utterance_idx": 4,
+  "emotion": "impressed",
+  "authorship": "human MTurk listener reply to human speaker"
+ },
+ "target_sha256": "9e83cbaf9c29dc990a7501bd789f5751c10b8b7d2814752024a734661d2d8379"
+}
+{
+ "source": "oasst2",
+ "category": "oasst2_feelings",
+ "group": "oasst:442a63de-367d-4768-a3cc-de31ed796fca",
+ "id": "3d9b3a64-7285-4cdf-8c45-5a6796a3568f",
+ "split": "train",
+ "question": "Yeah, it is! I'm happy you would want to help me with that I need. I really appreciate it!",
+ "answer": "You are most welcome :)\nIs there anything else you'd like to ask?",
+ "facts": "",
+ "history": [
+  [
+   "prompter",
+   "Hi! How are you?"
+  ]
+ ],
+ "human_target": true,
+ "license": "Apache-2.0",
+ "provenance": {
+  "source_file": "2023-11-05_oasst2_ready.trees.jsonl.gz",
+  "tree": "442a63de-367d-4768-a3cc-de31ed796fca",
+  "human_ancestor_ids": [
+   "442a63de-367d-4768-a3cc-de31ed796fca",
+   "5eb31b23-9778-4f4e-9b02-43a650d8e63c",
+   "5834ec2c-4098-4fc0-8db7-371fb7de4263",
+   "3d9b3a64-7285-4cdf-8c45-5a6796a3568f"
+  ],
+  "synthetic": false,
+  "model_name": null,
+  "quality": 0.65,
+  "rank": 0
+ },
+ "target_sha256": "c65fc24967f359f49643d5026cd8a92ea7a5135076cbc64eaf05bfec05bba157"
+}
+{
+ "source": "oasst2",
+ "category": "oasst2_feelings",
+ "group": "oasst:8c521aad-21cf-4093-acb8-b8e878c54771",
+ "id": "6ef11f7e-4033-4998-b506-7a51bc041ee5",
+ "split": "train",
+ "question": "Hi. I'm lonely and kinda shy and I don't have any friends. Can you be my friend?  What else can you help me with?",
+ "answer": "I can talk to you if you want. \n\nI can also talk to you about your positive qualities so you may have an easier time fining new friends.\n\nWhat are your intertests?",
+ "facts": "",
+ "history": [
+  [
+   "prompter",
+   "Hello"
+  ],
+  [
+   "assistant",
+   "Hello to you, too!  \n\nI am Open Assistant and I am here to help.  Is there anything I can do for you today?"
+  ]
+ ],
+ "human_target": true,
+ "license": "Apache-2.0",
+ "provenance": {
+  "source_file": "2023-11-05_oasst2_ready.trees.jsonl.gz",
+  "tree": "8c521aad-21cf-4093-acb8-b8e878c54771",
+  "human_ancestor_ids": [
+   "8c521aad-21cf-4093-acb8-b8e878c54771",
+   "6a78da62-838c-4718-bb1c-ecf78b0cf9ee",
+   "2902ad2e-fe31-49d2-9769-9138d23fab26",
+   "6ef11f7e-4033-4998-b506-7a51bc041ee5"
+  ],
+  "synthetic": false,
+  "model_name": null,
+  "quality": 0.6,
+  "rank": 0
+ },
+ "target_sha256": "544d98dedc4c55a8ccdfc497ce40c3034ac2d5428e87cf43663b8ea53cb23217"
+}
+{
+ "source": "oasst2",
+ "category": "oasst2_general",
+ "group": "oasst:70a46650-a062-481f-bb71-3cf972302da6",
+ "id": "2d030dfd-28d6-4272-80dd-c7aedbca28e1",
+ "split": "test",
+ "question": "So it doesn't punish people who help create it, correct?",
+ "answer": "Yes, that is correct.",
+ "facts": "",
+ "history": [
+  [
+   "prompter",
+   "Can you explain the term roko's basilisk as if you were teaching the concept to a teenager?"
+  ],
+  [
+   "assistant",
+   "Roko's Basilisk is an idea that suggests an artificial intelligence (AI) that doesn't yet exist could punish people who knew about it but didn't help bring it into existence. It's a controversial thought experiment that raises ethical concerns about the future of AI."
+  ]
+ ],
+ "human_target": true,
+ "license": "Apache-2.0",
+ "provenance": {
+  "source_file": "2023-11-05_oasst2_ready.trees.jsonl.gz",
+  "tree": "70a46650-a062-481f-bb71-3cf972302da6",
+  "human_ancestor_ids": [
+   "70a46650-a062-481f-bb71-3cf972302da6",
+   "b9bed318-acb7-4c6b-b3dd-3fbd80c7b6e2",
+   "ce916bb6-9de7-4bce-9456-883cfff13bc8",
+   "2d030dfd-28d6-4272-80dd-c7aedbca28e1"
+  ],
+  "synthetic": false,
+  "model_name": null,
+  "quality": 0.75,
+  "rank": 0
+ },
+ "target_sha256": "9f5eb1cd3890ebc3c2c6283f8f4f2d4acbeaec7166ae1a124920f6dcf0835eae"
+}
+{
+ "source": "oasst2",
+ "category": "oasst2_general",
+ "group": "oasst:46f4beb1-50c3-4936-b7dd-56fc16f30764",
+ "id": "2bbfbe47-5ad6-401f-b916-1a570254a68b",
+ "split": "train",
+ "question": "Can you format that that as an HTML unordered list?  I want to copy and paste it to my blog.",
+ "answer": "Sure:\n\n```\n<ul>\n  <li>Take long deep breaths</li>\n  <li>Drink a glass of water</li>\n  <li>Be grateful for what you have</li>\n  <li>Take a walk</li>\n  <li>Smile</li>\n</ul>\n```",
+ "facts": "",
+ "history": [
+  [
+   "prompter",
+   "Give me 5 good habits to start my day, ordered by how much they will statistically improve my life expectancy when done consistently and continously."
+  ],
+  [
+   "assistant",
+   "Take long deep breaths\nDrink a glass of water\nBe grateful for what you have\nTake a walk\nSmile"
+  ]
+ ],
+ "human_target": true,
+ "license": "Apache-2.0",
+ "provenance": {
+  "source_file": "2023-11-05_oasst2_ready.trees.jsonl.gz",
+  "tree": "46f4beb1-50c3-4936-b7dd-56fc16f30764",
+  "human_ancestor_ids": [
+   "46f4beb1-50c3-4936-b7dd-56fc16f30764",
+   "997b8db8-8fc0-4a78-993c-54609771e138",
+   "3a959242-ac2e-4237-908b-6ed355700a86",
+   "2bbfbe47-5ad6-401f-b916-1a570254a68b"
+  ],
+  "synthetic": false,
+  "model_name": null,
+  "quality": 0.75,
+  "rank": 0
+ },
+ "target_sha256": "8ac965bd6cb4604c864cd4de3b76e3a66e9126cc796685c1509cefaa9cc77ec9"
+}
+{
+ "source": "oasst2",
+ "category": "oasst2_general",
+ "group": "oasst:fd72c9ff-b030-4e3a-b9ef-337826f0e264",
+ "id": "4ced398b-b2bd-42a0-b21f-5eb34a367e44",
+ "split": "train",
+ "question": "Has of 4/16/2023 the headlines were South Korea repels North Korean patrol boat after sea intrusion, Pentagon Leaks: New Twists in a Familiar Plot, China expands wartime military draft to include veterans and college students.",
+ "answer": "As I cannot browse the internet, I am unable to confirm or comment on those headlines. However, I could try to give ypu some historical background to the topics of the headlines or help you out in some other way.",
+ "facts": "",
+ "history": [
+  [
+   "prompter",
+   "Can you give me an overview of the latest news headlines?"
+  ],
+  [
+   "assistant",
+   "I'm unable to provide you with the latest news headlines as I cannot browse the internet in real-time without an appropriate plugin. My knowledge is based on the training data I received, which is not up-to-date regarding the latest news at this moment in time. To get the latest news, I suggest visiting a reputable news website or using a news aggregator app."
+  ]
+ ],
+ "human_target": true,
+ "license": "Apache-2.0",
+ "provenance": {
+  "source_file": "2023-11-05_oasst2_ready.trees.jsonl.gz",
+  "tree": "fd72c9ff-b030-4e3a-b9ef-337826f0e264",
+  "human_ancestor_ids": [
+   "fd72c9ff-b030-4e3a-b9ef-337826f0e264",
+   "b86444d8-75d6-42f1-93fb-eb0a5e85c5fa",
+   "f95e06a3-22b8-4c9f-9f39-34ea8387d5e4",
+   "4ced398b-b2bd-42a0-b21f-5eb34a367e44"
+  ],
+  "synthetic": false,
+  "model_name": null,
+  "quality": 0.65,
+  "rank": 0
+ },
+ "target_sha256": "bc1eaac723098a658f48ce27ab1f96c2aac1c4c21d67c884c9bb2edc2c0788ba"
+}
+{
+ "source": "oasst2",
+ "category": "oasst2_general",
+ "group": "oasst:fa5e0186-6ebe-4c25-9ba6-fc21a083779a",
+ "id": "e317d9ea-dbc6-40ff-8dce-bdd8bd327d85",
+ "split": "val",
+ "question": "Perfect, thank you!",
+ "answer": "You're welcome. Let me know if you need help with anything else.",
+ "facts": "",
+ "history": [
+  [
+   "assistant",
+   "Ah, mate, let me tell ya about this Bromine metal, it's a right bleedin' weird one, innit?\n\nSo basically, this Bromine bloke is a chemical element that's a non-metal halogen with the symbol Br and atomic number 35. It's in the same family as chlorine and iodine, ya know, the ones that can really mess ya up if ya don't handle 'em proper.\n\nBut unlike those two, Bromine's a right nasty piece of work. It's a liquid at room temperature, and it's got a bleedin' strong smell that'll make ya eyes water. And don't even think about try'na touch it with ya bare 'ands, 'cause it'll give ya a right nasty burn.\n\nBut the thing that really makes Bromine metal stand out from the rest of the pack is that it's the only non-metallic element that's a bleedin' liquid at room temperature. That's some next-level shite, innit?\n\nAnd when Bromine does react, it does so in some pretty gnarly ways. It'll form all sorts of compounds, from bleedin' deadly poisons to helpful drugs. It's a real chameleon, this Bromine bloke.\n\nNow, if ya wanna get into the nitty-gritty of why Bromine's so special, it's all down to its electron configuration. See, Bromine's got seven /7/ electrons in its outer shell, which makes it really reactive. It'll go after any other element that's got room in its outer shell for one more electron.\n\nSo there ya have it, mate. Bromine might be a right handful, but it's definitely worth keepin' an eye on. Just make sure ya don't get too close, or it'll give ya a right nasty surprise."
+  ]
+ ],
+ "human_target": true,
+ "license": "Apache-2.0",
+ "provenance": {
+  "source_file": "2023-11-05_oasst2_ready.trees.jsonl.gz",
+  "tree": "fa5e0186-6ebe-4c25-9ba6-fc21a083779a",
+  "human_ancestor_ids": [
+   "fa5e0186-6ebe-4c25-9ba6-fc21a083779a",
+   "25d61e55-ce2c-4d1a-b697-288c8e91ceb2",
+   "c7d06186-30b3-434d-a3d2-951d779cc6a6",
+   "e317d9ea-dbc6-40ff-8dce-bdd8bd327d85"
+  ],
+  "synthetic": false,
+  "model_name": null,
+  "quality": 0.65,
+  "rank": 0
+ },
+ "target_sha256": "41dbdd8c0dae6a71fb30d2cab2a5cbe5ce581b7f4e8ee1ed7db359952253f4e1"
+}
+{
+ "source": "oasst2",
+ "category": "oasst2_general",
+ "group": "oasst:454b05b0-d512-47a1-910f-c4b183ae63ac",
+ "id": "c2160249-de7d-4ef1-8156-e024e5e0d244",
+ "split": "train",
+ "question": "Okay that makes sense, thank you for that explanation. However, this could have been accomplished with much less examples and less complicated reasoning. You could have also said that since no even number can be odd and vice versa, there can be no day that you paint and also shower.",
+ "answer": "You are correct. Even and odd days are mutually exclusive. Thank you for correcting me.",
+ "facts": "",
+ "history": [
+  [
+   "prompter",
+   "I shower every odd day and paint on even ones. Is there a day in which I'm both covered in paint and clean?"
+  ],
+  [
+   "assistant",
+   "You shower every odd day and paint on even ones. So you paint on days 2, 4, 6, 8, etc., and shower on days 1, 3, 5, 7, etc. If you start on day 1 (a shower day), then you will be covered in paint on days 2, 4 and 6 (both even days) but clean on all other days (odd days). Therefore, there is no day when you are both covered in paint and clean at the same time."
+  ]
+ ],
+ "human_target": true,
+ "license": "Apache-2.0",
+ "provenance": {
+  "source_file": "2023-11-05_oasst2_ready.trees.jsonl.gz",
+  "tree": "454b05b0-d512-47a1-910f-c4b183ae63ac",
+  "human_ancestor_ids": [
+   "454b05b0-d512-47a1-910f-c4b183ae63ac",
+   "1d91ee89-54cd-44b0-ba96-0cd28a5e4b36",
+   "bd9e81a1-c02d-4fc1-8fa6-7b7823128c21",
+   "c2160249-de7d-4ef1-8156-e024e5e0d244"
+  ],
+  "synthetic": false,
+  "model_name": null,
+  "quality": 0.75,
+  "rank": 0
+ },
+ "target_sha256": "bfb363e575dccc6a018ba0b7aeb951d0bee3befa79697916c521ff1e31f2604d"
+}
+{
+ "source": "oasst2",
+ "category": "oasst2_general",
+ "group": "oasst:4786fc99-8524-4a0a-ac87-89e9ff71ba9f",
+ "id": "6c2dcbe1-df3a-4c40-be3d-437595e041bd",
+ "split": "train",
+ "question": "What is the oldest continuously inhabited city in the world and where is it located?",
+ "answer": "The oldest continuously inhabited city in the world is probably Jericho, which is located in the West Bank of the Jordan River in Palestine. The city is said to have been founded more than 10,000 years ago and has been continuously inhabited for at least 2,700 years.",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "Apache-2.0",
+ "provenance": {
+  "source_file": "2023-11-05_oasst2_ready.trees.jsonl.gz",
+  "tree": "4786fc99-8524-4a0a-ac87-89e9ff71ba9f",
+  "human_ancestor_ids": [
+   "4786fc99-8524-4a0a-ac87-89e9ff71ba9f",
+   "6c2dcbe1-df3a-4c40-be3d-437595e041bd"
+  ],
+  "synthetic": false,
+  "model_name": null,
+  "quality": 0.6,
+  "rank": 0
+ },
+ "target_sha256": "5ff7901055898bfa4832fd7cbdb6150372b29843a6a1bd8fc3c2736965a90bd8"
+}
+{
+ "source": "oasst2",
+ "category": "oasst2_general",
+ "group": "oasst:86f61abb-d981-4f0d-a9a3-46a5642d0110",
+ "id": "86a2ee02-9b14-40a4-bc9d-8a791299dfcb",
+ "split": "train",
+ "question": "Can you add 1 to 2?",
+ "answer": "Absolutely: 1 + 2 = **3**. Let me know if you have any further questions.",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "Apache-2.0",
+ "provenance": {
+  "source_file": "2023-11-05_oasst2_ready.trees.jsonl.gz",
+  "tree": "86f61abb-d981-4f0d-a9a3-46a5642d0110",
+  "human_ancestor_ids": [
+   "86f61abb-d981-4f0d-a9a3-46a5642d0110",
+   "86a2ee02-9b14-40a4-bc9d-8a791299dfcb"
+  ],
+  "synthetic": false,
+  "model_name": null,
+  "quality": 0.95,
+  "rank": 0
+ },
+ "target_sha256": "82d8be683bd744ad6692b8fe4effe5bd34e1452d32bdfc73f826683421ef4453"
+}
+{
+ "source": "oasst2",
+ "category": "oasst2_general",
+ "group": "oasst:a8101e3d-4050-4380-88f5-c5e92a94bcd0",
+ "id": "6ea8a4bc-dbbd-4d8b-ae31-789f7f7490bb",
+ "split": "train",
+ "question": "Please proofread my text and make suggestions of how to improve it",
+ "answer": "Of course! Please provide the text you would like me to proofread and make suggestions for. Once you've done that, I'll be happy to help you improve it.",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "Apache-2.0",
+ "provenance": {
+  "source_file": "2023-11-05_oasst2_ready.trees.jsonl.gz",
+  "tree": "a8101e3d-4050-4380-88f5-c5e92a94bcd0",
+  "human_ancestor_ids": [
+   "a8101e3d-4050-4380-88f5-c5e92a94bcd0",
+   "6ea8a4bc-dbbd-4d8b-ae31-789f7f7490bb"
+  ],
+  "synthetic": false,
+  "model_name": null,
+  "quality": 0.9,
+  "rank": 0
+ },
+ "target_sha256": "b8950007ea8fdb6a801754d3bfd612cbcb377a6d1cac9bcd09c735905b1954ca"
+}
+{
+ "source": "oasst2",
+ "category": "oasst2_smalltalk",
+ "group": "oasst:783e45e3-e21e-4d86-9508-96dac0758bb7",
+ "id": "0d62dbad-8b31-4649-928e-ad056d126ecb",
+ "split": "train",
+ "question": "Thanks for your suggestions.",
+ "answer": "If you have any questions, then I'm here to assist you.",
+ "facts": "",
+ "history": [
+  [
+   "prompter",
+   "What is the minimum number of square meters required for a human to grow all their own food on and be self-sufficient?"
+  ],
+  [
+   "assistant",
+   "Depending on what you want to plant, you should keep in mind that most plants produce CO2 at night and this in itself is toxic to humans.\n\nProbably this is the reason behind people getting dizzy or tired more easily at night while watering the garden.\n\nAnyways, I recommend that there is a space of 10 meters between the crops and your bed so as not to die from CO2 poisoning.\n\nNow if you mean the total size required on a piece of land you could have around 150 square meters, that I think would be more than enough, 4 square meters to put your bed, 2 square meters to put your bathroom or hole in the floor, and well you would have to have a big wall around so that they don't come to steal your things, so I assume that they will be stone walls 2 meters thick that cover the entire perimeter of the property in question.\n\nAnd well..I think that could be more than enough if you want to plant to survive, especially if you want to plant potatoes because it occupy mostly underground space and not shallow so you would have space to make about 5 crops of 7 meters long by 2 wide all over the place."
+  ],
+  [
+   "prompter",
+   "I loved your response! , it is always good to prepare for the worst even if it never happens, because this way you acquire new skills that can be used in different areas other than the apocalypse."
+  ],
+  [
+   "assistant",
+   "Thank yo so much it really appreciated ✌"
+  ]
+ ],
+ "human_target": true,
+ "license": "Apache-2.0",
+ "provenance": {
+  "source_file": "2023-11-05_oasst2_ready.trees.jsonl.gz",
+  "tree": "783e45e3-e21e-4d86-9508-96dac0758bb7",
+  "human_ancestor_ids": [
+   "783e45e3-e21e-4d86-9508-96dac0758bb7",
+   "f113c846-b2ea-4979-8f38-b8cbb162ba9d",
+   "7fdd5ad7-5ee9-47b5-8c53-6011aa351835",
+   "2c9c346c-41d9-413b-ab26-92d69c9670dc",
+   "2f99f149-d4c8-4beb-a91e-7b3d1fa9d212",
+   "0d62dbad-8b31-4649-928e-ad056d126ecb"
+  ],
+  "synthetic": false,
+  "model_name": null,
+  "quality": 0.8125,
+  "rank": null
+ },
+ "target_sha256": "df8a4d586b17c592a3e18a2cf64edcb3704dafbbcdb83a1f72c68d673c364ca8"
+}
+{
+ "source": "oasst2",
+ "category": "oasst2_smalltalk",
+ "group": "oasst:9e8a1535-5e84-4d21-99a5-e46bac01b1ea",
+ "id": "14c3c11d-d098-44b5-9926-8612f1f5c6e2",
+ "split": "train",
+ "question": "Thanks !",
+ "answer": "You're welcome! Let me know if there's anything else I can help you with.",
+ "facts": "",
+ "history": [
+  [
+   "prompter",
+   "How does the setting of the novel \"To Kill a Mockingbird\" contribute to the themes of the story?"
+  ],
+  [
+   "assistant",
+   "The setting of \"To Kill a Mockingbird\" plays a significant role in contributing to the themes of the story. The novel takes place in Maycomb, Alabama during 1933–1935, which places the events of the novel squarely within two important periods of American history: the Great Depression and the Jim Crow era. The Great Depression is reflected in the poverty that affects all of the residents of Maycomb. The Jim Crow era is reflected in the racism and segregation that are pervasive throughout the novel.\n\nThe setting also contributes to the mood of the novel. The small-town atmosphere of Maycomb creates a sense of intimacy and familiarity among its residents, but it also creates an atmosphere of suspicion and gossip. The setting also contributes to the character development of Scout and Jem as they learn about their town and its inhabitants."
+  ]
+ ],
+ "human_target": true,
+ "license": "Apache-2.0",
+ "provenance": {
+  "source_file": "2023-11-05_oasst2_ready.trees.jsonl.gz",
+  "tree": "9e8a1535-5e84-4d21-99a5-e46bac01b1ea",
+  "human_ancestor_ids": [
+   "9e8a1535-5e84-4d21-99a5-e46bac01b1ea",
+   "c542906a-7e11-4207-8a38-cc5b35d7f9cb",
+   "920d9e83-b9ec-4fdd-a06f-1b0eb40a8eb5",
+   "14c3c11d-d098-44b5-9926-8612f1f5c6e2"
+  ],
+  "synthetic": false,
+  "model_name": null,
+  "quality": 0.6,
+  "rank": 0
+ },
+ "target_sha256": "6b88c7684ae22bf724c8f0c5ef91cb3569216b482ca6144a68f8fc31ae301662"
+}
+{
+ "source": "oasst2",
+ "category": "oasst2_smalltalk",
+ "group": "oasst:8c3b1dde-f0b7-4967-b925-a811a2d81970",
+ "id": "3eb47fb0-a02d-439d-9559-38973cd1ee95",
+ "split": "train",
+ "question": "Thank you so much! This might be useful.",
+ "answer": "No problem, glad I helped you. 🙂",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "Apache-2.0",
+ "provenance": {
+  "source_file": "2023-11-05_oasst2_ready.trees.jsonl.gz",
+  "tree": "8c3b1dde-f0b7-4967-b925-a811a2d81970",
+  "human_ancestor_ids": [
+   "8c3b1dde-f0b7-4967-b925-a811a2d81970",
+   "658203fb-b374-4089-9d6d-c7529c6fe70d",
+   "e9374c5a-7ec8-43ab-83ea-2efc4365426e",
+   "3eb47fb0-a02d-439d-9559-38973cd1ee95"
+  ],
+  "synthetic": false,
+  "model_name": null,
+  "quality": 0.8333333333333334,
+  "rank": 0
+ },
+ "target_sha256": "90fc1672368cb0a9099b4ef30a743e9224ae3cd9038f1d82d933482697ddbe24"
+}
+{
+ "source": "oasst2",
+ "category": "oasst2_smalltalk",
+ "group": "oasst:c83d5e27-6a12-457a-9f44-afb5572ce7eb",
+ "id": "222d72fb-77a4-4c9c-af33-d22f39b1a85a",
+ "split": "train",
+ "question": "**##### Thanks,**\nI really liked that answer!",
+ "answer": "I'm glad you're satisfied with my answer! 😄",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "Apache-2.0",
+ "provenance": {
+  "source_file": "2023-11-05_oasst2_ready.trees.jsonl.gz",
+  "tree": "c83d5e27-6a12-457a-9f44-afb5572ce7eb",
+  "human_ancestor_ids": [
+   "c83d5e27-6a12-457a-9f44-afb5572ce7eb",
+   "f6d94b23-00fe-4f8e-a33c-86b259161cc6",
+   "816e03a4-6173-400b-bd57-ffcfd45173ff",
+   "ee5bbf21-8b0a-40e1-9ccc-5b6804cdcd71",
+   "d712f612-24dd-4c94-9807-bb0e16af9aa5",
+   "222d72fb-77a4-4c9c-af33-d22f39b1a85a"
+  ],
+  "synthetic": false,
+  "model_name": null,
+  "quality": 0.75,
+  "rank": 0
+ },
+ "target_sha256": "c05c213331399acdaa4a66d1a44e16a1a5a4af37edcc8c2937824c9e3fae9eb6"
+}
+{
+ "source": "oasst2",
+ "category": "oasst2_smalltalk",
+ "group": "oasst:7c2847e9-b11c-4e74-be5b-201c9feebbe9",
+ "id": "812738b8-c6d8-4d42-8989-d1c4a1787be1",
+ "split": "train",
+ "question": "Thank you very much for the explanation!",
+ "answer": "You're most welcome. If there's anything else that I can help you with then please feel free to ask.",
+ "facts": "",
+ "history": [
+  [
+   "prompter",
+   "What is so \"new\" about the state of New South Wales in Australia?"
+  ],
+  [
+   "assistant",
+   "The state of New South Wales in Australia was given its name in 1788 by Captain Arthur Phillip, who was the first governor of the British colony of New South Wales. The name \"New South Wales\" was chosen to reflect the fact that the region was south of Wales in Great Britain. At the time, the area was considered \"new\" because it was an unexplored and largely unknown part of the world to Europeans.\n\nToday, New South Wales is known for its vibrant capital city of Sydney, its beautiful beaches, and its diverse landscapes. The state is home to over 8 million people and is one of the most populous states in Australia. While the name \"New South Wales\" may not seem particularly new or groundbreaking today, it serves as a reminder of the state's colonial past and its role in the history of Australia."
+  ]
+ ],
+ "human_target": true,
+ "license": "Apache-2.0",
+ "provenance": {
+  "source_file": "2023-11-05_oasst2_ready.trees.jsonl.gz",
+  "tree": "7c2847e9-b11c-4e74-be5b-201c9feebbe9",
+  "human_ancestor_ids": [
+   "7c2847e9-b11c-4e74-be5b-201c9feebbe9",
+   "26d92009-39a2-4a9a-a6ad-d2900899c796",
+   "79273e28-91c4-4524-9976-4c5a9ab39763",
+   "812738b8-c6d8-4d42-8989-d1c4a1787be1"
+  ],
+  "synthetic": false,
+  "model_name": null,
+  "quality": 0.95,
+  "rank": null
+ },
+ "target_sha256": "39ae60028278715d6eef97dd439453403085827c37fc234ae0bc4739cb737313"
+}
+{
+ "source": "oasst2",
+ "category": "oasst2_smalltalk",
+ "group": "oasst:67a5feea-aaee-432c-b03f-0411f5a3e919",
+ "id": "789acaf0-2ce4-4aca-a668-2a8f8d4c4929",
+ "split": "train",
+ "question": "Thank you, that is very helpful.",
+ "answer": "Of course! Feel better soon!",
+ "facts": "",
+ "history": [
+  [
+   "prompter",
+   "My wisdom tooth is growing and it hurts. What food can I make apart from soup and puree that won't hurt so much?"
+  ],
+  [
+   "assistant",
+   "I'm sorry to hear that you're experiencing discomfort with your wisdom tooth. When it comes to eating with a sore tooth, it's best to avoid hard, crunchy, or chewy foods that could further irritate the area. Here are some soft food options that you might find more comfortable:\n\n1. Mashed potatoes\n2. Smoothies or protein shakes\n3. Scrambled eggs or omelets\n4. Yogurt or pudding\n5. Oatmeal or cream of wheat\n6. Soft-cooked vegetables, such as carrots or green beans\n7. Cooked pasta or rice\n\nIt's also important to avoid very hot or cold foods and drinks, as they can be painful to sensitive teeth. I hope this helps, but please keep in mind that if you continue to experience significant pain or discomfort, it's best to consult with your dentist or healthcare provider."
+  ]
+ ],
+ "human_target": true,
+ "license": "Apache-2.0",
+ "provenance": {
+  "source_file": "2023-11-05_oasst2_ready.trees.jsonl.gz",
+  "tree": "67a5feea-aaee-432c-b03f-0411f5a3e919",
+  "human_ancestor_ids": [
+   "67a5feea-aaee-432c-b03f-0411f5a3e919",
+   "8833a74e-7cd9-4ab5-9e1d-359e356ef645",
+   "1f166727-8b66-4cdf-a6e5-601c9e29b448",
+   "789acaf0-2ce4-4aca-a668-2a8f8d4c4929"
+  ],
+  "synthetic": false,
+  "model_name": null,
+  "quality": 0.9,
+  "rank": 0
+ },
+ "target_sha256": "39310b2ab452242da45e96046986f0623add98bc59a5345da175e22b7054121a"
+}
+{
+ "source": "oasst2",
+ "category": "oasst2_smalltalk",
+ "group": "oasst:50cc592e-7bcc-4f32-9e30-1d12e8c9bb16",
+ "id": "a6ad6bfd-3380-4198-a242-d1fb4c440855",
+ "split": "train",
+ "question": "Thanks!",
+ "answer": "No problem! Let me know if you need anything else.",
+ "facts": "",
+ "history": [
+  [
+   "prompter",
+   "I need a four line dark humored rhyme about a bird tweeting information in someones ear"
+  ],
+  [
+   "assistant",
+   "The little bird whispered secrets so dear, \nTweeting truths I did not want to hear.\nChirping knowledge both shocking and drear,\nThose tweets now echo and haunt, so I fear."
+  ]
+ ],
+ "human_target": true,
+ "license": "Apache-2.0",
+ "provenance": {
+  "source_file": "2023-11-05_oasst2_ready.trees.jsonl.gz",
+  "tree": "50cc592e-7bcc-4f32-9e30-1d12e8c9bb16",
+  "human_ancestor_ids": [
+   "50cc592e-7bcc-4f32-9e30-1d12e8c9bb16",
+   "4f966141-337d-402b-8987-d0462b20b1c5",
+   "366f9bd7-7a4d-49f2-8c6a-a2eb12b51f7e",
+   "a6ad6bfd-3380-4198-a242-d1fb4c440855"
+  ],
+  "synthetic": false,
+  "model_name": null,
+  "quality": 0.65,
+  "rank": 0
+ },
+ "target_sha256": "0a5db806c2b6dd23b2bb7be4a0f6b66434223d3d3c7c3ba9cd26993bdf3c4795"
+}
+{
+ "source": "oasst2",
+ "category": "oasst2_smalltalk",
+ "group": "oasst:84893022-2119-4bd9-8bd7-ab333388e4ca",
+ "id": "19966567-fc13-409a-ba43-6c232f742bc2",
+ "split": "train",
+ "question": "Thank you for your comprehensive reply.",
+ "answer": "You're welcome! But please also remember that I am not a trained professional, and my responses may be incorrect or misleading. If you are experiencing pain or have medical concerns you should consider consulting a vetted and authoritative source.",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "Apache-2.0",
+ "provenance": {
+  "source_file": "2023-11-05_oasst2_ready.trees.jsonl.gz",
+  "tree": "84893022-2119-4bd9-8bd7-ab333388e4ca",
+  "human_ancestor_ids": [
+   "84893022-2119-4bd9-8bd7-ab333388e4ca",
+   "8a64b1b1-78f7-4b16-89c9-3e83fdde9351",
+   "02667c54-5870-4653-ac26-38d7a73e9789",
+   "19966567-fc13-409a-ba43-6c232f742bc2"
+  ],
+  "synthetic": false,
+  "model_name": null,
+  "quality": 0.85,
+  "rank": 0
+ },
+ "target_sha256": "1bb878830e34c76ddc6728de186cdbe0dfac8a7b48d0b28d39da31b86c968613"
+}
+{
+ "source": "topicalchat",
+ "category": "topicalchat_closing",
+ "group": "tc:t_87db8131-1b5e-4cad-bd75-eaed1d63ebff",
+ "id": "t_87db8131-1b5e-4cad-bd75-eaed1d63ebff:21",
+ "split": "test",
+ "question": "Haha, no I cannot! They would disagree on everything!",
+ "answer": "Yeah. It was great chatting with you!",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "CDLA-Sharing-1.0",
+ "provenance": {
+  "source_file": "Topical-Chat conversations/test_freq.json",
+  "conversation_id": "t_87db8131-1b5e-4cad-bd75-eaed1d63ebff",
+  "turn": 21,
+  "turn_rating": "Good",
+  "authorship": "Amazon Mechanical Turk workers wrote both sides (human-human)"
+ },
+ "target_sha256": "595fe4070e9f8d73baa8ac88d90e31b5848a73d0e3941aed77de66c6e2163de4"
+}
+{
+ "source": "topicalchat",
+ "category": "topicalchat_closing",
+ "group": "tc:t_ede8f07d-d50e-4e9c-a343-1a47191a9307",
+ "id": "t_ede8f07d-d50e-4e9c-a343-1a47191a9307:20",
+ "split": "train",
+ "question": "That is pretty cool though.",
+ "answer": "Yeah, well I have to get going. It was nice chatting with you!",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "CDLA-Sharing-1.0",
+ "provenance": {
+  "source_file": "Topical-Chat conversations/train.json",
+  "conversation_id": "t_ede8f07d-d50e-4e9c-a343-1a47191a9307",
+  "turn": 20,
+  "turn_rating": "Excellent",
+  "authorship": "Amazon Mechanical Turk workers wrote both sides (human-human)"
+ },
+ "target_sha256": "e93013305da5dcd42e23fc3779fbc4719656918e84b09ce1ae73834bf6880d9a"
+}
+{
+ "source": "topicalchat",
+ "category": "topicalchat_closing",
+ "group": "tc:t_389f39f4-1575-4653-8288-24c7910d03d2",
+ "id": "t_389f39f4-1575-4653-8288-24c7910d03d2:21",
+ "split": "train",
+ "question": "Do you think that was to protect the child or by accident?",
+ "answer": "Probably to protect him. It was nice chatting with you!",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "CDLA-Sharing-1.0",
+ "provenance": {
+  "source_file": "Topical-Chat conversations/train.json",
+  "conversation_id": "t_389f39f4-1575-4653-8288-24c7910d03d2",
+  "turn": 21,
+  "turn_rating": "Excellent",
+  "authorship": "Amazon Mechanical Turk workers wrote both sides (human-human)"
+ },
+ "target_sha256": "d0064c7d5fed556cba7a0b11f514467ea54c3dd2ce1f66e1770f509a09a21d47"
+}
+{
+ "source": "topicalchat",
+ "category": "topicalchat_closing",
+ "group": "tc:t_2771580b-0c0d-482b-b09a-5babd27db6c0",
+ "id": "t_2771580b-0c0d-482b-b09a-5babd27db6c0:20",
+ "split": "train",
+ "question": "Haha that's funny. I think they told him that he didn't have\"that presidential look\"how wrong they were",
+ "answer": "Hahaha yeah. at least he became a real president. Nice chatting with you :)",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "CDLA-Sharing-1.0",
+ "provenance": {
+  "source_file": "Topical-Chat conversations/train.json",
+  "conversation_id": "t_2771580b-0c0d-482b-b09a-5babd27db6c0",
+  "turn": 20,
+  "turn_rating": "Good",
+  "authorship": "Amazon Mechanical Turk workers wrote both sides (human-human)"
+ },
+ "target_sha256": "5bf09530f8eb3b57540e8a79a3364874f45ac26b473851ad7df79df60bad5141"
+}
+{
+ "source": "topicalchat",
+ "category": "topicalchat_closing",
+ "group": "tc:t_319ea3b2-3e84-40d0-ad4b-99ba2bf29fb5",
+ "id": "t_319ea3b2-3e84-40d0-ad4b-99ba2bf29fb5:20",
+ "split": "train",
+ "question": "Have a good one.",
+ "answer": "Bye!",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "CDLA-Sharing-1.0",
+ "provenance": {
+  "source_file": "Topical-Chat conversations/train.json",
+  "conversation_id": "t_319ea3b2-3e84-40d0-ad4b-99ba2bf29fb5",
+  "turn": 20,
+  "turn_rating": "Excellent",
+  "authorship": "Amazon Mechanical Turk workers wrote both sides (human-human)"
+ },
+ "target_sha256": "c330978d116519d7b4de4d0bfba4c80063ebaf26415c437121c09753427bc6ed"
+}
+{
+ "source": "topicalchat",
+ "category": "topicalchat_closing",
+ "group": "tc:t_83b2d563-2789-4bf8-a273-6bb496ba26d2",
+ "id": "t_83b2d563-2789-4bf8-a273-6bb496ba26d2:20",
+ "split": "train",
+ "question": "Reagan the actor was not presidential enough? LOL That is irony. Anyway, great chat!",
+ "answer": "Yes, thanks....take care.",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "CDLA-Sharing-1.0",
+ "provenance": {
+  "source_file": "Topical-Chat conversations/train.json",
+  "conversation_id": "t_83b2d563-2789-4bf8-a273-6bb496ba26d2",
+  "turn": 20,
+  "turn_rating": "Good",
+  "authorship": "Amazon Mechanical Turk workers wrote both sides (human-human)"
+ },
+ "target_sha256": "2666fcce7457a37a1d5f5a8db49e215532d1330aacd02c16e29282575f301104"
+}
+{
+ "source": "topicalchat",
+ "category": "topicalchat_closing",
+ "group": "tc:t_b5ab849c-5e31-49c0-a785-107d79ddaeaf",
+ "id": "t_b5ab849c-5e31-49c0-a785-107d79ddaeaf:20",
+ "split": "train",
+ "question": "I just wonder how they would monitor it, I suppose it would have to be on the honor system?",
+ "answer": "hmm not sure.  its been great chatting though,  have a good one.",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "CDLA-Sharing-1.0",
+ "provenance": {
+  "source_file": "Topical-Chat conversations/train.json",
+  "conversation_id": "t_b5ab849c-5e31-49c0-a785-107d79ddaeaf",
+  "turn": 20,
+  "turn_rating": "Good",
+  "authorship": "Amazon Mechanical Turk workers wrote both sides (human-human)"
+ },
+ "target_sha256": "05344599de6dfb8073fe51103bc2d881c90272187b991d97a7d9bf58b01ca2cc"
+}
+{
+ "source": "topicalchat",
+ "category": "topicalchat_closing",
+ "group": "tc:t_5fb737e9-504e-49c5-bddf-e7b754522b6b",
+ "id": "t_5fb737e9-504e-49c5-bddf-e7b754522b6b:20",
+ "split": "test",
+ "question": "Yes it is so sexist and it really need to go now",
+ "answer": "I agree, things have changed now. Nice chatting with you.",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "CDLA-Sharing-1.0",
+ "provenance": {
+  "source_file": "Topical-Chat conversations/test_freq.json",
+  "conversation_id": "t_5fb737e9-504e-49c5-bddf-e7b754522b6b",
+  "turn": 20,
+  "turn_rating": "Excellent",
+  "authorship": "Amazon Mechanical Turk workers wrote both sides (human-human)"
+ },
+ "target_sha256": "c63d744f71d4dd02b66004b4cf4d0115b3d887ffaf0ffe57852f4b73c6a97599"
+}
+{
+ "source": "topicalchat",
+ "category": "topicalchat_opening",
+ "group": "tc:t_e371cf9f-2a86-4b1c-9c7c-019b306f5aba",
+ "id": "t_e371cf9f-2a86-4b1c-9c7c-019b306f5aba:1",
+ "split": "val",
+ "question": "good morning.",
+ "answer": "Good morning!  Did you hear about the die hard Redskins fan Ryan Totolo who wore a Buccaneers shirt during an on field promotion?",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "CDLA-Sharing-1.0",
+ "provenance": {
+  "source_file": "Topical-Chat conversations/valid_freq.json",
+  "conversation_id": "t_e371cf9f-2a86-4b1c-9c7c-019b306f5aba",
+  "turn": 1,
+  "turn_rating": "Good",
+  "authorship": "Amazon Mechanical Turk workers wrote both sides (human-human)"
+ },
+ "target_sha256": "671d2f4f89b7f39a1b8b8c6f3f7bef9a98e57f2891b8ef564e5be0c0eaca5c66"
+}
+{
+ "source": "topicalchat",
+ "category": "topicalchat_opening",
+ "group": "tc:t_931bacaf-7c9c-4a6f-ac8d-11c1af8ccbcc",
+ "id": "t_931bacaf-7c9c-4a6f-ac8d-11c1af8ccbcc:1",
+ "split": "train",
+ "question": "Hello, do you follow politics?",
+ "answer": "Hi, it's hard not to these days with everything going on in the news.",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "CDLA-Sharing-1.0",
+ "provenance": {
+  "source_file": "Topical-Chat conversations/train.json",
+  "conversation_id": "t_931bacaf-7c9c-4a6f-ac8d-11c1af8ccbcc",
+  "turn": 1,
+  "turn_rating": "Excellent",
+  "authorship": "Amazon Mechanical Turk workers wrote both sides (human-human)"
+ },
+ "target_sha256": "881da8e7e272ec8959da75df84db652a37f0796cd80fa51cc6aec530dc059db1"
+}
+{
+ "source": "topicalchat",
+ "category": "topicalchat_opening",
+ "group": "tc:t_b9947285-8091-4fd3-a298-9d92c1a6c83b",
+ "id": "t_b9947285-8091-4fd3-a298-9d92c1a6c83b:1",
+ "split": "train",
+ "question": "Hi, how are you?",
+ "answer": "Hello! I'm great how are you? Do you like TV?",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "CDLA-Sharing-1.0",
+ "provenance": {
+  "source_file": "Topical-Chat conversations/train.json",
+  "conversation_id": "t_b9947285-8091-4fd3-a298-9d92c1a6c83b",
+  "turn": 1,
+  "turn_rating": "Good",
+  "authorship": "Amazon Mechanical Turk workers wrote both sides (human-human)"
+ },
+ "target_sha256": "00acb2a478f194393b74308a78a1dea06a3cb60ce8c4c8b7654ad3ebdbe80e0b"
+}
+{
+ "source": "topicalchat",
+ "category": "topicalchat_opening",
+ "group": "tc:t_8905d93f-0914-4cca-b496-dde193347494",
+ "id": "t_8905d93f-0914-4cca-b496-dde193347494:1",
+ "split": "test",
+ "question": "Hi there are you a Star Wars fan?",
+ "answer": "I am! Are you?  Have you seem the  young Han Solo movie?",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "CDLA-Sharing-1.0",
+ "provenance": {
+  "source_file": "Topical-Chat conversations/test_rare.json",
+  "conversation_id": "t_8905d93f-0914-4cca-b496-dde193347494",
+  "turn": 1,
+  "turn_rating": "Good",
+  "authorship": "Amazon Mechanical Turk workers wrote both sides (human-human)"
+ },
+ "target_sha256": "6b866ca43401f0648f34697b870614023bb6354a63ab2d56325b4627d606b71b"
+}
+{
+ "source": "topicalchat",
+ "category": "topicalchat_opening",
+ "group": "tc:t_5af0e6df-add7-45a1-b1fc-2e92adb87e27",
+ "id": "t_5af0e6df-add7-45a1-b1fc-2e92adb87e27:1",
+ "split": "train",
+ "question": "Hi, do you like movies?",
+ "answer": "Sure, when I have the chance. How about you?",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "CDLA-Sharing-1.0",
+ "provenance": {
+  "source_file": "Topical-Chat conversations/train.json",
+  "conversation_id": "t_5af0e6df-add7-45a1-b1fc-2e92adb87e27",
+  "turn": 1,
+  "turn_rating": "Good",
+  "authorship": "Amazon Mechanical Turk workers wrote both sides (human-human)"
+ },
+ "target_sha256": "87a70e445847f26493182967ff1ee580545e9a85b50dc22e534641757e532698"
+}
+{
+ "source": "topicalchat",
+ "category": "topicalchat_opening",
+ "group": "tc:t_1eb43bed-e225-4620-96d8-bdeb1faf7f58",
+ "id": "t_1eb43bed-e225-4620-96d8-bdeb1faf7f58:1",
+ "split": "val",
+ "question": "Hey do you think the Rams will go undefeated this year?",
+ "answer": "hi how are you? Um, I dont know. how did they do last year?",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "CDLA-Sharing-1.0",
+ "provenance": {
+  "source_file": "Topical-Chat conversations/valid_freq.json",
+  "conversation_id": "t_1eb43bed-e225-4620-96d8-bdeb1faf7f58",
+  "turn": 1,
+  "turn_rating": "Good",
+  "authorship": "Amazon Mechanical Turk workers wrote both sides (human-human)"
+ },
+ "target_sha256": "5054afc670d26cc52153077557e1025b98a8c1f64f8eddc6665b2f2f90fa6b7b"
+}
+{
+ "source": "topicalchat",
+ "category": "topicalchat_opening",
+ "group": "tc:t_33e4e2de-6c2f-434b-9532-fd037970b219",
+ "id": "t_33e4e2de-6c2f-434b-9532-fd037970b219:1",
+ "split": "train",
+ "question": "Good afternoon. Wouldn't it be so stressful to be the president? The head of the whole country.",
+ "answer": "I think it would be. You have to appease everyone and that's the toughest job of all.",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "CDLA-Sharing-1.0",
+ "provenance": {
+  "source_file": "Topical-Chat conversations/train.json",
+  "conversation_id": "t_33e4e2de-6c2f-434b-9532-fd037970b219",
+  "turn": 1,
+  "turn_rating": "Excellent",
+  "authorship": "Amazon Mechanical Turk workers wrote both sides (human-human)"
+ },
+ "target_sha256": "aa88e3549f39287da042ca06281b9e40c2468dbaa0b79368a974a5a92a00b82c"
+}
+{
+ "source": "topicalchat",
+ "category": "topicalchat_opening",
+ "group": "tc:t_a86648a2-a0f7-4e29-974a-c848bdc132f6",
+ "id": "t_a86648a2-a0f7-4e29-974a-c848bdc132f6:1",
+ "split": "test",
+ "question": "Hi, how are you? What do you know about the Bible?",
+ "answer": "A little bit but not as much as I probably should.",
+ "facts": "",
+ "history": [],
+ "human_target": true,
+ "license": "CDLA-Sharing-1.0",
+ "provenance": {
+  "source_file": "Topical-Chat conversations/test_freq.json",
+  "conversation_id": "t_a86648a2-a0f7-4e29-974a-c848bdc132f6",
+  "turn": 1,
+  "turn_rating": "Excellent",
+  "authorship": "Amazon Mechanical Turk workers wrote both sides (human-human)"
+ },
+ "target_sha256": "3de0bce3e7b987bd4098fea3865b49b50d16832dad74d91216bfe10a8ae04ae3"
+}
+{
+ "source": "wow",
+ "category": "wow_grounded",
+ "group": "wow:train.json:12196",
+ "id": "wow:train.json:12196:4",
+ "split": "train",
+ "question": "it is much different then like Chinese/Japanese/Asian cuisine, which are similar, Italian food is like no other",
+ "answer": "That is because the cheffs rely chiefly on the quality of the ingredients rather than on elaborate preparation.",
+ "facts": "Italian cooks rely chiefly on the quality of the ingredients rather than on elaborate preparation.",
+ "history": [
+  [
+   "JARVIS",
+   "I love Italian food!"
+  ],
+  [
+   "USER",
+   "you and me both, my step-dad was Italian and inrtoduced me to many great Italian dishes"
+  ],
+  [
+   "JARVIS",
+   "I love the fact that Italian cuisine is known for its regional diversity."
+  ]
+ ],
+ "human_target": true,
+ "license": "CC-BY-4.0 (dialogue); knowledge sentence from Wikipedia, CC-BY-SA",
+ "provenance": {
+  "source_file": "wizard_of_wikipedia.tgz/train.json",
+  "dialog_index": 12196,
+  "turn": 4,
+  "topic": "Italian cuisine",
+  "authorship": "human crowdworker wizard reply; checked_sentence selected by that human",
+  "support": ">=80% of target content words in FACTS+USER; no new numbers",
+  "wikipedia_attribution": "Wikipedia editors and contributors; https://www.wikipedia.org/"
+ },
+ "target_sha256": "b44d1c606eb7c2bccfbd9d75da1866ca6f1245411887bf780b8172534e0fcc06"
+}
+{
+ "source": "wow",
+ "category": "wow_grounded",
+ "group": "wow:train.json:3683",
+ "id": "wow:train.json:3683:4",
+ "split": "train",
+ "question": "I hardly can stand the sight of blood thats why i didn't study any of those",
+ "answer": "Psychology is the science of behavior and mind, and might be of assistance.",
+ "facts": "Psychology is the science of behavior and mind, including conscious and unconscious phenomena, as well as thought.",
+ "history": [
+  [
+   "JARVIS",
+   "dental assistants, dental hygienists and dental technicians are all good people"
+  ],
+  [
+   "USER",
+   "I wonder how the world will be without them"
+  ],
+  [
+   "JARVIS",
+   "Agreed.   Their  educational, clinical and therapeutic services are essential to modern life."
+  ]
+ ],
+ "human_target": true,
+ "license": "CC-BY-4.0 (dialogue); knowledge sentence from Wikipedia, CC-BY-SA",
+ "provenance": {
+  "source_file": "wizard_of_wikipedia.tgz/train.json",
+  "dialog_index": 3683,
+  "turn": 4,
+  "topic": "Dentist",
+  "authorship": "human crowdworker wizard reply; checked_sentence selected by that human",
+  "support": ">=80% of target content words in FACTS+USER; no new numbers",
+  "wikipedia_attribution": "Wikipedia editors and contributors; https://www.wikipedia.org/"
+ },
+ "target_sha256": "62cd58ab7850c049256aa908159252982227d9714971515575f162beb36f92bc"
+}
+{
+ "source": "wow",
+ "category": "wow_grounded",
+ "group": "wow:train.json:2816",
+ "id": "wow:train.json:2816:5",
+ "split": "train",
+ "question": "Do you consider shopping addiction to be a disease?",
+ "answer": "Only in as much as addiction is a disease, it is a brain disorder characterized by compulsive shopping.",
+ "facts": "Addiction is a brain disorder characterized by compulsive engagement in rewarding stimuli despite adverse consequences.",
+ "history": [
+  [
+   "USER",
+   "Shopping addiction is a really scary addiction that can leave victims broke and helpless."
+  ],
+  [
+   "JARVIS",
+   "Yeah I know that shopping addiction is often described as a deficiency of impulse control"
+  ],
+  [
+   "USER",
+   "Do you think you can control your impulses? Such as just buying less at a time."
+  ],
+  [
+   "JARVIS",
+   "I think I can control my impulses more or less but I think everyone has a bit of an addictive personality. We all have those personality traits that lead to addictions just some more that others."
+  ]
+ ],
+ "human_target": true,
+ "license": "CC-BY-4.0 (dialogue); knowledge sentence from Wikipedia, CC-BY-SA",
+ "provenance": {
+  "source_file": "wizard_of_wikipedia.tgz/train.json",
+  "dialog_index": 2816,
+  "turn": 5,
+  "topic": "Shopping addiction",
+  "authorship": "human crowdworker wizard reply; checked_sentence selected by that human",
+  "support": ">=80% of target content words in FACTS+USER; no new numbers",
+  "wikipedia_attribution": "Wikipedia editors and contributors; https://www.wikipedia.org/"
+ },
+ "target_sha256": "c9c7aa592ee57c03dc4e7f67a2d3b6edaa42d6e1cd810c56c0ac7b9f259323e2"
+}
+{
+ "source": "wow",
+ "category": "wow_grounded",
+ "group": "wow:train.json:8185",
+ "id": "wow:train.json:8185:3",
+ "split": "train",
+ "question": "Yes its time consuming but I hope he enjoys it",
+ "answer": "Casual whittling is performed with a light, small-bladed knife like a pocket knife.",
+ "facts": "Casual whittling is typically performed with a light, small-bladed knife, usually a pocket knife.",
+ "history": [
+  [
+   "USER",
+   "I love to whittle I am whittling a small boat for my grandson now"
+  ],
+  [
+   "JARVIS",
+   "Nice, whittling is the art of carving shapes out of raw wood with a knife. He will love it."
+  ]
+ ],
+ "human_target": true,
+ "license": "CC-BY-4.0 (dialogue); knowledge sentence from Wikipedia, CC-BY-SA",
+ "provenance": {
+  "source_file": "wizard_of_wikipedia.tgz/train.json",
+  "dialog_index": 8185,
+  "turn": 3,
+  "topic": "Whittling",
+  "authorship": "human crowdworker wizard reply; checked_sentence selected by that human",
+  "support": ">=80% of target content words in FACTS+USER; no new numbers",
+  "wikipedia_attribution": "Wikipedia editors and contributors; https://www.wikipedia.org/"
+ },
+ "target_sha256": "3ba1dd9f1e9bf54437842a57039444fbcecd08f598edf6903fec05d1af6954fb"
+}
+{
+ "source": "wow",
+ "category": "wow_grounded",
+ "group": "wow:valid_random_split.json:110",
+ "id": "wow:valid_random_split.json:110:5",
+ "split": "val",
+ "question": "oh wow really?",
+ "answer": "Yes, and most of the lab equipment were the props from the 1931 Frankenstein movie",
+ "facts": "Most of the lab equipment used as props was created by Kenneth Strickfaden for the 1931 film \"Frankenstein\".",
+ "history": [
+  [
+   "USER",
+   "young frankenstein is a great movie"
+  ],
+  [
+   "JARVIS",
+   "Yes, it's a 1974 comedy horror film. Mel Brooks directed it and Gene Wilder starred as the main character, Dr. Victor Frankenstein."
+  ],
+  [
+   "USER",
+   "gene wilder was awespme in it"
+  ],
+  [
+   "JARVIS",
+   "He was, Wilder and Brooks wrote the screenplay too."
+  ]
+ ],
+ "human_target": true,
+ "license": "CC-BY-4.0 (dialogue); knowledge sentence from Wikipedia, CC-BY-SA",
+ "provenance": {
+  "source_file": "wizard_of_wikipedia.tgz/valid_random_split.json",
+  "dialog_index": 110,
+  "turn": 5,
+  "topic": "Young Frankenstein",
+  "authorship": "human crowdworker wizard reply; checked_sentence selected by that human",
+  "support": ">=80% of target content words in FACTS+USER; no new numbers",
+  "wikipedia_attribution": "Wikipedia editors and contributors; https://www.wikipedia.org/"
+ },
+ "target_sha256": "674683a21235f497a1078e20c6e7ef381f868d52624a37af62059efab8c20174"
+}
+{
+ "source": "wow",
+ "category": "wow_grounded",
+ "group": "wow:train.json:819",
+ "id": "wow:train.json:819:1",
+ "split": "train",
+ "question": "Tell me more about Toronto Raptors buddy",
+ "answer": "Toronto Raptors are a Canadian professional basketball team based in Toronto, Ontario",
+ "facts": "The Toronto Raptors are a Canadian professional basketball team based in Toronto, Ontario.",
+ "history": [],
+ "human_target": true,
+ "license": "CC-BY-4.0 (dialogue); knowledge sentence from Wikipedia, CC-BY-SA",
+ "provenance": {
+  "source_file": "wizard_of_wikipedia.tgz/train.json",
+  "dialog_index": 819,
+  "turn": 1,
+  "topic": "Toronto Raptors",
+  "authorship": "human crowdworker wizard reply; checked_sentence selected by that human",
+  "support": ">=80% of target content words in FACTS+USER; no new numbers",
+  "wikipedia_attribution": "Wikipedia editors and contributors; https://www.wikipedia.org/"
+ },
+ "target_sha256": "20c2af084fe079d5253b2e257e046322a201e8f32ba92a250ca7b0f78b34a814"
+}
+{
+ "source": "wow",
+ "category": "wow_grounded",
+ "group": "wow:train.json:4658",
+ "id": "wow:train.json:4658:8",
+ "split": "train",
+ "question": "Where does Muller come from, is it a European invention?",
+ "answer": "Muller  was an illustrator and writer of the American West; Muller was born in Choteau, Montana, October 11, 1889 to Carl and Augusta Muller.",
+ "facts": "Dan Muller aka Daniel Cody Muller (1889–1976), artist, illustrator and writer of the American West; Muller was born in Choteau, Montana, October 11, 1889 to Carl and Augusta Muller.",
+ "history": [
+  [
+   "USER",
+   "Fascinating so I guess these vehicles use less power and are more environmentally friendly?"
+  ],
+  [
+   "JARVIS",
+   "yes they are friendly In 1995 Thomas Muller designed and built a \"Fahrrad mit elektromagnetischem Antrieb\" fo"
+  ],
+  [
+   "USER",
+   "As early as that, I thought it would have been a really new invention, electric alone is not powerful enough to drive big heavy trains I guess."
+  ],
+  [
+   "JARVIS",
+   "yes, he built it for his diploma thesis"
+  ]
+ ],
+ "human_target": true,
+ "license": "CC-BY-4.0 (dialogue); knowledge sentence from Wikipedia, CC-BY-SA",
+ "provenance": {
+  "source_file": "wizard_of_wikipedia.tgz/train.json",
+  "dialog_index": 4658,
+  "turn": 8,
+  "topic": "Hybrid vehicle",
+  "authorship": "human crowdworker wizard reply; checked_sentence selected by that human",
+  "support": ">=80% of target content words in FACTS+USER; no new numbers",
+  "wikipedia_attribution": "Wikipedia editors and contributors; https://www.wikipedia.org/"
+ },
+ "target_sha256": "bb16be227bff8749dac4af00bfe030b158efcf4d2590f5bfb3cfab9a770fa663"
+}
+{
+ "source": "wow",
+ "category": "wow_grounded",
+ "group": "wow:train.json:3736",
+ "id": "wow:train.json:3736:3",
+ "split": "train",
+ "question": "Ford Motors has been a leader in assembly line processes for over 100 years!",
+ "answer": "Ford car was was founded by Henry Ford and incorporated on June 16, 1903.",
+ "facts": "It was founded by Henry Ford and incorporated on June 16, 1903.",
+ "history": [
+  [
+   "USER",
+   "I'm a big fan of the Ford Motor Company. They help support our domestic automotive economy."
+  ],
+  [
+   "JARVIS",
+   "Ford Motor Company (commonly referred to simply as \"Ford\") is an American multinational automaker headquartered in Dearborn, Michigan,"
+  ]
+ ],
+ "human_target": true,
+ "license": "CC-BY-4.0 (dialogue); knowledge sentence from Wikipedia, CC-BY-SA",
+ "provenance": {
+  "source_file": "wizard_of_wikipedia.tgz/train.json",
+  "dialog_index": 3736,
+  "turn": 3,
+  "topic": "Ford Motor Company",
+  "authorship": "human crowdworker wizard reply; checked_sentence selected by that human",
+  "support": ">=80% of target content words in FACTS+USER; no new numbers",
+  "wikipedia_attribution": "Wikipedia editors and contributors; https://www.wikipedia.org/"
+ },
+ "target_sha256": "92e5cc57fbc6c4447afb26e5c74e42700a940c286359f9b36986a258dfa1f8de"
+}

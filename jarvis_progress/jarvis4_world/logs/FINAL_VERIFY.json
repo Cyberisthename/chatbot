@@ -1,0 +1,13 @@
+{
+  "at": "2026-11-09T08:35:57.403342-05:00",
+  "health": 200,
+  "version": "JARVIS-4",
+  "build": "c3eae928077bc2b1",
+  "variant": "understanding-only",
+  "opinions": false,
+  "load_errors": {},
+  "ngrok_status": 302,
+  "redirect_host": "idp.ngrok.com",
+  "evaluated_changed": [],
+  "protected_changed": []
+}

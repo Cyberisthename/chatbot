@@ -1,0 +1,9 @@
+DISTILL-2 CPU smoke (local fixture, nice 19, 2 threads) 2026-11-16T08:07:03-05:00 -> 08:08:02-05:00 (59 s), exit 0
+PREREG b1020b62…0368  AMENDMENT_01 c8774f57…c302  voice_items 9e3d51d8…77f9
+PASS input hashes / manifests / license+human-target audit (28038 round-2 targets); NEW round-1 label==human answer check on all 14417 rows
+PASS teacher = SFT-800 + SFT3 LoRA step 915 unmerged; identity max |dlogit| 1.62e-05 < 1e-3
+PASS init loader: stage/student/layer_map/step 3500/teacher+tokenizer+DISTILL-1 prereg fields checked, strict load, 117,647,360 params, tied head (fixture checkpoint 1d3b478d…, untrained stand-in)
+PASS 2 CPU steps with mixed r1/r2 groups, per-source loss weights, warmup+wall-clock cosine LR; save -> reload -> final metrics -> E1-E4 -> voice generations
+PASS negative test: real-sha pin with no matching checkpoint attached -> FAIL CLOSED ('attach exactly ONE DISTILL-1 output ...')
+EXPECTED fixture student INELIGIBLE (E1/E2 false); smoke artifacts discarded, never staged
+ALL SMOKE CHECKS PASSED

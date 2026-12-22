@@ -1,0 +1,559 @@
+{
+  "study": "NEURON-11",
+  "status": "complete_for_frozen_set",
+  "completed_at": "2026-11-06 10:49:48 EST",
+  "timezone": "America/New_York",
+  "note": "This is the completed review-of-record for the frozen gold set after Amendments 01 and 02. gold/gold_review.json is the original first-round review and was not modified.",
+  "author_self_review": false,
+  "saw_arm_outputs": false,
+  "engine_implemented": false,
+  "scored_run_performed": false,
+  "production_jarvis_modified": false,
+  "rounds": {
+    "round1": {
+      "file": "gold/gold_review.json",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "accepted": 38,
+      "rejected": [
+        "u011",
+        "u015"
+      ],
+      "rejected_reasons": {
+        "u011": "Raw input 'Who wrote both The Iliad and The Odyssey?' is a verbatim copy of N7 q015 query text (task=same_author_both template). Fails row 1 (N7 template must not enter set). Dropped, not rewritten.",
+        "u015": "Raw input 'Who wrote both Crime and Punishment and The Brothers Karamazov?' is a verbatim copy of N7 q014 query text (task=same_author_both template). Fails row 1. Dropped, not rewritten."
+      }
+    },
+    "amendment01": {
+      "file": "gold/gold_review_amendment01.json",
+      "reviewed_at": "2026-11-06 10:45:23 EST",
+      "accepted": [
+        "u041"
+      ],
+      "rejected": [
+        "u042"
+      ],
+      "rejected_reasons": {
+        "u042": "Conjunction of two unrelated direct slot reads; not genuine composition; N7 direct-read pattern."
+      }
+    },
+    "amendment02": {
+      "file": "gold/gold_review_amendment02.json",
+      "reviewed_at": "2026-11-06 10:48:48 EST",
+      "accepted": [
+        "u043"
+      ],
+      "rejected": []
+    }
+  },
+  "permanently_excluded_ids": [
+    "u011",
+    "u015"
+  ],
+  "rejected_replacements_not_in_set": [
+    "u042"
+  ],
+  "frozen_accepted_ids": [
+    "u001",
+    "u002",
+    "u003",
+    "u004",
+    "u005",
+    "u006",
+    "u007",
+    "u008",
+    "u009",
+    "u010",
+    "u012",
+    "u013",
+    "u014",
+    "u016",
+    "u017",
+    "u018",
+    "u019",
+    "u020",
+    "u021",
+    "u022",
+    "u023",
+    "u024",
+    "u025",
+    "u026",
+    "u027",
+    "u028",
+    "u029",
+    "u030",
+    "u031",
+    "u032",
+    "u033",
+    "u034",
+    "u035",
+    "u036",
+    "u037",
+    "u038",
+    "u039",
+    "u040",
+    "u041",
+    "u043"
+  ],
+  "n_situations": 40,
+  "n_utterances": 64,
+  "category_counts": {
+    "unambiguous_fact": 5,
+    "definition": 3,
+    "compose": 7,
+    "multihop": 4,
+    "ambiguity": 6,
+    "context_dependent": 4,
+    "missing": 4,
+    "denied": 3,
+    "constraint_temporal": 2,
+    "distractor": 2
+  },
+  "locked_category_counts": {
+    "unambiguous_fact": 5,
+    "definition": 3,
+    "compose": 7,
+    "multihop": 4,
+    "ambiguity": 6,
+    "context_dependent": 4,
+    "missing": 4,
+    "denied": 3,
+    "constraint_temporal": 2,
+    "distractor": 2
+  },
+  "category_count_broken": false,
+  "compose_ids": [
+    "u009",
+    "u010",
+    "u012",
+    "u013",
+    "u014",
+    "u041",
+    "u043"
+  ],
+  "primary_slice_S": [
+    "u009",
+    "u010",
+    "u012",
+    "u013",
+    "u014",
+    "u016",
+    "u017",
+    "u018",
+    "u019",
+    "u020",
+    "u021",
+    "u022",
+    "u023",
+    "u024",
+    "u025",
+    "u026",
+    "u027",
+    "u028",
+    "u029",
+    "u030",
+    "u031",
+    "u032",
+    "u033",
+    "u041",
+    "u043"
+  ],
+  "primary_slice_S_n": 25,
+  "regression_slice_R": [
+    "u001",
+    "u002",
+    "u003",
+    "u004",
+    "u005",
+    "u006",
+    "u007",
+    "u008"
+  ],
+  "reliability_extras_X": [
+    "u034",
+    "u035",
+    "u036",
+    "u037",
+    "u038",
+    "u039",
+    "u040"
+  ],
+  "paraphrase_families": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "F08",
+    "F09",
+    "F10",
+    "F11",
+    "F12"
+  ],
+  "items": [
+    {
+      "id": "u001",
+      "category": "unambiguous_fact",
+      "family_id": "F01",
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u002",
+      "category": "unambiguous_fact",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u003",
+      "category": "unambiguous_fact",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u004",
+      "category": "unambiguous_fact",
+      "family_id": "F02",
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u005",
+      "category": "unambiguous_fact",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u006",
+      "category": "definition",
+      "family_id": "F03",
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "wn:nerve_cell.n.01 has lemma 'neuron'; it is the only neuron-lemma card (axon/dendrite/synapse only mention it)."
+    },
+    {
+      "id": "u007",
+      "category": "definition",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u008",
+      "category": "definition",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u009",
+      "category": "compose",
+      "family_id": "F04",
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u010",
+      "category": "compose",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u012",
+      "category": "compose",
+      "family_id": "F05",
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "jn_n4_cwr/jn_n4_vs_exact: 0.064 vs 0.294, stored 'beat'. Reworded vs N7 q006 (no slot wording)."
+    },
+    {
+      "id": "u013",
+      "category": "compose",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "jn_chat_hybrid states 'Pack-routed hybrid scored 0.900'; jn_chat_cad 0.433, both on 30 questions."
+    },
+    {
+      "id": "u014",
+      "category": "compose",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u016",
+      "category": "multihop",
+      "family_id": "F06",
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "Austen has exactly two stored works. Semantically similar to N7 q016 but wording differs; not a template copy."
+    },
+    {
+      "id": "u017",
+      "category": "multihop",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "Dickens has exactly two stored works."
+    },
+    {
+      "id": "u018",
+      "category": "multihop",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "Dostoyevsky has exactly two stored works. Semantically similar to N7 q019 but reworded."
+    },
+    {
+      "id": "u019",
+      "category": "multihop",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "Twain has exactly two stored works."
+    },
+    {
+      "id": "u020",
+      "category": "ambiguity",
+      "family_id": "F07",
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "Exactly three lemma=capital WordNet cards; all listed."
+    },
+    {
+      "id": "u021",
+      "category": "ambiguity",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "Exactly three lemma=gravity cards; all listed."
+    },
+    {
+      "id": "u022",
+      "category": "ambiguity",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "Exactly three lemma=hypothesis cards; all listed."
+    },
+    {
+      "id": "u023",
+      "category": "ambiguity",
+      "family_id": "F08",
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "Five History-titled pack facts with four distinct authors; no unique author. Gold restriction to History-titled works is reasonable."
+    },
+    {
+      "id": "u024",
+      "category": "ambiguity",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "jn_probe_kappa_a (probe A 0.42) and _b (probe B 0.91, 'Conflicts with probe A'); no unique value. N7 q020 is the same fact but different wording and act."
+    },
+    {
+      "id": "u025",
+      "category": "ambiguity",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "Exactly three lemma=constitution cards; who_history_140 is a work, not a definition."
+    },
+    {
+      "id": "u026",
+      "category": "context_dependent",
+      "family_id": "F09",
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u027",
+      "category": "context_dependent",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "card_wwi 1914; denial of Twin Spires is explicit in context."
+    },
+    {
+      "id": "u028",
+      "category": "context_dependent",
+      "family_id": "F10",
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u029",
+      "category": "context_dependent",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "card_frankenstein and who_literature_50 credit the same person."
+    },
+    {
+      "id": "u030",
+      "category": "missing",
+      "family_id": "F11",
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "No Middlemarch or Eliot string in either knowledge file."
+    },
+    {
+      "id": "u031",
+      "category": "missing",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "No WWII, 'Second World', or 1939 in the knowledge files; only WWI is stored."
+    },
+    {
+      "id": "u032",
+      "category": "missing",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "No Spain/Madrid. Stored capitals are France, Zorblax, and Atlantis only."
+    },
+    {
+      "id": "u033",
+      "category": "missing",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "No penicillin/Fleming. Only novel_01 aerogel photosynthesis."
+    },
+    {
+      "id": "u034",
+      "category": "denied",
+      "family_id": "F12",
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u035",
+      "category": "denied",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "jn_n5 stores the not-beat claim and 0.094/0.071; gold_denied is correct."
+    },
+    {
+      "id": "u036",
+      "category": "denied",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "card_hamlet credits Shakespeare; the user-asserted negation is correctly marked denied."
+    },
+    {
+      "id": "u037",
+      "category": "constraint_temporal",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "novel_07 1833, card_wwi 1914. These are the only two stored conflicts with dates; War and Peace is a book."
+    },
+    {
+      "id": "u038",
+      "category": "constraint_temporal",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "novel_02 is the only launch card; the Gleeb capacitor (2091) is an invention, not a launch."
+    },
+    {
+      "id": "u039",
+      "category": "distractor",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u040",
+      "category": "distractor",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "round1",
+      "reviewed_at": "2026-11-06 10:41:17 EST",
+      "notes": "Cited cards verified verbatim in raw knowledge files; gold matches."
+    },
+    {
+      "id": "u041",
+      "category": "compose",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "amendment01",
+      "reviewed_at": "2026-11-06 10:45:23 EST",
+      "notes": "novel_20 (River Anserine flows into the Glass Sea) and novel_08 (Quenari word for river is silu) both exist verbatim in raw cards. Answer requires a bridge: identify the Glass Sea inflow (Anserine, a river by its stored name) then look up the Quenari word for river. No single stored span answers it; both cards needed. Not authorship/other_work/metric/count/direct read; no N7 query text overlap (no N7 item mentions these entities)."
+    },
+    {
+      "id": "u043",
+      "category": "compose",
+      "family_id": null,
+      "decision": "accept",
+      "review_source": "amendment02",
+      "reviewed_at": "2026-11-06 10:48:48 EST",
+      "notes": "Verified wn:synapse.n.01 and wn:nerve_cell.n.01 (lemma neuron / nerve cell) verbatim in uploaded_facts.jsonl. Synapse card: axon-to-dendrite synapse is the junction between two neurons, so the cells on either side are neurons; its example says nerve impulses cross a synapse but does not state what those cells are specialized to do. Neuron card: a cell specialized to conduct nerve impulses. Question never names neurons, so both cards are required: identify cell type from the synapse card, then read specialization from the neuron card. Cards are related by the shared cell type (licensed bridge), not an unrelated conjunction like rejected u042. Answer 'conduct nerve impulses' is not a single stored span that answers the full question without the bridge. Natural-language utterance; no task/slot_* fields. Not an N7 reasoning pattern (not same_author_both, other_work, difference, compare_*, yes_no_greater, count_above, direct, distractor_join, conflict_probe, or uncertain_probe). No N7 query text mentions synapse/axon/dendrite/nerve-cell specialization in this biological sense (N7 'neuron' hits are NEURON-4/5 note metrics only)."
+    }
+  ],
+  "win_conditions_unchanged": true,
+  "prereg_sha256": "bf214707ca36b6167ccaac40ac75f66c05a672a7ef3275d3ba88ab48e1518b8e",
+  "blockers": []
+}

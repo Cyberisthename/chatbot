@@ -1,0 +1,275 @@
+{
+  "passed": true,
+  "checks": 8,
+  "max_wall_seconds": 7.625443849989097,
+  "turns": [
+    {
+      "q": "/raw",
+      "session": "c5c6f0093f",
+      "reply": "[raw 319M] Raw base-model mode enabled for this session. Replies are unverified and may be nonsense. Type /jarvis to return to normal J5.",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "wrapper": "JARVIS-8-sft-voice-STAGING",
+        "build": "1d1d34689c8488b1",
+        "response_source": "session-control",
+        "latency_ms": 0.0,
+        "own_voice": {
+          "enabled": true,
+          "mode": "raw",
+          "attempted": false,
+          "used": false,
+          "reason": "session_control",
+          "model": "own-medium-319M-step17681"
+        }
+      },
+      "wall_seconds": 0.0017757890018401667
+    },
+    {
+      "q": "hi",
+      "session": "c5c6f0093f",
+      "reply": "[raw 319M] hi. 8:1, 6:13\nActs to the Pages:\nJapanese (Japanese): a. 6:12, 13:13",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "wrapper": "JARVIS-8-sft-voice-STAGING",
+        "build": "1d1d34689c8488b1",
+        "response_source": "own-model-raw",
+        "latency_ms": 4118.7,
+        "own_voice": {
+          "enabled": true,
+          "mode": "raw",
+          "attempted": true,
+          "used": true,
+          "model": "own-medium-319M-step17681",
+          "verified": false,
+          "generation_seconds": 4.117,
+          "tokens": 40,
+          "stop": "repetition",
+          "reason": "raw_unverified"
+        }
+      },
+      "wall_seconds": 4.121267826994881
+    },
+    {
+      "q": "how are you",
+      "session": "c5c6f0093f",
+      "reply": "[raw 319M] hi? 8:12\nElevated: 12:06, 13:06, 13:16\nThe author has no conflating comments.\nJump to: Japanese (Japanese):\nJapanese (",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "wrapper": "JARVIS-8-sft-voice-STAGING",
+        "build": "1d1d34689c8488b1",
+        "response_source": "own-model-raw",
+        "latency_ms": 7160.8,
+        "own_voice": {
+          "enabled": true,
+          "mode": "raw",
+          "attempted": true,
+          "used": true,
+          "model": "own-medium-319M-step17681",
+          "verified": false,
+          "generation_seconds": 7.159,
+          "tokens": 56,
+          "stop": "repetition",
+          "reason": "raw_unverified"
+        }
+      },
+      "wall_seconds": 7.163285101996735
+    },
+    {
+      "q": "What is your name?",
+      "session": "c5c6f0093f",
+      "reply": "[raw 319M] hi? 7:13, 13:13, 14:16, 15:04, 15:4,\nJapanese (Japanese): the book's title",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "wrapper": "JARVIS-8-sft-voice-STAGING",
+        "build": "1d1d34689c8488b1",
+        "response_source": "own-model-raw",
+        "latency_ms": 7623.5,
+        "own_voice": {
+          "enabled": true,
+          "mode": "raw",
+          "attempted": true,
+          "used": true,
+          "model": "own-medium-319M-step17681",
+          "verified": false,
+          "generation_seconds": 7.622,
+          "tokens": 40,
+          "stop": "repetition",
+          "reason": "raw_unverified"
+        }
+      },
+      "wall_seconds": 7.625443849989097
+    },
+    {
+      "q": "/jarvis",
+      "session": "c5c6f0093f",
+      "reply": "Own-model voice off. Normal J5 replies restored for this session.",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "wrapper": "JARVIS-8-sft-voice-STAGING",
+        "build": "1d1d34689c8488b1",
+        "response_source": "session-control",
+        "latency_ms": 0.0,
+        "own_voice": {
+          "enabled": false,
+          "mode": "off",
+          "attempted": false,
+          "used": false,
+          "reason": "session_control",
+          "model": "own-medium-319M-step17681"
+        }
+      },
+      "wall_seconds": 0.0016055169980973005
+    },
+    {
+      "q": "whats 3+3",
+      "session": "c5c6f0093f",
+      "reply": "6",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "build": "1d1d34689c8488b1",
+        "wrapper": "JARVIS-8-sft-voice-STAGING",
+        "decision_trace": {
+          "raw": "whats 3+3",
+          "normalized": "what is 3+3",
+          "query": "what is 3+3",
+          "intent": "CALCULATION",
+          "target_slot": "description",
+          "expected_type": "description",
+          "needed": {
+            "event": null,
+            "content_terms": [
+              "3"
+            ]
+          },
+          "question": true,
+          "verification": [],
+          "handler": "CALCULATION",
+          "final_act": "answer",
+          "decided_by": "J3.j4:calculation",
+          "handler_result_verified": true
+        },
+        "context_trace": {
+          "expected_before": {
+            "kind": "NONE",
+            "asked": null,
+            "options": []
+          },
+          "previous_act": "NONE",
+          "normalized": "what is 3+3",
+          "mode": "rules",
+          "route": "protected CALCULATION",
+          "expected_after": {
+            "kind": "NONE",
+            "asked": null,
+            "options": [],
+            "topic": null
+          },
+          "final_act": "answer",
+          "decided_by": "J3.j4:calculation"
+        },
+        "answer_value": "6",
+        "act": "answer",
+        "intent": "j4:calculation",
+        "status": "known",
+        "decided_by": "J3.j4:calculation",
+        "latency_ms": 38.3,
+        "provenance": [
+          {
+            "module": "SymPy / bounded word-problem formula",
+            "input": "what is 3+3",
+            "provenance": "local_computation"
+          }
+        ],
+        "profanity": false,
+        "response_source": "J5",
+        "own_voice": {
+          "enabled": false,
+          "mode": "off",
+          "attempted": false,
+          "used": false,
+          "model": "own-medium-319M-step17681",
+          "stack_reply": "6"
+        }
+      },
+      "wall_seconds": 0.03991914200014435
+    },
+    {
+      "q": "hi",
+      "session": "0a50344c97",
+      "reply": "Hey! How's your day going?",
+      "diagnostics": {
+        "version": "JARVIS-5",
+        "build": "1d1d34689c8488b1",
+        "wrapper": "JARVIS-8-sft-voice-STAGING",
+        "decision_trace": {
+          "raw": "hi",
+          "normalized": "hi",
+          "query": "hi",
+          "intent": "SMALLTALK",
+          "target_slot": "description",
+          "expected_type": "description",
+          "needed": {
+            "event": null,
+            "content_terms": [
+              "hi"
+            ]
+          },
+          "question": false,
+          "verification": [],
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:greet",
+          "handler_result_verified": false
+        },
+        "context_trace": {
+          "expected_before": {
+            "kind": "NONE",
+            "asked": null,
+            "options": []
+          },
+          "previous_act": "NONE",
+          "normalized": "hi",
+          "mode": "rules",
+          "rule_act": "GREET",
+          "classifier": null,
+          "selected_act": "GREET",
+          "answered_expected_question": false,
+          "reciprocal": false,
+          "epistemic_class": "conversation_policy",
+          "expected_after": {
+            "kind": "WELLBEING",
+            "asked": "Hey! How's your day going?",
+            "options": [],
+            "topic": null
+          },
+          "final_act": "chitchat",
+          "decided_by": "J3.j5:context:greet"
+        },
+        "answer_value": null,
+        "act": "chitchat",
+        "intent": "j5:context:greet",
+        "status": "n/a",
+        "decided_by": "J3.j5:context:greet",
+        "latency_ms": 35.9,
+        "provenance": [
+          {
+            "module": "J5.context_policy",
+            "provenance": "conversation_policy",
+            "facts_asserted": false,
+            "expected_before": "NONE"
+          }
+        ],
+        "profanity": false,
+        "response_source": "J5",
+        "own_voice": {
+          "enabled": false,
+          "mode": "off",
+          "attempted": false,
+          "used": false,
+          "model": "own-medium-319M-step17681",
+          "stack_reply": "Hey! How's your day going?"
+        }
+      },
+      "wall_seconds": 0.037694979007937945
+    }
+  ]
+}

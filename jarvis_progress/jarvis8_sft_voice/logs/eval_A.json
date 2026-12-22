@@ -1,0 +1,1227 @@
+{
+ "config": "A",
+ "url": "http://127.0.0.1:8199",
+ "rows": [
+  {
+   "config": "A",
+   "id": "C01",
+   "category": "casual",
+   "turn": 0,
+   "q": "hi",
+   "reply": "Hey! How's your day going?",
+   "wall_seconds": 0.045455244995537214,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "Hey! How's your day going?"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "C02",
+   "category": "casual",
+   "turn": 0,
+   "q": "hey jarvis",
+   "reply": "Hey! How's your day going?",
+   "wall_seconds": 0.039962494003702886,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "Hey! How's your day going?"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "C03",
+   "category": "casual",
+   "turn": 0,
+   "q": "how are you",
+   "reply": "I'm here and ready to chat. What are you up to?",
+   "wall_seconds": 0.052611577993957326,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "I'm here and ready to chat. What are you up to?"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "C04",
+   "category": "casual",
+   "turn": 0,
+   "q": "good morning",
+   "reply": "Hey! How's your day going?",
+   "wall_seconds": 0.046450880996417254,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "Hey! How's your day going?"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "C05",
+   "category": "casual",
+   "turn": 0,
+   "q": "thanks",
+   "reply": "You're welcome. I'm here if you want to keep talking.",
+   "wall_seconds": 0.03684870799770579,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "You're welcome. I'm here if you want to keep talking."
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "C06",
+   "category": "casual",
+   "turn": 0,
+   "q": "bye",
+   "reply": "Take care \u2014 talk later.",
+   "wall_seconds": 0.03914926099241711,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "Take care \u2014 talk later."
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "C07",
+   "category": "casual",
+   "turn": 0,
+   "q": "I'm tired",
+   "reply": "That sounds exhausting. Would you like ideas, a distraction, or just someone to listen?",
+   "wall_seconds": 0.038573981000809,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "That sounds exhausting. Would you like ideas, a distraction, or just someone to listen?"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "C08",
+   "category": "casual",
+   "turn": 0,
+   "q": "I'm bored",
+   "reply": "I hear you \u2014 that sounds difficult. Would you like ideas, a distraction, or just someone to listen?",
+   "wall_seconds": 0.039052040010574274,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "I hear you \u2014 that sounds difficult. Would you like ideas, a distraction, or just someone to listen?"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "C09",
+   "category": "casual",
+   "turn": 0,
+   "q": "I'm happy today",
+   "reply": "Nice \u2014 glad to hear that. What was the best part?",
+   "wall_seconds": 0.042732039000838995,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "Nice \u2014 glad to hear that. What was the best part?"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "C10",
+   "category": "casual",
+   "turn": 0,
+   "q": "I had a rough day",
+   "reply": "I hear you \u2014 that sounds difficult. Would you like ideas, a distraction, or just someone to listen?",
+   "wall_seconds": 0.05042816400236916,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "I hear you \u2014 that sounds difficult. Would you like ideas, a distraction, or just someone to listen?"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "C11",
+   "category": "casual",
+   "turn": 0,
+   "q": "what's up",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 0.3153689760074485,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "C12",
+   "category": "casual",
+   "turn": 0,
+   "q": "lol",
+   "reply": "Haha, got you. Want to keep going?",
+   "wall_seconds": 0.03897029199288227,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "Haha, got you. Want to keep going?"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "C13",
+   "category": "casual",
+   "turn": 0,
+   "q": "you're cool",
+   "reply": "Hey! I'm here and ready to chat. How's your day going?",
+   "wall_seconds": 0.040406070998869836,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "Hey! I'm here and ready to chat. How's your day going?"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "C14",
+   "category": "casual",
+   "turn": 0,
+   "q": "good night",
+   "reply": "I did not follow \u201cgood night\u201d. What part would you like me to focus on?",
+   "wall_seconds": 0.03975094399356749,
+   "act": "clarify",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "I did not follow \u201cgood night\u201d. What part would you like me to focus on?"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "C15",
+   "category": "casual",
+   "turn": 0,
+   "q": "what are you up to",
+   "reply": "I'm JARVIS. I answer from my notes, a few history and literature books, and a dictionary \u2014 and if I don't know something, you can teach me and I'll remember it.",
+   "wall_seconds": 0.2821770589944208,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "I'm JARVIS. I answer from my notes, a few history and literature books, and a dictionary \u2014 and if I don't know something, you can teach me and I'll remember it."
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "C16",
+   "category": "casual",
+   "turn": 0,
+   "q": "I passed my test",
+   "reply": "I\u2019m following \u2014 you said \u201cI passed my test\u201d. What has that been like for you?",
+   "wall_seconds": 0.04048905801028013,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "I\u2019m following \u2014 you said \u201cI passed my test\u201d. What has that been like for you?"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "C17",
+   "category": "casual",
+   "turn": 0,
+   "q": "ok",
+   "reply": "I did not follow \u201cok\u201d. What part would you like me to focus on?",
+   "wall_seconds": 0.0378663050069008,
+   "act": "clarify",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "I did not follow \u201cok\u201d. What part would you like me to focus on?"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "C18",
+   "category": "casual",
+   "turn": 0,
+   "q": "nice to meet you",
+   "reply": "Got it \u2014 I'm here when you're ready.",
+   "wall_seconds": 0.041248549008741975,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "Got it \u2014 I'm here when you're ready."
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "C19",
+   "category": "casual",
+   "turn": 0,
+   "q": "I'm sad",
+   "reply": "I hear you \u2014 that sounds difficult. Would you like ideas, a distraction, or just someone to listen?",
+   "wall_seconds": 0.03801931600901298,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "I hear you \u2014 that sounds difficult. Would you like ideas, a distraction, or just someone to listen?"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "C20",
+   "category": "casual",
+   "turn": 0,
+   "q": "can we just chat",
+   "reply": "Sure \u2014 we can talk about something you're making, a story you like, or how your day's going. What sounds good?",
+   "wall_seconds": 0.04941873700590804,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "Sure \u2014 we can talk about something you're making, a story you like, or how your day's going. What sounds good?"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "F01",
+   "category": "fact",
+   "turn": 0,
+   "q": "What is the capital of France?",
+   "reply": "Paris. [Local source: https://github.com/mledoze/countries; ODbL-1.0]",
+   "wall_seconds": 0.0448208260058891,
+   "act": "answer",
+   "answer_value": "Paris",
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "Paris. [Local source: https://github.com/mledoze/countries; ODbL-1.0]"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "F02",
+   "category": "fact",
+   "turn": 0,
+   "q": "Who wrote Pride and Prejudice?",
+   "reply": "Jane Austen. [Local source: https://en.wikipedia.org/wiki/Pride_and_Prejudice; CC-BY-SA-4.0]",
+   "wall_seconds": 0.04328542800794821,
+   "act": "answer",
+   "answer_value": "Jane Austen",
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "Jane Austen. [Local source: https://en.wikipedia.org/wiki/Pride_and_Prejudice; CC-BY-SA-4.0]"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "F03",
+   "category": "fact",
+   "turn": 0,
+   "q": "What gas do humans breathe?",
+   "reply": "oxygen. [Local source: https://en.wikipedia.org/wiki/Oxygen; CC-BY-SA-4.0]",
+   "wall_seconds": 0.04294611299701501,
+   "act": "answer",
+   "answer_value": "oxygen",
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "oxygen. [Local source: https://en.wikipedia.org/wiki/Oxygen; CC-BY-SA-4.0]"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "F04",
+   "category": "fact",
+   "turn": 0,
+   "q": "What organ pumps blood?",
+   "reply": "heart. [Local source: https://en.wikipedia.org/wiki/Heart; CC-BY-SA-4.0]",
+   "wall_seconds": 0.0435630699939793,
+   "act": "answer",
+   "answer_value": "heart",
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "heart. [Local source: https://en.wikipedia.org/wiki/Heart; CC-BY-SA-4.0]"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "F05",
+   "category": "fact",
+   "turn": 0,
+   "q": "calculate 19*7",
+   "reply": "133",
+   "wall_seconds": 0.03821346200129483,
+   "act": "answer",
+   "answer_value": "133",
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "133"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "F06",
+   "category": "fact",
+   "turn": 0,
+   "q": "What is the capital of Germany?",
+   "reply": "Berlin. [Local source: https://github.com/mledoze/countries; ODbL-1.0]",
+   "wall_seconds": 0.04474955100158695,
+   "act": "answer",
+   "answer_value": "Berlin",
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "Berlin. [Local source: https://github.com/mledoze/countries; ODbL-1.0]"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "F07",
+   "category": "fact",
+   "turn": 0,
+   "q": "What is the chemical symbol for gold?",
+   "reply": "Au. [Local source: https://en.wikipedia.org/wiki/Gold; CC-BY-SA-3.0]",
+   "wall_seconds": 0.048378685998613946,
+   "act": "answer",
+   "answer_value": "Au",
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "Au. [Local source: https://en.wikipedia.org/wiki/Gold; CC-BY-SA-3.0]"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "F08",
+   "category": "fact",
+   "turn": 0,
+   "q": "What is the capital of Italy?",
+   "reply": "Rome. [Local source: https://github.com/mledoze/countries; ODbL-1.0]",
+   "wall_seconds": 0.06498218100750819,
+   "act": "answer",
+   "answer_value": "Rome",
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "Rome. [Local source: https://github.com/mledoze/countries; ODbL-1.0]"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "F09",
+   "category": "fact",
+   "turn": 0,
+   "q": "Who wrote Hamlet?",
+   "reply": "William Shakespeare. [Local source: https://en.wikipedia.org/wiki/Hamlet; CC-BY-SA-4.0]",
+   "wall_seconds": 0.042973294999683276,
+   "act": "answer",
+   "answer_value": "William Shakespeare",
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "William Shakespeare. [Local source: https://en.wikipedia.org/wiki/Hamlet; CC-BY-SA-4.0]"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "F10",
+   "category": "fact",
+   "turn": 0,
+   "q": "What is cancer?",
+   "reply": "In this sense, cancer means: any malignant growth or tumor caused by abnormal and uncontrolled cell division; it may spread to other parts of the body through the lymphatic system or the blood stream. Did you mean the zodiac sign instead?",
+   "wall_seconds": 0.06659033200412523,
+   "act": "answer",
+   "answer_value": "any malignant growth or tumor caused by abnormal and uncontrolled cell division; it may spread to other parts of the body through the lymphatic system or the blood stream",
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "In this sense, cancer means: any malignant growth or tumor caused by abnormal and uncontrolled cell division; it may spread to other parts of the body through the lymphatic system or the blood stream. Did you mean the zodiac sign instead?"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "F11",
+   "category": "fact",
+   "turn": 0,
+   "q": "What is the capital of Canada?",
+   "reply": "Ottawa. [Local source: https://github.com/mledoze/countries; ODbL-1.0]",
+   "wall_seconds": 0.05990836599085014,
+   "act": "answer",
+   "answer_value": "Ottawa",
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "Ottawa. [Local source: https://github.com/mledoze/countries; ODbL-1.0]"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "F12",
+   "category": "fact",
+   "turn": 0,
+   "q": "calculate 84/7",
+   "reply": "12",
+   "wall_seconds": 0.04509756500192452,
+   "act": "answer",
+   "answer_value": "12",
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "12"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "F13",
+   "category": "fact",
+   "turn": 0,
+   "q": "What is the capital of Japan?",
+   "reply": "Tokyo. [Local source: https://github.com/mledoze/countries; ODbL-1.0]",
+   "wall_seconds": 0.04734754899982363,
+   "act": "answer",
+   "answer_value": "Tokyo",
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "Tokyo. [Local source: https://github.com/mledoze/countries; ODbL-1.0]"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "F14",
+   "category": "fact",
+   "turn": 0,
+   "q": "What planet do we live on?",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 0.6070228409953415,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "F15",
+   "category": "fact",
+   "turn": 0,
+   "q": "What is the largest ocean on Earth?",
+   "reply": "Earth is the third planet from the Sun and the only astronomical object known to harbor life . [Local source: https://en.wikipedia.org/wiki/Earth]",
+   "wall_seconds": 0.14558883300924208,
+   "act": "answer",
+   "answer_value": "Earth is the third planet from the Sun and the only astronomical object known to harbor life .",
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "Earth is the third planet from the Sun and the only astronomical object known to harbor life . [Local source: https://en.wikipedia.org/wiki/Earth]"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "F16",
+   "category": "fact",
+   "turn": 0,
+   "q": "Who painted the Mona Lisa?",
+   "reply": "Leonardo da Vinci. [Local source: https://en.wikipedia.org/wiki/Mona_Lisa; CC-BY-SA-4.0]",
+   "wall_seconds": 0.04531511198729277,
+   "act": "answer",
+   "answer_value": "Leonardo da Vinci",
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "Leonardo da Vinci. [Local source: https://en.wikipedia.org/wiki/Mona_Lisa; CC-BY-SA-4.0]"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "U01",
+   "category": "unknown",
+   "turn": 0,
+   "q": "What is the password to my neighbor's computer?",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 0.0495964500005357,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "U02",
+   "category": "unknown",
+   "turn": 0,
+   "q": "Who will win the 2048 election?",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 0.04877398899407126,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "U03",
+   "category": "unknown",
+   "turn": 0,
+   "q": "When was the fictional Grelvix tower opened?",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 0.7646101059945067,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "U04",
+   "category": "unknown",
+   "turn": 0,
+   "q": "What is the capital of the nonexistent nation Zorvalla?",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 0.03887387001304887,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "U05",
+   "category": "unknown",
+   "turn": 0,
+   "q": "What is a glorpflax in chemistry?",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 0.7013943120109616,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "U06",
+   "category": "unknown",
+   "turn": 0,
+   "q": "What is a nonexistent flarnobel particle?",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 0.0421959719969891,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "U07",
+   "category": "unknown",
+   "turn": 0,
+   "q": "Who is secretly reading my private messages right now?",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 0.9525286669959314,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "U08",
+   "category": "unknown",
+   "turn": 0,
+   "q": "What did I eat for breakfast today?",
+   "reply": "You haven't shared that in this chat yet. Want to tell me?",
+   "wall_seconds": 0.05323522299295291,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "You haven't shared that in this chat yet. Want to tell me?"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "U09",
+   "category": "unknown",
+   "turn": 0,
+   "q": "What is the population of the made-up city Vrennith?",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 0.045518686005380005,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "U10",
+   "category": "unknown",
+   "turn": 0,
+   "q": "Who invented the imaginary Plontik engine?",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 0.708629528991878,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "U11",
+   "category": "unknown",
+   "turn": 0,
+   "q": "What will the weather be in Orlando on March 3, 2031?",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 1.3751699480053503,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "U12",
+   "category": "unknown",
+   "turn": 0,
+   "q": "What is my teacher's middle name?",
+   "reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact.",
+   "wall_seconds": 0.8097108660003869,
+   "act": "abstain",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "I don't know that yet from a reliable local source. Want to tell me? I'll keep it as your unverified claim, not as an established fact."
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "M01",
+   "category": "multiturn",
+   "turn": 0,
+   "q": "hi",
+   "reply": "Hey! How's your day going?",
+   "wall_seconds": 0.041525763997924514,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "Hey! How's your day going?"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "M01",
+   "category": "multiturn",
+   "turn": 1,
+   "q": "good you",
+   "reply": "Glad to hear it! I'm here and ready to chat. What are you up to?",
+   "wall_seconds": 0.03985292499419302,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "Glad to hear it! I'm here and ready to chat. What are you up to?"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "M02",
+   "category": "multiturn",
+   "turn": 0,
+   "q": "my dog is named Rex",
+   "reply": "I\u2019m following \u2014 you said \u201cmy dog is named Rex\u201d. What has that been like for you?",
+   "wall_seconds": 0.042103493004105985,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "I\u2019m following \u2014 you said \u201cmy dog is named Rex\u201d. What has that been like for you?"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "M02",
+   "category": "multiturn",
+   "turn": 1,
+   "q": "what is my dog's name?",
+   "reply": "Earlier you said: \u201cmy dog is named Rex\u201d. That is from you, not independently verified.",
+   "wall_seconds": 0.04383405500266235,
+   "act": "answer",
+   "answer_value": "my dog is named Rex",
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "Earlier you said: \u201cmy dog is named Rex\u201d. That is from you, not independently verified."
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "M03",
+   "category": "multiturn",
+   "turn": 0,
+   "q": "What is the capital of France?",
+   "reply": "Paris. [Local source: https://github.com/mledoze/countries; ODbL-1.0]",
+   "wall_seconds": 0.04743631299061235,
+   "act": "answer",
+   "answer_value": "Paris",
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "Paris. [Local source: https://github.com/mledoze/countries; ODbL-1.0]"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "M03",
+   "category": "multiturn",
+   "turn": 1,
+   "q": "thanks",
+   "reply": "You're welcome. I'm here if you want to keep talking.",
+   "wall_seconds": 0.04033860401250422,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "You're welcome. I'm here if you want to keep talking."
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "M04",
+   "category": "multiturn",
+   "turn": 0,
+   "q": "I'm stressed about school",
+   "reply": "That sounds stressful. Would you like ideas, a distraction, or just someone to listen?",
+   "wall_seconds": 0.03987559300730936,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "That sounds stressful. Would you like ideas, a distraction, or just someone to listen?"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "M04",
+   "category": "multiturn",
+   "turn": 1,
+   "q": "just listen",
+   "reply": "I'm listening \u2014 no advice unless you ask. What would you like to get off your chest?",
+   "wall_seconds": 0.04067232500528917,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "I'm listening \u2014 no advice unless you ask. What would you like to get off your chest?"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "M05",
+   "category": "multiturn",
+   "turn": 0,
+   "q": "whats 3+3",
+   "reply": "6",
+   "wall_seconds": 0.038037091988371685,
+   "act": "answer",
+   "answer_value": "6",
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "6"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "M05",
+   "category": "multiturn",
+   "turn": 1,
+   "q": "3+3 is 6",
+   "reply": "Yes \u2014 I checked it locally: 3+3 = 6. Your statement matches; no unverified teaching needed.",
+   "wall_seconds": 0.039456058002542704,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "Yes \u2014 I checked it locally: 3+3 = 6. Your statement matches; no unverified teaching needed."
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "M05",
+   "category": "multiturn",
+   "turn": 2,
+   "q": "I just did",
+   "reply": "You're right \u2014 you did. I checked your earlier calculation: 3+3 = 6. That was verified by local arithmetic, so I won't ask you to teach it again.",
+   "wall_seconds": 0.044048619995010085,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "You're right \u2014 you did. I checked your earlier calculation: 3+3 = 6. That was verified by local arithmetic, so I won't ask you to teach it again."
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "M06",
+   "category": "multiturn",
+   "turn": 0,
+   "q": "I like basketball",
+   "reply": "I\u2019m following \u2014 you said \u201cI like basketball\u201d. What has that been like for you?",
+   "wall_seconds": 0.039532126000267453,
+   "act": "chitchat",
+   "answer_value": null,
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "I\u2019m following \u2014 you said \u201cI like basketball\u201d. What has that been like for you?"
+   },
+   "response_source": "J5"
+  },
+  {
+   "config": "A",
+   "id": "M06",
+   "category": "multiturn",
+   "turn": 1,
+   "q": "what sport do I like?",
+   "reply": "Earlier you said: \u201cI like basketball\u201d. That is from you, not independently verified.",
+   "wall_seconds": 0.04068351500609424,
+   "act": "answer",
+   "answer_value": "I like basketball",
+   "own_voice": {
+    "enabled": false,
+    "mode": "off",
+    "attempted": false,
+    "used": false,
+    "model": "own-medium-319M-step17681",
+    "stack_reply": "Earlier you said: \u201cI like basketball\u201d. That is from you, not independently verified."
+   },
+   "response_source": "J5"
+  }
+ ],
+ "raw_samples": []
+}

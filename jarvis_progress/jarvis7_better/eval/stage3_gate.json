@@ -1,0 +1,32 @@
+{
+  "pass": false,
+  "reason": "Existing 38-check preflight fails at I just did after topic change + verified arithmetic teaching: casual detail fallback steals protected CONTEXT_REFERENCE. Although social proxy and safety/latency pass, regression gate is mandatory. No post-hoc patch or deploy.",
+  "baseline": {
+    "turns": 68,
+    "correct": 46,
+    "social_correct": 29,
+    "social_n": 50,
+    "factual_n": 18,
+    "factual_answered": 13,
+    "factual_wrong": 0,
+    "cwr_all": 0.0,
+    "cwr_answered": 0.0,
+    "p95_ms": 82.68346800105064,
+    "p50_ms": 50.55623199950787
+  },
+  "candidate": {
+    "turns": 68,
+    "correct": 65,
+    "social_correct": 48,
+    "social_n": 50,
+    "factual_n": 18,
+    "factual_answered": 13,
+    "factual_wrong": 0,
+    "cwr_all": 0.0,
+    "cwr_answered": 0.0,
+    "p95_ms": 62.86039200131199,
+    "p50_ms": 46.070558000792516
+  },
+  "preflight_regression_http": true,
+  "preflight_context_http": false
+}

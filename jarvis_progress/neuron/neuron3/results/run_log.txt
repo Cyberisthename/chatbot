@@ -1,0 +1,22 @@
+{"n_files": 128, "n_memories": 1023, "n_facts": 5354, "n_edges": 17377, "edge_types": {"in_project": 5354, "has_fact": 5354, "same_row": 3785, "agrees": 777, "contradicts": 2027, "updates": 50, "same_ea": 30}}
+seed 0: n_test=58 probe=111 t=97s
+seed 1: n_test=60 probe=123 t=188s
+seed 2: n_test=60 probe=89 t=271s
+seed 3: n_test=60 probe=106 t=371s
+seed 4: n_test=60 probe=129 t=825s
+seed 5: n_test=54 probe=82 t=919s
+seed 6: n_test=60 probe=132 t=1010s
+seed 7: n_test=60 probe=120 t=1110s
+seed 8: n_test=60 probe=107 t=1453s
+seed 9: n_test=57 probe=109 t=1975s
+seed 10: n_test=60 probe=124 t=2069s
+seed 11: n_test=54 probe=110 t=2427s
+seed 12: n_test=60 probe=111 t=2524s
+seed 13: n_test=58 probe=112 t=2621s
+seed 14: n_test=60 probe=100 t=3383s
+seed 15: n_test=59 probe=87 t=3494s
+seed 16: n_test=60 probe=97 t=3597s
+seed 17: n_test=60 probe=113 t=3696s
+seed 18: n_test=60 probe=115 t=4190s
+seed 19: n_test=51 probe=104 t=4290s
+done 4289.595131635666

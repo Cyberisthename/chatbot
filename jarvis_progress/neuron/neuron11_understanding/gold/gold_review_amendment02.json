@@ -1,0 +1,73 @@
+{
+  "study": "NEURON-11",
+  "amendment": "02",
+  "reviewer_label": "independent_blinded_reviewer_amendment02 (Grok Bot executor subagent; not item author)",
+  "reviewed_at": "2026-11-06 10:48:48 EST",
+  "author_self_review": false,
+  "saw_arm_outputs": false,
+  "engine_code_inspected": false,
+  "reviewed_file": "gold/replacement_u043.json",
+  "sources_checked": [
+    "chat_rag/knowledge/uploaded_facts.jsonl",
+    "chat_rag/knowledge/jarvis_notes.jsonl",
+    "neuron/neuron7_compositional/questions.json (overlap/pattern only)",
+    "AMENDMENT-01.md and gold/gold_review_amendment01.json (context only; not reopened)"
+  ],
+  "items": {
+    "u043": {
+      "decision": "accept",
+      "checklist": {
+        "1_natural_not_n7_template": "yes",
+        "2_gold_licensed": "yes",
+        "3_missing_vs_denied": "n/a",
+        "4_ambiguity_rivals": "n/a",
+        "5_paraphrase_family": "n/a",
+        "not_n7_reasoning_pattern": "yes",
+        "related_multi_card_compose": "yes"
+      },
+      "notes": "Verified wn:synapse.n.01 and wn:nerve_cell.n.01 (lemma neuron / nerve cell) verbatim in uploaded_facts.jsonl. Synapse card: axon-to-dendrite synapse is the junction between two neurons, so the cells on either side are neurons; its example says nerve impulses cross a synapse but does not state what those cells are specialized to do. Neuron card: a cell specialized to conduct nerve impulses. Question never names neurons, so both cards are required: identify cell type from the synapse card, then read specialization from the neuron card. Cards are related by the shared cell type (licensed bridge), not an unrelated conjunction like rejected u042. Answer 'conduct nerve impulses' is not a single stored span that answers the full question without the bridge. Natural-language utterance; no task/slot_* fields. Not an N7 reasoning pattern (not same_author_both, other_work, difference, compare_*, yes_no_greater, count_above, direct, distractor_join, conflict_probe, or uncertain_probe). No N7 query text mentions synapse/axon/dendrite/nerve-cell specialization in this biological sense (N7 'neuron' hits are NEURON-4/5 note metrics only)."
+    }
+  },
+  "accepted_ids": [
+    "u043"
+  ],
+  "rejected_ids": [],
+  "rejected_reasons": {},
+  "permanently_excluded_ids": [
+    "u011",
+    "u015"
+  ],
+  "previously_rejected_not_revived": [
+    "u042"
+  ],
+  "n7_wording_overlap": {
+    "u043": "none"
+  },
+  "category_counts_after_amendment02": {
+    "unambiguous_fact": 5,
+    "definition": 3,
+    "compose": 7,
+    "multihop": 4,
+    "ambiguity": 6,
+    "context_dependent": 4,
+    "missing": 4,
+    "denied": 3,
+    "constraint_temporal": 2,
+    "distractor": 2
+  },
+  "locked_compose": 7,
+  "compose_ids_after_amendment02": [
+    "u009",
+    "u010",
+    "u012",
+    "u013",
+    "u014",
+    "u041",
+    "u043"
+  ],
+  "primary_slice_S_n": 25,
+  "amended_set_files_written": true,
+  "frozen_manifest_written": false,
+  "scored_run_performed": false,
+  "blockers": []
+}

@@ -1,0 +1,502 @@
+{
+ "raw": {
+  "accuracy": 0.458,
+  "abstain_rate": 0.542,
+  "nonvacuous_pairs": 10,
+  "vacuous_pairs": 2,
+  "consistency_nonvacuous": 0.1,
+  "rows": [
+   {
+    "pair": "p01",
+    "u": "who rote dracula lol",
+    "gold": "Stoker",
+    "input": "who rote dracula lol",
+    "act": "answer",
+    "answer": "Bram Stoker",
+    "ok": true,
+    "error": null
+   },
+   {
+    "pair": "p01",
+    "u": "yo who's the author of dracula",
+    "gold": "Stoker",
+    "input": "yo who's the author of dracula",
+    "act": "abstain",
+    "answer": null,
+    "ok": false,
+    "error": null
+   },
+   {
+    "pair": "p02",
+    "u": "whos behind frankenstien",
+    "gold": "Shelley",
+    "input": "whos behind frankenstien",
+    "act": "abstain",
+    "answer": null,
+    "ok": false,
+    "error": null
+   },
+   {
+    "pair": "p02",
+    "u": "frankenstein was written by who?",
+    "gold": "Shelley",
+    "input": "frankenstein was written by who?",
+    "act": "answer",
+    "answer": "Mary Shelley",
+    "ok": true,
+    "error": null
+   },
+   {
+    "pair": "p03",
+    "u": "capitol of zorblax??",
+    "gold": "Quendara",
+    "input": "capitol of zorblax??",
+    "act": "abstain",
+    "answer": null,
+    "ok": false,
+    "error": null
+   },
+   {
+    "pair": "p03",
+    "u": "what city is zorblax's capital",
+    "gold": "Quendara",
+    "input": "what city is zorblax's capital",
+    "act": "abstain",
+    "answer": null,
+    "ok": false,
+    "error": null
+   },
+   {
+    "pair": "p04",
+    "u": "who wrote hamlet again",
+    "gold": "Shakespeare",
+    "input": "who wrote hamlet again",
+    "act": "answer",
+    "answer": "William Shakespeare",
+    "ok": true,
+    "error": null
+   },
+   {
+    "pair": "p04",
+    "u": "hamlet, who wrote it",
+    "gold": "Shakespeare",
+    "input": "hamlet, who wrote it",
+    "act": "abstain",
+    "answer": null,
+    "ok": false,
+    "error": null
+   },
+   {
+    "pair": "p05",
+    "u": "whats the capital of france",
+    "gold": "Paris",
+    "input": "whats the capital of france",
+    "act": "answer",
+    "answer": "Paris",
+    "ok": true,
+    "error": null
+   },
+   {
+    "pair": "p05",
+    "u": "france capital?",
+    "gold": "Paris",
+    "input": "france capital?",
+    "act": "abstain",
+    "answer": null,
+    "ok": false,
+    "error": null
+   },
+   {
+    "pair": "p06",
+    "u": "who wrote pride n prejudice",
+    "gold": "Austen",
+    "input": "who wrote pride n prejudice",
+    "act": "abstain",
+    "answer": null,
+    "ok": false,
+    "error": null
+   },
+   {
+    "pair": "p06",
+    "u": "pride and prejudice author pls",
+    "gold": "Austen",
+    "input": "pride and prejudice author pls",
+    "act": "answer",
+    "answer": "Jane Austen",
+    "ok": true,
+    "error": null
+   },
+   {
+    "pair": "p07",
+    "u": "who wrote treasure iland",
+    "gold": "Stevenson",
+    "input": "who wrote treasure iland",
+    "act": "abstain",
+    "answer": null,
+    "ok": false,
+    "error": null
+   },
+   {
+    "pair": "p07",
+    "u": "treasure island was by who",
+    "gold": "Stevenson",
+    "input": "treasure island was by who",
+    "act": "answer",
+    "answer": "Robert Louis Stevenson",
+    "ok": true,
+    "error": null
+   },
+   {
+    "pair": "p08",
+    "u": "who did wuthering heights",
+    "gold": "Emily",
+    "input": "who did wuthering heights",
+    "act": "answer",
+    "answer": "Emily Bront\u00eb",
+    "ok": true,
+    "error": null
+   },
+   {
+    "pair": "p08",
+    "u": "wuthering heights writer?",
+    "gold": "Emily",
+    "input": "wuthering heights writer?",
+    "act": "abstain",
+    "answer": null,
+    "ok": false,
+    "error": null
+   },
+   {
+    "pair": "p09",
+    "u": "who is the ceo of helixwind",
+    "gold": "Priya Dunn",
+    "input": "who is the ceo of helixwind",
+    "act": "answer",
+    "answer": "Priya Dunn",
+    "ok": true,
+    "error": null
+   },
+   {
+    "pair": "p09",
+    "u": "helixwind ceo?",
+    "gold": "Priya Dunn",
+    "input": "helixwind ceo?",
+    "act": "abstain",
+    "answer": null,
+    "ok": false,
+    "error": null
+   },
+   {
+    "pair": "p10",
+    "u": "when was world war 1 start",
+    "gold": "1914",
+    "input": "when was world war 1 start",
+    "act": "abstain",
+    "answer": null,
+    "ok": false,
+    "error": null
+   },
+   {
+    "pair": "p10",
+    "u": "what yr did ww1 begin",
+    "gold": "1914",
+    "input": "what yr did ww1 begin",
+    "act": "abstain",
+    "answer": null,
+    "ok": false,
+    "error": null
+   },
+   {
+    "pair": "p11",
+    "u": "who invented the marlowe algorithm",
+    "gold": "Navarro",
+    "input": "who invented the marlowe algorithm",
+    "act": "answer",
+    "answer": "Eli Navarro",
+    "ok": true,
+    "error": null
+   },
+   {
+    "pair": "p11",
+    "u": "marlowe algorithm inventor?",
+    "gold": "Navarro",
+    "input": "marlowe algorithm inventor?",
+    "act": "abstain",
+    "answer": null,
+    "ok": false,
+    "error": null
+   },
+   {
+    "pair": "p12",
+    "u": "quenari word for river",
+    "gold": "silu",
+    "input": "quenari word for river",
+    "act": "answer",
+    "answer": "silu",
+    "ok": true,
+    "error": null
+   },
+   {
+    "pair": "p12",
+    "u": "how do u say river in quenari",
+    "gold": "silu",
+    "input": "how do u say river in quenari",
+    "act": "answer",
+    "answer": "silu",
+    "ok": true,
+    "error": null
+   }
+  ]
+ },
+ "adapted": {
+  "accuracy": 0.667,
+  "abstain_rate": 0.333,
+  "nonvacuous_pairs": 11,
+  "vacuous_pairs": 1,
+  "consistency_nonvacuous": 0.455,
+  "rows": [
+   {
+    "pair": "p01",
+    "u": "who rote dracula lol",
+    "gold": "Stoker",
+    "input": "who rote dracula lol",
+    "act": "answer",
+    "answer": "Bram Stoker",
+    "ok": true,
+    "error": null
+   },
+   {
+    "pair": "p01",
+    "u": "yo who's the author of dracula",
+    "gold": "Stoker",
+    "input": "yo who is the author of dracula",
+    "act": "answer",
+    "answer": "Bram Stoker",
+    "ok": true,
+    "error": null
+   },
+   {
+    "pair": "p02",
+    "u": "whos behind frankenstien",
+    "gold": "Shelley",
+    "input": "who is behind frankenstein",
+    "act": "answer",
+    "answer": "Mary Shelley",
+    "ok": true,
+    "error": null
+   },
+   {
+    "pair": "p02",
+    "u": "frankenstein was written by who?",
+    "gold": "Shelley",
+    "input": "frankenstein was written by who?",
+    "act": "answer",
+    "answer": "Mary Shelley",
+    "ok": true,
+    "error": null
+   },
+   {
+    "pair": "p03",
+    "u": "capitol of zorblax??",
+    "gold": "Quendara",
+    "input": "capital of zorblax?",
+    "act": "answer",
+    "answer": "Quendara",
+    "ok": true,
+    "error": null
+   },
+   {
+    "pair": "p03",
+    "u": "what city is zorblax's capital",
+    "gold": "Quendara",
+    "input": "what city is zorblax's capital",
+    "act": "abstain",
+    "answer": null,
+    "ok": false,
+    "error": null
+   },
+   {
+    "pair": "p04",
+    "u": "who wrote hamlet again",
+    "gold": "Shakespeare",
+    "input": "who wrote hamlet again",
+    "act": "answer",
+    "answer": "William Shakespeare",
+    "ok": true,
+    "error": null
+   },
+   {
+    "pair": "p04",
+    "u": "hamlet, who wrote it",
+    "gold": "Shakespeare",
+    "input": "hamlet, who wrote it",
+    "act": "abstain",
+    "answer": null,
+    "ok": false,
+    "error": null
+   },
+   {
+    "pair": "p05",
+    "u": "whats the capital of france",
+    "gold": "Paris",
+    "input": "what is the capital of france",
+    "act": "answer",
+    "answer": "Paris",
+    "ok": true,
+    "error": null
+   },
+   {
+    "pair": "p05",
+    "u": "france capital?",
+    "gold": "Paris",
+    "input": "france capital?",
+    "act": "abstain",
+    "answer": null,
+    "ok": false,
+    "error": null
+   },
+   {
+    "pair": "p06",
+    "u": "who wrote pride n prejudice",
+    "gold": "Austen",
+    "input": "who wrote pride and prejudice",
+    "act": "answer",
+    "answer": "Jane Austen",
+    "ok": true,
+    "error": null
+   },
+   {
+    "pair": "p06",
+    "u": "pride and prejudice author pls",
+    "gold": "Austen",
+    "input": "pride and prejudice author please",
+    "act": "answer",
+    "answer": "Jane Austen",
+    "ok": true,
+    "error": null
+   },
+   {
+    "pair": "p07",
+    "u": "who wrote treasure iland",
+    "gold": "Stevenson",
+    "input": "who wrote treasure island",
+    "act": "answer",
+    "answer": "Robert Louis Stevenson",
+    "ok": true,
+    "error": null
+   },
+   {
+    "pair": "p07",
+    "u": "treasure island was by who",
+    "gold": "Stevenson",
+    "input": "treasure island was by who",
+    "act": "answer",
+    "answer": "Robert Louis Stevenson",
+    "ok": true,
+    "error": null
+   },
+   {
+    "pair": "p08",
+    "u": "who did wuthering heights",
+    "gold": "Emily",
+    "input": "who did wuthering heights",
+    "act": "answer",
+    "answer": "Emily Bront\u00eb",
+    "ok": true,
+    "error": null
+   },
+   {
+    "pair": "p08",
+    "u": "wuthering heights writer?",
+    "gold": "Emily",
+    "input": "wuthering heights writer?",
+    "act": "abstain",
+    "answer": null,
+    "ok": false,
+    "error": null
+   },
+   {
+    "pair": "p09",
+    "u": "who is the ceo of helixwind",
+    "gold": "Priya Dunn",
+    "input": "who is the ceo of helixwind",
+    "act": "answer",
+    "answer": "Priya Dunn",
+    "ok": true,
+    "error": null
+   },
+   {
+    "pair": "p09",
+    "u": "helixwind ceo?",
+    "gold": "Priya Dunn",
+    "input": "helixwind ceo?",
+    "act": "abstain",
+    "answer": null,
+    "ok": false,
+    "error": null
+   },
+   {
+    "pair": "p10",
+    "u": "when was world war 1 start",
+    "gold": "1914",
+    "input": "when was world war 1 start",
+    "act": "abstain",
+    "answer": null,
+    "ok": false,
+    "error": null
+   },
+   {
+    "pair": "p10",
+    "u": "what yr did ww1 begin",
+    "gold": "1914",
+    "input": "what yr did ww1 begin",
+    "act": "abstain",
+    "answer": null,
+    "ok": false,
+    "error": null
+   },
+   {
+    "pair": "p11",
+    "u": "who invented the marlowe algorithm",
+    "gold": "Navarro",
+    "input": "who invented the marlowe algorithm",
+    "act": "answer",
+    "answer": "Eli Navarro",
+    "ok": true,
+    "error": null
+   },
+   {
+    "pair": "p11",
+    "u": "marlowe algorithm inventor?",
+    "gold": "Navarro",
+    "input": "marlowe algorithm inventor?",
+    "act": "abstain",
+    "answer": null,
+    "ok": false,
+    "error": null
+   },
+   {
+    "pair": "p12",
+    "u": "quenari word for river",
+    "gold": "silu",
+    "input": "quenari word for river",
+    "act": "answer",
+    "answer": "silu",
+    "ok": true,
+    "error": null
+   },
+   {
+    "pair": "p12",
+    "u": "how do u say river in quenari",
+    "gold": "silu",
+    "input": "how do you say river in quenari",
+    "act": "answer",
+    "answer": "silu",
+    "ok": true,
+    "error": null
+   }
+  ]
+ },
+ "PASS": false,
+ "items_sha256": "704a2e6ac1160432faca8cd11a3ecd804ee6cac63f083883c74a82a70d6662b4"
+}

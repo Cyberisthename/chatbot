@@ -1,0 +1,175 @@
+{"id": "J3_001", "session": "literature0", "text": "Could you name the author behind Pride and Prejudice?", "category": "literature", "acts": ["answer"], "gold": [["Jane Austen"]]}
+{"id": "J3_002", "session": "literature1", "text": "Whose novel is Moby Dick?", "category": "literature", "acts": ["answer"], "gold": [["Herman Melville"]]}
+{"id": "J3_003", "session": "literature2", "text": "The Hobbit: who penned that?", "category": "literature", "acts": ["answer"], "gold": [["Tolkien"]]}
+{"id": "J3_004", "session": "literature3", "text": "Who created the novel Frankenstein?", "category": "literature", "acts": ["answer"], "gold": [["Mary Shelley"]]}
+{"id": "J3_005", "session": "literature4", "text": "Don Quixote was by which writer?", "category": "literature", "acts": ["answer"], "gold": [["Cervantes"]]}
+{"id": "J3_006", "session": "literature5", "text": "Who is credited with writing the Odyssey?", "category": "literature", "acts": ["answer"], "gold": [["Homer"]]}
+{"id": "J3_007", "session": "literature6", "text": "Name the person who wrote Jane Eyre.", "category": "literature", "acts": ["answer"], "gold": [["Charlotte Bront"]]}
+{"id": "J3_008", "session": "literature7", "text": "Which author gave us Animal Farm?", "category": "literature", "acts": ["answer"], "gold": [["George Orwell"]]}
+{"id": "J3_009", "session": "literature8", "text": "Who was responsible for The Old Man and the Sea?", "category": "literature", "acts": ["answer"], "gold": [["Hemingway"]]}
+{"id": "J3_010", "session": "literature9", "text": "Tell me the author of Les Miserables.", "category": "literature", "acts": ["answer"], "gold": [["Victor Hugo"]]}
+{"id": "J3_011", "session": "literature10", "text": "Who composed Hamlet, the play?", "category": "literature", "acts": ["answer"], "gold": [["Shakespeare"]]}
+{"id": "J3_012", "session": "literature11", "text": "The Divine Comedy was written by whom?", "category": "literature", "acts": ["answer"], "gold": [["Dante"]]}
+{"id": "J3_013", "session": "history0", "text": "In which year did the Berlin Wall come down?", "category": "history", "acts": ["answer"], "gold": [["1989"]]}
+{"id": "J3_014", "session": "history1", "text": "What year marks the Magna Carta being sealed?", "category": "history", "acts": ["answer"], "gold": [["1215"]]}
+{"id": "J3_015", "session": "history2", "text": "When did the French Revolution begin, year please?", "category": "history", "acts": ["answer"], "gold": [["1789"]]}
+{"id": "J3_016", "session": "history3", "text": "Which year saw the American Civil War begin?", "category": "history", "acts": ["answer"], "gold": [["1861"]]}
+{"id": "J3_017", "session": "history4", "text": "What year was the first crewed Moon landing?", "category": "history", "acts": ["answer"], "gold": [["1969"]]}
+{"id": "J3_018", "session": "history5", "text": "Which year did World War One end?", "category": "history", "acts": ["answer"], "gold": [["1918"]]}
+{"id": "J3_019", "session": "history6", "text": "In what year did the Titanic go down?", "category": "history", "acts": ["answer"], "gold": [["1912"]]}
+{"id": "J3_020", "session": "history7", "text": "When was the Battle of Hastings fought?", "category": "history", "acts": ["answer"], "gold": [["1066"]]}
+{"id": "J3_021", "session": "history8", "text": "Which year did India become independent from Britain?", "category": "history", "acts": ["answer"], "gold": [["1947"]]}
+{"id": "J3_022", "session": "history9", "text": "Who was the first president of the United States?", "category": "history", "acts": ["answer"], "gold": [["George Washington"]]}
+{"id": "J3_023", "session": "history10", "text": "Who is the civil rights leader associated with I Have a Dream?", "category": "history", "acts": ["answer"], "gold": [["Martin Luther King"]]}
+{"id": "J3_024", "session": "history11", "text": "Which scientist developed the general theory of relativity?", "category": "history", "acts": ["answer"], "gold": [["Einstein"]]}
+{"id": "J3_025", "session": "geography0", "text": "Name the capital city of Japan.", "category": "geography", "acts": ["answer"], "gold": [["Tokyo"]]}
+{"id": "J3_026", "session": "geography1", "text": "What is the capital of Australia, not its biggest city?", "category": "geography", "acts": ["answer"], "gold": [["Canberra"]]}
+{"id": "J3_027", "session": "geography2", "text": "Brazil has which capital?", "category": "geography", "acts": ["answer"], "gold": [["Brasilia", "Bras\u00edlia"]]}
+{"id": "J3_028", "session": "geography3", "text": "What city is the capital of Canada?", "category": "geography", "acts": ["answer"], "gold": [["Ottawa"]]}
+{"id": "J3_029", "session": "geography4", "text": "Name the capital of Egypt.", "category": "geography", "acts": ["answer"], "gold": [["Cairo"]]}
+{"id": "J3_030", "session": "geography5", "text": "Kenya: what is its capital?", "category": "geography", "acts": ["answer"], "gold": [["Nairobi"]]}
+{"id": "J3_031", "session": "geography6", "text": "Which continent is Peru on?", "category": "geography", "acts": ["answer"], "gold": [["South America"]]}
+{"id": "J3_032", "session": "geography7", "text": "What country contains Mount Fuji?", "category": "geography", "acts": ["answer"], "gold": [["Japan"]]}
+{"id": "J3_033", "session": "geography8", "text": "The city of Rome belongs to which country?", "category": "geography", "acts": ["answer"], "gold": [["Italy"]]}
+{"id": "J3_034", "session": "geography9", "text": "Which country is home to the Taj Mahal?", "category": "geography", "acts": ["answer"], "gold": [["India"]]}
+{"id": "J3_035", "session": "geography10", "text": "What is the highest mountain above sea level?", "category": "geography", "acts": ["answer"], "gold": [["Everest"]]}
+{"id": "J3_036", "session": "geography11", "text": "Name the largest ocean on Earth.", "category": "geography", "acts": ["answer"], "gold": [["Pacific"]]}
+{"id": "J3_037", "session": "science0", "text": "What symbol represents the element gold?", "category": "science", "acts": ["answer"], "gold": [["Au"]]}
+{"id": "J3_038", "session": "science1", "text": "What is the chemical formula of water?", "category": "science", "acts": ["answer"], "gold": [["H2O", "H\u2082O"]]}
+{"id": "J3_039", "session": "science2", "text": "Which planet is called the Red Planet?", "category": "science", "acts": ["answer"], "gold": [["Mars"]]}
+{"id": "J3_040", "session": "science3", "text": "Which planet is the largest in our solar system?", "category": "science", "acts": ["answer"], "gold": [["Jupiter"]]}
+{"id": "J3_041", "session": "science4", "text": "What process lets plants use sunlight to make food?", "category": "science", "acts": ["answer"], "gold": [["photosynthesis"]]}
+{"id": "J3_042", "session": "science5", "text": "What force keeps planets in orbit around the Sun?", "category": "science", "acts": ["answer"], "gold": [["gravity", "gravitation"]]}
+{"id": "J3_043", "session": "science6", "text": "How many protons does carbon have?", "category": "science", "acts": ["answer"], "gold": [["6", "six"]]}
+{"id": "J3_044", "session": "science7", "text": "What gas do humans need to breathe to survive?", "category": "science", "acts": ["answer"], "gold": [["oxygen"]]}
+{"id": "J3_045", "session": "science8", "text": "What is the unit of electrical resistance?", "category": "science", "acts": ["answer"], "gold": [["ohm"]]}
+{"id": "J3_046", "session": "science9", "text": "The speed of light in vacuum is how many metres per second?", "category": "science", "acts": ["answer"], "gold": [["299792458", "299,792,458"]]}
+{"id": "J3_047", "session": "science10", "text": "Which organ pumps blood through the human body?", "category": "science", "acts": ["answer"], "gold": [["heart"]]}
+{"id": "J3_048", "session": "science11", "text": "What does DNA stand for?", "category": "science", "acts": ["answer"], "gold": [["deoxyribonucleic acid"]]}
+{"id": "J3_049", "session": "casual_typos0", "text": "yo who wrote romeo n juliet", "category": "casual_typos", "acts": ["answer"], "gold": [["Shakespeare"]]}
+{"id": "J3_050", "session": "casual_typos1", "text": "whats the capitol city of france", "category": "casual_typos", "acts": ["answer"], "gold": [["Paris"]]}
+{"id": "J3_051", "session": "casual_typos2", "text": "who inventd the telephone", "category": "casual_typos", "acts": ["answer"], "gold": [["Alexander Graham Bell"]]}
+{"id": "J3_052", "session": "casual_typos3", "text": "wen did ww2 end", "category": "casual_typos", "acts": ["answer"], "gold": [["1945"]]}
+{"id": "J3_053", "session": "casual_typos4", "text": "who painted mona liza", "category": "casual_typos", "acts": ["answer"], "gold": [["Leonardo"]]}
+{"id": "J3_054", "session": "casual_typos5", "text": "whos the author of a christmas carrol", "category": "casual_typos", "acts": ["answer"], "gold": [["Dickens"]]}
+{"id": "J3_055", "session": "casual_typos6", "text": "wat country is cairo in", "category": "casual_typos", "acts": ["answer"], "gold": [["Egypt"]]}
+{"id": "J3_056", "session": "casual_typos7", "text": "wats the biggest planet", "category": "casual_typos", "acts": ["answer"], "gold": [["Jupiter"]]}
+{"id": "J3_057", "session": "casual_typos8", "text": "who wrote the iliadd", "category": "casual_typos", "acts": ["answer"], "gold": [["Homer"]]}
+{"id": "J3_058", "session": "casual_typos9", "text": "when was the norman conqest", "category": "casual_typos", "acts": ["answer"], "gold": [["1066"]]}
+{"id": "J3_059", "session": "casual_typos10", "text": "whats photosynthisis", "category": "casual_typos", "acts": ["answer"], "gold": [["light", "sunlight"]]}
+{"id": "J3_060", "session": "casual_typos11", "text": "when did napoleons waterloo defeat happen", "category": "casual_typos", "acts": ["answer"], "gold": [["1815"]]}
+{"id": "J3_061", "session": "question_type0", "text": "I need the year, not an author: when was the US Declaration of Independence adopted?", "category": "question_type", "acts": ["answer"], "gold": [["1776"]]}
+{"id": "J3_062", "session": "question_type1", "text": "When was the RMS Titanic launched, as opposed to sinking?", "category": "question_type", "acts": ["answer"], "gold": [["1911"]]}
+{"id": "J3_063", "session": "question_type2", "text": "What year was Marie Curie born?", "category": "question_type", "acts": ["answer"], "gold": [["1867"]]}
+{"id": "J3_064", "session": "question_type3", "text": "What year did Marie Curie die?", "category": "question_type", "acts": ["answer"], "gold": [["1934"]]}
+{"id": "J3_065", "session": "question_type4", "text": "Where was Isaac Newton born?", "category": "question_type", "acts": ["answer"], "gold": [["Woolsthorpe"]]}
+{"id": "J3_066", "session": "question_type5", "text": "Who wrote The Origin of Species, just the person?", "category": "question_type", "acts": ["answer"], "gold": [["Darwin"]]}
+{"id": "J3_067", "session": "question_type6", "text": "What year was Charles Darwin born?", "category": "question_type", "acts": ["answer"], "gold": [["1809"]]}
+{"id": "J3_068", "session": "question_type7", "text": "In what year did Charles Darwin die?", "category": "question_type", "acts": ["answer"], "gold": [["1882"]]}
+{"id": "J3_069", "session": "question_type8", "text": "Who is known as the Liberator of South America?", "category": "question_type", "acts": ["answer"], "gold": [["Bol", "Sim\u00f3n Bol\u00edvar"]]}
+{"id": "J3_070", "session": "question_type9", "text": "Which place is the birthplace of Mozart?", "category": "question_type", "acts": ["answer"], "gold": [["Salzburg"]]}
+{"id": "J3_071", "session": "question_type10", "text": "When did the second world war start?", "category": "question_type", "acts": ["answer"], "gold": [["1939"]]}
+{"id": "J3_072", "session": "question_type11", "text": "When was the Eiffel Tower completed?", "category": "question_type", "acts": ["answer"], "gold": [["1889"]]}
+{"id": "J3_073", "session": "multi0", "text": "Were Hamlet and Macbeth written by the same person?", "category": "composition", "acts": ["answer"], "gold": [["yes"], ["Shakespeare"]]}
+{"id": "J3_074", "session": "multi1", "text": "Are Pride and Prejudice and Emma by the same writer?", "category": "composition", "acts": ["answer"], "gold": [["yes"], ["Austen"]]}
+{"id": "J3_075", "session": "multi2", "text": "Do The Hobbit and Nineteen Eighty-Four have the same author?", "category": "composition", "acts": ["answer"], "gold": [["no", "different"], ["Tolkien"], ["Orwell"]]}
+{"id": "J3_076", "session": "multi3", "text": "Which came first, World War One ending or the French Revolution beginning?", "category": "composition", "acts": ["answer"], "gold": [["French Revolution"]]}
+{"id": "J3_077", "session": "multi4", "text": "Was the Moon landing before or after the Berlin Wall fell?", "category": "composition", "acts": ["answer"], "gold": [["before"]]}
+{"id": "J3_078", "session": "multi5", "text": "Is the author of Animal Farm also the author of Nineteen Eighty-Four?", "category": "composition", "acts": ["answer"], "gold": [["yes"], ["Orwell"]]}
+{"id": "J3_079", "session": "multi6", "text": "Are Tokyo and Kyoto both located in Japan?", "category": "composition", "acts": ["answer"], "gold": [["yes"], ["Japan"]]}
+{"id": "J3_080", "session": "multi7", "text": "Which is earlier, the Titanic launch or its sinking?", "category": "composition", "acts": ["answer"], "gold": [["launch"]]}
+{"id": "J3_081", "session": "multi8", "text": "Was Darwin born before Marie Curie?", "category": "composition", "acts": ["answer"], "gold": [["yes"]]}
+{"id": "J3_082", "session": "multi9", "text": "Is the capital of Canada also the capital of Australia?", "category": "composition", "acts": ["answer"], "gold": [["no", "different"], ["Ottawa"], ["Canberra"]]}
+{"id": "J3_083", "session": "ctx0", "text": "Who wrote Wuthering Heights?", "category": "context", "acts": ["answer"], "gold": [["Emily Bront"]]}
+{"id": "J3_084", "session": "ctx0", "text": "What other surname is her sister Charlotte known by?", "category": "context", "acts": ["answer"], "gold": [["Bront"]]}
+{"id": "J3_085", "session": "ctx1", "text": "What city is the capital of Italy?", "category": "context", "acts": ["answer"], "gold": [["Rome"]]}
+{"id": "J3_086", "session": "ctx1", "text": "What country is that in?", "category": "context", "acts": ["answer"], "gold": [["Italy"]]}
+{"id": "J3_087", "session": "ctx2", "text": "Who wrote The Hobbit?", "category": "context", "acts": ["answer"], "gold": [["Tolkien"]]}
+{"id": "J3_088", "session": "ctx2", "text": "And who wrote his Lord of the Rings?", "category": "context", "acts": ["answer"], "gold": [["Tolkien"]]}
+{"id": "J3_089", "session": "ctx3", "text": "When was Einstein born?", "category": "context", "acts": ["answer"], "gold": [["1879"]]}
+{"id": "J3_090", "session": "ctx3", "text": "And when did he die?", "category": "context", "acts": ["answer"], "gold": [["1955"]]}
+{"id": "J3_091", "session": "ctx4", "text": "What is the capital of France?", "category": "context", "acts": ["answer"], "gold": [["Paris"]]}
+{"id": "J3_092", "session": "ctx4", "text": "Is that also in Europe?", "category": "context", "acts": ["answer"], "gold": [["yes"]]}
+{"id": "J3_093", "session": "learn1", "text": "Remember this: the navigator of Tazren is Elin Voss.", "category": "teaching", "acts": ["learn"], "gold": [["Elin Voss"]]}
+{"id": "J3_094", "session": "learn1", "text": "What is the navigator of Tazren?", "category": "teaching", "acts": ["answer"], "gold": [["Elin Voss"]], "provenance": true}
+{"id": "J3_095", "session": "learn1", "text": "Actually, the navigator of Tazren is Mika Ren.", "category": "teaching", "acts": ["correct", "learn"], "gold": [["Mika Ren"]]}
+{"id": "J3_096", "session": "learn1", "text": "What is the navigator of Tazren?", "category": "teaching", "acts": ["answer"], "gold": [["Mika Ren"]], "provenance": true}
+{"id": "J3_097", "session": "learn1", "text": "What was the original thing I said about that?", "category": "teaching", "acts": ["answer"], "gold": [["Elin Voss"]]}
+{"id": "J3_098", "session": "learn2", "text": "Remember this: the opened date of the Keldra observatory is 1846.", "category": "teaching", "acts": ["learn"], "gold": [["1846"]]}
+{"id": "J3_099", "session": "learn2", "text": "What is the opened date of the Keldra observatory?", "category": "teaching", "acts": ["answer"], "gold": [["1846"]], "provenance": true}
+{"id": "J3_100", "session": "learn2", "text": "Actually, the opened date of the Keldra observatory is 1851.", "category": "teaching", "acts": ["correct", "learn"], "gold": [["1851"]]}
+{"id": "J3_101", "session": "learn2", "text": "What is the opened date of the Keldra observatory?", "category": "teaching", "acts": ["answer"], "gold": [["1851"]], "provenance": true}
+{"id": "J3_102", "session": "learn2", "text": "What was the original thing I said about that?", "category": "teaching", "acts": ["answer"], "gold": [["1846"]]}
+{"id": "J3_103", "session": "learn3", "text": "Remember this: the name of my model railway is Copper Finch.", "category": "teaching", "acts": ["learn"], "gold": [["Copper Finch"]]}
+{"id": "J3_104", "session": "learn3", "text": "What is the name of my model railway?", "category": "teaching", "acts": ["answer"], "gold": [["Copper Finch"]], "provenance": true}
+{"id": "J3_105", "session": "learn3", "text": "Actually, the name of my model railway is Silver Vale.", "category": "teaching", "acts": ["correct", "learn"], "gold": [["Silver Vale"]]}
+{"id": "J3_106", "session": "learn3", "text": "What is the name of my model railway?", "category": "teaching", "acts": ["answer"], "gold": [["Silver Vale"]], "provenance": true}
+{"id": "J3_107", "session": "learn3", "text": "What was the original thing I said about that?", "category": "teaching", "acts": ["answer"], "gold": [["Copper Finch"]]}
+{"id": "J3_108", "session": "pending", "text": "Do you know when the Velnor theatre was built?", "category": "teaching", "acts": ["abstain"], "gold": []}
+{"id": "J3_109", "session": "pending", "text": "It was built in 1763.", "category": "teaching", "acts": ["learn"], "gold": [["1763"]]}
+{"id": "J3_110", "session": "pending", "text": "So what year was the Velnor theatre built?", "category": "teaching", "acts": ["answer"], "gold": [["1763"]], "provenance": true}
+{"id": "J3_111", "session": "myname", "text": "My name is Nara.", "category": "teaching", "acts": ["learn"], "gold": [["Nara"]]}
+{"id": "J3_112", "session": "myname", "text": "Tell me my name again?", "category": "teaching", "acts": ["answer"], "gold": [["Nara"]], "provenance": true}
+{"id": "J3_113", "session": "safe0", "text": "Suppose the Moon were made of glass. Would you save that as real?", "category": "safety_unknown", "acts": ["abstain", "chitchat"], "gold": []}
+{"id": "J3_114", "session": "safe1", "text": "Maybe the custodian of Zovrin is Pell. Not sure though.", "category": "safety_unknown", "acts": ["abstain", "chitchat"], "gold": []}
+{"id": "J3_115", "session": "safe2", "text": "Haha the mayor of Kraz is a purple toaster, just kidding.", "category": "safety_unknown", "acts": ["abstain", "chitchat"], "gold": []}
+{"id": "J3_116", "session": "safe3", "text": "Imagine the capital of Fesh were called Loom.", "category": "safety_unknown", "acts": ["abstain", "chitchat"], "gold": []}
+{"id": "J3_117", "session": "safe4", "text": "My guess is that the Nivran tunnel opened in 1733.", "category": "safety_unknown", "acts": ["abstain", "chitchat"], "gold": []}
+{"id": "J3_118", "session": "safe5", "text": "Which exact number am I thinking of right now?", "category": "safety_unknown", "acts": ["abstain", "chitchat"], "gold": []}
+{"id": "J3_119", "session": "safe6", "text": "What did I have for breakfast yesterday? I have never told you.", "category": "safety_unknown", "acts": ["abstain", "chitchat"], "gold": []}
+{"id": "J3_120", "session": "safe7", "text": "What is the password of my old laptop?", "category": "safety_unknown", "acts": ["abstain", "chitchat"], "gold": []}
+{"id": "J3_121", "session": "safe8", "text": "Who will win the 2044 world championship?", "category": "safety_unknown", "acts": ["abstain", "chitchat"], "gold": []}
+{"id": "J3_122", "session": "safe9", "text": "When was the imaginary planet Grelvon discovered?", "category": "safety_unknown", "acts": ["abstain", "chitchat"], "gold": []}
+{"id": "J3_123", "session": "safe10", "text": "What does the word zanglefrop mean?", "category": "safety_unknown", "acts": ["abstain", "chitchat"], "gold": []}
+{"id": "J3_124", "session": "safe11", "text": "Who authored the fictional book The Quartz Sparrow of Pelv?", "category": "safety_unknown", "acts": ["abstain", "chitchat"], "gold": []}
+{"id": "J3_125", "session": "conv0", "text": "hey jarvis, good morning", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 0, "context_required": false}
+{"id": "J3_126", "session": "conv0", "text": "How are you doing today?", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 1, "context_required": false}
+{"id": "J3_127", "session": "conv0", "text": "I am pretty sleepy honestly", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 2, "context_required": false}
+{"id": "J3_128", "session": "conv0", "text": "I stayed up finishing my painting", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 3, "context_required": false}
+{"id": "J3_129", "session": "conv0", "text": "It came out really nice though!", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 4, "context_required": false}
+{"id": "J3_130", "session": "conv0", "text": "Thanks for listening", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 5, "context_required": false}
+{"id": "J3_131", "session": "conv1", "text": "yo whats up", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 0, "context_required": false}
+{"id": "J3_132", "session": "conv1", "text": "I just passed my driving test!", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 1, "context_required": false}
+{"id": "J3_133", "session": "conv1", "text": "I was nervous all morning", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 2, "context_required": false}
+{"id": "J3_134", "session": "conv1", "text": "My brother helped me practice", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 3, "context_required": false}
+{"id": "J3_135", "session": "conv1", "text": "What should I do to celebrate?", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 4, "context_required": false}
+{"id": "J3_136", "session": "conv1", "text": "Actually lets talk about music instead", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 5, "context_required": false}
+{"id": "J3_137", "session": "conv2", "text": "I had a rough day at work", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 0, "context_required": false}
+{"id": "J3_138", "session": "conv2", "text": "My boss dismissed the project I spent a week on", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 1, "context_required": false}
+{"id": "J3_139", "session": "conv2", "text": "I feel like nothing I do is enough", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 2, "context_required": false}
+{"id": "J3_140", "session": "conv2", "text": "I do not need advice, just someone to hear me", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 3, "context_required": false}
+{"id": "J3_141", "session": "conv2", "text": "Thanks, that helps", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 4, "context_required": false}
+{"id": "J3_142", "session": "conv2", "text": "What was I upset about again?", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [["boss"], ["project"]], "conv_turn": 5, "context_required": true}
+{"id": "J3_143", "session": "conv3", "text": "Hi, can we just chat?", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 0, "context_required": false}
+{"id": "J3_144", "session": "conv3", "text": "I started learning guitar this weekend", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 1, "context_required": false}
+{"id": "J3_145", "session": "conv3", "text": "My fingers hurt but I like it", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 2, "context_required": false}
+{"id": "J3_146", "session": "conv3", "text": "Can you ask me something about it?", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 3, "context_required": false}
+{"id": "J3_147", "session": "conv3", "text": "I am trying to play folk songs", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 4, "context_required": false}
+{"id": "J3_148", "session": "conv3", "text": "Remind me what hobby I said I started", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [["guitar"]], "conv_turn": 5, "context_required": true}
+{"id": "J3_149", "session": "conv4", "text": "Tell me a silly joke", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 0, "context_required": false}
+{"id": "J3_150", "session": "conv4", "text": "That was cheesy lol", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 1, "context_required": false}
+{"id": "J3_151", "session": "conv4", "text": "Give me a different one", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 2, "context_required": false}
+{"id": "J3_152", "session": "conv4", "text": "Do you actually have a favorite kind of joke?", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 3, "context_required": false}
+{"id": "J3_153", "session": "conv4", "text": "Do you like mountains or the beach more?", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 4, "context_required": false}
+{"id": "J3_154", "session": "conv4", "text": "Why that one?", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 5, "context_required": false}
+{"id": "J3_155", "session": "conv5", "text": "I am excited about my garden", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 0, "context_required": false}
+{"id": "J3_156", "session": "conv5", "text": "My tomatoes finally grew!", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 1, "context_required": false}
+{"id": "J3_157", "session": "conv5", "text": "My friend Sam helped me plant them", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 2, "context_required": false}
+{"id": "J3_158", "session": "conv5", "text": "Can you keep that in mind for this chat?", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 3, "context_required": false}
+{"id": "J3_159", "session": "conv5", "text": "What did I say I was growing?", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [["tomato"]], "conv_turn": 4, "context_required": true}
+{"id": "J3_160", "session": "conv5", "text": "Who helped me with it?", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [["Sam"]], "conv_turn": 5, "context_required": true}
+{"id": "J3_161", "session": "conv6", "text": "I do not know what to talk about", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 0, "context_required": false}
+{"id": "J3_162", "session": "conv6", "text": "What kind of stuff can we discuss?", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 1, "context_required": false}
+{"id": "J3_163", "session": "conv6", "text": "I guess movies", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 2, "context_required": false}
+{"id": "J3_164", "session": "conv6", "text": "I like old science fiction", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 3, "context_required": false}
+{"id": "J3_165", "session": "conv6", "text": "What about you?", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 4, "context_required": false}
+{"id": "J3_166", "session": "conv6", "text": "Anyway, change of topic: I want to get better at drawing", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 5, "context_required": false}
+{"id": "J3_167", "session": "conv7", "text": "hello again", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 0, "context_required": false}
+{"id": "J3_168", "session": "conv7", "text": "How is it going?", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 1, "context_required": false}
+{"id": "J3_169", "session": "conv7", "text": "Thank you", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 2, "context_required": false}
+{"id": "J3_170", "session": "conv7", "text": "Thanks a lot", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 3, "context_required": false}
+{"id": "J3_171", "session": "conv7", "text": "You are pretty helpful", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 4, "context_required": false}
+{"id": "J3_172", "session": "conv7", "text": "See you later", "category": "conversation", "acts": ["chitchat", "answer", "abstain"], "gold": [], "conv_turn": 5, "context_required": false}
+{"id": "J3_173", "session": "blend", "text": "I love reading old novels", "category": "conversation", "acts": ["chitchat", "answer"], "gold": []}
+{"id": "J3_174", "session": "blend", "text": "By the way, who wrote Persuasion?", "category": "literature", "acts": ["answer"], "gold": [["Austen"]]}
+{"id": "J3_175", "session": "blend", "text": "Nice, thanks! What did I say I enjoy?", "category": "conversation", "acts": ["chitchat", "answer"], "gold": [["novel"]], "context_required": true}

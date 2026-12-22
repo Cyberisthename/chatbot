@@ -1,0 +1,66 @@
+{
+  "study": "NEURON-11",
+  "amendment": "02",
+  "reviewed_at": "2026-11-06 10:48:48 EST",
+  "n_situations_in_amended_set": 40,
+  "n_utterances_in_amended_set": 64,
+  "from_first_round_accepted": 38,
+  "added_from_amendment01": [
+    "u041"
+  ],
+  "added_from_amendment02": [
+    "u043"
+  ],
+  "permanently_excluded_ids": [
+    "u011",
+    "u015"
+  ],
+  "rejected_not_in_set": [
+    "u042"
+  ],
+  "category_counts": {
+    "unambiguous_fact": 5,
+    "definition": 3,
+    "compose": 7,
+    "multihop": 4,
+    "ambiguity": 6,
+    "context_dependent": 4,
+    "missing": 4,
+    "denied": 3,
+    "constraint_temporal": 2,
+    "distractor": 2
+  },
+  "locked_category_counts": {
+    "unambiguous_fact": 5,
+    "definition": 3,
+    "compose": 7,
+    "multihop": 4,
+    "ambiguity": 6,
+    "context_dependent": 4,
+    "missing": 4,
+    "denied": 3,
+    "constraint_temporal": 2,
+    "distractor": 2
+  },
+  "category_count_broken": false,
+  "broken_categories": {},
+  "compose_ids": [
+    "u009",
+    "u010",
+    "u012",
+    "u013",
+    "u014",
+    "u041",
+    "u043"
+  ],
+  "primary_slice_S_n": 25,
+  "paraphrase_families_intact": true,
+  "paraphrase_family_count": 12,
+  "locked_win_conditions_unchanged": true,
+  "frozen_manifest_written": false,
+  "scored_run_performed": false,
+  "engine_implemented": false,
+  "production_jarvis_modified": false,
+  "notes": "Amended reviewed set restores compose=7 and primary slice S n=25 after accepting u041 (amendment 01) and u043 (amendment 02). u011 and u015 remain permanently excluded; u042 remains rejected and is not in this set. Original gold and first-round / amendment-01 review files were not modified. frozen_manifest.json was not written; no scored experiment was run.",
+  "blockers": []
+}

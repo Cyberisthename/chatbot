@@ -1,0 +1,84 @@
+{
+ "agg": {
+  "1_zstd_grep": {
+   "bytes": 20890.6,
+   "n_facts": 1790.8,
+   "bytes_per_correct_fact": 11.66608286831951,
+   "acc_exact": 1.0,
+   "acc_retention": 1.0,
+   "acc_relation": 1.0,
+   "acc_2hop": 1.0,
+   "acc_ambiguous": 1.0,
+   "false_memory": 0.0,
+   "bytes_per_correct_fact_sd": 0.06887506911203659,
+   "false_memory_sd": 0.0,
+   "acc_exact_sd": 0.0
+  },
+  "2_tfidf_svd_rag": {
+   "bytes": 1433215.0,
+   "n_facts": 1790.8,
+   "bytes_per_correct_fact": 800.3907048343387,
+   "acc_exact": 1.0,
+   "acc_retention": 0.9993333333333332,
+   "acc_relation": 1.0,
+   "acc_2hop": 1.0,
+   "acc_ambiguous": 0.9339999999999999,
+   "false_memory": 0.011066666666666666,
+   "bytes_per_correct_fact_sd": 8.153273581710717,
+   "false_memory_sd": 0.00463033476111609,
+   "acc_exact_sd": 0.0
+  },
+  "3_jarvis_pack_router": {
+   "bytes": 52318.8,
+   "n_facts": 1790.8,
+   "bytes_per_correct_fact": 29.21681104237365,
+   "acc_exact": 1.0,
+   "acc_retention": 1.0,
+   "acc_relation": 1.0,
+   "acc_2hop": 1.0,
+   "acc_ambiguous": 1.0,
+   "false_memory": 0.0,
+   "bytes_per_correct_fact_sd": 0.17743294218118538,
+   "false_memory_sd": 0.0,
+   "acc_exact_sd": 0.0
+  },
+  "4_hdc_10k": {
+   "bytes": 2501896.0,
+   "n_facts": 1790.8,
+   "bytes_per_correct_fact": 1397.1850100909762,
+   "acc_exact": 1.0,
+   "acc_retention": 1.0,
+   "acc_relation": 0.9339999999999999,
+   "acc_2hop": 0.9353333333333333,
+   "acc_ambiguous": 1.0,
+   "false_memory": 0.0,
+   "bytes_per_correct_fact_sd": 11.933658595916881,
+   "false_memory_sd": 0.0,
+   "acc_exact_sd": 0.0
+  },
+  "5_neuron_hybrid": {
+   "bytes": 22376.4,
+   "n_facts": 1790.8,
+   "bytes_per_correct_fact": 12.495787998883491,
+   "acc_exact": 1.0,
+   "acc_retention": 1.0,
+   "acc_relation": 1.0,
+   "acc_2hop": 1.0,
+   "acc_ambiguous": 1.0,
+   "false_memory": 0.0,
+   "recon_errors": 0.0,
+   "bytes_A": 17582.8,
+   "bytes_B": 648.8,
+   "bytes_C": 4144.8,
+   "bytes_per_correct_fact_sd": 0.07774936492360117,
+   "false_memory_sd": 0.0,
+   "acc_exact_sd": 0.0
+  }
+ },
+ "verdict": {
+  "H1_seed_wins": 5,
+  "H1_false_memory_ok": true,
+  "H1": "SUPPORTED",
+  "secondary_neuron_beats_grep_seeds": 0
+ }
+}

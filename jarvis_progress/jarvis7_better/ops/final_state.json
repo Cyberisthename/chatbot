@@ -1,0 +1,38 @@
+{
+  "live_build": "1208a9a92d86bfe5",
+  "live_pid": 137889,
+  "deployed": false,
+  "stage_pass": [
+    false,
+    false,
+    false
+  ],
+  "checks": {
+    "j5_regression": {
+      "checks": 21,
+      "passed": true
+    },
+    "j5_context": {
+      "checks": 17,
+      "passed": true
+    },
+    "j4": {
+      "checks": 21,
+      "passed": true
+    },
+    "raw": {
+      "checks": 8,
+      "passed": true,
+      "max_wall_seconds": 2.878910202998668
+    },
+    "voice": {
+      "checks": 22,
+      "passed": true,
+      "max_wall_seconds": 3.2680964899991523,
+      "own_attempts": 11,
+      "own_accepted": 0
+    }
+  },
+  "timestamp_est": "2026-11-09T14:15:47.556056-05:00",
+  "page_url": "https://cursor.com/canvas/store-647d3d39-993c-4bd6-b961-e4186fea32e0/b9995dcd-1f91-46cc-ab8a-1d86935c8781"
+}

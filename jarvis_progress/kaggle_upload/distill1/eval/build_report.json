@@ -1,0 +1,22 @@
+{
+ "voice_items": 80,
+ "voice_by_category": {
+  "grounded_rephrase": 25,
+  "social": 15,
+  "reasoning": 25,
+  "conversation": 15
+ },
+ "staging_items": 38,
+ "staging_turns": 50,
+ "staging_kinds": {
+  "social": 16,
+  "feeling": 5,
+  "fact": 9,
+  "abstain": 5,
+  "math": 7,
+  "teach": 4,
+  "recall": 4
+ },
+ "overlap_with_J8_J9_J10": [],
+ "exact_question_overlap_with_sft_data": []
+}

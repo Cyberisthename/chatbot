@@ -1,0 +1,56 @@
+{
+ "P8_d1024_L8_control": {
+  "params": 117647360,
+  "bf16_L40": {
+   "prefill_s": 0.0303,
+   "s_per_token": 0.0266,
+   "tokens_per_s": 37.6,
+   "tokens_in_0.40s": 13
+  },
+  "bf16_L100": {
+   "prefill_s": 0.0447,
+   "s_per_token": 0.0279,
+   "tokens_per_s": 35.8,
+   "tokens_in_0.40s": 12
+  },
+  "fp32_L40": {
+   "prefill_s": 0.0307,
+   "s_per_token": 0.0098,
+   "tokens_per_s": 102.0,
+   "tokens_in_0.40s": 37
+  },
+  "fp32_L100": {
+   "prefill_s": 0.0423,
+   "s_per_token": 0.0097,
+   "tokens_per_s": 103.3,
+   "tokens_in_0.40s": 36
+  }
+ },
+ "P12_d1024_L12": {
+  "params": 168015872,
+  "bf16_L40": {
+   "prefill_s": 0.0436,
+   "s_per_token": 0.0375,
+   "tokens_per_s": 26.7,
+   "tokens_in_0.40s": 9
+  },
+  "bf16_L100": {
+   "prefill_s": 0.0556,
+   "s_per_token": 0.0385,
+   "tokens_per_s": 26.0,
+   "tokens_in_0.40s": 8
+  },
+  "fp32_L40": {
+   "prefill_s": 0.0492,
+   "s_per_token": 0.0145,
+   "tokens_per_s": 69.2,
+   "tokens_in_0.40s": 24
+  },
+  "fp32_L100": {
+   "prefill_s": 0.0608,
+   "s_per_token": 0.0143,
+   "tokens_per_s": 69.7,
+   "tokens_in_0.40s": 23
+  }
+ }
+}

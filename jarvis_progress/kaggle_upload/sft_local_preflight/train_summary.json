@@ -1,0 +1,96 @@
+{
+  "status": "preflight_passed_no_training",
+  "stage": "human_sft",
+  "training_enabled": false,
+  "start_et": "2026-11-09T11:25:45.487121-05:00",
+  "versions": {
+    "torch": "2.15.0+cpu",
+    "numpy": "2.5.4",
+    "python": "3.13.5"
+  },
+  "recipe": {
+    "hours_total_budget": 3.75,
+    "batch": 2,
+    "accum": 16,
+    "context": 512,
+    "peak_lr": 3e-05,
+    "epochs_max": 2,
+    "weight_decay": 0.01,
+    "loss": "assistant targets + EOS only, token-weighted across accumulated batch",
+    "fresh_optimizer_intentional": true,
+    "warmup_fraction": 0.03,
+    "lr_schedule": "warmup + cosine to 1% floor",
+    "physical_cuda_devices_used": 1
+  },
+  "auto_deploy": false,
+  "source_cpt_summary": "/workspace/jarvis/kaggle_upload/sft_test_inputs/cpt_output/train_summary.json",
+  "source_base_step": 14500,
+  "source_base_sha256": "d402d319ba7a33ee1d23f0fcd4e0293b0a139d8c111b872a97291845628e1cff",
+  "source_best_val_loss": 3.2063471913337707,
+  "sft_manifest_sha256": "b76a0779d152bb00f8413ba7dd3f6dffa93161bdccb72d32b4afdfbe050fb637",
+  "audited_human_targets": 14417,
+  "data": {
+    "train": {
+      "examples": 12977,
+      "input_tokens_real": 2070572,
+      "input_tokens_padded": 6644224,
+      "assistant_loss_tokens": 394437,
+      "grounded_examples": 2971,
+      "by_source": {
+        "taskmaster1_self": 7258,
+        "oasst1": 2748,
+        "dolly15k_grounded": 337,
+        "squad2_grounded": 2634
+      }
+    },
+    "val": {
+      "examples": 697,
+      "input_tokens_real": 117741,
+      "input_tokens_padded": 356864,
+      "assistant_loss_tokens": 21115,
+      "grounded_examples": 206,
+      "by_source": {
+        "taskmaster1_self": 351,
+        "oasst1": 140,
+        "squad2_grounded": 183,
+        "dolly15k_grounded": 23
+      }
+    },
+    "test": {
+      "examples": 743,
+      "input_tokens_real": 120534,
+      "input_tokens_padded": 380416,
+      "assistant_loss_tokens": 25769,
+      "grounded_examples": 153,
+      "by_source": {
+        "taskmaster1_self": 391,
+        "oasst1": 199,
+        "dolly15k_grounded": 21,
+        "squad2_grounded": 132
+      }
+    }
+  },
+  "baseline": {
+    "old_val_ce": 3.206337547302246,
+    "old_val_ppl": 24.688499978574107,
+    "fair_bpb": 1.6605865005597533,
+    "fair_nll_per_token": 3.474724639063802,
+    "fair_tokens": 10163,
+    "fair_utf8_bytes": 30680,
+    "assistant_val_ce": 3.588448077225238,
+    "assistant_val_ppl": 36.17788705049927,
+    "assistant_val_loss_tokens": 693,
+    "assistant_val_examples": 32
+  },
+  "licenses": [
+    "Apache-2.0",
+    "CC-BY-4.0",
+    "CC-BY-SA-3.0",
+    "CC-BY-SA-4.0"
+  ],
+  "persona_status": "none; waiting for genuinely human-authored lines",
+  "grounded_fraction_train": 0.22894351545041228,
+  "abstention_prose": "not manufactured; unanswerable samples excluded",
+  "end_et": "2026-11-09T11:27:05.714645-05:00",
+  "total_wall_seconds": 80.22818868899776
+}

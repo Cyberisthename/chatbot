@@ -1,0 +1,467 @@
+[
+ {
+  "seed": 0,
+  "system": "6_cam",
+  "bytes": 29455,
+  "retr_bytes_per_q": 2838.1306666666665,
+  "facts_per_byte_cost": 0.04644950703241407,
+  "bytes_per_correct_fact": 16.4829322887521,
+  "acc_exact": 1.0,
+  "acc_retention": 1.0,
+  "acc_relation": 1.0,
+  "acc_2hop": 1.0,
+  "acc_ambiguous": 1.0,
+  "false_memory": 0.0,
+  "sandbox_kept": []
+ },
+ {
+  "seed": 0,
+  "system": "6_cam_static",
+  "bytes": 29322,
+  "retr_bytes_per_q": 2838.1306666666665,
+  "facts_per_byte_cost": 0.04664160153909822,
+  "bytes_per_correct_fact": 16.408505875769446,
+  "acc_exact": 1.0,
+  "acc_retention": 1.0,
+  "acc_relation": 1.0,
+  "acc_2hop": 1.0,
+  "acc_ambiguous": 1.0,
+  "false_memory": 0.0,
+  "sandbox_kept": []
+ },
+ {
+  "seed": 0,
+  "system": "6_cam_nospread",
+  "bytes": 29322,
+  "retr_bytes_per_q": 1754.8006666666668,
+  "facts_per_byte_cost": 0.03861401348457127,
+  "bytes_per_correct_fact": 16.408505875769446,
+  "acc_exact": 1.0,
+  "acc_retention": 1.0,
+  "acc_relation": 1.0,
+  "acc_2hop": 0.0,
+  "acc_ambiguous": 1.0,
+  "false_memory": 0.0,
+  "sandbox_kept": []
+ },
+ {
+  "seed": 0,
+  "system": "1_zstd_grep",
+  "bytes": 20908,
+  "retr_bytes_per_q": 201350.0,
+  "facts_per_byte_cost": 0.006748913424938585,
+  "false_memory": 0.0
+ },
+ {
+  "seed": 0,
+  "system": "5_neuron_hybrid",
+  "bytes": 22321,
+  "retr_bytes_per_q": 1461.8373333333334,
+  "facts_per_byte_cost": 0.06307069164946286,
+  "false_memory": 0.0
+ },
+ {
+  "seed": 0,
+  "system": "2_tfidf_svd_rag",
+  "bytes": 1434261,
+  "retr_bytes_per_q": 512498.3775,
+  "facts_per_byte_cost": 0.0007638334851169864,
+  "false_memory": 0.006
+ },
+ {
+  "seed": 0,
+  "system": "7_mps_chi4",
+  "chi": 4,
+  "bytes": 4074,
+  "exact_recall": 0.0,
+  "n": 1344
+ },
+ {
+  "seed": 0,
+  "system": "7_mps_chi16",
+  "chi": 16,
+  "bytes": 16482,
+  "exact_recall": 0.0,
+  "n": 1344
+ },
+ {
+  "seed": 0,
+  "system": "7_mps_chi64",
+  "chi": 64,
+  "bytes": 89154,
+  "exact_recall": 0.001488095238095238,
+  "n": 1344
+ },
+ {
+  "seed": 1,
+  "system": "6_cam",
+  "bytes": 29421,
+  "retr_bytes_per_q": 2853.216,
+  "facts_per_byte_cost": 0.046476729287552636,
+  "bytes_per_correct_fact": 16.43631284916201,
+  "acc_exact": 1.0,
+  "acc_retention": 1.0,
+  "acc_relation": 1.0,
+  "acc_2hop": 1.0,
+  "acc_ambiguous": 1.0,
+  "false_memory": 0.0,
+  "sandbox_kept": []
+ },
+ {
+  "seed": 1,
+  "system": "6_cam_static",
+  "bytes": 29294,
+  "retr_bytes_per_q": 2853.216,
+  "facts_per_byte_cost": 0.046660339109924794,
+  "bytes_per_correct_fact": 16.36536312849162,
+  "acc_exact": 1.0,
+  "acc_retention": 1.0,
+  "acc_relation": 1.0,
+  "acc_2hop": 1.0,
+  "acc_ambiguous": 1.0,
+  "false_memory": 0.0,
+  "sandbox_kept": []
+ },
+ {
+  "seed": 1,
+  "system": "6_cam_nospread",
+  "bytes": 29294,
+  "retr_bytes_per_q": 1723.5653333333332,
+  "facts_per_byte_cost": 0.038687756021598775,
+  "bytes_per_correct_fact": 16.36536312849162,
+  "acc_exact": 1.0,
+  "acc_retention": 1.0,
+  "acc_relation": 1.0,
+  "acc_2hop": 0.0,
+  "acc_ambiguous": 1.0,
+  "false_memory": 0.0,
+  "sandbox_kept": []
+ },
+ {
+  "seed": 1,
+  "system": "1_zstd_grep",
+  "bytes": 20917,
+  "retr_bytes_per_q": 202532.0,
+  "facts_per_byte_cost": 0.0067129412080609,
+  "false_memory": 0.0
+ },
+ {
+  "seed": 1,
+  "system": "5_neuron_hybrid",
+  "bytes": 22478,
+  "retr_bytes_per_q": 1446.7553333333333,
+  "facts_per_byte_cost": 0.06269656592517435,
+  "false_memory": 0.0
+ },
+ {
+  "seed": 1,
+  "system": "2_tfidf_svd_rag",
+  "bytes": 1431590,
+  "retr_bytes_per_q": 512501.3325,
+  "facts_per_byte_cost": 0.0007628242434952576,
+  "false_memory": 0.006
+ },
+ {
+  "seed": 1,
+  "system": "7_mps_chi4",
+  "chi": 4,
+  "bytes": 4074,
+  "exact_recall": 0.0,
+  "n": 1376
+ },
+ {
+  "seed": 1,
+  "system": "7_mps_chi16",
+  "chi": 16,
+  "bytes": 16482,
+  "exact_recall": 0.0,
+  "n": 1376
+ },
+ {
+  "seed": 1,
+  "system": "7_mps_chi64",
+  "chi": 64,
+  "bytes": 89154,
+  "exact_recall": 0.0,
+  "n": 1376
+ },
+ {
+  "seed": 2,
+  "system": "6_cam",
+  "bytes": 29581,
+  "retr_bytes_per_q": 2796.7266666666665,
+  "facts_per_byte_cost": 0.046328144512513644,
+  "bytes_per_correct_fact": 16.28909691629956,
+  "acc_exact": 1.0,
+  "acc_retention": 1.0,
+  "acc_relation": 1.0,
+  "acc_2hop": 1.0,
+  "acc_ambiguous": 1.0,
+  "false_memory": 0.0,
+  "sandbox_kept": []
+ },
+ {
+  "seed": 2,
+  "system": "6_cam_static",
+  "bytes": 29443,
+  "retr_bytes_per_q": 2796.7266666666665,
+  "facts_per_byte_cost": 0.0465264490455771,
+  "bytes_per_correct_fact": 16.213105726872246,
+  "acc_exact": 1.0,
+  "acc_retention": 1.0,
+  "acc_relation": 1.0,
+  "acc_2hop": 1.0,
+  "acc_ambiguous": 1.0,
+  "false_memory": 0.0,
+  "sandbox_kept": []
+ },
+ {
+  "seed": 2,
+  "system": "6_cam_nospread",
+  "bytes": 29443,
+  "retr_bytes_per_q": 1701.1,
+  "facts_per_byte_cost": 0.03853057240376187,
+  "bytes_per_correct_fact": 16.213105726872246,
+  "acc_exact": 1.0,
+  "acc_retention": 1.0,
+  "acc_relation": 1.0,
+  "acc_2hop": 0.0,
+  "acc_ambiguous": 1.0,
+  "false_memory": 0.0,
+  "sandbox_kept": []
+ },
+ {
+  "seed": 2,
+  "system": "1_zstd_grep",
+  "bytes": 20990,
+  "retr_bytes_per_q": 203418.0,
+  "facts_per_byte_cost": 0.0066842536807956935,
+  "false_memory": 0.0
+ },
+ {
+  "seed": 2,
+  "system": "5_neuron_hybrid",
+  "bytes": 22501,
+  "retr_bytes_per_q": 1426.2146666666667,
+  "facts_per_byte_cost": 0.06269012172527004,
+  "false_memory": 0.0
+ },
+ {
+  "seed": 2,
+  "system": "2_tfidf_svd_rag",
+  "bytes": 1429310,
+  "retr_bytes_per_q": 512503.5475,
+  "facts_per_byte_cost": 0.000760114173629227,
+  "false_memory": 0.016
+ },
+ {
+  "seed": 2,
+  "system": "7_mps_chi4",
+  "chi": 4,
+  "bytes": 4045,
+  "exact_recall": 0.0,
+  "n": 1403
+ },
+ {
+  "seed": 2,
+  "system": "7_mps_chi16",
+  "chi": 16,
+  "bytes": 16405,
+  "exact_recall": 0.0,
+  "n": 1403
+ },
+ {
+  "seed": 2,
+  "system": "7_mps_chi64",
+  "chi": 64,
+  "bytes": 88885,
+  "exact_recall": 0.0,
+  "n": 1403
+ },
+ {
+  "seed": 3,
+  "system": "6_cam",
+  "bytes": 29403,
+  "retr_bytes_per_q": 2860.378,
+  "facts_per_byte_cost": 0.046492341874431124,
+  "bytes_per_correct_fact": 16.39877300613497,
+  "acc_exact": 1.0,
+  "acc_retention": 1.0,
+  "acc_relation": 1.0,
+  "acc_2hop": 1.0,
+  "acc_ambiguous": 1.0,
+  "false_memory": 0.0,
+  "sandbox_kept": []
+ },
+ {
+  "seed": 3,
+  "system": "6_cam_static",
+  "bytes": 29265,
+  "retr_bytes_per_q": 2860.378,
+  "facts_per_byte_cost": 0.04669205760006933,
+  "bytes_per_correct_fact": 16.3218070273285,
+  "acc_exact": 1.0,
+  "acc_retention": 1.0,
+  "acc_relation": 1.0,
+  "acc_2hop": 1.0,
+  "acc_ambiguous": 1.0,
+  "false_memory": 0.0,
+  "sandbox_kept": []
+ },
+ {
+  "seed": 3,
+  "system": "6_cam_nospread",
+  "bytes": 29265,
+  "retr_bytes_per_q": 1752.9066666666668,
+  "facts_per_byte_cost": 0.03868733028620457,
+  "bytes_per_correct_fact": 16.3218070273285,
+  "acc_exact": 1.0,
+  "acc_retention": 1.0,
+  "acc_relation": 1.0,
+  "acc_2hop": 0.0,
+  "acc_ambiguous": 1.0,
+  "false_memory": 0.0,
+  "sandbox_kept": []
+ },
+ {
+  "seed": 3,
+  "system": "1_zstd_grep",
+  "bytes": 20845,
+  "retr_bytes_per_q": 201838.0,
+  "facts_per_byte_cost": 0.006736032835914731,
+  "false_memory": 0.0
+ },
+ {
+  "seed": 3,
+  "system": "5_neuron_hybrid",
+  "bytes": 22298,
+  "retr_bytes_per_q": 1461.3873333333333,
+  "facts_per_byte_cost": 0.06313294105423202,
+  "false_memory": 0.0
+ },
+ {
+  "seed": 3,
+  "system": "2_tfidf_svd_rag",
+  "bytes": 1434223,
+  "retr_bytes_per_q": 512499.5975,
+  "facts_per_byte_cost": 0.0007576837099924814,
+  "false_memory": 0.016666666666666666
+ },
+ {
+  "seed": 3,
+  "system": "7_mps_chi4",
+  "chi": 4,
+  "bytes": 4053,
+  "exact_recall": 0.0,
+  "n": 1351
+ },
+ {
+  "seed": 3,
+  "system": "7_mps_chi16",
+  "chi": 16,
+  "bytes": 16317,
+  "exact_recall": 0.0,
+  "n": 1351
+ },
+ {
+  "seed": 3,
+  "system": "7_mps_chi64",
+  "chi": 64,
+  "bytes": 88413,
+  "exact_recall": 0.0007401924500370096,
+  "n": 1351
+ },
+ {
+  "seed": 4,
+  "system": "6_cam",
+  "bytes": 29268,
+  "retr_bytes_per_q": 2762.6793333333335,
+  "facts_per_byte_cost": 0.04683010261474525,
+  "bytes_per_correct_fact": 16.554298642533936,
+  "acc_exact": 1.0,
+  "acc_retention": 1.0,
+  "acc_relation": 1.0,
+  "acc_2hop": 1.0,
+  "acc_ambiguous": 1.0,
+  "false_memory": 0.0,
+  "sandbox_kept": []
+ },
+ {
+  "seed": 4,
+  "system": "6_cam_static",
+  "bytes": 29137,
+  "retr_bytes_per_q": 2762.6793333333335,
+  "facts_per_byte_cost": 0.04702241625459182,
+  "bytes_per_correct_fact": 16.480203619909503,
+  "acc_exact": 1.0,
+  "acc_retention": 1.0,
+  "acc_relation": 1.0,
+  "acc_2hop": 1.0,
+  "acc_ambiguous": 1.0,
+  "false_memory": 0.0,
+  "sandbox_kept": []
+ },
+ {
+  "seed": 4,
+  "system": "6_cam_nospread",
+  "bytes": 29137,
+  "retr_bytes_per_q": 1702.808,
+  "facts_per_byte_cost": 0.03891074808247833,
+  "bytes_per_correct_fact": 16.480203619909503,
+  "acc_exact": 1.0,
+  "acc_retention": 1.0,
+  "acc_relation": 1.0,
+  "acc_2hop": 0.0,
+  "acc_ambiguous": 1.0,
+  "false_memory": 0.0,
+  "sandbox_kept": []
+ },
+ {
+  "seed": 4,
+  "system": "1_zstd_grep",
+  "bytes": 20793,
+  "retr_bytes_per_q": 200023.0,
+  "facts_per_byte_cost": 0.006792986015506122,
+  "false_memory": 0.0
+ },
+ {
+  "seed": 4,
+  "system": "5_neuron_hybrid",
+  "bytes": 22284,
+  "retr_bytes_per_q": 1420.3806666666667,
+  "facts_per_byte_cost": 0.06327944277866389,
+  "false_memory": 0.0
+ },
+ {
+  "seed": 4,
+  "system": "2_tfidf_svd_rag",
+  "bytes": 1436691,
+  "retr_bytes_per_q": 512495.06,
+  "facts_per_byte_cost": 0.0007587782563969291,
+  "false_memory": 0.010666666666666666
+ },
+ {
+  "seed": 4,
+  "system": "7_mps_chi4",
+  "chi": 4,
+  "bytes": 4091,
+  "exact_recall": 0.0,
+  "n": 1338
+ },
+ {
+  "seed": 4,
+  "system": "7_mps_chi16",
+  "chi": 16,
+  "bytes": 16475,
+  "exact_recall": 0.0,
+  "n": 1338
+ },
+ {
+  "seed": 4,
+  "system": "7_mps_chi64",
+  "chi": 64,
+  "bytes": 89051,
+  "exact_recall": 0.0014947683109118087,
+  "n": 1338
+ }
+]

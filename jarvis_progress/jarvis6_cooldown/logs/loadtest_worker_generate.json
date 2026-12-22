@@ -1,0 +1,90 @@
+{
+  "health": {
+    "ready": true,
+    "model": "own-medium-319M-step17681",
+    "sha256": "e04492bfb32322424c1baa8d854106c64dd187f6327f768fe40763454647aedf",
+    "dtype": "bf16",
+    "max_new": 40,
+    "deadline_seconds": 3.2,
+    "raw_max_new": 60,
+    "raw_deadline_seconds": 9.0,
+    "busy": false
+  },
+  "turns": [
+    {
+      "text": "hi. 8:1, 6:13\nActs to the Pages:\nJapanese (Japanese): a. 6:12, 13:13",
+      "tokens": 40,
+      "input_tokens": 7,
+      "seconds": 4.388266019999719,
+      "stop": "repetition",
+      "seed": 3864591794,
+      "dtype": "bf16",
+      "model": "own-medium-319M-step17681",
+      "sha256": "e04492bfb32322424c1baa8d854106c64dd187f6327f768fe40763454647aedf",
+      "deadline_exceeded": false,
+      "mode": "raw",
+      "wall": 4.391005640998628,
+      "prompt": "User: hi\nJARVIS:"
+    },
+    {
+      "text": "how I've been doing?\nJonze: how do you change the\nSalvation Army to fight the Soviet Union?\nJuly 26, 2019\nDate: Nov. 9, 2019\nDate: Nov. 8",
+      "tokens": 54,
+      "input_tokens": 9,
+      "seconds": 5.59482703699905,
+      "stop": "repetition",
+      "seed": 3295455522,
+      "dtype": "bf16",
+      "model": "own-medium-319M-step17681",
+      "sha256": "e04492bfb32322424c1baa8d854106c64dd187f6327f768fe40763454647aedf",
+      "deadline_exceeded": false,
+      "mode": "raw",
+      "wall": 5.597873504000745,
+      "prompt": "User: how are you\nJARVIS:"
+    },
+    {
+      "text": "That is, you have a choice. You do not need to know everything. You can\u2019t be a researcher. It\u2019s the best choice. You do have a choice. You want your friends to be in the same position.\nAnd so, you can\u2019t be a",
+      "tokens": 60,
+      "input_tokens": 11,
+      "seconds": 6.378782646999753,
+      "stop": "max_tokens",
+      "seed": 2076161754,
+      "dtype": "bf16",
+      "model": "own-medium-319M-step17681",
+      "sha256": "e04492bfb32322424c1baa8d854106c64dd187f6327f768fe40763454647aedf",
+      "deadline_exceeded": false,
+      "mode": "raw",
+      "wall": 6.3814378659990325,
+      "prompt": "User: What is your name?\nJARVIS:"
+    },
+    {
+      "text": "He was a young man; he was a young man; he was an old man, and he",
+      "tokens": 20,
+      "input_tokens": 12,
+      "seconds": 2.0107893269996566,
+      "stop": "repetition",
+      "seed": 1968137398,
+      "dtype": "bf16",
+      "model": "own-medium-319M-step17681",
+      "sha256": "e04492bfb32322424c1baa8d854106c64dd187f6327f768fe40763454647aedf",
+      "deadline_exceeded": false,
+      "mode": "raw",
+      "wall": 2.013813650002703,
+      "prompt": "User: What color is the sky?\nJARVIS:"
+    },
+    {
+      "text": "I know that I can't imagine that I can't imagine it.\n- The second part of the text is the \"move\" of a text. It's a kind of text.\n- That's how the second part of the text is the \"move\" of a",
+      "tokens": 60,
+      "input_tokens": 11,
+      "seconds": 5.966709778000222,
+      "stop": "max_tokens",
+      "seed": 1216930747,
+      "dtype": "bf16",
+      "model": "own-medium-319M-step17681",
+      "sha256": "e04492bfb32322424c1baa8d854106c64dd187f6327f768fe40763454647aedf",
+      "deadline_exceeded": false,
+      "mode": "raw",
+      "wall": 5.970009019001736,
+      "prompt": "User: whats 2+2\nJARVIS:"
+    }
+  ]
+}

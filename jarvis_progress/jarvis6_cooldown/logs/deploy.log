@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "/workspace/jarvis/jarvis6_cooldown/ops/deploy.py", line 34, in <module>
+    rec['worker_pid']=next(int(Path(f'/proc/{n}/fd').parent.name) for n in Path('/proc').iterdir() if n.name.isdigit() and owns_port(int(n.name),8107))
+                      ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/jarvis/jarvis6_cooldown/ops/deploy.py", line 34, in <genexpr>
+    rec['worker_pid']=next(int(Path(f'/proc/{n}/fd').parent.name) for n in Path('/proc').iterdir() if n.name.isdigit() and owns_port(int(n.name),8107))
+                                                                                                                           ~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/workspace/jarvis/jarvis6_cooldown/ops/common.py", line 30, in owns_port
+    for p in Path(f'/proc/{pid}/fd').iterdir():
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/pathlib/_local.py", line 577, in iterdir
+    with os.scandir(root_dir) as scandir_it:
+         ~~~~~~~~~~^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '/proc/1/fd'
+Traceback (most recent call last):
+  File "/workspace/jarvis/jarvis6_cooldown/ops/deploy.py", line 57, in <module>
+    rec['rollback_standby_checks']=all_checks(8101,'rollback_standby')
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/jarvis/jarvis6_cooldown/ops/common.py", line 90, in all_checks
+    return {'j5':j5_checks(port,phase),'j4':j4_checks(port,phase),'raw':raw_checks(port,phase),'voice':voice_checks(port,phase)}
+                                                                                                       ~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/workspace/jarvis/jarvis6_cooldown/ops/common.py", line 87, in voice_checks
+    assert p.returncode==0,f'voice smoke failed: {path}'
+           ^^^^^^^^^^^^^^^
+AssertionError: voice smoke failed: /workspace/jarvis/jarvis6_cooldown/logs/rollback_standby_voice.json
+LIVE {"status": "live", "old_pid": 137889, "old_worker_pid": 137842, "old_worker_port": 8106, "old_build": "1208a9a92d86bfe5", "store": "/workspace/jarvis/jarvis6_ownvoice/store/live_taught_facts.jsonl", "source_sha256": "b50149e9d99cb6e63cfda6713094dc46a83f2a91bf666d86818eeb68a59f7608", "swapped": true, "started_et": "2026-11-10T08:25:31.805571-05:00", "worker_port": 8107, "checkpoint": "/workspace/jarvis/checkpoints/medium_cooldown_17681/best.pt", "checkpoint_sha256": "e04492bfb32322424c1baa8d854106c64dd187f6327f768fe40763454647aedf", "checkpoint_step": 17681, "baseline_checks": {"j5": 38, "j4": 21, "raw": {"checks": 8, "max_wall_seconds": 2.359309254999971}, "voice": {"checks": 22, "own_attempts": 11, "own_accepted": 0, "max_wall_seconds": 3.301874937998946}}, "worker_reused": true, "worker_pid": 217105, "live_pid": 226003, "build": "d3d36da5fe2ce9fe", "predeploy_checks": {"j5": 38, "j4": 21, "raw": {"checks": 8, "max_wall_seconds": 8.248551736000081}, "voice": {"checks": 22, "own_attempts": 11, "own_accepted": 0, "max_wall_seconds": 3.149730439999985}}, "rollback_standby_pid": 226831, "rollback_standby_checks": {"j5": 38, "j4": 21}, "swap_seconds": 0.28376370100158965, "swapped_et": "2026-11-10T08:27:16.031022-05:00", "postdeploy_checks": {"j5": 38, "j4": 21, "raw": {"checks": 8, "max_wall_seconds": 7.564219601998047}, "voice": {"checks": 22, "own_attempts": 11, "own_accepted": 0, "max_wall_seconds": 3.109642232000624}}, "health": 200, "ngrok_status": 302, "ngrok_redirect_host": "idp.ngrok.com", "frozen_unchanged": true, "frozen_files": 70, "verified_et": "2026-11-10T08:27:49.362602-05:00", "rollback_standby_retired": true, "old_worker_retired": true}

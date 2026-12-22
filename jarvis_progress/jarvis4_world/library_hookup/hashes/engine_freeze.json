@@ -1,0 +1,105 @@
+{
+  "frozen_at": "2026-11-09T09:01:19.778003-05:00",
+  "files": [
+    {
+      "path": "hook/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "hook/core.py",
+      "sha256": "0c2f1bd4d89d20280a5f07691dc71ef4358a2e92df93234fac124e638113eed8",
+      "bytes": 4172
+    },
+    {
+      "path": "hook/retrieval.py",
+      "sha256": "9d74c78a672dfb5a75bf26e3291bc5cbb05adad8b73c2959b1920203b0f376a3",
+      "bytes": 12488
+    },
+    {
+      "path": "knowledge/SOURCES.md",
+      "sha256": "3bee5af1f55ad648cd59c0bf6b9404796a31aaa3cdaeb5f4c53c40b6023c99ae",
+      "bytes": 6457
+    },
+    {
+      "path": "knowledge/SUMMARY.json",
+      "sha256": "a84ae3310f056c2f5a83b8087e9ee1cd4bda582426239ffaa4bc0739e479510e",
+      "bytes": 836
+    },
+    {
+      "path": "knowledge/passages.sqlite",
+      "sha256": "f881aae581f40bc8ccb9d3cf1ae9807fcbf4286f5b939006ca973bb587575f0a",
+      "bytes": 180432896
+    },
+    {
+      "path": "knowledge/typed_cards.jsonl",
+      "sha256": "e0fda0196d1147935f851caf2165321c269085c2fdf3ac52de3f9033cde313b0",
+      "bytes": 1081763
+    },
+    {
+      "path": "knowledge/unresolved_wikidata_labels.json",
+      "sha256": "b325ef28d0b0c27dd7f8726a7b210085b73c4d3e155999b170311ccb6d03526a",
+      "bytes": 699
+    },
+    {
+      "path": "knowledge/wikidata_labels/RECEIPTS.json",
+      "sha256": "49576dd3de71d25e424469ce4938417101acf22a86f2d0c2cdeec53c2145a903",
+      "bytes": 1349
+    },
+    {
+      "path": "knowledge/wikidata_labels/labels.json",
+      "sha256": "2a22eb40617c0bddb847551cda9391d4924557ebd44a3e8493385ed7f8a1c66f",
+      "bytes": 1852
+    },
+    {
+      "path": "knowledge/wikidata_labels/labels_0.json",
+      "sha256": "9d995ab8bd9b5866ee7fa1cbb4eec512232e33ef33439c995ff5488b2420b1f3",
+      "bytes": 4271
+    },
+    {
+      "path": "knowledge/wikidata_labels/labels_45.json",
+      "sha256": "c2841cec87c3f2d21b8465a0caba057103b65b5f2bc2943d66ea9464bc22566b",
+      "bytes": 2579
+    },
+    {
+      "path": "tests/dev.py",
+      "sha256": "fd834d7052754d2ef1b1f06f481e1dd4d10501fd26e403dfe3d58548f7d7f299",
+      "bytes": 1623
+    },
+    {
+      "path": "eval/RUBRIC.txt",
+      "sha256": "2236b0e2e28e0c30f5d6ceee989e6c1f6ce24f94a7f944c30681694d9c36b736",
+      "bytes": 2198
+    },
+    {
+      "path": "eval/heldout_150.jsonl",
+      "sha256": "322fcc2a1baabad6c54288328c5c01124dc6e5bcf64bbabf8a80df548d69e286",
+      "bytes": 23772
+    },
+    {
+      "path": "eval/run_once.py",
+      "sha256": "f5cb226bc121828122d8cf48b31ff4f6b720e40dd46a5fd0a35367ee8c433065",
+      "bytes": 3225
+    },
+    {
+      "path": "eval/score.py",
+      "sha256": "754e5eadb5e4b392018b8fa93ca81fd247f8cee51876211d2bb5c3f9a5aa3551",
+      "bytes": 1505
+    },
+    {
+      "path": "build_library.py",
+      "sha256": "d76db861451891409a9233559afcabcae977e7de7abee1674ac48ee77f15ad5d",
+      "bytes": 9092
+    },
+    {
+      "path": "resolve_wikidata.py",
+      "sha256": "640f5cbf8a23d94f1967bda01b92578fb7c378d9311fcae286f9cbfa7c698b1b",
+      "bytes": 3562
+    },
+    {
+      "path": "web_server.py",
+      "sha256": "dbfd2387989ffb98966e19c5ba95b27a99df51c62e4325fe458b4e6f0e729383",
+      "bytes": 5219
+    }
+  ]
+}

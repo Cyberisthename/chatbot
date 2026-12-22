@@ -1,0 +1,26 @@
+{
+  "J4": {
+    "distinct_session_sequences": 92,
+    "unique_sequence_conversation_targets": 226,
+    "correct": 77,
+    "conversation_accuracy": 0.3407079646017699
+  },
+  "rules": {
+    "distinct_session_sequences": 92,
+    "unique_sequence_conversation_targets": 226,
+    "correct": 220,
+    "conversation_accuracy": 0.9734513274336283
+  },
+  "classifier": {
+    "distinct_session_sequences": 92,
+    "unique_sequence_conversation_targets": 226,
+    "correct": 211,
+    "conversation_accuracy": 0.9336283185840708
+  },
+  "combined": {
+    "distinct_session_sequences": 92,
+    "unique_sequence_conversation_targets": 226,
+    "correct": 220,
+    "conversation_accuracy": 0.9734513274336283
+  }
+}

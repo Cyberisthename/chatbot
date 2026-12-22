@@ -1,0 +1,29 @@
+{
+  "frozen_at": "2026-11-09T09:32:46.870281-05:00",
+  "sessions": 120,
+  "turns": 425,
+  "categories": {
+    "greeting_reciprocal": 20,
+    "context_fragments": 20,
+    "support_choices": 15,
+    "topic_changes": 15,
+    "personal_context": 10,
+    "empathy_followups": 10,
+    "elliptical_fact": 5,
+    "practice_followup": 5,
+    "facts_regression": 5,
+    "math_regression": 5,
+    "teaching_regression": 5,
+    "guard_regression": 5
+  },
+  "files": [
+    {
+      "path": "eval/heldout_120_sessions.jsonl",
+      "sha256": "e2560bde76b31d8cee561f00ced5d01abda694770ec947ea702ac40b283d98d5"
+    },
+    {
+      "path": "eval/PREREGISTRATION.txt",
+      "sha256": "059b1c7f7a204c1242dba25cdb47682cdccc64eac4615234b14d636c8947eb1b"
+    }
+  ]
+}

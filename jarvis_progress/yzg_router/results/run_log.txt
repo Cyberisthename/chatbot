@@ -1,0 +1,189 @@
+loaded 120 questions
+Loading BM25 index…
+chunks=31328 rss=714.0MB
+split train=84 test=36
+Tuning on train…
+  tune graph_ppr: {'damping': 0.8} train_pack=0.083
+  tune yz: {'lam': 0.7, 'z_mix': 0.2} train_pack=0.369
+  tune yzg: {'lam': 0.85, 'z_mix': 0.35, 'g_mix': 0.4} train_pack=0.381
+  tune yz_zrand: {'lam': 0.85, 'z_mix': 0.35} train_pack=0.369
+  tune softmax: {'temperature': 0.5} train_pack=0.369
+  tune existing: {} train_pack=0.714
+
+=== seed 0 ===
+  existing: pack=0.583 R@3=0.583 hyb=0.583 lat=83.30ms auroc_p=0.095
+  graph_ppr: pack=0.083 R@3=0.333 hyb=0.333 lat=97.41ms auroc_p=0.535
+  yz: pack=0.250 R@3=0.472 hyb=0.472 lat=84.72ms auroc_p=0.259
+  yzg: pack=0.167 R@3=0.417 hyb=0.417 lat=97.76ms auroc_p=0.294
+  yz_zrand: pack=0.250 R@3=0.472 hyb=0.472 lat=98.45ms auroc_p=0.255
+  softmax: pack=0.250 R@3=0.472 hyb=0.472 lat=103.87ms auroc_p=0.280
+
+=== seed 1 ===
+  existing: pack=0.583 R@3=0.583 hyb=0.583 lat=97.14ms auroc_p=0.095
+  graph_ppr: pack=0.083 R@3=0.333 hyb=0.333 lat=115.49ms auroc_p=0.535
+  yz: pack=0.250 R@3=0.472 hyb=0.472 lat=89.02ms auroc_p=0.255
+  yzg: pack=0.222 R@3=0.444 hyb=0.444 lat=93.02ms auroc_p=0.205
+  yz_zrand: pack=0.250 R@3=0.472 hyb=0.472 lat=92.52ms auroc_p=0.235
+  softmax: pack=0.250 R@3=0.472 hyb=0.472 lat=83.86ms auroc_p=0.280
+
+=== seed 2 ===
+  existing: pack=0.583 R@3=0.583 hyb=0.583 lat=90.03ms auroc_p=0.095
+  graph_ppr: pack=0.083 R@3=0.333 hyb=0.333 lat=103.18ms auroc_p=0.535
+  yz: pack=0.250 R@3=0.472 hyb=0.472 lat=88.84ms auroc_p=0.267
+  yzg: pack=0.222 R@3=0.472 hyb=0.472 lat=92.16ms auroc_p=0.286
+  yz_zrand: pack=0.250 R@3=0.472 hyb=0.472 lat=105.81ms auroc_p=0.280
+  softmax: pack=0.250 R@3=0.472 hyb=0.472 lat=94.79ms auroc_p=0.280
+
+=== seed 3 ===
+  existing: pack=0.583 R@3=0.583 hyb=0.583 lat=94.17ms auroc_p=0.095
+  graph_ppr: pack=0.083 R@3=0.333 hyb=0.333 lat=99.50ms auroc_p=0.535
+  yz: pack=0.250 R@3=0.472 hyb=0.472 lat=95.46ms auroc_p=0.263
+  yzg: pack=0.167 R@3=0.389 hyb=0.389 lat=90.03ms auroc_p=0.278
+  yz_zrand: pack=0.250 R@3=0.472 hyb=0.472 lat=88.05ms auroc_p=0.284
+  softmax: pack=0.250 R@3=0.472 hyb=0.472 lat=92.06ms auroc_p=0.280
+
+=== seed 4 ===
+  existing: pack=0.583 R@3=0.583 hyb=0.583 lat=96.39ms auroc_p=0.095
+  graph_ppr: pack=0.083 R@3=0.333 hyb=0.333 lat=94.11ms auroc_p=0.535
+  yz: pack=0.250 R@3=0.472 hyb=0.472 lat=91.75ms auroc_p=0.251
+  yzg: pack=0.167 R@3=0.417 hyb=0.417 lat=98.89ms auroc_p=0.250
+  yz_zrand: pack=0.250 R@3=0.472 hyb=0.472 lat=108.43ms auroc_p=0.288
+  softmax: pack=0.250 R@3=0.472 hyb=0.472 lat=99.77ms auroc_p=0.280
+
+VERDICT DO_NOT_INTEGRATE
+{
+  "existing": {
+    "pack_acc_mean": 0.5833333333333334,
+    "pack_acc_std": 0.0,
+    "recall@3_mean": 0.5833333333333334,
+    "recall@3_std": 0.0,
+    "hybrid_acc_mean": 0.5833333333333334,
+    "hybrid_acc_std": 0.0,
+    "intent_acc_mean": 1.0,
+    "latency_ms_mean": 92.20798713908556,
+    "auroc_pack_mean": 0.09523809523809523,
+    "ece_pack_mean": 0.4222455117047483,
+    "rss_mb": 713.99609375,
+    "params": {},
+    "train_pack_acc": 0.7142857142857143,
+    "abstain_test_seed0": {
+      "tau": 0.0,
+      "coverage": 1.0,
+      "pack_acc_answered": 0.5833333333333334
+    }
+  },
+  "graph_ppr": {
+    "pack_acc_mean": 0.08333333333333333,
+    "pack_acc_std": 0.0,
+    "recall@3_mean": 0.3333333333333333,
+    "recall@3_std": 0.0,
+    "hybrid_acc_mean": 0.3333333333333333,
+    "hybrid_acc_std": 0.0,
+    "intent_acc_mean": 1.0,
+    "latency_ms_mean": 101.93737761664025,
+    "auroc_pack_mean": 0.5353535353535354,
+    "ece_pack_mean": 0.7194089421071004,
+    "rss_mb": 713.99609375,
+    "params": {
+      "damping": 0.8
+    },
+    "train_pack_acc": 0.08333333333333333,
+    "abstain_test_seed0": {
+      "tau": 0.8,
+      "coverage": 0.4166666666666667,
+      "pack_acc_answered": 0.06666666666666667
+    }
+  },
+  "yz": {
+    "pack_acc_mean": 0.25,
+    "pack_acc_std": 0.0,
+    "recall@3_mean": 0.4722222222222222,
+    "recall@3_std": 0.0,
+    "hybrid_acc_mean": 0.4722222222222222,
+    "hybrid_acc_std": 0.0,
+    "intent_acc_mean": 1.0,
+    "latency_ms_mean": 89.95792797209612,
+    "auroc_pack_mean": 0.25925925925925924,
+    "ece_pack_mean": 0.20081190892910347,
+    "rss_mb": 713.99609375,
+    "params": {
+      "lam": 0.7,
+      "z_mix": 0.2
+    },
+    "train_pack_acc": 0.36904761904761907,
+    "abstain_test_seed0": {
+      "tau": 0.0,
+      "coverage": 1.0,
+      "pack_acc_answered": 0.25
+    }
+  },
+  "yzg": {
+    "pack_acc_mean": 0.18888888888888886,
+    "pack_acc_std": 0.027216552697590865,
+    "recall@3_mean": 0.42777777777777776,
+    "recall@3_std": 0.028327886186626575,
+    "hybrid_acc_mean": 0.42777777777777776,
+    "hybrid_acc_std": 0.028327886186626575,
+    "intent_acc_mean": 1.0,
+    "latency_ms_mean": 94.37189962235507,
+    "auroc_pack_mean": 0.26265873015873015,
+    "ece_pack_mean": 0.23717424773388843,
+    "rss_mb": 713.99609375,
+    "params": {
+      "lam": 0.85,
+      "z_mix": 0.35,
+      "g_mix": 0.4
+    },
+    "train_pack_acc": 0.38095238095238093,
+    "abstain_test_seed0": {
+      "tau": 0.0,
+      "coverage": 1.0,
+      "pack_acc_answered": 0.16666666666666666
+    }
+  },
+  "yz_zrand": {
+    "pack_acc_mean": 0.25,
+    "pack_acc_std": 0.0,
+    "recall@3_mean": 0.4722222222222222,
+    "recall@3_std": 0.0,
+    "hybrid_acc_mean": 0.4722222222222222,
+    "hybrid_acc_std": 0.0,
+    "intent_acc_mean": 1.0,
+    "latency_ms_mean": 98.6510101219513,
+    "auroc_pack_mean": 0.26831275720164605,
+    "ece_pack_mean": 0.24911834708792932,
+    "rss_mb": 713.99609375,
+    "params": {
+      "lam": 0.85,
+      "z_mix": 0.35
+    },
+    "train_pack_acc": 0.36904761904761907,
+    "abstain_test_seed0": {
+      "tau": 0.0,
+      "coverage": 1.0,
+      "pack_acc_answered": 0.25
+    }
+  },
+  "softmax": {
+    "pack_acc_mean": 0.25,
+    "pack_acc_std": 0.0,
+    "recall@3_mean": 0.4722222222222222,
+    "recall@3_std": 0.0,
+    "hybrid_acc_mean": 0.4722222222222222,
+    "hybrid_acc_std": 0.0,
+    "intent_acc_mean": 1.0,
+    "latency_ms_mean": 94.86981862735573,
+    "auroc_pack_mean": 0.279835390946502,
+    "ece_pack_mean": 0.748982621089536,
+    "rss_mb": 713.99609375,
+    "params": {
+      "temperature": 0.5
+    },
+    "train_pack_acc": 0.36904761904761907,
+    "abstain_test_seed0": {
+      "tau": 0.0,
+      "coverage": 1.0,
+      "pack_acc_answered": 0.25
+    }
+  }
+}

@@ -1,0 +1,3 @@
+# Internal assessment security note
+
+A broad CPU-process listing incidentally included an unrelated running ngrok command's authentication argument in tool output. The saved listing at `/home/box/.cursor/projects/workspace/agent-tools/540f6ca6-1a08-448f-8cd2-67ecb7a2cec8.txt` was immediately redacted. The value was not copied into deliverables, used, or extracted for any authentication. No ngrok/service/config changes were made. No credential files or browser-session stores were opened. The original tool response cannot be edited here; the parent should not relay/reproduce it. Any token rotation would need the user's approval and is not part of this assessment. Future CPU checks should restrict process output to PID/CPU/memory/executable, never command arguments.

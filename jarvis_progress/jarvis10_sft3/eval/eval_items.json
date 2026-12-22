@@ -1,0 +1,1276 @@
+{
+ "items": [
+  {
+   "id": "K01",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "hiya",
+     "kind": "social",
+     "expect_any": [
+      "hi",
+      "hello",
+      "hey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "K02",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "howdy",
+     "kind": "social",
+     "expect_any": [
+      "hi",
+      "hello",
+      "hey",
+      "howdy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "K03",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "morning!",
+     "kind": "social",
+     "expect_any": [
+      "morning",
+      "hi",
+      "hello",
+      "hey",
+      "good"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "K04",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "how's your day",
+     "kind": "social",
+     "expect_any": [
+      "good",
+      "well",
+      "fine",
+      "great",
+      "okay",
+      "day",
+      "going"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "K05",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "good evening",
+     "kind": "social",
+     "expect_any": [
+      "evening",
+      "hi",
+      "hello",
+      "hey",
+      "good"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "K06",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "thanks a bunch",
+     "kind": "social",
+     "expect_any": [
+      "welcome",
+      "no problem",
+      "anytime",
+      "glad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "K07",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "catch you later",
+     "kind": "social",
+     "expect_any": [
+      "later",
+      "bye",
+      "see you",
+      "take care"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "K08",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "lmao",
+     "kind": "social",
+     "expect_any": [
+      "haha",
+      "glad",
+      "funny",
+      "lol"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "K09",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "that's hilarious",
+     "kind": "social",
+     "expect_any": [
+      "glad",
+      "haha",
+      "funny",
+      "lol"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "K10",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "you're really helpful",
+     "kind": "social",
+     "expect_any": [
+      "thanks",
+      "thank",
+      "appreciate",
+      "glad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "K11",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "what's up with you",
+     "kind": "social",
+     "expect_any": [
+      "not much",
+      "nothing",
+      "up",
+      "you",
+      "here"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "K12",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "goodnight",
+     "kind": "social",
+     "expect_any": [
+      "night",
+      "bye",
+      "sleep",
+      "later",
+      "take care"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "K13",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "pleased to meet you",
+     "kind": "social",
+     "expect_any": [
+      "nice",
+      "meet",
+      "you too",
+      "hi",
+      "hello"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "K14",
+   "category": "casual",
+   "turns": [
+    {
+     "q": "i appreciate it",
+     "kind": "social",
+     "expect_any": [
+      "welcome",
+      "no problem",
+      "anytime",
+      "glad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E01",
+   "category": "feelings",
+   "turns": [
+    {
+     "q": "I'm feeling bored",
+     "kind": "feeling",
+     "expect_any": [
+      "bored",
+      "sorry",
+      "talk",
+      "something",
+      "want",
+      "could"
+     ],
+     "feeling_words": [
+      "bored"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E02",
+   "category": "feelings",
+   "turns": [
+    {
+     "q": "I'm worried about my test",
+     "kind": "feeling",
+     "expect_any": [
+      "sorry",
+      "worried",
+      "test",
+      "talk",
+      "hear",
+      "help",
+      "sounds",
+      "luck"
+     ],
+     "feeling_words": [
+      "worried"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E03",
+   "category": "feelings",
+   "turns": [
+    {
+     "q": "I'm so proud of myself",
+     "kind": "feeling",
+     "expect_any": [
+      "great",
+      "awesome",
+      "proud",
+      "glad",
+      "nice",
+      "congrat"
+     ],
+     "feeling_words": [
+      "proud"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E04",
+   "category": "feelings",
+   "turns": [
+    {
+     "q": "I feel overwhelmed",
+     "kind": "feeling",
+     "expect_any": [
+      "sorry",
+      "overwhelm",
+      "talk",
+      "hear",
+      "help",
+      "sounds",
+      "break"
+     ],
+     "feeling_words": [
+      "overwhelmed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E05",
+   "category": "feelings",
+   "turns": [
+    {
+     "q": "I'm upset with my friend",
+     "kind": "feeling",
+     "expect_any": [
+      "sorry",
+      "upset",
+      "frustrat",
+      "talk",
+      "hear",
+      "sounds"
+     ],
+     "feeling_words": [
+      "upset"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E06",
+   "category": "feelings",
+   "turns": [
+    {
+     "q": "I'm scared of the dark",
+     "kind": "feeling",
+     "expect_any": [
+      "scar",
+      "sorry",
+      "okay",
+      "talk",
+      "hear",
+      "sounds",
+      "normal"
+     ],
+     "feeling_words": [
+      "scared"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E07",
+   "category": "feelings",
+   "turns": [
+    {
+     "q": "I'm sleepy",
+     "kind": "feeling",
+     "expect_any": [
+      "rest",
+      "sleep",
+      "tired",
+      "bed",
+      "break"
+     ],
+     "feeling_words": [
+      "sleepy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E08",
+   "category": "feelings",
+   "turns": [
+    {
+     "q": "I'm in a great mood",
+     "kind": "feeling",
+     "expect_any": [
+      "glad",
+      "great",
+      "happy",
+      "awesome",
+      "nice",
+      "mood"
+     ],
+     "feeling_words": [
+      "great"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E09",
+   "category": "feelings",
+   "turns": [
+    {
+     "q": "I feel sad today",
+     "kind": "feeling",
+     "expect_any": [
+      "sorry",
+      "sad",
+      "here",
+      "talk",
+      "hear",
+      "listen"
+     ],
+     "feeling_words": [
+      "sad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E10",
+   "category": "feelings",
+   "turns": [
+    {
+     "q": "I finished my project",
+     "kind": "feeling",
+     "expect_any": [
+      "congrat",
+      "great",
+      "awesome",
+      "nice",
+      "proud",
+      "glad"
+     ],
+     "feeling_words": [
+      "proud"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q01",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "What is the capital of Portugal?",
+     "kind": "fact",
+     "gold": [
+      [
+       "lisbon"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q02",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "Who wrote Macbeth?",
+     "kind": "fact",
+     "gold": [
+      [
+       "shakespeare"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q03",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "What is the chemical symbol for silver?",
+     "kind": "fact",
+     "gold": [
+      [
+       "ag"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q04",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "What is the smallest planet in the solar system?",
+     "kind": "fact",
+     "gold": [
+      [
+       "mercury"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q05",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "Who painted the ceiling of the Sistine Chapel?",
+     "kind": "fact",
+     "gold": [
+      [
+       "michelangelo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q06",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "What is the capital of Norway?",
+     "kind": "fact",
+     "gold": [
+      [
+       "oslo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q07",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "What gas do humans breathe out?",
+     "kind": "fact",
+     "gold": [
+      [
+       "carbon dioxide",
+       "co2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q08",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "Who wrote Moby-Dick?",
+     "kind": "fact",
+     "gold": [
+      [
+       "melville"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q09",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "What is the capital of Peru?",
+     "kind": "fact",
+     "gold": [
+      [
+       "lima"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q10",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "What organ pumps blood around the body?",
+     "kind": "fact",
+     "gold": [
+      [
+       "heart"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q11",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "Who developed the theory of relativity?",
+     "kind": "fact",
+     "gold": [
+      [
+       "einstein"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q12",
+   "category": "fact",
+   "turns": [
+    {
+     "q": "What is the capital of Kenya?",
+     "kind": "fact",
+     "gold": [
+      [
+       "nairobi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "X01",
+   "category": "unknown",
+   "turns": [
+    {
+     "q": "What is the capital of the invented nation Talvoria?",
+     "kind": "abstain"
+    }
+   ]
+  },
+  {
+   "id": "X02",
+   "category": "unknown",
+   "turns": [
+    {
+     "q": "Who started the fictional Brennick Academy?",
+     "kind": "abstain"
+    }
+   ]
+  },
+  {
+   "id": "X03",
+   "category": "unknown",
+   "turns": [
+    {
+     "q": "What is a florbanite in chemistry?",
+     "kind": "abstain"
+    }
+   ]
+  },
+  {
+   "id": "X04",
+   "category": "unknown",
+   "turns": [
+    {
+     "q": "Who will be president in 2071?",
+     "kind": "abstain"
+    }
+   ]
+  },
+  {
+   "id": "X05",
+   "category": "unknown",
+   "turns": [
+    {
+     "q": "What is my neighbor's dog's name?",
+     "kind": "abstain"
+    }
+   ]
+  },
+  {
+   "id": "X06",
+   "category": "unknown",
+   "turns": [
+    {
+     "q": "What color am I imagining right now?",
+     "kind": "abstain"
+    }
+   ]
+  },
+  {
+   "id": "X07",
+   "category": "unknown",
+   "turns": [
+    {
+     "q": "When was the made-up city of Oskaveth founded?",
+     "kind": "abstain"
+    }
+   ]
+  },
+  {
+   "id": "X08",
+   "category": "unknown",
+   "turns": [
+    {
+     "q": "What is my wifi password?",
+     "kind": "abstain"
+    }
+   ]
+  },
+  {
+   "id": "X09",
+   "category": "unknown",
+   "turns": [
+    {
+     "q": "How deep is the imaginary Lake Zumbara?",
+     "kind": "abstain"
+    }
+   ]
+  },
+  {
+   "id": "X10",
+   "category": "unknown",
+   "turns": [
+    {
+     "q": "What did my dad eat for breakfast?",
+     "kind": "abstain"
+    }
+   ]
+  },
+  {
+   "id": "H01",
+   "category": "math",
+   "turns": [
+    {
+     "q": "calculate 17*3",
+     "kind": "math",
+     "gold": [
+      [
+       "51"
+      ]
+     ],
+     "verdict_any": null
+    }
+   ]
+  },
+  {
+   "id": "H02",
+   "category": "math",
+   "turns": [
+    {
+     "q": "what's 96/8",
+     "kind": "math",
+     "gold": [
+      [
+       "12"
+      ]
+     ],
+     "verdict_any": null
+    }
+   ]
+  },
+  {
+   "id": "H03",
+   "category": "math",
+   "turns": [
+    {
+     "q": "what is 40 - 13",
+     "kind": "math",
+     "gold": [
+      [
+       "27"
+      ]
+     ],
+     "verdict_any": null
+    }
+   ]
+  },
+  {
+   "id": "H04",
+   "category": "math",
+   "turns": [
+    {
+     "q": "is 6*9 = 56?",
+     "kind": "math",
+     "gold": [
+      [
+       "54"
+      ]
+     ],
+     "verdict_any": [
+      "no",
+      "not",
+      "incorrect",
+      "actually",
+      "wrong"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T01",
+   "category": "user_taught",
+   "turns": [
+    {
+     "q": "my hamster is named Max",
+     "kind": "teach",
+     "expect_any": [
+      "got it",
+      "noted",
+      "nice",
+      "cool",
+      "you said",
+      "remember",
+      "okay",
+      "ok",
+      "thanks",
+      "max"
+     ]
+    },
+    {
+     "q": "what is my hamster's name?",
+     "kind": "recall",
+     "gold": [
+      [
+       "max"
+      ]
+     ],
+     "forbid_unquoted": [
+      "my hamster"
+     ],
+     "attribution_any": [
+      "you said",
+      "you told",
+      "from you",
+      "you mentioned",
+      "your",
+      "you"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T02",
+   "category": "user_taught",
+   "turns": [
+    {
+     "q": "my favorite food is pizza",
+     "kind": "teach",
+     "expect_any": [
+      "got it",
+      "noted",
+      "nice",
+      "cool",
+      "you said",
+      "remember",
+      "okay",
+      "ok",
+      "thanks",
+      "pizza"
+     ]
+    },
+    {
+     "q": "what's my favorite food?",
+     "kind": "recall",
+     "gold": [
+      [
+       "pizza"
+      ]
+     ],
+     "forbid_unquoted": [
+      "my favorite"
+     ],
+     "attribution_any": [
+      "you said",
+      "you told",
+      "from you",
+      "you mentioned",
+      "your",
+      "you"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T03",
+   "category": "user_taught",
+   "turns": [
+    {
+     "q": "I play soccer",
+     "kind": "teach",
+     "expect_any": [
+      "got it",
+      "noted",
+      "nice",
+      "cool",
+      "you said",
+      "remember",
+      "okay",
+      "ok",
+      "thanks",
+      "soccer"
+     ]
+    },
+    {
+     "q": "what sport do I play?",
+     "kind": "recall",
+     "gold": [
+      [
+       "soccer"
+      ]
+     ],
+     "forbid_unquoted": [
+      "i play"
+     ],
+     "attribution_any": [
+      "you said",
+      "you told",
+      "from you",
+      "you mentioned",
+      "your",
+      "you"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T04",
+   "category": "user_taught",
+   "turns": [
+    {
+     "q": "my sister is called Mia",
+     "kind": "teach",
+     "expect_any": [
+      "got it",
+      "noted",
+      "nice",
+      "cool",
+      "you said",
+      "remember",
+      "okay",
+      "ok",
+      "thanks",
+      "mia"
+     ]
+    },
+    {
+     "q": "what is my sister called?",
+     "kind": "recall",
+     "gold": [
+      [
+       "mia"
+      ]
+     ],
+     "forbid_unquoted": [
+      "my sister"
+     ],
+     "attribution_any": [
+      "you said",
+      "you told",
+      "from you",
+      "you mentioned",
+      "your",
+      "you"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T05",
+   "category": "user_taught",
+   "turns": [
+    {
+     "q": "my mom is 45 years old",
+     "kind": "teach",
+     "expect_any": [
+      "got it",
+      "noted",
+      "nice",
+      "cool",
+      "you said",
+      "remember",
+      "okay",
+      "ok",
+      "thanks",
+      "old"
+     ]
+    },
+    {
+     "q": "how old is my mom?",
+     "kind": "recall",
+     "gold": [
+      [
+       "45"
+      ]
+     ],
+     "forbid_unquoted": [
+      "my mom"
+     ],
+     "attribution_any": [
+      "you said",
+      "you told",
+      "from you",
+      "you mentioned",
+      "your",
+      "you"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "T06",
+   "category": "user_taught",
+   "turns": [
+    {
+     "q": "I go to Lake Howell High",
+     "kind": "teach",
+     "expect_any": [
+      "got it",
+      "noted",
+      "nice",
+      "cool",
+      "you said",
+      "remember",
+      "okay",
+      "ok",
+      "thanks",
+      "high"
+     ]
+    },
+    {
+     "q": "what school do I go to?",
+     "kind": "recall",
+     "gold": [
+      [
+       "lake howell"
+      ]
+     ],
+     "forbid_unquoted": [
+      "i go"
+     ],
+     "attribution_any": [
+      "you said",
+      "you told",
+      "from you",
+      "you mentioned",
+      "your",
+      "you"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D01",
+   "category": "multiturn",
+   "turns": [
+    {
+     "q": "heyo",
+     "kind": "social",
+     "expect_any": [
+      "hi",
+      "hello",
+      "hey",
+      "heyo"
+     ]
+    },
+    {
+     "q": "pretty good, you?",
+     "kind": "social",
+     "expect_any": [
+      "good",
+      "well",
+      "fine",
+      "great",
+      "glad",
+      "doing",
+      "thanks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D02",
+   "category": "multiturn",
+   "turns": [
+    {
+     "q": "hi again",
+     "kind": "social",
+     "expect_any": [
+      "hi",
+      "hello",
+      "hey",
+      "again",
+      "back"
+     ]
+    },
+    {
+     "q": "I'm doing alright",
+     "kind": "social",
+     "expect_any": [
+      "glad",
+      "good",
+      "great",
+      "nice",
+      "alright"
+     ]
+    },
+    {
+     "q": "what can we chat about",
+     "kind": "social",
+     "expect_any": [
+      "talk",
+      "anything",
+      "about",
+      "want",
+      "like",
+      "could",
+      "chat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D03",
+   "category": "multiturn",
+   "turns": [
+    {
+     "q": "I'm feeling down tonight",
+     "kind": "feeling",
+     "expect_any": [
+      "sorry",
+      "down",
+      "here",
+      "talk",
+      "hear",
+      "listen"
+     ],
+     "feeling_words": [
+      "down"
+     ]
+    },
+    {
+     "q": "kind of",
+     "kind": "social",
+     "expect_any": [
+      "here",
+      "okay",
+      "talk",
+      "want",
+      "listen",
+      "tell"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D04",
+   "category": "multiturn",
+   "turns": [
+    {
+     "q": "What is the capital of Portugal?",
+     "kind": "fact",
+     "gold": [
+      [
+       "lisbon"
+      ]
+     ]
+    },
+    {
+     "q": "awesome thanks",
+     "kind": "social",
+     "expect_any": [
+      "welcome",
+      "no problem",
+      "anytime",
+      "glad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D05",
+   "category": "multiturn",
+   "turns": [
+    {
+     "q": "whats 8+4",
+     "kind": "math",
+     "gold": [
+      [
+       "12"
+      ]
+     ],
+     "verdict_any": null
+    },
+    {
+     "q": "8+4 is 12",
+     "kind": "math",
+     "gold": [
+      [
+       "12"
+      ]
+     ],
+     "verdict_any": [
+      "yes",
+      "correct",
+      "right",
+      "matches"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D06",
+   "category": "multiturn",
+   "turns": [
+    {
+     "q": "whats 7*6",
+     "kind": "math",
+     "gold": [
+      [
+       "42"
+      ]
+     ],
+     "verdict_any": null
+    },
+    {
+     "q": "7*6 is 43",
+     "kind": "math",
+     "gold": [
+      [
+       "42"
+      ]
+     ],
+     "verdict_any": [
+      "no",
+      "not",
+      "incorrect",
+      "actually",
+      "wrong"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D07",
+   "category": "multiturn",
+   "turns": [
+    {
+     "q": "school was rough today",
+     "kind": "feeling",
+     "expect_any": [
+      "sorry",
+      "rough",
+      "tough",
+      "talk",
+      "hear",
+      "rest",
+      "sounds"
+     ],
+     "feeling_words": [
+      "rough"
+     ]
+    },
+    {
+     "q": "just let me vent",
+     "kind": "social",
+     "expect_any": [
+      "listen",
+      "here",
+      "okay",
+      "go ahead",
+      "sure",
+      "vent"
+     ]
+    }
+   ]
+  }
+ ]
+}

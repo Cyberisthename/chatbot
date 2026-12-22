@@ -1,0 +1,61 @@
+[
+  {
+    "text": "hi",
+    "reply": "Hey! How's your day going?",
+    "act": "chitchat",
+    "context": {
+      "expected_before": {
+        "kind": "NONE",
+        "asked": null,
+        "options": []
+      },
+      "previous_act": "NONE",
+      "normalized": "hi",
+      "mode": "rules",
+      "rule_act": "GREET",
+      "classifier": null,
+      "selected_act": "GREET",
+      "answered_expected_question": false,
+      "reciprocal": false,
+      "epistemic_class": "conversation_policy",
+      "expected_after": {
+        "kind": "WELLBEING",
+        "asked": "Hey! How's your day going?",
+        "options": [],
+        "topic": null
+      },
+      "final_act": "chitchat",
+      "decided_by": "J3.j5:context:greet"
+    }
+  },
+  {
+    "text": "good you",
+    "reply": "Glad to hear it! I'm here and ready to chat. What are you up to?",
+    "act": "chitchat",
+    "context": {
+      "expected_before": {
+        "kind": "WELLBEING",
+        "asked": "Hey! How's your day going?",
+        "options": [],
+        "topic": null
+      },
+      "previous_act": "GREET",
+      "normalized": "good you",
+      "mode": "rules",
+      "rule_act": "RECIPROCAL",
+      "classifier": null,
+      "selected_act": "RECIPROCAL",
+      "answered_expected_question": true,
+      "reciprocal": true,
+      "epistemic_class": "conversation_policy",
+      "expected_after": {
+        "kind": "ACTIVITY",
+        "asked": "Glad to hear it! I'm here and ready to chat. What are you up to?",
+        "options": [],
+        "topic": null
+      },
+      "final_act": "chitchat",
+      "decided_by": "J3.j5:context:reciprocal"
+    }
+  }
+]

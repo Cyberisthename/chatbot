@@ -1,0 +1,3 @@
+{"input_tokens": 32, "generated_tokens": 16, "threads": 4, "prefill_seconds_single_forward": 0.10673637400032021, "seconds": 1.8840867309991154, "tokens_per_second": 8.492178059932163, "kv_cache": false, "dtype": "float32"}
+{"input_tokens": 128, "generated_tokens": 16, "threads": 4, "prefill_seconds_single_forward": 0.19270344600045064, "seconds": 3.148283911999897, "tokens_per_second": 5.0821337742174135, "kv_cache": false, "dtype": "float32"}
+{"input_tokens": 384, "generated_tokens": 16, "threads": 4, "prefill_seconds_single_forward": 0.5428276180009561, "seconds": 9.004080683000211, "tokens_per_second": 1.7769720822480135, "kv_cache": false, "dtype": "float32"}

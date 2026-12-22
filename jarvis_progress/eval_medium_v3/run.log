@@ -1,0 +1,141 @@
+=== 1) Load + verify medium config ===
+{
+  "ckpt": "/workspace/jarvis/checkpoints/medium_v3/best.pt",
+  "step": 14500,
+  "preset_medium": {
+    "d_model": 1024,
+    "n_layers": 24,
+    "n_heads": 16,
+    "d_ff": 4096,
+    "max_seq_len": 512
+  },
+  "loaded_arch": {
+    "d_model": 1024,
+    "n_layers": 24,
+    "n_heads": 16,
+    "d_ff": 4096,
+    "max_seq_len": 512,
+    "attn": "plain",
+    "vocab_size": 16000
+  },
+  "n_params": 319121408,
+  "weights_tied": true,
+  "missing_keys": [],
+  "unexpected_keys": [],
+  "matches_medium_preset": true,
+  "meta_eval_loss": 3.2063471913337707,
+  "train_summary_best_eval_loss": 3.2063471913337707,
+  "train_summary_eval_ppl": 24.767726722407765
+}
+
+=== 2) Held-out perplexity on bundle_medium/val_tokens.npy ===
+{
+  "n_batches": 40,
+  "batch_size": 1,
+  "ctx": 512,
+  "eval_loss": 3.2063374906778335,
+  "eval_ppl": 24.68849858060233,
+  "loss_std": 0.5127611174841161,
+  "seconds": 51.35364389419556,
+  "ckpt_meta_eval_loss": 3.2063471913337707,
+  "base_reported_eval_loss": 3.135,
+  "base_reported_eval_ppl": 22.988635842034803,
+  "vs_base_loss_delta": 0.07133749067783368,
+  "note": "Same TokenDataset + RNG seed 123 as train.py eval_loss; local CPU recompute."
+}
+heldout_text_ppl {'n': 30, 'ppl': 126.54199039900497, 'seconds': 10.252938032150269}
+
+=== 3) Sample generations (greedy + temp 0.8) ===
+--- "what's up"
+greedy: what's update.
+- The downside of the video is that it's a good idea to use the video to make a video.
+- The downside of the video is that it's a
+temp08: what's up! That is the result of the first three years of study. I believe that this is the beginning of all the world and can be changed in 2000.
+The most important part of the solution is by buildin
+
+--- 'who wrote Dracula?'
+greedy: who wrote Dracula?
+The first time that the first woman to be born was a woman who was born in the 1960s. She was born in the 1970s.
+She was born in the 1970s.
+She was born in
+temp08: who wrote Dracula?
+- The Evolution of the Differential Cases
+- Cases of the Differential Cases
+- The Human Societies
+- Variations of the Cases
+- D
+
+--- 'hi, who are you?'
+greedy: hi, who are you?
+- What is the difference between the two.
+- What is the difference between the two?
+- What is the difference between the two?
+- What is the difference between the two?
+- What is the d
+temp08: hi, who are you?
+How do you know when you are in it?
+Can you know when you get the blood?
+When you are in the hot, dry place, you can get the blood flowing down from the blood vessels and the blood fl
+
+--- 'What is 7 + 5?'
+greedy: What is 7 + 5?
+- What is the difference between the number of points in the number of points in the number of points in the number of points in the number of points in the number of points in the numb
+temp08: What is 7 + 5? We are at the bottom of this line.
+It is a very simple concept. How many is 7 + 6? We do not think we did not get anything to do.
+So, if we want to do 8 
+
+--- 'What is the capital of France?'
+greedy: What is the capital of France?
+The capital of France is the capital of France. The capital of France is the capital of France. The capital of France is the capital of France. The capital of France is 
+temp08: What is the capital of France?
+The capital is French territory (European: "European"). In Europe, this capital is called the capital of the United States.
+
+--- 'Who wrote Frankenstein?'
+greedy: Who wrote Frankenstein?
+The first American writer, Frankenstein, was born in 1876. He was a member of the National Academy of Sciences. He was a member of the Academy of Sciences. He was a member of
+temp08: Who wrote Frankenstein?
+Created in 1988, the Federal government, as a whole, is not a single, but a whole, uninhabited, and unoriginal, institution of public works. It is, not
+
+--- 'Explain myelin in one sentence.'
+greedy: Explain myelin in one sentence.
+- I have to be careful with the following sentences.
+- I have to be careful with the following sentences.
+- I have to be careful with the following sentences.
+- I have 
+temp08: Explain myelin in one sentence. Remember this is an interactive way to express and understand the meaning of the words. You can also be open to more complex sentences or phrases.
+I’ve been reading a f
+
+--- 'Once upon a time'
+greedy: Once upon a time, the government has been in a position to take steps to protect the environment and the environment.
+The government has been in a position to protect the environment and the environme
+temp08: Once upon a time it appears, the planetary satellites will be expected to be in the same position. (Rather, they have been planned to carry out the transit by an unknown target.
+The planetary sate
+
+--- 'The corpus callosum'
+greedy: The corpus callosum is a type of musical instrument, which is used to make music. The basic structure of the corpus callosum is the basic structure of the corpus callosum. The basic structure of the c
+temp08: The corpus callosum, commonly known as the sporeum, is a group of cells that can be injected into another cell. These cells, in turn, can be transferred to another cell and can be transferred to anoth
+
+--- 'JARVIS is'
+greedy: JARVIS is a type of gambling.
+The gambling is a type of gambling that is used to create a gambling.
+The gambling is a type of gambling that is used to create a g
+temp08: JARVIS is a classmate, she is a teenage girl, a female teacher, an adult manager, and a woman. She is a member of the family PA, and a girl for three years.
+Parents
+
+
+=== 4a) Simple QA harness (plain greedy) ===
+  arith_1 contain=False gen='Question: What is 7 + 5?\nAnswer: The following is a list of the following:\n- The following is a list'
+  arith_2 contain=False gen='Question: What is 8 * 3?\nAnswer: The following is a list of the following:\n- The following is a list'
+  arith_3 contain=False gen='Question: What is 20 - 6?\nAnswer: The following is a list of the most common questions that you can '
+  fact_1 contain=False gen='Question: Who wrote Dracula?\nAnswer: Dracula is a word that means “to be” or “to be”.\nAnswer: Dracul'
+  fact_2 contain=False gen='Question: Who wrote Frankenstein?\nAnswer: The first question is the question of the relationship bet'
+  fact_3 contain=False gen='Question: What is the capital of France?\nAnswer: The capital of France is the capital of France. The'
+  fact_4 contain=False gen='Question: What year did World War I begin?\nAnswer: The war was a war of the past. The war was a war '
+  reason_1 contain=False gen='Question: If A=9, B=4, C=2: is A > C?\nAnswer: The following is a list of the following:\nAnswer: The '
+  reason_2 contain=False gen='Question: If all dogs are animals and Rex is a dog, is Rex an animal?\nAnswer: If all dogs are animal'
+
+=== 4b) Knowledge-injection subset: baseline + rag_bm25 ===
+baseline {'tf_token_acc': 0.3383597935239474, 'gen_acc': 0.23333333333333334, 'seconds': 74.05458641052246}
+rag {'pack_tf': 0.0, 'novel_ext': 1.0, 'novel_gen': 1.0}
+
+DONE 572.9270935058594 s → /workspace/jarvis/eval_medium_v3/REPORT.md

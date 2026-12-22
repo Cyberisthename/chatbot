@@ -1,0 +1,68 @@
+[
+  {
+    "id": "LH_001",
+    "question": "What city serves as the capital of Mongolia?",
+    "answer": "Ulan Bator",
+    "audit": "Valid city alias Ulan Bator; exact-gold miss, inherited baseline issue."
+  },
+  {
+    "id": "LH_026",
+    "question": "What is a fjord?",
+    "answer": "A fjord or fiord is a type of gulf.",
+    "audit": "Broad true description but missing glacial/inlet explanation."
+  },
+  {
+    "id": "LH_030",
+    "question": "What is a delta in river geography?",
+    "answer": "Delta (uppercase/lowercase Δ δ ), is a letter of the Greek alphabet, used to represent the \"d\" sound in Ancient and Modern Greek.",
+    "audit": "WRONG SENSE: Greek letter instead of river landform."
+  },
+  {
+    "id": "LH_034",
+    "question": "What is an operating system?",
+    "answer": "An operating system is also responsible for sending data to other computers or devices on a network.",
+    "audit": "True role statement, not a definition."
+  },
+  {
+    "id": "LH_037",
+    "question": "What is an isotope?",
+    "answer": "isotope — nuclei having the same Z and different N’s",
+    "audit": "Correct Z/N notation, unexplained; expected proton/neutron words absent."
+  },
+  {
+    "id": "LH_039",
+    "question": "What is latitude?",
+    "answer": "Latitude is represented by the Greek letter phi, \\phi\\,\\! .",
+    "audit": "True notation statement, not a definition."
+  },
+  {
+    "id": "LH_040",
+    "question": "What is longitude?",
+    "answer": "Longitude is a way to say where a place is on the Earth.",
+    "audit": "Too vague to distinguish longitude from latitude."
+  },
+  {
+    "id": "LH_043",
+    "question": "What is homeostasis?",
+    "answer": "homeostasis — dynamic equilibrium maintaining appropriate body functions",
+    "audit": "Correct equilibrium description; expected stable/balance/constant absent."
+  },
+  {
+    "id": "LH_058",
+    "question": "What is an acid?",
+    "answer": "acid — substance that produces H3O+ when dissolved in water",
+    "audit": "Correct hydronium formula definition; expected proton/hydrogen/pH words absent."
+  },
+  {
+    "id": "LH_061",
+    "question": "What is momentum?",
+    "answer": "Momentum can be thought of as the \"power\" when a body is moving, meaning how much force it can have on another body.",
+    "audit": "SCIENTIFICALLY MISLEADING: confuses momentum with power/force."
+  },
+  {
+    "id": "LH_083",
+    "question": "What is alliteration?",
+    "answer": "Alliteration is common for poetry.",
+    "audit": "True topical sentence, not a definition."
+  }
+]

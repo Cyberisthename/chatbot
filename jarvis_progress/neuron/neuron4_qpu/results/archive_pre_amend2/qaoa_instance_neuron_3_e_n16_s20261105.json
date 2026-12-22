@@ -1,0 +1,169 @@
+{
+  "instance": "problems/instance_neuron_3_e_n16_s20261105.json",
+  "pilot": "NEURON-3-E",
+  "n": 16,
+  "qaoa": {
+    "p1": {
+      "p": 1,
+      "success": true,
+      "nfev": 31,
+      "n_restarts": 4,
+      "gammas": [
+        0.8198520666310524
+      ],
+      "betas": [
+        0.7853868023841012
+      ],
+      "exp_Q": -14.096635727981571,
+      "best_bitstring_sv": "1110011111111111",
+      "best_Q_sv": -16.299999999999997,
+      "best_bitstring_shots4096": "1110011111111111",
+      "best_Q_shots4096": -16.299999999999997,
+      "hist_len": 0,
+      "circuit_depth_logical": 3,
+      "circuit_depth_decomposed": 3,
+      "n_qubits": 16,
+      "n_params": 2,
+      "n_2q_rzz": 0,
+      "wall_s": 132.40589666366577,
+      "metrics": {
+        "objective_score": 16.299999999999997,
+        "qubo_Q": -16.299999999999997,
+        "boundary_accuracy": 1.0,
+        "confident_wrong_rate": 0.030303030303030304,
+        "coverage": 0.5689655172413793,
+        "storage_cost_bytes": 29350,
+        "eval_detail": {
+          "coverage": 0.5689655172413793,
+          "confident_wrong_rate": 0.030303030303030304,
+          "n_eval": 58,
+          "n_answered": 33,
+          "n_wrong": 1,
+          "n_abstain": 25,
+          "note": "pilot proxy using E_boundary reference outcomes + mask safety adjustments"
+        },
+        "bitstring": "1110011111111111",
+        "n_kept": 14
+      },
+      "metrics_sv": {
+        "objective_score": 16.299999999999997,
+        "qubo_Q": -16.299999999999997,
+        "boundary_accuracy": 1.0,
+        "confident_wrong_rate": 0.030303030303030304,
+        "coverage": 0.5689655172413793,
+        "storage_cost_bytes": 29350,
+        "eval_detail": {
+          "coverage": 0.5689655172413793,
+          "confident_wrong_rate": 0.030303030303030304,
+          "n_eval": 58,
+          "n_answered": 33,
+          "n_wrong": 1,
+          "n_abstain": 25,
+          "note": "pilot proxy using E_boundary reference outcomes + mask safety adjustments"
+        },
+        "bitstring": "1110011111111111",
+        "n_kept": 14
+      }
+    },
+    "p2": {
+      "p": 2,
+      "success": false,
+      "nfev": 60,
+      "n_restarts": 4,
+      "gammas": [
+        0.7777496279126669,
+        1.548386924981586
+      ],
+      "betas": [
+        0.9241442379824928,
+        0.32213916161178635
+      ],
+      "exp_Q": -15.769566187267662,
+      "best_bitstring_sv": "1110011111111111",
+      "best_Q_sv": -16.299999999999997,
+      "best_bitstring_shots4096": "1110011111111111",
+      "best_Q_shots4096": -16.299999999999997,
+      "hist_len": 0,
+      "circuit_depth_logical": 5,
+      "circuit_depth_decomposed": 5,
+      "n_qubits": 16,
+      "n_params": 4,
+      "n_2q_rzz": 0,
+      "wall_s": 182.55841779708862,
+      "metrics": {
+        "objective_score": 16.299999999999997,
+        "qubo_Q": -16.299999999999997,
+        "boundary_accuracy": 1.0,
+        "confident_wrong_rate": 0.030303030303030304,
+        "coverage": 0.5689655172413793,
+        "storage_cost_bytes": 29350,
+        "eval_detail": {
+          "coverage": 0.5689655172413793,
+          "confident_wrong_rate": 0.030303030303030304,
+          "n_eval": 58,
+          "n_answered": 33,
+          "n_wrong": 1,
+          "n_abstain": 25,
+          "note": "pilot proxy using E_boundary reference outcomes + mask safety adjustments"
+        },
+        "bitstring": "1110011111111111",
+        "n_kept": 14
+      },
+      "metrics_sv": {
+        "objective_score": 16.299999999999997,
+        "qubo_Q": -16.299999999999997,
+        "boundary_accuracy": 1.0,
+        "confident_wrong_rate": 0.030303030303030304,
+        "coverage": 0.5689655172413793,
+        "storage_cost_bytes": 29350,
+        "eval_detail": {
+          "coverage": 0.5689655172413793,
+          "confident_wrong_rate": 0.030303030303030304,
+          "n_eval": 58,
+          "n_answered": 33,
+          "n_wrong": 1,
+          "n_abstain": 25,
+          "note": "pilot proxy using E_boundary reference outcomes + mask safety adjustments"
+        },
+        "bitstring": "1110011111111111",
+        "n_kept": 14
+      }
+    }
+  },
+  "hardware_plan": {
+    "p1": {
+      "n_qubits": 16,
+      "p": 1,
+      "shots": 4096,
+      "n_circuits": 1,
+      "n_rzz_per_layer": 0,
+      "est_circuit_s": 8.192e-05,
+      "est_qpu_seconds": 3.336,
+      "est_pessimistic_seconds": 8.0,
+      "cap_seconds": 40.0,
+      "balance_seconds": 345.0,
+      "reserve_required": 90.0,
+      "passes_gate": true,
+      "backend_preference": "least-busy backend with \u2265n qubits at submit time",
+      "submit": false,
+      "note": "Estimate only. No IBM job submitted. Token never loaded or printed."
+    },
+    "p2": {
+      "n_qubits": 16,
+      "p": 2,
+      "shots": 4096,
+      "n_circuits": 1,
+      "n_rzz_per_layer": 0,
+      "est_circuit_s": 8.384000000000001e-05,
+      "est_qpu_seconds": 3.343,
+      "est_pessimistic_seconds": 10.0,
+      "cap_seconds": 40.0,
+      "balance_seconds": 345.0,
+      "reserve_required": 90.0,
+      "passes_gate": true,
+      "backend_preference": "least-busy backend with \u2265n qubits at submit time",
+      "submit": false,
+      "note": "Estimate only. No IBM job submitted. Token never loaded or printed."
+    }
+  }
+}

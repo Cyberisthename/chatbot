@@ -1,0 +1,297 @@
+[
+  {
+    "turn_id": 1,
+    "user_raw": "What gas do humans breathe?",
+    "normalized": "What gas do humans breathe?",
+    "corrections": [],
+    "resolved": "What gas do humans breathe?",
+    "resolution_notes": [],
+    "intent": "fact:direct",
+    "query": {
+      "text": "What gas do humans breathe?",
+      "task": "direct",
+      "slot": "humans have"
+    },
+    "calls": [
+      {
+        "module": "N8.callosum",
+        "function": "neuron8_callosum/system.py:answer('callosum', q, A, B)",
+        "request": {
+          "query": {
+            "text": "What gas do humans breathe?",
+            "task": "direct",
+            "slot": "humans have"
+          },
+          "A_cards": [
+            "uploaded_facts.jsonl:138",
+            "uploaded_facts.jsonl:381"
+          ],
+          "A_facts": 5,
+          "B_facts_behind_bus": 880
+        },
+        "response": {
+          "answer": "22",
+          "confidence": 0.6,
+          "decision": "hsr:direct extract",
+          "deps": [
+            95
+          ],
+          "evidence_packets": 0,
+          "control_packets": 4,
+          "messages": [
+            {
+              "type": "control",
+              "from": "HSR",
+              "to": "boundary",
+              "payload": {
+                "answer": "22",
+                "confidence": 0.6,
+                "needs": {
+                  "slots": []
+                },
+                "decision": "hsr:direct extract"
+              }
+            },
+            {
+              "type": "control",
+              "from": "boundary",
+              "to": [
+                "HSR",
+                "retrieval"
+              ],
+              "payload": {
+                "veto": false,
+                "reasons": [],
+                "request": {
+                  "slots": []
+                }
+              }
+            },
+            {
+              "type": "control",
+              "from": "HSR",
+              "to": "boundary",
+              "payload": {
+                "answer": "22",
+                "confidence": 0.6,
+                "needs": {
+                  "slots": []
+                },
+                "decision": "hsr:direct extract"
+              }
+            },
+            {
+              "type": "control",
+              "from": "boundary",
+              "to": "output",
+              "payload": {
+                "veto": false,
+                "reasons": []
+              }
+            }
+          ],
+          "bytes_moved": 652,
+          "bytes_if_dumped_B": 270690
+        },
+        "latency_ms": 4.753228000481613,
+        "ok": true,
+        "error": null
+      },
+      {
+        "module": "N4.memory",
+        "function": "chat_rag/shadow_eauto.py:ShadowEAuto.answer (views = base + N12 taught)",
+        "request": {
+          "question": "What gas do humans breathe?"
+        },
+        "response": {
+          "answer": null,
+          "display": "ABSTAIN",
+          "confidence": 0.0,
+          "reason": "no entity/attr map from NL question",
+          "mapped": null
+        },
+        "latency_ms": 0.3611129995988449,
+        "ok": true,
+        "error": null
+      }
+    ],
+    "answer": "22",
+    "status": "known",
+    "decided_by": "N8.callosum(N7.hsr)",
+    "provenance": [
+      {
+        "module": "N8.callosum(N7.hsr)",
+        "fact_id": 95,
+        "card": "uploaded_facts.jsonl:138",
+        "slot": "humans have",
+        "value": "22"
+      }
+    ],
+    "response": "22. (From my notes: \"Example: humans have 22 chromosome pairs plus two sex chromosomes\")",
+    "shadow_n11": {},
+    "fallbacks": [],
+    "latency_ms": 251.76176499917347,
+    "focus": {},
+    "act": "answer",
+    "modules_called": [
+      "N8.callosum",
+      "N4.memory"
+    ]
+  },
+  {
+    "turn_id": 1,
+    "user_raw": "What organ pumps blood?",
+    "normalized": "What organ pumps blood?",
+    "corrections": [],
+    "resolved": "What organ pumps blood?",
+    "resolution_notes": [],
+    "intent": "j3:gap",
+    "query": {
+      "n12": {
+        "speech_act": "question",
+        "extracted": []
+      }
+    },
+    "calls": [
+      {
+        "module": "N4.memory",
+        "function": "chat_rag/shadow_eauto.py:ShadowEAuto.answer (views = base + N12 taught)",
+        "request": {
+          "question": "What organ pumps blood?"
+        },
+        "response": {
+          "answer": null,
+          "display": "ABSTAIN",
+          "confidence": 0.0,
+          "reason": "no entity/attr map from NL question",
+          "mapped": null
+        },
+        "latency_ms": 0.3848790001939051,
+        "ok": true,
+        "error": null
+      },
+      {
+        "module": "BM25.retrieve",
+        "function": "chat_rag PackMemory.search (curated sources)",
+        "request": {
+          "query": "What organ pumps blood?",
+          "sources": "curated"
+        },
+        "response": [
+          {
+            "id": "wn:gravitation.n.02",
+            "source": "wordnet",
+            "score": 12.55,
+            "text": "The word 'gravitation' (noun) means: movement downward resulting from gravitational attraction. Example: irrigation by gravitation rather than by pumps"
+          },
+          {
+            "id": "wn:corpus.n.03",
+            "source": "wordnet",
+            "score": 11.8,
+            "text": "The word 'corpus' (noun) means: the main part of an organ or other bodily structure."
+          },
+          {
+            "id": "wn:cortex.n.02",
+            "source": "wordnet",
+            "score": 11.62,
+            "text": "The word 'cortex' (noun) means: the tissue forming the outer layer of an organ or structure in plant or animal."
+          }
+        ],
+        "latency_ms": 72.01303700094286,
+        "ok": true,
+        "error": null
+      },
+      {
+        "module": "BM25.reason_sort",
+        "function": "chat_rag/reason_sort.py:reason_answer",
+        "request": {
+          "question": "What organ pumps blood?",
+          "n_hits": 3
+        },
+        "response": {
+          "answer": "",
+          "decision": "weak",
+          "abstain": true,
+          "support": null,
+          "trace": [
+            "No sufficiently relevant statement in retrieved hits.",
+            "Skipped wn:gravitation.n.02: weak/off-topic query overlap (33%); Example: irrigation by gravitation rather than by pumps",
+            "Skipped wn:corpus.n.03: weak/off-topic query overlap (33%); The word 'corpus' (noun) means: the main part of an organ or other bodily struct"
+          ]
+        },
+        "latency_ms": 1.3857310004823375,
+        "ok": true,
+        "error": null
+      },
+      {
+        "module": "BM25.retrieve",
+        "function": "chat_rag/pack_router.py:RoutedRetriever.search",
+        "request": {
+          "query": "What organ pumps blood?"
+        },
+        "response": [
+          {
+            "id": "literature:10313",
+            "source": "literature",
+            "score": 11.98,
+            "text": "From old habit he took his usual walk in the direction of the Hay Market. A dark-haired young man with a barrel organ was standing in the road in front of a lit"
+          },
+          {
+            "id": "literature:9533",
+            "source": "literature",
+            "score": 11.36,
+            "text": "\u201cMuch this way had it been with the Town-Ho; so when her leak was found gaining once more, there was in truth some small concern manifested by several of her co"
+          },
+          {
+            "id": "literature:9529",
+            "source": "literature",
+            "score": 11.04,
+            "text": "\u201cSome two years prior to my first learning the events which I am about rehearsing to you, gentlemen, the Town-Ho, Sperm Whaler of Nantucket, was cruising in you"
+          }
+        ],
+        "latency_ms": 85.2311099988583,
+        "ok": true,
+        "error": null
+      },
+      {
+        "module": "BM25.reason_sort",
+        "function": "chat_rag/reason_sort.py:reason_answer",
+        "request": {
+          "question": "What organ pumps blood?",
+          "n_hits": 3
+        },
+        "response": {
+          "answer": "",
+          "decision": "weak",
+          "abstain": true,
+          "support": null,
+          "trace": [
+            "No sufficiently relevant statement in retrieved hits.",
+            "Skipped literature:10313: weak/off-topic query overlap (33%); She broke off abruptly on a sentimental high note, shouted sharply to the organ ",
+            "Skipped literature:10313: weak/off-topic query overlap (33%); A dark-haired young man with a barrel organ was standing in the road in front of"
+          ]
+        },
+        "latency_ms": 2.349520000279881,
+        "ok": true,
+        "error": null
+      }
+    ],
+    "answer": null,
+    "status": "unknown",
+    "decided_by": "J3.j3:gap",
+    "provenance": [],
+    "response": "I don't know that yet. Want to tell me? I won't guess.",
+    "shadow_n11": {},
+    "fallbacks": [],
+    "latency_ms": 360.83970599975146,
+    "focus": {},
+    "act": "abstain",
+    "modules_called": [
+      "N4.memory",
+      "BM25.retrieve",
+      "BM25.reason_sort",
+      "BM25.retrieve",
+      "BM25.reason_sort"
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+SFT3 CPU smoke start 2026-11-13T07:36:16.677017-05:00
+PREREG sha256 still c564dda072b281c15410a36915b67086ab5f5ed76191755b622a5ce258988bf3
+trainable=7077888 total_after_wrap=326199296
+PASS freeze + trainable count
+adapter-disabled vs teacher max_abs=0.0
+PASS adapter disabled == SFT-800 exactly
+zero-init LoRA vs teacher max_abs=0.0
+KL at init=1.8179619587499474e-07
+PASS zero-init forward + KL~0
+step 1 ce=8.044754 kl=0.000000
+step 2 ce=7.203079 kl=0.267527
+step 3 ce=6.259341 kl=0.930629
+PASS base unchanged after 3 adapter steps
+PASS KL term is finite and becomes >0 once the adapter moves
+trained-vs-teacher max_abs=5.5575737953186035
+save/load max_abs=0.0
+PASS adapter save/load reproduces outputs
+reloaded adapter-disabled vs teacher max_abs=0.0
+PASS reloaded adapter disabled == SFT-800 exactly
+ALL SMOKE CHECKS PASSED in 18.1s (America/New_York 2026-11-13T07:36:34.783777-05:00)

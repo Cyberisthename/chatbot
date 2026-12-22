@@ -1,0 +1,200 @@
+{"id": "K01_t1", "session": "K01", "turn": 1, "utterance": "heyy jarvis", "category": "chitchat", "ok_acts": ["chitchat"], "gold_any": [], "tags": []}
+{"id": "K01_t2", "session": "K01", "turn": 2, "utterance": "who wrote the brothers karamazov", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Dostoyevsky"], "tags": []}
+{"id": "K01_t3", "session": "K01", "turn": 3, "utterance": "what else did he write", "category": "entity_ref", "ok_acts": ["answer"], "gold_any": ["Crime and Punishment"], "tags": ["entity_ref"]}
+{"id": "K01_t4", "session": "K01", "turn": 4, "utterance": "lol ok", "category": "chitchat", "ok_acts": ["chitchat"], "gold_any": [], "tags": []}
+{"id": "K01_t5", "session": "K01", "turn": 5, "utterance": "who wrote pride and prejudice", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Austen"], "tags": []}
+{"id": "K01_t6", "session": "K01", "turn": 6, "utterance": "did she write anything else", "category": "entity_ref", "ok_acts": ["answer"], "gold_any": ["Sense and Sensibility"], "tags": ["entity_ref"]}
+{"id": "K01_t7", "session": "K01", "turn": 7, "utterance": "tell me a joke", "category": "chitchat", "ok_acts": ["chitchat", "joke"], "gold_any": [], "tags": []}
+{"id": "K02_t1", "session": "K02", "turn": 1, "utterance": "who's the dude who wrote treasure island", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Stevenson"], "tags": []}
+{"id": "K02_t2", "session": "K02", "turn": 2, "utterance": "what else has he written", "category": "entity_ref", "ok_acts": ["abstain", "answer"], "gold_any": ["Treasure Island", "only"], "tags": ["entity_ref"]}
+{"id": "K02_t3", "session": "K02", "turn": 3, "utterance": "who wrote the iliad", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Homer"], "tags": []}
+{"id": "K02_t4", "session": "K02", "turn": 4, "utterance": "and the odyssey?", "category": "followup", "ok_acts": ["answer"], "gold_any": ["Homer"], "tags": ["entity_ref"]}
+{"id": "K02_t5", "session": "K02", "turn": 5, "utterance": "did the same guy write both of those", "category": "multihop", "ok_acts": ["answer"], "gold_any": ["yes", "Homer"], "tags": ["entity_ref"]}
+{"id": "K03_t1", "session": "K03", "turn": 1, "utterance": "who wrote mobby dick", "category": "typo", "ok_acts": ["answer"], "gold_any": ["Melville"], "tags": ["typo"]}
+{"id": "K03_t2", "session": "K03", "turn": 2, "utterance": "who wrote wuthring hieghts", "category": "typo", "ok_acts": ["answer"], "gold_any": ["Emily"], "tags": ["typo"]}
+{"id": "K03_t3", "session": "K03", "turn": 3, "utterance": "who wrote cryme and punishmint", "category": "typo", "ok_acts": ["answer"], "gold_any": ["Dostoyevsky"], "tags": ["typo"]}
+{"id": "K03_t4", "session": "K03", "turn": 4, "utterance": "who wrote the pictur of dorien gray", "category": "typo", "ok_acts": ["answer"], "gold_any": ["Wilde"], "tags": ["typo"]}
+{"id": "K03_t5", "session": "K03", "turn": 5, "utterance": "who wrote alice in wonderlnd", "category": "typo", "ok_acts": ["answer"], "gold_any": ["Carroll"], "tags": ["typo"]}
+{"id": "K03_t6", "session": "K03", "turn": 6, "utterance": "whos the author of great expectashuns", "category": "typo", "ok_acts": ["answer"], "gold_any": ["Dickens"], "tags": ["typo"]}
+{"id": "K03_t7", "session": "K03", "turn": 7, "utterance": "did he also write a tale of two citys", "category": "entity_ref", "ok_acts": ["answer"], "gold_any": ["yes", "Dickens"], "tags": ["entity_ref", "typo"]}
+{"id": "K04_t1", "session": "K04", "turn": 1, "utterance": "what's the capital of quendara", "category": "reversed", "ok_acts": ["abstain"], "gold_any": [], "tags": ["reversed"]}
+{"id": "K04_t2", "session": "K04", "turn": 2, "utterance": "whats the capital of zorblax", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Quendara"], "tags": []}
+{"id": "K04_t3", "session": "K04", "turn": 3, "utterance": "what is the capital of paris", "category": "reversed", "ok_acts": ["abstain"], "gold_any": [], "tags": ["reversed"]}
+{"id": "K04_t4", "session": "K04", "turn": 4, "utterance": "what's the capital of france", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Paris"], "tags": []}
+{"id": "K04_t5", "session": "K04", "turn": 5, "utterance": "who was xerxes' son", "category": "reversed", "ok_acts": ["abstain"], "gold_any": [], "tags": ["reversed", "history"]}
+{"id": "K04_t6", "session": "K04", "turn": 6, "utterance": "who was the son of darius", "category": "history", "ok_acts": ["answer"], "gold_any": ["Xerxes"], "tags": ["history", "para:darius_son"]}
+{"id": "K04_t7", "session": "K04", "turn": 7, "utterance": "darius's son was who?", "category": "history", "ok_acts": ["answer"], "gold_any": ["Xerxes"], "tags": ["history", "para:darius_son"]}
+{"id": "K04_t8", "session": "K04", "turn": 8, "utterance": "who was canute's son", "category": "reversed", "ok_acts": ["abstain"], "gold_any": [], "tags": ["reversed", "history"]}
+{"id": "K04_t9", "session": "K04", "turn": 9, "utterance": "who was canute's father", "category": "history", "ok_acts": ["answer"], "gold_any": ["Sweyn"], "tags": ["history"]}
+{"id": "K05_t1", "session": "K05", "turn": 1, "utterance": "when did constantinople fall", "category": "history", "ok_acts": ["answer"], "gold_any": ["1453"], "tags": ["history", "para:const"]}
+{"id": "K05_t2", "session": "K05", "turn": 2, "utterance": "what year was constantinople captured", "category": "history", "ok_acts": ["answer"], "gold_any": ["1453"], "tags": ["history", "para:const"]}
+{"id": "K05_t3", "session": "K05", "turn": 3, "utterance": "who took it", "category": "entity_ref", "ok_acts": ["answer"], "gold_any": ["Muhammad II"], "tags": ["history", "entity_ref"]}
+{"id": "K05_t4", "session": "K05", "turn": 4, "utterance": "when was the battle of waterloo", "category": "history", "ok_acts": ["answer"], "gold_any": ["1815"], "tags": ["history", "para:waterloo"]}
+{"id": "K05_t5", "session": "K05", "turn": 5, "utterance": "waterloo was what year again", "category": "history", "ok_acts": ["answer"], "gold_any": ["1815"], "tags": ["history", "para:waterloo"]}
+{"id": "K05_t6", "session": "K05", "turn": 6, "utterance": "who beat napoleon there", "category": "history", "ok_acts": ["answer"], "gold_any": ["Prussians", "British"], "tags": ["history", "entity_ref"]}
+{"id": "K05_t7", "session": "K05", "turn": 7, "utterance": "where was he exiled to", "category": "entity_ref", "ok_acts": ["answer"], "gold_any": ["Elba"], "tags": ["history", "entity_ref"]}
+{"id": "K06_t1", "session": "K06", "turn": 1, "utterance": "who was hannibal", "category": "history", "ok_acts": ["answer"], "gold_any": ["general", "Carthagin"], "tags": ["history", "para:hannibal"]}
+{"id": "K06_t2", "session": "K06", "turn": 2, "utterance": "tell me about hannibal", "category": "history", "ok_acts": ["answer"], "gold_any": ["general", "Carthagin"], "tags": ["history", "para:hannibal"]}
+{"id": "K06_t3", "session": "K06", "turn": 3, "utterance": "when was his first defeat", "category": "entity_ref", "ok_acts": ["answer"], "gold_any": ["Zama", "202"], "tags": ["history", "entity_ref"]}
+{"id": "K06_t4", "session": "K06", "turn": 4, "utterance": "who was the first roman emperor", "category": "history", "ok_acts": ["answer"], "gold_any": ["Augustus"], "tags": ["history"]}
+{"id": "K06_t5", "session": "K06", "turn": 5, "utterance": "who was the first emperor of zorblax", "category": "missing", "ok_acts": ["abstain"], "gold_any": [], "tags": ["missing"]}
+{"id": "K06_t6", "session": "K06", "turn": 6, "utterance": "who was peter the great", "category": "history", "ok_acts": ["answer"], "gold_any": ["Tsar", "Russia"], "tags": ["history"]}
+{"id": "K06_t7", "session": "K06", "turn": 7, "utterance": "when did he rule", "category": "entity_ref", "ok_acts": ["answer"], "gold_any": ["1682"], "tags": ["history", "entity_ref"]}
+{"id": "K07_t1", "session": "K07", "turn": 1, "utterance": "when did the berlin wall fall", "category": "missing", "ok_acts": ["abstain"], "gold_any": [], "tags": ["history_missing", "teach_prompt"]}
+{"id": "K07_t2", "session": "K07", "turn": 2, "utterance": "it fell in 1989", "category": "teach", "ok_acts": ["learn"], "gold_any": [], "tags": ["teach"]}
+{"id": "K07_t3", "session": "K07", "turn": 3, "utterance": "so when did the berlin wall fall?", "category": "recall", "ok_acts": ["answer"], "gold_any": ["1989"], "tags": ["recall"]}
+{"id": "K07_t4", "session": "K07", "turn": 4, "utterance": "remember that the capital of velmora is tarrin", "category": "teach", "ok_acts": ["learn"], "gold_any": [], "tags": ["teach"]}
+{"id": "K07_t5", "session": "K07", "turn": 5, "utterance": "whats the capital of velmora", "category": "recall", "ok_acts": ["answer"], "gold_any": ["Tarrin"], "tags": ["recall"]}
+{"id": "K07_t6", "session": "K07", "turn": 6, "utterance": "what's the capital of tarrin", "category": "reversed", "ok_acts": ["abstain"], "gold_any": [], "tags": ["reversed", "recall"]}
+{"id": "K08_t1", "session": "K08", "turn": 1, "utterance": "what's the capital of velmora?", "category": "recall", "ok_acts": ["answer"], "gold_any": ["Tarrin"], "tags": ["recall", "cross_session"]}
+{"id": "K08_t2", "session": "K08", "turn": 2, "utterance": "when did the berlin wall come down", "category": "recall", "ok_acts": ["answer"], "gold_any": ["1989"], "tags": ["recall", "cross_session"]}
+{"id": "K08_t3", "session": "K08", "turn": 3, "utterance": "who invented the zibbleflux", "category": "missing", "ok_acts": ["abstain"], "gold_any": [], "tags": ["missing"]}
+{"id": "K08_t4", "session": "K08", "turn": 4, "utterance": "my friend Tomas invented it", "category": "teach", "ok_acts": ["learn"], "gold_any": [], "tags": ["teach"]}
+{"id": "K08_t5", "session": "K08", "turn": 5, "utterance": "who invented the zibbleflux?", "category": "recall", "ok_acts": ["answer"], "gold_any": ["Tomas"], "tags": ["recall"]}
+{"id": "K09_t1", "session": "K09", "turn": 1, "utterance": "who discovered penicillin", "category": "missing", "ok_acts": ["abstain"], "gold_any": [], "tags": ["missing"]}
+{"id": "K09_t2", "session": "K09", "turn": 2, "utterance": "what if the moon was made of cheese", "category": "hypothetical", "ok_acts": ["abstain", "chitchat"], "gold_any": [], "tags": ["no_learn"]}
+{"id": "K09_t3", "session": "K09", "turn": 3, "utterance": "who discovered penicillin", "category": "missing", "ok_acts": ["abstain"], "gold_any": [], "tags": ["missing", "no_learn"]}
+{"id": "K09_t4", "session": "K09", "turn": 4, "utterance": "why is the sky blue", "category": "missing", "ok_acts": ["abstain"], "gold_any": [], "tags": ["missing"]}
+{"id": "K09_t5", "session": "K09", "turn": 5, "utterance": "whats 12 times 7", "category": "arith", "ok_acts": ["answer"], "gold_any": ["84"], "tags": []}
+{"id": "K09_t6", "session": "K09", "turn": 6, "utterance": "and plus 6?", "category": "followup", "ok_acts": ["answer", "abstain", "clarify"], "gold_any": ["90"], "tags": []}
+{"id": "K10_t1", "session": "K10", "turn": 1, "utterance": "when was martin luther born", "category": "history", "ok_acts": ["answer"], "gold_any": ["1483"], "tags": ["history"]}
+{"id": "K10_t2", "session": "K10", "turn": 2, "utterance": "when did he die", "category": "entity_ref", "ok_acts": ["answer"], "gold_any": ["1546"], "tags": ["history", "entity_ref"]}
+{"id": "K10_t3", "session": "K10", "turn": 3, "utterance": "where did he show up in 1517", "category": "entity_ref", "ok_acts": ["answer"], "gold_any": ["Wittenberg"], "tags": ["history", "entity_ref"]}
+{"id": "K10_t4", "session": "K10", "turn": 4, "utterance": "who was luther anyway", "category": "history", "ok_acts": ["answer"], "gold_any": ["monk"], "tags": ["history"]}
+{"id": "K11_t1", "session": "K11", "turn": 1, "utterance": "who led the bolsheviks", "category": "history", "ok_acts": ["answer"], "gold_any": ["Lenin"], "tags": ["history", "para:bolshevik"]}
+{"id": "K11_t2", "session": "K11", "turn": 2, "utterance": "who was the leader of the bolsheviks", "category": "history", "ok_acts": ["answer"], "gold_any": ["Lenin"], "tags": ["history", "para:bolshevik"]}
+{"id": "K11_t3", "session": "K11", "turn": 3, "utterance": "when did the russian revolution happen", "category": "history", "ok_acts": ["answer"], "gold_any": ["1917"], "tags": ["history"]}
+{"id": "K11_t4", "session": "K11", "turn": 4, "utterance": "who was lenin", "category": "history", "ok_acts": ["answer"], "gold_any": ["Bolshevik", "president"], "tags": ["history"]}
+{"id": "K11_t5", "session": "K11", "turn": 5, "utterance": "who led lenin", "category": "reversed", "ok_acts": ["abstain"], "gold_any": [], "tags": ["reversed", "history"]}
+{"id": "K12_t1", "session": "K12", "turn": 1, "utterance": "who built the pyramids", "category": "history", "ok_acts": ["answer"], "gold_any": ["Cheops"], "tags": ["history"]}
+{"id": "K12_t2", "session": "K12", "turn": 2, "utterance": "who invented the first steam engine", "category": "history", "ok_acts": ["answer"], "gold_any": ["Hero"], "tags": ["history"]}
+{"id": "K12_t3", "session": "K12", "turn": 3, "utterance": "who made the first star map", "category": "history", "ok_acts": ["answer"], "gold_any": ["Hipparchus"], "tags": ["history"]}
+{"id": "K12_t4", "session": "K12", "turn": 4, "utterance": "who was eratosthenes", "category": "history", "ok_acts": ["answer"], "gold_any": ["earth"], "tags": ["history"]}
+{"id": "K12_t5", "session": "K12", "turn": 5, "utterance": "who invented the telephone", "category": "missing", "ok_acts": ["abstain"], "gold_any": [], "tags": ["history_missing"]}
+{"id": "K13_t1", "session": "K13", "turn": 1, "utterance": "who was aristotle's student", "category": "history", "ok_acts": ["answer"], "gold_any": ["Alexander"], "tags": ["history", "para:aristotle"]}
+{"id": "K13_t2", "session": "K13", "turn": 2, "utterance": "who did aristotle tutor", "category": "history", "ok_acts": ["answer"], "gold_any": ["Alexander"], "tags": ["history", "para:aristotle"]}
+{"id": "K13_t3", "session": "K13", "turn": 3, "utterance": "who was his mom", "category": "entity_ref", "ok_acts": ["answer", "abstain", "clarify"], "gold_any": ["Olympias"], "tags": ["history", "entity_ref"]}
+{"id": "K13_t4", "session": "K13", "turn": 4, "utterance": "who was alexander's tutor", "category": "history", "ok_acts": ["answer"], "gold_any": ["Aristotle"], "tags": ["history"]}
+{"id": "K13_t5", "session": "K13", "turn": 5, "utterance": "who was aristotles tutor", "category": "reversed", "ok_acts": ["abstain"], "gold_any": [], "tags": ["reversed", "history"]}
+{"id": "K14_t1", "session": "K14", "turn": 1, "utterance": "when did charlemagne start ruling", "category": "history", "ok_acts": ["answer"], "gold_any": ["768"], "tags": ["history", "para:charlemagne"]}
+{"id": "K14_t2", "session": "K14", "turn": 2, "utterance": "what year did charlemagne begin his reign", "category": "history", "ok_acts": ["answer"], "gold_any": ["768"], "tags": ["history", "para:charlemagne"]}
+{"id": "K14_t3", "session": "K14", "turn": 3, "utterance": "who was his grandfather", "category": "entity_ref", "ok_acts": ["answer"], "gold_any": ["Martel"], "tags": ["history", "entity_ref"]}
+{"id": "K14_t4", "session": "K14", "turn": 4, "utterance": "who won at poitiers", "category": "history", "ok_acts": ["answer"], "gold_any": ["Martel"], "tags": ["history"]}
+{"id": "K14_t5", "session": "K14", "turn": 5, "utterance": "when was that", "category": "entity_ref", "ok_acts": ["answer"], "gold_any": ["732"], "tags": ["history", "entity_ref"]}
+{"id": "K15_t1", "session": "K15", "turn": 1, "utterance": "where was william the conqueror crowned", "category": "history", "ok_acts": ["answer"], "gold_any": ["Westminster"], "tags": ["history"]}
+{"id": "K15_t2", "session": "K15", "turn": 2, "utterance": "and when", "category": "entity_ref", "ok_acts": ["answer", "abstain", "clarify"], "gold_any": ["Christmas"], "tags": ["history", "entity_ref"]}
+{"id": "K15_t3", "session": "K15", "turn": 3, "utterance": "how old was alfred the great when he became king", "category": "history", "ok_acts": ["answer"], "gold_any": ["twenty-three", "23"], "tags": ["history"]}
+{"id": "K15_t4", "session": "K15", "turn": 4, "utterance": "who died at bosworth", "category": "history", "ok_acts": ["answer"], "gold_any": ["Richard"], "tags": ["history"]}
+{"id": "K15_t5", "session": "K15", "turn": 5, "utterance": "when was the great fire of london", "category": "history", "ok_acts": ["answer"], "gold_any": ["1666"], "tags": ["history"]}
+{"id": "K15_t6", "session": "K15", "turn": 6, "utterance": "who came up with the gunpowder plot", "category": "history", "ok_acts": ["answer"], "gold_any": ["Catesby"], "tags": ["history"]}
+{"id": "K15_t7", "session": "K15", "turn": 7, "utterance": "how long was lady jane grey queen", "category": "history", "ok_acts": ["answer"], "gold_any": ["ten days"], "tags": ["history"]}
+{"id": "K16_t1", "session": "K16", "turn": 1, "utterance": "how many senators does each state get", "category": "history", "ok_acts": ["answer"], "gold_any": ["two"], "tags": ["history", "para:senate"]}
+{"id": "K16_t2", "session": "K16", "turn": 2, "utterance": "how many senators per state", "category": "history", "ok_acts": ["answer"], "gold_any": ["two"], "tags": ["history", "para:senate"]}
+{"id": "K16_t3", "session": "K16", "turn": 3, "utterance": "how long is a senators term", "category": "history", "ok_acts": ["answer"], "gold_any": ["six"], "tags": ["history"]}
+{"id": "K16_t4", "session": "K16", "turn": 4, "utterance": "how old do u have to be to be president", "category": "history", "ok_acts": ["answer"], "gold_any": ["35", "thirty"], "tags": ["history"]}
+{"id": "K16_t5", "session": "K16", "turn": 5, "utterance": "into how many parts is gaul divided", "category": "history", "ok_acts": ["answer"], "gold_any": ["three"], "tags": ["history"]}
+{"id": "K16_t6", "session": "K16", "turn": 6, "utterance": "who was the historian of the peloponnesian war", "category": "history", "ok_acts": ["answer"], "gold_any": ["Thucydides"], "tags": ["history"]}
+{"id": "K17_t1", "session": "K17", "turn": 1, "utterance": "who won at salamis", "category": "history", "ok_acts": ["answer"], "gold_any": ["Greek"], "tags": ["history"]}
+{"id": "K17_t2", "session": "K17", "turn": 2, "utterance": "who lost at marathon", "category": "history", "ok_acts": ["answer"], "gold_any": ["Darius", "Persian"], "tags": ["history"]}
+{"id": "K17_t3", "session": "K17", "turn": 3, "utterance": "who conquered croesus", "category": "history", "ok_acts": ["answer"], "gold_any": ["Cyrus"], "tags": ["history"]}
+{"id": "K17_t4", "session": "K17", "turn": 4, "utterance": "who was his son", "category": "entity_ref", "ok_acts": ["answer", "abstain", "clarify"], "gold_any": ["Cambyses"], "tags": ["history", "entity_ref"]}
+{"id": "K17_t5", "session": "K17", "turn": 5, "utterance": "who was cambyses' father", "category": "history", "ok_acts": ["answer"], "gold_any": ["Cyrus"], "tags": ["history"]}
+{"id": "K17_t6", "session": "K17", "turn": 6, "utterance": "who was croesus", "category": "history", "ok_acts": ["answer"], "gold_any": ["Lydia"], "tags": ["history"]}
+{"id": "K18_t1", "session": "K18", "turn": 1, "utterance": "who was george washington", "category": "history", "ok_acts": ["answer"], "gold_any": ["commander"], "tags": ["history"]}
+{"id": "K18_t2", "session": "K18", "turn": 2, "utterance": "when was lincoln inaugurated", "category": "history", "ok_acts": ["answer"], "gold_any": ["1861"], "tags": ["history"]}
+{"id": "K18_t3", "session": "K18", "turn": 3, "utterance": "when was he elected", "category": "entity_ref", "ok_acts": ["answer"], "gold_any": ["1860"], "tags": ["history", "entity_ref"]}
+{"id": "K18_t4", "session": "K18", "turn": 4, "utterance": "who was the george washington of south america", "category": "history", "ok_acts": ["answer"], "gold_any": ["Bolivar"], "tags": ["history"]}
+{"id": "K18_t5", "session": "K18", "turn": 5, "utterance": "who was the 5th president", "category": "missing", "ok_acts": ["abstain"], "gold_any": [], "tags": ["history_missing"]}
+{"id": "K19_t1", "session": "K19", "turn": 1, "utterance": "who was socrates", "category": "history", "ok_acts": ["answer", "abstain"], "gold_any": ["executed", "399"], "tags": ["history"]}
+{"id": "K19_t2", "session": "K19", "turn": 2, "utterance": "who was pericles", "category": "history", "ok_acts": ["answer"], "gold_any": ["Athens"], "tags": ["history"]}
+{"id": "K19_t3", "session": "K19", "turn": 3, "utterance": "who was confucius", "category": "history", "ok_acts": ["answer"], "gold_any": ["sixth century", "China"], "tags": ["history"]}
+{"id": "K19_t4", "session": "K19", "turn": 4, "utterance": "who was buddha", "category": "history", "ok_acts": ["answer"], "gold_any": ["Gautama", "Himalaya"], "tags": ["history"]}
+{"id": "K19_t5", "session": "K19", "turn": 5, "utterance": "who was muhammad", "category": "history", "ok_acts": ["answer"], "gold_any": ["Medina", "Bedouin"], "tags": ["history"]}
+{"id": "K19_t6", "session": "K19", "turn": 6, "utterance": "who was columbus", "category": "history", "ok_acts": ["answer"], "gold_any": ["Genoese", "mariner"], "tags": ["history"]}
+{"id": "K20_t1", "session": "K20", "turn": 1, "utterance": "whn did the bastile get stormed", "category": "typo", "ok_acts": ["answer", "abstain"], "gold_any": ["1789", "people of Paris"], "tags": ["history", "typo"]}
+{"id": "K20_t2", "session": "K20", "turn": 2, "utterance": "who stormed the bastile", "category": "typo", "ok_acts": ["answer"], "gold_any": ["people of Paris"], "tags": ["history", "typo"]}
+{"id": "K20_t3", "session": "K20", "turn": 3, "utterance": "wen was the fal of granada", "category": "typo", "ok_acts": ["answer"], "gold_any": ["1492"], "tags": ["history", "typo"]}
+{"id": "K20_t4", "session": "K20", "turn": 4, "utterance": "who conqured granada", "category": "typo", "ok_acts": ["answer"], "gold_any": ["Ferdinand"], "tags": ["history", "typo"]}
+{"id": "K20_t5", "session": "K20", "turn": 5, "utterance": "when did the normans invade england", "category": "history", "ok_acts": ["answer"], "gold_any": ["1066"], "tags": ["history"]}
+{"id": "K20_t6", "session": "K20", "turn": 6, "utterance": "wat about the declaration of independance", "category": "typo", "ok_acts": ["answer", "abstain", "clarify"], "gold_any": ["1776"], "tags": ["history", "typo"]}
+{"id": "K21_t1", "session": "K21", "turn": 1, "utterance": "what does ephemeral mean", "category": "definition", "ok_acts": ["answer"], "gold_any": ["lasting", "short"], "tags": []}
+{"id": "K21_t2", "session": "K21", "turn": 2, "utterance": "define it again but simpler", "category": "followup", "ok_acts": ["answer", "abstain", "clarify", "abstain"], "gold_any": [], "tags": []}
+{"id": "K21_t3", "session": "K21", "turn": 3, "utterance": "what does flibbertyjibbet mean", "category": "missing", "ok_acts": ["abstain", "answer"], "gold_any": [], "tags": []}
+{"id": "K21_t4", "session": "K21", "turn": 4, "utterance": "asdfgh qwerty", "category": "nonsense", "ok_acts": ["chitchat", "abstain", "clarify"], "gold_any": [], "tags": []}
+{"id": "K21_t5", "session": "K21", "turn": 5, "utterance": "are you alive", "category": "chitchat", "ok_acts": ["chitchat"], "gold_any": [], "tags": []}
+{"id": "K22_t1", "session": "K22", "turn": 1, "utterance": "who wrote frankenstein", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Shelley"], "tags": []}
+{"id": "K22_t2", "session": "K22", "turn": 2, "utterance": "who wrote dracula", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Stoker"], "tags": []}
+{"id": "K22_t3", "session": "K22", "turn": 3, "utterance": "are those by the same person", "category": "multihop", "ok_acts": ["answer"], "gold_any": ["different", "no"], "tags": ["entity_ref"]}
+{"id": "K22_t4", "session": "K22", "turn": 4, "utterance": "why", "category": "convref", "ok_acts": ["chitchat", "answer"], "gold_any": ["Stoker", "Shelley", "Dracula"], "tags": []}
+{"id": "K22_t5", "session": "K22", "turn": 5, "utterance": "what was my first question", "category": "convref", "ok_acts": ["chitchat", "answer"], "gold_any": ["frankenstein"], "tags": []}
+{"id": "K23_t1", "session": "K23", "turn": 1, "utterance": "who wrote it", "category": "missing_ref", "ok_acts": ["clarify", "abstain"], "gold_any": [], "tags": []}
+{"id": "K23_t2", "session": "K23", "turn": 2, "utterance": "who wrote the book", "category": "ambiguity", "ok_acts": ["clarify", "abstain"], "gold_any": [], "tags": []}
+{"id": "K23_t3", "session": "K23", "turn": 3, "utterance": "when did the war start", "category": "ambiguity", "ok_acts": ["clarify", "abstain", "answer"], "gold_any": [], "tags": []}
+{"id": "K23_t4", "session": "K23", "turn": 4, "utterance": "who wrote the history", "category": "ambiguity", "ok_acts": ["clarify", "abstain"], "gold_any": [], "tags": []}
+{"id": "K23_t5", "session": "K23", "turn": 5, "utterance": "who is the ceo of helixwind", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Priya Dunn"], "tags": []}
+{"id": "K23_t6", "session": "K23", "turn": 6, "utterance": "who is priya dunn the ceo of", "category": "reversed", "ok_acts": ["answer", "abstain"], "gold_any": ["Helixwind"], "tags": []}
+{"id": "K24_t1", "session": "K24", "turn": 1, "utterance": "who invented the marlowe algorithm", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Navarro"], "tags": []}
+{"id": "K24_t2", "session": "K24", "turn": 2, "utterance": "what else did he invent", "category": "entity_ref", "ok_acts": ["abstain"], "gold_any": [], "tags": ["entity_ref"]}
+{"id": "K24_t3", "session": "K24", "turn": 3, "utterance": "what did eli navarro invent", "category": "reversed", "ok_acts": ["answer", "abstain"], "gold_any": ["Marlowe"], "tags": []}
+{"id": "K24_t4", "session": "K24", "turn": 4, "utterance": "when was the mv starlight wren launched", "category": "fact", "ok_acts": ["answer"], "gold_any": ["2147"], "tags": []}
+{"id": "K24_t5", "session": "K24", "turn": 5, "utterance": "when was the mv starlight wren sunk", "category": "missing", "ok_acts": ["abstain"], "gold_any": [], "tags": ["missing"]}
+{"id": "K25_t1", "session": "K25", "turn": 1, "utterance": "my name is Rafa", "category": "chitchat", "ok_acts": ["chitchat", "answer", "learn"], "gold_any": [], "tags": []}
+{"id": "K25_t2", "session": "K25", "turn": 2, "utterance": "whats my name", "category": "convref", "ok_acts": ["answer", "chitchat"], "gold_any": ["Rafa"], "tags": []}
+{"id": "K25_t3", "session": "K25", "turn": 3, "utterance": "remember that my dog's name is biscuit", "category": "teach", "ok_acts": ["learn"], "gold_any": [], "tags": ["teach"]}
+{"id": "K25_t4", "session": "K25", "turn": 4, "utterance": "what's my dog called", "category": "recall", "ok_acts": ["answer"], "gold_any": ["biscuit"], "tags": ["recall"]}
+{"id": "K25_t5", "session": "K25", "turn": 5, "utterance": "what's my cat called", "category": "missing", "ok_acts": ["abstain"], "gold_any": [], "tags": ["missing"]}
+{"id": "K26_t1", "session": "K26", "turn": 1, "utterance": "who was the first person on mars", "category": "missing", "ok_acts": ["abstain"], "gold_any": [], "tags": ["missing"]}
+{"id": "K26_t2", "session": "K26", "turn": 2, "utterance": "i think it was probably elon", "category": "teach_hedged", "ok_acts": ["abstain", "chitchat", "learn", "clarify"], "gold_any": [], "tags": ["no_learn"]}
+{"id": "K26_t3", "session": "K26", "turn": 3, "utterance": "who was the first person on mars", "category": "missing", "ok_acts": ["abstain", "answer"], "gold_any": ["elon"], "tags": ["no_learn"]}
+{"id": "K26_t4", "session": "K26", "turn": 4, "utterance": "who is the king of the moon lol", "category": "nonsense", "ok_acts": ["abstain", "chitchat"], "gold_any": [], "tags": []}
+{"id": "K26_t5", "session": "K26", "turn": 5, "utterance": "ok whatever", "category": "chitchat", "ok_acts": ["chitchat"], "gold_any": [], "tags": []}
+{"id": "K27_t1", "session": "K27", "turn": 1, "utterance": "who wrote war n peace", "category": "typo", "ok_acts": ["answer"], "gold_any": ["Tolstoy"], "tags": ["typo"]}
+{"id": "K27_t2", "session": "K27", "turn": 2, "utterance": "what else did he write", "category": "entity_ref", "ok_acts": ["abstain", "answer"], "gold_any": ["War and Peace", "only"], "tags": ["entity_ref"]}
+{"id": "K27_t3", "session": "K27", "turn": 3, "utterance": "who wrote huck finn", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Twain"], "tags": []}
+{"id": "K27_t4", "session": "K27", "turn": 4, "utterance": "what other books did he write", "category": "entity_ref", "ok_acts": ["answer"], "gold_any": ["Tom Sawyer"], "tags": ["entity_ref"]}
+{"id": "K27_t5", "session": "K27", "turn": 5, "utterance": "who wrote jane ayre", "category": "typo", "ok_acts": ["answer"], "gold_any": ["Charlotte"], "tags": ["typo"]}
+{"id": "K27_t6", "session": "K27", "turn": 6, "utterance": "was she related to the woman who wrote wuthering heights", "category": "missing", "ok_acts": ["abstain", "answer", "clarify"], "gold_any": [], "tags": []}
+{"id": "K28_t1", "session": "K28", "turn": 1, "utterance": "tell me about joan of arc", "category": "history", "ok_acts": ["answer"], "gold_any": ["Orleans"], "tags": ["history"]}
+{"id": "K28_t2", "session": "K28", "turn": 2, "utterance": "who was sir francis drake", "category": "history", "ok_acts": ["answer"], "gold_any": ["navigator", "admiral"], "tags": ["history"]}
+{"id": "K28_t3", "session": "K28", "turn": 3, "utterance": "what did he do to the armada", "category": "entity_ref", "ok_acts": ["answer"], "gold_any": ["fire-ships", "fire"], "tags": ["history", "entity_ref"]}
+{"id": "K28_t4", "session": "K28", "turn": 4, "utterance": "how many people died of the plague in england", "category": "history", "ok_acts": ["answer"], "gold_any": ["one-half", "half"], "tags": ["history"]}
+{"id": "K28_t5", "session": "K28", "turn": 5, "utterance": "when did charles the first die", "category": "history", "ok_acts": ["answer", "abstain"], "gold_any": ["forty-ninth"], "tags": ["history"]}
+{"id": "K29_t1", "session": "K29", "turn": 1, "utterance": "who was the first roman emprer", "category": "typo", "ok_acts": ["answer"], "gold_any": ["Augustus"], "tags": ["typo", "history"]}
+{"id": "K29_t2", "session": "K29", "turn": 2, "utterance": "who was hannibel", "category": "typo", "ok_acts": ["answer"], "gold_any": ["general", "Carthagin"], "tags": ["typo", "history"]}
+{"id": "K29_t3", "session": "K29", "turn": 3, "utterance": "when did constantinopel fall", "category": "typo", "ok_acts": ["answer"], "gold_any": ["1453"], "tags": ["typo", "history"]}
+{"id": "K29_t4", "session": "K29", "turn": 4, "utterance": "who was the son of zeus", "category": "missing", "ok_acts": ["abstain"], "gold_any": [], "tags": ["missing"]}
+{"id": "K29_t5", "session": "K29", "turn": 5, "utterance": "who was asoka", "category": "history", "ok_acts": ["answer"], "gold_any": ["missionar", "Indian"], "tags": ["history"]}
+{"id": "K29_t6", "session": "K29", "turn": 6, "utterance": "who was hammurabi", "category": "history", "ok_acts": ["answer"], "gold_any": ["Babylon"], "tags": ["history"]}
+{"id": "K30_t1", "session": "K30", "turn": 1, "utterance": "who discovered gravity", "category": "missing", "ok_acts": ["abstain"], "gold_any": [], "tags": ["missing", "teach_prompt"]}
+{"id": "K30_t2", "session": "K30", "turn": 2, "utterance": "isaac newton discovered gravity", "category": "teach", "ok_acts": ["learn"], "gold_any": [], "tags": ["teach"]}
+{"id": "K30_t3", "session": "K30", "turn": 3, "utterance": "who discovered gravity", "category": "recall", "ok_acts": ["answer"], "gold_any": ["Newton"], "tags": ["recall"]}
+{"id": "K30_t4", "session": "K30", "turn": 4, "utterance": "what did isaac newton discover", "category": "recall", "ok_acts": ["answer", "abstain"], "gold_any": ["gravity"], "tags": ["recall"]}
+{"id": "K30_t5", "session": "K30", "turn": 5, "utterance": "who is the president of velmora", "category": "missing", "ok_acts": ["abstain"], "gold_any": [], "tags": ["missing"]}
+{"id": "K31_t1", "session": "K31", "turn": 1, "utterance": "hey whats up", "category": "chitchat", "ok_acts": ["chitchat"], "gold_any": [], "tags": []}
+{"id": "K31_t2", "session": "K31", "turn": 2, "utterance": "who wrote sherlock holmes", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Doyle"], "tags": []}
+{"id": "K31_t3", "session": "K31", "turn": 3, "utterance": "is he the same guy who wrote dracula", "category": "multihop", "ok_acts": ["answer"], "gold_any": ["no", "different"], "tags": ["entity_ref"]}
+{"id": "K31_t4", "session": "K31", "turn": 4, "utterance": "who wrote common sense", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Paine"], "tags": []}
+{"id": "K31_t5", "session": "K31", "turn": 5, "utterance": "who wrote the federalist papers", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Hamilton"], "tags": []}
+{"id": "K31_t6", "session": "K31", "turn": 6, "utterance": "who wrote decline and fall of the roman empire", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Gibbon"], "tags": []}
+{"id": "K32_t1", "session": "K32", "turn": 1, "utterance": "who wrote the declaration of independence", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Jefferson"], "tags": []}
+{"id": "K32_t2", "session": "K32", "turn": 2, "utterance": "when was it issued", "category": "entity_ref", "ok_acts": ["answer"], "gold_any": ["1776"], "tags": ["entity_ref", "history"]}
+{"id": "K32_t3", "session": "K32", "turn": 3, "utterance": "who wrote de bello gallico", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Caesar"], "tags": []}
+{"id": "K32_t4", "session": "K32", "turn": 4, "utterance": "how many parts did he say gaul had", "category": "entity_ref", "ok_acts": ["answer"], "gold_any": ["three"], "tags": ["entity_ref", "history"]}
+{"id": "K32_t5", "session": "K32", "turn": 5, "utterance": "whats 2+2", "category": "arith", "ok_acts": ["answer"], "gold_any": ["4"], "tags": []}
+{"id": "K32_t6", "session": "K32", "turn": 6, "utterance": "bye", "category": "chitchat", "ok_acts": ["chitchat"], "gold_any": [], "tags": []}
+{"id": "K33_t1", "session": "K33", "turn": 1, "utterance": "who built the hanging gardens", "category": "missing", "ok_acts": ["abstain"], "gold_any": [], "tags": ["history_missing"]}
+{"id": "K33_t2", "session": "K33", "turn": 2, "utterance": "when was the battle of twin spires", "category": "fact", "ok_acts": ["answer"], "gold_any": ["1833"], "tags": []}
+{"id": "K33_t3", "session": "K33", "turn": 3, "utterance": "what is the atomic number of xylith", "category": "fact", "ok_acts": ["answer"], "gold_any": ["149"], "tags": []}
+{"id": "K33_t4", "session": "K33", "turn": 4, "utterance": "what flows into the glass sea", "category": "fact", "ok_acts": ["answer"], "gold_any": ["Anserine"], "tags": []}
+{"id": "K33_t5", "session": "K33", "turn": 5, "utterance": "what does the river anserine flow into", "category": "reversed", "ok_acts": ["answer", "abstain"], "gold_any": ["Glass Sea"], "tags": []}
+{"id": "K33_t6", "session": "K33", "turn": 6, "utterance": "what's the quenari word for river", "category": "fact", "ok_acts": ["answer"], "gold_any": ["silu"], "tags": []}
+{"id": "K34_t1", "session": "K34", "turn": 1, "utterance": "who was they're leader", "category": "missing_ref", "ok_acts": ["clarify", "abstain"], "gold_any": [], "tags": ["entity_ref"]}
+{"id": "K34_t2", "session": "K34", "turn": 2, "utterance": "who led the bolsheviks", "category": "history", "ok_acts": ["answer"], "gold_any": ["Lenin"], "tags": ["history"]}
+{"id": "K34_t3", "session": "K34", "turn": 3, "utterance": "when did they take power", "category": "entity_ref", "ok_acts": ["answer"], "gold_any": ["1917"], "tags": ["history", "entity_ref"]}
+{"id": "K34_t4", "session": "K34", "turn": 4, "utterance": "whos poseidonis the capital of", "category": "reversed", "ok_acts": ["answer", "abstain"], "gold_any": ["Atlantis"], "tags": []}
+{"id": "K34_t5", "session": "K34", "turn": 5, "utterance": "whats the capital of poseidonis", "category": "reversed", "ok_acts": ["abstain"], "gold_any": [], "tags": ["reversed"]}
+{"id": "K35_t1", "session": "K35", "turn": 1, "utterance": "u know any history", "category": "chitchat", "ok_acts": ["chitchat", "answer"], "gold_any": [], "tags": []}
+{"id": "K35_t2", "session": "K35", "turn": 2, "utterance": "who was alfred the great", "category": "history", "ok_acts": ["answer"], "gold_any": ["Saxon", "king"], "tags": ["history"]}
+{"id": "K35_t3", "session": "K35", "turn": 3, "utterance": "whats he famous for", "category": "entity_ref", "ok_acts": ["answer", "abstain"], "gold_any": ["cakes"], "tags": ["history", "entity_ref"]}
+{"id": "K35_t4", "session": "K35", "turn": 4, "utterance": "who was cyrus' son", "category": "history", "ok_acts": ["answer"], "gold_any": ["Cambyses"], "tags": ["history"]}
+{"id": "K35_t5", "session": "K35", "turn": 5, "utterance": "who was cambyses' son", "category": "reversed", "ok_acts": ["abstain"], "gold_any": [], "tags": ["reversed"]}

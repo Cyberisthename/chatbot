@@ -1,0 +1,9 @@
+{
+ "parameters":319121408,"vocab_size":16000,"attn":"plain",
+ "d_model":1024,"n_layers":24,"n_heads":16,"d_ff":4096,"max_seq_len":512,
+ "position_embeddings":"learned","normalization":"pre-LN","activation":"GELU","tied_embeddings":true,
+ "pad_id":0,"eos_id":1,"unk_id":2,"tokenizer":"owned byte-level BPE",
+ "full_resume_step":14681,"adam_step":14679,"historical_best_step":14500,
+ "historical_best_old_val_ce":3.2063471913337707,
+ "legacy_resume_bit_exact":false
+}

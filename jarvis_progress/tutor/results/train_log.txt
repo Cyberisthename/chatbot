@@ -1,0 +1,92 @@
+Building datasets… vocab=129
+Pilot model params=161664 arch={'d_model': 64, 'n_layers': 3, 'n_heads': 4, 'd_ff': 256, 'max_seq_len': 64} budget=60000 arms=['tutor', 'no_expl', 'shuffled', 'star'] seeds=[0, 1, 2, 3, 4]
+
+=== TRAIN arm=tutor seed=0 ===
+  [tutor seed=0] step=200 tokens=34364/60000 loss=0.614 slice=0
+  primary=0.000 id=0.125 held_len=0.000 time=6.1s
+
+=== TRAIN arm=no_expl seed=0 ===
+  [no_expl seed=0] step=200 tokens=15582/60000 loss=0.608 slice=0
+  [no_expl seed=0] step=400 tokens=32860/60000 loss=0.694 slice=1
+  [no_expl seed=0] step=600 tokens=56106/60000 loss=0.489 slice=1
+  primary=0.150 id=0.083 held_len=0.000 time=5.0s
+
+=== TRAIN arm=shuffled seed=0 ===
+  [shuffled seed=0] step=200 tokens=43475/60000 loss=1.446 slice=0
+  primary=0.113 id=0.000 held_len=0.000 time=6.5s
+
+=== TRAIN arm=star seed=0 ===
+  [star seed=0] step=200 tokens=38228/60000 loss=0.855 slice=1
+  primary=0.000 id=0.042 held_len=0.000 time=22.5s
+
+=== TRAIN arm=tutor seed=1 ===
+  [tutor seed=1] step=200 tokens=34492/60000 loss=0.632 slice=0
+  primary=0.000 id=0.021 held_len=0.000 time=4.8s
+
+=== TRAIN arm=no_expl seed=1 ===
+  [no_expl seed=1] step=200 tokens=15646/60000 loss=0.675 slice=1
+  [no_expl seed=1] step=400 tokens=39066/60000 loss=0.557 slice=1
+  primary=0.000 id=0.146 held_len=0.000 time=5.0s
+
+=== TRAIN arm=shuffled seed=1 ===
+  [shuffled seed=1] step=200 tokens=43275/60000 loss=1.751 slice=0
+  primary=0.050 id=0.042 held_len=0.000 time=6.5s
+
+=== TRAIN arm=star seed=1 ===
+  [star seed=1] step=200 tokens=38676/60000 loss=0.885 slice=1
+  primary=0.050 id=0.021 held_len=0.000 time=20.8s
+
+=== TRAIN arm=tutor seed=2 ===
+  [tutor seed=2] step=200 tokens=34360/60000 loss=0.644 slice=0
+  primary=0.000 id=0.000 held_len=0.000 time=5.4s
+
+=== TRAIN arm=no_expl seed=2 ===
+  [no_expl seed=2] step=200 tokens=15626/60000 loss=0.647 slice=0
+  [no_expl seed=2] step=400 tokens=32758/60000 loss=0.699 slice=1
+  [no_expl seed=2] step=600 tokens=55944/60000 loss=0.500 slice=1
+  primary=0.000 id=0.146 held_len=0.000 time=5.4s
+
+=== TRAIN arm=shuffled seed=2 ===
+  [shuffled seed=2] step=200 tokens=43797/60000 loss=1.541 slice=0
+  primary=0.000 id=0.000 held_len=0.000 time=8.3s
+
+=== TRAIN arm=star seed=2 ===
+  [star seed=2] step=200 tokens=38684/60000 loss=0.809 slice=1
+  primary=0.000 id=0.000 held_len=0.000 time=23.9s
+
+=== TRAIN arm=tutor seed=3 ===
+  [tutor seed=3] step=200 tokens=34392/60000 loss=0.652 slice=0
+  primary=0.000 id=0.021 held_len=0.000 time=5.9s
+
+=== TRAIN arm=no_expl seed=3 ===
+  [no_expl seed=3] step=200 tokens=15596/60000 loss=0.648 slice=0
+  [no_expl seed=3] step=400 tokens=31054/60000 loss=0.421 slice=0
+  [no_expl seed=3] step=600 tokens=48246/60000 loss=0.695 slice=1
+  primary=0.000 id=0.208 held_len=0.000 time=6.0s
+
+=== TRAIN arm=shuffled seed=3 ===
+  [shuffled seed=3] step=200 tokens=43546/60000 loss=1.482 slice=0
+  primary=0.188 id=0.042 held_len=0.000 time=5.4s
+
+=== TRAIN arm=star seed=3 ===
+  [star seed=3] step=200 tokens=38102/60000 loss=0.884 slice=1
+  primary=0.000 id=0.000 held_len=0.000 time=25.5s
+
+=== TRAIN arm=tutor seed=4 ===
+  [tutor seed=4] step=200 tokens=34500/60000 loss=0.659 slice=0
+  primary=0.000 id=0.000 held_len=0.000 time=5.0s
+
+=== TRAIN arm=no_expl seed=4 ===
+  [no_expl seed=4] step=200 tokens=15650/60000 loss=0.664 slice=0
+  [no_expl seed=4] step=400 tokens=31142/60000 loss=0.372 slice=0
+  [no_expl seed=4] step=600 tokens=53062/60000 loss=0.502 slice=1
+  primary=0.050 id=0.146 held_len=0.000 time=4.9s
+
+=== TRAIN arm=shuffled seed=4 ===
+  [shuffled seed=4] step=200 tokens=42390/60000 loss=1.585 slice=0
+  primary=0.113 id=0.021 held_len=0.000 time=5.5s
+
+=== TRAIN arm=star seed=4 ===
+  [star seed=4] step=200 tokens=38912/60000 loss=0.865 slice=1
+  primary=0.000 id=0.000 held_len=0.000 time=25.8s
+DONE training. Run analyze_pilot.py next.

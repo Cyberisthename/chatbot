@@ -1,0 +1,190 @@
+{
+  "trained_at": "2026-11-09T09:35:45.089263-05:00",
+  "model": "word/char TF-IDF + class-balanced logistic regression",
+  "context_features": [
+    "expected next act",
+    "previous act",
+    "previous assistant question"
+  ],
+  "source": "Taskmaster-1 WOz, Bill Byrne et al./Google LLC, CC-BY-4.0; API-slot annotations, rule-derived DAs",
+  "raw_source_sha256": "cd3bc4e968487315d412c044d30af2bf0a4b33c3ef8b74c589f1e1fa832bf72f",
+  "raw_conversations": 5507,
+  "rows_total": 63155,
+  "train_rows": 29411,
+  "validation_rows": 12439,
+  "train_sources": {
+    "CC-BY-4.0": 27200,
+    "CC0-1.0": 2211
+  },
+  "train_class_counts": {
+    "DETAIL": 4500,
+    "ACK": 4500,
+    "NO": 472,
+    "FACT": 2207,
+    "PERSONAL": 4500,
+    "YES": 3034,
+    "THANKS": 4500,
+    "GREET": 2988,
+    "BYE": 796,
+    "RECIPROCAL": 828,
+    "WELLBEING_POS": 77,
+    "PRACTICE": 198,
+    "QUIET": 76,
+    "SOCIAL_STATE": 290,
+    "LAUGH": 127,
+    "UNCERTAIN": 84,
+    "EMPHASIS": 63,
+    "SUPPORT_LISTEN": 15,
+    "SUPPORT_DISTRACT": 15,
+    "SUPPORT_IDEAS": 15,
+    "TOPIC_CHANGE": 126
+  },
+  "split": "SHA256 conversation/family group modulo5; validation group never trains",
+  "group_overlap": 0,
+  "validation_accuracy": 0.8803762360318353,
+  "validation_report": {
+    "ACK": {
+      "precision": 0.8418683173888576,
+      "recall": 0.9121951219512195,
+      "f1-score": 0.8756218905472637,
+      "support": 1640.0
+    },
+    "BYE": {
+      "precision": 0.9581151832460733,
+      "recall": 1.0,
+      "f1-score": 0.9786096256684492,
+      "support": 183.0
+    },
+    "DETAIL": {
+      "precision": 0.9718958765261461,
+      "recall": 0.8144787644787644,
+      "f1-score": 0.886251444176032,
+      "support": 5180.0
+    },
+    "EMPHASIS": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 63.0
+    },
+    "FACT": {
+      "precision": 0.6143386897404203,
+      "recall": 0.9557692307692308,
+      "f1-score": 0.7479307750188111,
+      "support": 520.0
+    },
+    "GREET": {
+      "precision": 0.9504950495049505,
+      "recall": 0.9669064748201439,
+      "f1-score": 0.9586305278174037,
+      "support": 695.0
+    },
+    "LAUGH": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "NO": {
+      "precision": 0.6910569105691057,
+      "recall": 1.0,
+      "f1-score": 0.8173076923076923,
+      "support": 85.0
+    },
+    "PERSONAL": {
+      "precision": 0.8496652465003043,
+      "recall": 0.9445196211096076,
+      "f1-score": 0.8945850688881769,
+      "support": 1478.0
+    },
+    "PRACTICE": {
+      "precision": 0.5185185185185185,
+      "recall": 0.7368421052631579,
+      "f1-score": 0.6086956521739131,
+      "support": 19.0
+    },
+    "QUIET": {
+      "precision": 0.647887323943662,
+      "recall": 0.6865671641791045,
+      "f1-score": 0.6666666666666666,
+      "support": 67.0
+    },
+    "RECIPROCAL": {
+      "precision": 0.5833333333333334,
+      "recall": 0.791970802919708,
+      "f1-score": 0.6718266253869969,
+      "support": 274.0
+    },
+    "SOCIAL_STATE": {
+      "precision": 0.55,
+      "recall": 0.8461538461538461,
+      "f1-score": 0.6666666666666666,
+      "support": 26.0
+    },
+    "SUPPORT_DISTRACT": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "SUPPORT_IDEAS": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "SUPPORT_LISTEN": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "THANKS": {
+      "precision": 0.9801907556859868,
+      "recall": 0.9874353288987435,
+      "f1-score": 0.9837997054491899,
+      "support": 1353.0
+    },
+    "TOPIC_CHANGE": {
+      "precision": 1.0,
+      "recall": 0.4883720930232558,
+      "f1-score": 0.65625,
+      "support": 43.0
+    },
+    "UNCERTAIN": {
+      "precision": 0.40384615384615385,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.3652173913043478,
+      "support": 63.0
+    },
+    "WELLBEING_POS": {
+      "precision": 0.25,
+      "recall": 0.9047619047619048,
+      "f1-score": 0.3917525773195876,
+      "support": 21.0
+    },
+    "YES": {
+      "precision": 0.9217731421121251,
+      "recall": 0.9698216735253772,
+      "f1-score": 0.9451871657754011,
+      "support": 729.0
+    },
+    "accuracy": 0.8803762360318353,
+    "macro avg": {
+      "precision": 0.5587135476626494,
+      "recall": 0.6351965459613046,
+      "f1-score": 0.5769047369126953,
+      "support": 12439.0
+    },
+    "weighted avg": {
+      "precision": 0.8991294851578565,
+      "recall": 0.8803762360318353,
+      "f1-score": 0.8835075533546659,
+      "support": 12439.0
+    }
+  },
+  "seconds": 29.844914733999758,
+  "model_bytes": 7155026,
+  "model_sha256": "8b3c357a8c38bda90363c9f982ef42f7e0b0e2937a348a61a332ac295420e7dd",
+  "note": "Weak-label agreement, not independent DA accuracy; synthetic authored examples are disclosed. No held-out benchmark read."
+}

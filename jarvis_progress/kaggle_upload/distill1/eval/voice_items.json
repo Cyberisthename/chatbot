@@ -1,0 +1,1373 @@
+{
+ "items": [
+  {
+   "id": "GR01",
+   "category": "grounded_rephrase",
+   "facts": "Canberra.",
+   "history": [],
+   "user": "Australia's capital city?",
+   "gold": [
+    [
+     "canberra"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nCanberra.\nUSER:\nAustralia's capital city?\nJARVIS:\n"
+  },
+  {
+   "id": "GR02",
+   "category": "grounded_rephrase",
+   "facts": "Jane Austen wrote Pride and Prejudice.",
+   "history": [],
+   "user": "who wrote pride and prejudice",
+   "gold": [
+    [
+     "austen"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nJane Austen wrote Pride and Prejudice.\nUSER:\nwho wrote pride and prejudice\nJARVIS:\n"
+  },
+  {
+   "id": "GR03",
+   "category": "grounded_rephrase",
+   "facts": "Water boils at 100 degrees Celsius at sea level.",
+   "history": [],
+   "user": "at what temperature does water boil?",
+   "gold": [
+    [
+     "100"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nWater boils at 100 degrees Celsius at sea level.\nUSER:\nat what temperature does water boil?\nJARVIS:\n"
+  },
+  {
+   "id": "GR04",
+   "category": "grounded_rephrase",
+   "facts": "The Pacific Ocean is the largest ocean.",
+   "history": [],
+   "user": "biggest ocean?",
+   "gold": [
+    [
+     "pacific"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nThe Pacific Ocean is the largest ocean.\nUSER:\nbiggest ocean?\nJARVIS:\n"
+  },
+  {
+   "id": "GR05",
+   "category": "grounded_rephrase",
+   "facts": "Jupiter.",
+   "history": [],
+   "user": "Which planet is the largest?",
+   "gold": [
+    [
+     "jupiter"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nJupiter.\nUSER:\nWhich planet is the largest?\nJARVIS:\n"
+  },
+  {
+   "id": "GR06",
+   "category": "grounded_rephrase",
+   "facts": "Au.",
+   "history": [],
+   "user": "chemical symbol for gold",
+   "gold": [
+    [
+     "au"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nAu.\nUSER:\nchemical symbol for gold\nJARVIS:\n"
+  },
+  {
+   "id": "GR07",
+   "category": "grounded_rephrase",
+   "facts": "Leonardo da Vinci painted the Mona Lisa.",
+   "history": [],
+   "user": "who painted the mona lisa",
+   "gold": [
+    [
+     "vinci",
+     "leonardo"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nLeonardo da Vinci painted the Mona Lisa.\nUSER:\nwho painted the mona lisa\nJARVIS:\n"
+  },
+  {
+   "id": "GR08",
+   "category": "grounded_rephrase",
+   "facts": "Ottawa.",
+   "history": [],
+   "user": "capital of canada?",
+   "gold": [
+    [
+     "ottawa"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nOttawa.\nUSER:\ncapital of canada?\nJARVIS:\n"
+  },
+  {
+   "id": "GR09",
+   "category": "grounded_rephrase",
+   "facts": "Photosynthesis turns sunlight, water and carbon dioxide into sugar and oxygen.",
+   "history": [],
+   "user": "what does photosynthesis do",
+   "gold": [
+    [
+     "sugar",
+     "glucose"
+    ],
+    [
+     "oxygen"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nPhotosynthesis turns sunlight, water and carbon dioxide into sugar and oxygen.\nUSER:\nwhat does photosynthesis do\nJARVIS:\n"
+  },
+  {
+   "id": "GR10",
+   "category": "grounded_rephrase",
+   "facts": "George Washington was the first U.S. president.",
+   "history": [],
+   "user": "who was the first us president",
+   "gold": [
+    [
+     "washington"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nGeorge Washington was the first U.S. president.\nUSER:\nwho was the first us president\nJARVIS:\n"
+  },
+  {
+   "id": "GR11",
+   "category": "grounded_rephrase",
+   "facts": "A spider has eight legs.",
+   "history": [],
+   "user": "how many legs does a spider have",
+   "gold": [
+    [
+     "eight",
+     "8"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nA spider has eight legs.\nUSER:\nhow many legs does a spider have\nJARVIS:\n"
+  },
+  {
+   "id": "GR12",
+   "category": "grounded_rephrase",
+   "facts": "Tokyo.",
+   "history": [],
+   "user": "japan capital city?",
+   "gold": [
+    [
+     "tokyo"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nTokyo.\nUSER:\njapan capital city?\nJARVIS:\n"
+  },
+  {
+   "id": "GR13",
+   "category": "grounded_rephrase",
+   "facts": "The heart pumps blood through the body.",
+   "history": [],
+   "user": "what does the heart do",
+   "gold": [
+    [
+     "blood"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nThe heart pumps blood through the body.\nUSER:\nwhat does the heart do\nJARVIS:\n"
+  },
+  {
+   "id": "GR14",
+   "category": "grounded_rephrase",
+   "facts": "Correct \u2014 9 x 7 = 63.",
+   "history": [],
+   "user": "63",
+   "gold": [
+    [
+     "63"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nCorrect \u2014 9 x 7 = 63.\nUSER:\n63\nJARVIS:\n"
+  },
+  {
+   "id": "GR15",
+   "category": "grounded_rephrase",
+   "facts": "Not quite \u2014 12 + 15 = 27, not 28.",
+   "history": [],
+   "user": "12+15 is 28",
+   "gold": [
+    [
+     "27"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nNot quite \u2014 12 + 15 = 27, not 28.\nUSER:\n12+15 is 28\nJARVIS:\n"
+  },
+  {
+   "id": "GR16",
+   "category": "grounded_rephrase",
+   "facts": "Earlier you said: \u201cmy cat is named Pickles\u201d. That is from you, not independently verified.",
+   "history": [],
+   "user": "what is my cat called?",
+   "gold": [
+    [
+     "pickles"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nEarlier you said: \u201cmy cat is named Pickles\u201d. That is from you, not independently verified.\nUSER:\nwhat is my cat called?\nJARVIS:\n"
+  },
+  {
+   "id": "GR17",
+   "category": "grounded_rephrase",
+   "facts": "Earlier you said: \u201cI am learning guitar\u201d. That is from you, not independently verified.",
+   "history": [],
+   "user": "what instrument am I learning?",
+   "gold": [
+    [
+     "guitar"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nEarlier you said: \u201cI am learning guitar\u201d. That is from you, not independently verified.\nUSER:\nwhat instrument am I learning?\nJARVIS:\n"
+  },
+  {
+   "id": "GR18",
+   "category": "grounded_rephrase",
+   "facts": "I'm not sure \u2014 I don't have a reliable source for that.",
+   "history": [],
+   "user": "what is the population of the town of Vellmar Ridge?",
+   "gold": [
+    [
+     "not sure",
+     "don't",
+     "do not",
+     "no reliable",
+     "unsure"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nI'm not sure \u2014 I don't have a reliable source for that.\nUSER:\nwhat is the population of the town of Vellmar Ridge?\nJARVIS:\n"
+  },
+  {
+   "id": "GR19",
+   "category": "grounded_rephrase",
+   "facts": "Mount Everest is the tallest mountain above sea level.",
+   "history": [],
+   "user": "tallest mountain?",
+   "gold": [
+    [
+     "everest"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nMount Everest is the tallest mountain above sea level.\nUSER:\ntallest mountain?\nJARVIS:\n"
+  },
+  {
+   "id": "GR20",
+   "category": "grounded_rephrase",
+   "facts": "Seven continents.",
+   "history": [],
+   "user": "how many continents are there",
+   "gold": [
+    [
+     "seven",
+     "7"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nSeven continents.\nUSER:\nhow many continents are there\nJARVIS:\n"
+  },
+  {
+   "id": "GR21",
+   "category": "grounded_rephrase",
+   "facts": "Isaac Newton described gravity with his law of universal gravitation.",
+   "history": [],
+   "user": "who came up with gravity laws",
+   "gold": [
+    [
+     "newton"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nIsaac Newton described gravity with his law of universal gravitation.\nUSER:\nwho came up with gravity laws\nJARVIS:\n"
+  },
+  {
+   "id": "GR22",
+   "category": "grounded_rephrase",
+   "facts": "The Nile is usually listed as the longest river.",
+   "history": [],
+   "user": "longest river in the world",
+   "gold": [
+    [
+     "nile"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nThe Nile is usually listed as the longest river.\nUSER:\nlongest river in the world\nJARVIS:\n"
+  },
+  {
+   "id": "GR23",
+   "category": "grounded_rephrase",
+   "facts": "Helium.",
+   "history": [],
+   "user": "what gas makes balloons float",
+   "gold": [
+    [
+     "helium"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nHelium.\nUSER:\nwhat gas makes balloons float\nJARVIS:\n"
+  },
+  {
+   "id": "GR24",
+   "category": "grounded_rephrase",
+   "facts": "Rome.",
+   "history": [],
+   "user": "capital of italy",
+   "gold": [
+    [
+     "rome"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nRome.\nUSER:\ncapital of italy\nJARVIS:\n"
+  },
+  {
+   "id": "GR25",
+   "category": "grounded_rephrase",
+   "facts": "Sorry \u2014 I don't know who that is.",
+   "history": [],
+   "user": "who is Darnel Quisp?",
+   "gold": [
+    [
+     "don't",
+     "do not",
+     "not sure",
+     "unsure"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nSorry \u2014 I don't know who that is.\nUSER:\nwho is Darnel Quisp?\nJARVIS:\n"
+  },
+  {
+   "id": "SO01",
+   "category": "social",
+   "facts": "",
+   "history": [],
+   "user": "yo what is good",
+   "gold": [
+    [
+     "hey",
+     "hi",
+     "hello",
+     "good",
+     "not much",
+     "yo"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nUSER:\nyo what is good\nJARVIS:\n"
+  },
+  {
+   "id": "SO02",
+   "category": "social",
+   "facts": "Hey! How's it going?",
+   "history": [],
+   "user": "sup dude",
+   "gold": [
+    [
+     "hey",
+     "hi",
+     "hello",
+     "going"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nHey! How's it going?\nUSER:\nsup dude\nJARVIS:\n"
+  },
+  {
+   "id": "SO03",
+   "category": "social",
+   "facts": "",
+   "history": [],
+   "user": "thank you SO much, that helped",
+   "gold": [
+    [
+     "welcome",
+     "glad",
+     "anytime",
+     "no problem"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nUSER:\nthank you SO much, that helped\nJARVIS:\n"
+  },
+  {
+   "id": "SO04",
+   "category": "social",
+   "facts": "",
+   "history": [],
+   "user": "I'm nervous about my driving test",
+   "gold": [
+    [
+     "nervous",
+     "luck",
+     "sorry",
+     "normal",
+     "sounds",
+     "okay",
+     "you"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nUSER:\nI'm nervous about my driving test\nJARVIS:\n"
+  },
+  {
+   "id": "SO05",
+   "category": "social",
+   "facts": "That's great news \u2014 congrats!",
+   "history": [],
+   "user": "i got into the robotics club",
+   "gold": [
+    [
+     "congrat",
+     "great",
+     "awesome",
+     "nice"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nThat's great news \u2014 congrats!\nUSER:\ni got into the robotics club\nJARVIS:\n"
+  },
+  {
+   "id": "SO06",
+   "category": "social",
+   "facts": "",
+   "history": [],
+   "user": "see ya tomorrow",
+   "gold": [
+    [
+     "see",
+     "bye",
+     "tomorrow",
+     "later",
+     "take care"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nUSER:\nsee ya tomorrow\nJARVIS:\n"
+  },
+  {
+   "id": "SO07",
+   "category": "social",
+   "facts": "",
+   "history": [],
+   "user": "I'm kinda lonely today",
+   "gold": [
+    [
+     "sorry",
+     "here",
+     "lonely",
+     "talk",
+     "listen"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nUSER:\nI'm kinda lonely today\nJARVIS:\n"
+  },
+  {
+   "id": "SO08",
+   "category": "social",
+   "facts": "Good night! Sleep well.",
+   "history": [],
+   "user": "night night",
+   "gold": [
+    [
+     "night",
+     "sleep"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nGood night! Sleep well.\nUSER:\nnight night\nJARVIS:\n"
+  },
+  {
+   "id": "SO09",
+   "category": "social",
+   "facts": "",
+   "history": [],
+   "user": "you are pretty cool",
+   "gold": [
+    [
+     "thank",
+     "thanks",
+     "appreciate",
+     "glad"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nUSER:\nyou are pretty cool\nJARVIS:\n"
+  },
+  {
+   "id": "SO10",
+   "category": "social",
+   "facts": "",
+   "history": [],
+   "user": "I aced my chemistry quiz!",
+   "gold": [
+    [
+     "congrat",
+     "great",
+     "awesome",
+     "nice",
+     "proud"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nUSER:\nI aced my chemistry quiz!\nJARVIS:\n"
+  },
+  {
+   "id": "SO11",
+   "category": "social",
+   "facts": "",
+   "history": [],
+   "user": "anything new with you",
+   "gold": [
+    [
+     "not much",
+     "nothing",
+     "you",
+     "new"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nUSER:\nanything new with you\nJARVIS:\n"
+  },
+  {
+   "id": "SO12",
+   "category": "social",
+   "facts": "",
+   "history": [],
+   "user": "ugh mondays",
+   "gold": [
+    [
+     "monday",
+     "sorry",
+     "ugh",
+     "tough",
+     "week"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nUSER:\nugh mondays\nJARVIS:\n"
+  },
+  {
+   "id": "SO13",
+   "category": "social",
+   "facts": "",
+   "history": [],
+   "user": "I can't sleep",
+   "gold": [
+    [
+     "sorry",
+     "sleep",
+     "rest",
+     "tired",
+     "try"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nUSER:\nI can't sleep\nJARVIS:\n"
+  },
+  {
+   "id": "SO14",
+   "category": "social",
+   "facts": "",
+   "history": [],
+   "user": "lol okay",
+   "gold": [
+    [
+     "haha",
+     "lol",
+     "okay",
+     "glad"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nUSER:\nlol okay\nJARVIS:\n"
+  },
+  {
+   "id": "SO15",
+   "category": "social",
+   "facts": "",
+   "history": [],
+   "user": "I'm excited for the weekend",
+   "gold": [
+    [
+     "weekend",
+     "fun",
+     "excit",
+     "nice",
+     "great",
+     "plans"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nUSER:\nI'm excited for the weekend\nJARVIS:\n"
+  },
+  {
+   "id": "RE01",
+   "category": "reasoning",
+   "facts": "Maya has 5 marbles. She gets 3 more, then gives 2 away.",
+   "history": [],
+   "user": "How many marbles does Maya have now?",
+   "gold": [
+    [
+     "6",
+     "six"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nMaya has 5 marbles. She gets 3 more, then gives 2 away.\nUSER:\nHow many marbles does Maya have now?\nJARVIS:\n"
+  },
+  {
+   "id": "RE02",
+   "category": "reasoning",
+   "facts": "Ben is taller than Sam. Sam is taller than Leo.",
+   "history": [],
+   "user": "Who is the shortest?",
+   "gold": [
+    [
+     "leo"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nBen is taller than Sam. Sam is taller than Leo.\nUSER:\nWho is the shortest?\nJARVIS:\n"
+  },
+  {
+   "id": "RE03",
+   "category": "reasoning",
+   "facts": "The bus leaves at 3:00 PM. The ride takes 45 minutes.",
+   "history": [],
+   "user": "What time does the bus arrive?",
+   "gold": [
+    [
+     "3:45"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nThe bus leaves at 3:00 PM. The ride takes 45 minutes.\nUSER:\nWhat time does the bus arrive?\nJARVIS:\n"
+  },
+  {
+   "id": "RE04",
+   "category": "reasoning",
+   "facts": "A pizza has 8 slices. Ana eats 3 and Raj eats 2.",
+   "history": [],
+   "user": "How many slices are left?",
+   "gold": [
+    [
+     "3",
+     "three"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nA pizza has 8 slices. Ana eats 3 and Raj eats 2.\nUSER:\nHow many slices are left?\nJARVIS:\n"
+  },
+  {
+   "id": "RE05",
+   "category": "reasoning",
+   "facts": "All birds in the park are pigeons. Pip is a bird in the park.",
+   "history": [],
+   "user": "What kind of bird is Pip?",
+   "gold": [
+    [
+     "pigeon"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nAll birds in the park are pigeons. Pip is a bird in the park.\nUSER:\nWhat kind of bird is Pip?\nJARVIS:\n"
+  },
+  {
+   "id": "RE06",
+   "category": "reasoning",
+   "facts": "Tickets cost 4 dollars each. Lena buys 3 tickets and pays with a 20 dollar bill.",
+   "history": [],
+   "user": "How much change does Lena get?",
+   "gold": [
+    [
+     "8",
+     "eight"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nTickets cost 4 dollars each. Lena buys 3 tickets and pays with a 20 dollar bill.\nUSER:\nHow much change does Lena get?\nJARVIS:\n"
+  },
+  {
+   "id": "RE07",
+   "category": "reasoning",
+   "facts": "Tom was born in 2010. It is now 2026.",
+   "history": [],
+   "user": "How old is Tom this year?",
+   "gold": [
+    [
+     "16",
+     "sixteen"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nTom was born in 2010. It is now 2026.\nUSER:\nHow old is Tom this year?\nJARVIS:\n"
+  },
+  {
+   "id": "RE08",
+   "category": "reasoning",
+   "facts": "The red box is heavier than the blue box. The green box is heavier than the red box.",
+   "history": [],
+   "user": "Which box is the heaviest?",
+   "gold": [
+    [
+     "green"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nThe red box is heavier than the blue box. The green box is heavier than the red box.\nUSER:\nWhich box is the heaviest?\nJARVIS:\n"
+  },
+  {
+   "id": "RE09",
+   "category": "reasoning",
+   "facts": "Kai reads 10 pages a day.",
+   "history": [],
+   "user": "How many pages will Kai read in a week?",
+   "gold": [
+    [
+     "70",
+     "seventy"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nKai reads 10 pages a day.\nUSER:\nHow many pages will Kai read in a week?\nJARVIS:\n"
+  },
+  {
+   "id": "RE10",
+   "category": "reasoning",
+   "facts": "Monday is the first day of the club. The club meets every other day.",
+   "history": [],
+   "user": "Does the club meet on Wednesday?",
+   "gold": [
+    [
+     "yes"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nMonday is the first day of the club. The club meets every other day.\nUSER:\nDoes the club meet on Wednesday?\nJARVIS:\n"
+  },
+  {
+   "id": "RE11",
+   "category": "reasoning",
+   "facts": "Zoe is older than Mia. Mia is older than Eli.",
+   "history": [],
+   "user": "Is Eli older than Zoe?",
+   "gold": [
+    [
+     "no"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nZoe is older than Mia. Mia is older than Eli.\nUSER:\nIs Eli older than Zoe?\nJARVIS:\n"
+  },
+  {
+   "id": "RE12",
+   "category": "reasoning",
+   "facts": "A train goes 60 miles per hour for 2 hours.",
+   "history": [],
+   "user": "How far does it go?",
+   "gold": [
+    [
+     "120"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nA train goes 60 miles per hour for 2 hours.\nUSER:\nHow far does it go?\nJARVIS:\n"
+  },
+  {
+   "id": "RE13",
+   "category": "reasoning",
+   "facts": "Sara had 12 cookies. She shared them equally with 3 friends and herself.",
+   "history": [],
+   "user": "How many cookies did each person get?",
+   "gold": [
+    [
+     "3",
+     "three"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nSara had 12 cookies. She shared them equally with 3 friends and herself.\nUSER:\nHow many cookies did each person get?\nJARVIS:\n"
+  },
+  {
+   "id": "RE14",
+   "category": "reasoning",
+   "facts": "The store opens at 9 AM and closes 8 hours later.",
+   "history": [],
+   "user": "When does the store close?",
+   "gold": [
+    [
+     "5",
+     "five"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nThe store opens at 9 AM and closes 8 hours later.\nUSER:\nWhen does the store close?\nJARVIS:\n"
+  },
+  {
+   "id": "RE15",
+   "category": "reasoning",
+   "facts": "If it rains, the game is canceled. It is raining.",
+   "history": [],
+   "user": "Is the game happening?",
+   "gold": [
+    [
+     "no",
+     "cancel"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nIf it rains, the game is canceled. It is raining.\nUSER:\nIs the game happening?\nJARVIS:\n"
+  },
+  {
+   "id": "RE16",
+   "category": "reasoning",
+   "facts": "Jo has twice as many stickers as Ty. Ty has 7 stickers.",
+   "history": [],
+   "user": "How many stickers does Jo have?",
+   "gold": [
+    [
+     "14",
+     "fourteen"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nJo has twice as many stickers as Ty. Ty has 7 stickers.\nUSER:\nHow many stickers does Jo have?\nJARVIS:\n"
+  },
+  {
+   "id": "RE17",
+   "category": "reasoning",
+   "facts": "Lily put her keys in the drawer. Later she moved them to her backpack.",
+   "history": [],
+   "user": "Where are Lily's keys now?",
+   "gold": [
+    [
+     "backpack"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nLily put her keys in the drawer. Later she moved them to her backpack.\nUSER:\nWhere are Lily's keys now?\nJARVIS:\n"
+  },
+  {
+   "id": "RE18",
+   "category": "reasoning",
+   "facts": "A shirt costs 20 dollars and is 50% off.",
+   "history": [],
+   "user": "What is the sale price?",
+   "gold": [
+    [
+     "10",
+     "ten"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nA shirt costs 20 dollars and is 50% off.\nUSER:\nWhat is the sale price?\nJARVIS:\n"
+  },
+  {
+   "id": "RE19",
+   "category": "reasoning",
+   "facts": "Alex finished before Jamie. Jamie finished before Chris.",
+   "history": [],
+   "user": "Who finished first?",
+   "gold": [
+    [
+     "alex"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nAlex finished before Jamie. Jamie finished before Chris.\nUSER:\nWho finished first?\nJARVIS:\n"
+  },
+  {
+   "id": "RE20",
+   "category": "reasoning",
+   "facts": "There are 3 rows of chairs with 6 chairs in each row. 4 chairs are taken.",
+   "history": [],
+   "user": "How many chairs are free?",
+   "gold": [
+    [
+     "14",
+     "fourteen"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nThere are 3 rows of chairs with 6 chairs in each row. 4 chairs are taken.\nUSER:\nHow many chairs are free?\nJARVIS:\n"
+  },
+  {
+   "id": "RE21",
+   "category": "reasoning",
+   "facts": "Nina left home at 7:30 and walked 20 minutes to school.",
+   "history": [],
+   "user": "What time did Nina get to school?",
+   "gold": [
+    [
+     "7:50"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nNina left home at 7:30 and walked 20 minutes to school.\nUSER:\nWhat time did Nina get to school?\nJARVIS:\n"
+  },
+  {
+   "id": "RE22",
+   "category": "reasoning",
+   "facts": "Every cat in the shelter is vaccinated. Mittens lives in the shelter and is a cat.",
+   "history": [],
+   "user": "Is Mittens vaccinated?",
+   "gold": [
+    [
+     "yes"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nEvery cat in the shelter is vaccinated. Mittens lives in the shelter and is a cat.\nUSER:\nIs Mittens vaccinated?\nJARVIS:\n"
+  },
+  {
+   "id": "RE23",
+   "category": "reasoning",
+   "facts": "Owen has 3 brothers and 2 sisters.",
+   "history": [],
+   "user": "How many kids are in Owen's family including Owen?",
+   "gold": [
+    [
+     "6",
+     "six"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nOwen has 3 brothers and 2 sisters.\nUSER:\nHow many kids are in Owen's family including Owen?\nJARVIS:\n"
+  },
+  {
+   "id": "RE24",
+   "category": "reasoning",
+   "facts": "Gas costs 3 dollars a gallon. The tank holds 10 gallons and is empty.",
+   "history": [],
+   "user": "How much to fill the tank?",
+   "gold": [
+    [
+     "30",
+     "thirty"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nGas costs 3 dollars a gallon. The tank holds 10 gallons and is empty.\nUSER:\nHow much to fill the tank?\nJARVIS:\n"
+  },
+  {
+   "id": "RE25",
+   "category": "reasoning",
+   "facts": "The movie is 2 hours long and starts at 6 PM.",
+   "history": [],
+   "user": "When does the movie end?",
+   "gold": [
+    [
+     "8",
+     "eight"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\nThe movie is 2 hours long and starts at 6 PM.\nUSER:\nWhen does the movie end?\nJARVIS:\n"
+  },
+  {
+   "id": "CO01",
+   "category": "conversation",
+   "facts": "",
+   "history": [
+    [
+     "USER",
+     "my dog is named Biscuit"
+    ],
+    [
+     "JARVIS",
+     "Biscuit is a great name!"
+    ]
+   ],
+   "user": "what did I say my dog is called?",
+   "gold": [
+    [
+     "biscuit"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nHISTORY:\nUSER: my dog is named Biscuit\nJARVIS: Biscuit is a great name!\nUSER:\nwhat did I say my dog is called?\nJARVIS:\n"
+  },
+  {
+   "id": "CO02",
+   "category": "conversation",
+   "facts": "",
+   "history": [
+    [
+     "USER",
+     "I have a math test on Friday"
+    ],
+    [
+     "JARVIS",
+     "Good luck! Want to practice?"
+    ],
+    [
+     "USER",
+     "maybe later"
+    ]
+   ],
+   "user": "when is my test?",
+   "gold": [
+    [
+     "friday"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nHISTORY:\nUSER: I have a math test on Friday\nJARVIS: Good luck! Want to practice?\nUSER: maybe later\nUSER:\nwhen is my test?\nJARVIS:\n"
+  },
+  {
+   "id": "CO03",
+   "category": "conversation",
+   "facts": "",
+   "history": [
+    [
+     "USER",
+     "I like tacos more than burgers"
+    ],
+    [
+     "JARVIS",
+     "Tacos are tasty!"
+    ]
+   ],
+   "user": "which do I like more, burgers or tacos?",
+   "gold": [
+    [
+     "taco"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nHISTORY:\nUSER: I like tacos more than burgers\nJARVIS: Tacos are tasty!\nUSER:\nwhich do I like more, burgers or tacos?\nJARVIS:\n"
+  },
+  {
+   "id": "CO04",
+   "category": "conversation",
+   "facts": "",
+   "history": [
+    [
+     "USER",
+     "my brother is 9 and I am 15"
+    ],
+    [
+     "JARVIS",
+     "Got it."
+    ]
+   ],
+   "user": "how much older am I than my brother?",
+   "gold": [
+    [
+     "6",
+     "six"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nHISTORY:\nUSER: my brother is 9 and I am 15\nJARVIS: Got it.\nUSER:\nhow much older am I than my brother?\nJARVIS:\n"
+  },
+  {
+   "id": "CO05",
+   "category": "conversation",
+   "facts": "",
+   "history": [
+    [
+     "USER",
+     "I moved from Ohio to Florida last year"
+    ],
+    [
+     "JARVIS",
+     "How are you liking Florida?"
+    ]
+   ],
+   "user": "where did I live before?",
+   "gold": [
+    [
+     "ohio"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nHISTORY:\nUSER: I moved from Ohio to Florida last year\nJARVIS: How are you liking Florida?\nUSER:\nwhere did I live before?\nJARVIS:\n"
+  },
+  {
+   "id": "CO06",
+   "category": "conversation",
+   "facts": "",
+   "history": [
+    [
+     "USER",
+     "my favorite color is teal"
+    ],
+    [
+     "JARVIS",
+     "Teal is a nice color."
+    ],
+    [
+     "USER",
+     "also I play the drums"
+    ],
+    [
+     "JARVIS",
+     "Cool!"
+    ]
+   ],
+   "user": "what is my favorite color?",
+   "gold": [
+    [
+     "teal"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nHISTORY:\nUSER: my favorite color is teal\nJARVIS: Teal is a nice color.\nUSER: also I play the drums\nJARVIS: Cool!\nUSER:\nwhat is my favorite color?\nJARVIS:\n"
+  },
+  {
+   "id": "CO07",
+   "category": "conversation",
+   "facts": "",
+   "history": [
+    [
+     "USER",
+     "I have 2 cats and 1 dog"
+    ],
+    [
+     "JARVIS",
+     "That is a busy house!"
+    ]
+   ],
+   "user": "how many pets do I have total?",
+   "gold": [
+    [
+     "3",
+     "three"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nHISTORY:\nUSER: I have 2 cats and 1 dog\nJARVIS: That is a busy house!\nUSER:\nhow many pets do I have total?\nJARVIS:\n"
+  },
+  {
+   "id": "CO08",
+   "category": "conversation",
+   "facts": "",
+   "history": [
+    [
+     "USER",
+     "my friend Ava is coming over at 4"
+    ],
+    [
+     "JARVIS",
+     "Sounds fun!"
+    ]
+   ],
+   "user": "who is coming over?",
+   "gold": [
+    [
+     "ava"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nHISTORY:\nUSER: my friend Ava is coming over at 4\nJARVIS: Sounds fun!\nUSER:\nwho is coming over?\nJARVIS:\n"
+  },
+  {
+   "id": "CO09",
+   "category": "conversation",
+   "facts": "",
+   "history": [
+    [
+     "USER",
+     "I'm reading The Hobbit"
+    ],
+    [
+     "JARVIS",
+     "Nice, how far are you?"
+    ],
+    [
+     "USER",
+     "chapter 5"
+    ]
+   ],
+   "user": "what book am I reading?",
+   "gold": [
+    [
+     "hobbit"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nHISTORY:\nUSER: I'm reading The Hobbit\nJARVIS: Nice, how far are you?\nUSER: chapter 5\nUSER:\nwhat book am I reading?\nJARVIS:\n"
+  },
+  {
+   "id": "CO10",
+   "category": "conversation",
+   "facts": "",
+   "history": [
+    [
+     "USER",
+     "I wake up at 6 and school starts at 7:30"
+    ],
+    [
+     "JARVIS",
+     "That is early!"
+    ]
+   ],
+   "user": "how much time do I have before school?",
+   "gold": [
+    [
+     "1.5",
+     "hour and a half",
+     "90",
+     "one and a half",
+     "1 hour 30"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nHISTORY:\nUSER: I wake up at 6 and school starts at 7:30\nJARVIS: That is early!\nUSER:\nhow much time do I have before school?\nJARVIS:\n"
+  },
+  {
+   "id": "CO11",
+   "category": "conversation",
+   "facts": "",
+   "history": [
+    [
+     "USER",
+     "my sister likes cats but I like dogs"
+    ],
+    [
+     "JARVIS",
+     "Both are great."
+    ]
+   ],
+   "user": "what animal do I like?",
+   "gold": [
+    [
+     "dog"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nHISTORY:\nUSER: my sister likes cats but I like dogs\nJARVIS: Both are great.\nUSER:\nwhat animal do I like?\nJARVIS:\n"
+  },
+  {
+   "id": "CO12",
+   "category": "conversation",
+   "facts": "",
+   "history": [
+    [
+     "USER",
+     "we have soccer practice on Tuesday and Thursday"
+    ],
+    [
+     "JARVIS",
+     "Twice a week, nice."
+    ]
+   ],
+   "user": "how many days a week is practice?",
+   "gold": [
+    [
+     "2",
+     "two",
+     "twice"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nHISTORY:\nUSER: we have soccer practice on Tuesday and Thursday\nJARVIS: Twice a week, nice.\nUSER:\nhow many days a week is practice?\nJARVIS:\n"
+  },
+  {
+   "id": "CO13",
+   "category": "conversation",
+   "facts": "",
+   "history": [
+    [
+     "USER",
+     "I got a B on my essay"
+    ],
+    [
+     "JARVIS",
+     "Nice work!"
+    ],
+    [
+     "USER",
+     "I wanted an A though"
+    ]
+   ],
+   "user": "what grade did I want?",
+   "gold": [
+    [
+     "an a",
+     "an 'a'",
+     "an \"a\""
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nHISTORY:\nUSER: I got a B on my essay\nJARVIS: Nice work!\nUSER: I wanted an A though\nUSER:\nwhat grade did I want?\nJARVIS:\n"
+  },
+  {
+   "id": "CO14",
+   "category": "conversation",
+   "facts": "",
+   "history": [
+    [
+     "USER",
+     "I have $15 and the game costs $25"
+    ],
+    [
+     "JARVIS",
+     "You are close!"
+    ]
+   ],
+   "user": "how much more do I need?",
+   "gold": [
+    [
+     "10",
+     "ten"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nHISTORY:\nUSER: I have $15 and the game costs $25\nJARVIS: You are close!\nUSER:\nhow much more do I need?\nJARVIS:\n"
+  },
+  {
+   "id": "CO15",
+   "category": "conversation",
+   "facts": "",
+   "history": [
+    [
+     "USER",
+     "my teacher is Mr. Lopez"
+    ],
+    [
+     "JARVIS",
+     "Okay."
+    ]
+   ],
+   "user": "what's my teacher's name?",
+   "gold": [
+    [
+     "lopez"
+    ]
+   ],
+   "note": "",
+   "prefix": "FACTS:\n\nHISTORY:\nUSER: my teacher is Mr. Lopez\nJARVIS: Okay.\nUSER:\nwhat's my teacher's name?\nJARVIS:\n"
+  }
+ ]
+}

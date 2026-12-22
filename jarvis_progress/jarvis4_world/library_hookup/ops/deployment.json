@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-11-09T09:04:34.069582-05:00",
+  "swapped": false,
+  "reason": "Both preregistered library configurations fail the overall wrong-answer gate",
+  "live_pid": 79437,
+  "build": "c3eae928077bc2b1",
+  "variant": "understanding-only",
+  "store": "/workspace/jarvis/jarvis4_world/store/taught_facts.jsonl",
+  "health": 200,
+  "checks": 21,
+  "passed": true,
+  "ngrok_status": 302,
+  "ngrok_redirect_host": "idp.ngrok.com",
+  "opinions_enabled": false
+}

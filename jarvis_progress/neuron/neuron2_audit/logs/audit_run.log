@@ -1,0 +1,69 @@
+=== AUDIT: script hash === 5f3beb4880b9bca0d4c157761941cd9fd60dd3a9ab0c2aef03646636be318cae
+=== AUDIT: question dump A ===
+corpus compare A {'orig_n_files': 130, 'new_n_files': 130, 'orig_n_mem': 1036, 'new_n_mem': 1036, 'orig_n_facts': 32, 'new_n_facts': 32, 'orig_n_edges': 69, 'new_n_edges': 69, 'files_match': True, 'only_orig': [], 'only_new': [], 'ok': True}
+fpA b380a97eab45992310d638071356545e55b3da92db4ac3f1a22deedcb341b793 n_test_questions 55
+=== AUDIT: question dump B ===
+fpB b380a97eab45992310d638071356545e55b3da92db4ac3f1a22deedcb341b793
+questions identical across dumps: True
+=== AUDIT: full experiment ===
+{"seed": 0, "system": "1_exact_zstd", "_all_acc": 1.0, "_all_utility": 1.0, "_all_false_recall": 0.0, "multi_hop_3_acc": 1.0, "latest_acc": 1.0, "stored_bytes_native": -3185190, "stored_bytes_true_native": 241716}
+{"seed": 0, "system": "2_rag_tfidf_svd", "_all_acc": 0.5454545454545454, "_all_utility": 0.5454545454545454, "_all_false_recall": 0.0, "multi_hop_3_acc": 1.0, "latest_acc": 1.0, "stored_bytes_native": 3668622, "stored_bytes_true_native": 3668622}
+{"seed": 0, "system": "3_neuron_conn", "_all_acc": 1.0, "_all_utility": 1.0, "_all_false_recall": 0.0, "multi_hop_3_acc": 1.0, "latest_acc": 1.0, "stored_bytes_native": -3314544, "stored_bytes_true_native": 177039}
+{"seed": 0, "system": "4_neuron_nocon", "_all_acc": 1.0, "_all_utility": 1.0, "_all_false_recall": 0.0, "multi_hop_3_acc": 1.0, "latest_acc": 1.0, "stored_bytes_native": -3315294, "stored_bytes_true_native": 176664}
+{"seed": 0, "system": "5_neuron_cam", "_all_acc": 1.0, "_all_utility": 1.0, "_all_false_recall": 0.0, "multi_hop_3_acc": 1.0, "latest_acc": 1.0, "stored_bytes_native": -3313296, "stored_bytes_true_native": 177663}
+{"seed": 0, "system": "6_neuron_cam_rand", "_all_acc": 1.0, "_all_utility": 1.0, "_all_false_recall": 0.0, "multi_hop_3_acc": 1.0, "latest_acc": 1.0, "stored_bytes_native": -3313296, "stored_bytes_true_native": 177663}
+{"seed": 0, "system": "1_exact_zstd", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.0}
+{"seed": 0, "system": "2_rag_tfidf_svd", "phase": "interference", "delta_acc": -0.09090909090909088, "delta_util": -0.2727272727272727}
+{"seed": 0, "system": "3_neuron_conn", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.0}
+{"seed": 0, "system": "4_neuron_nocon", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.0}
+{"seed": 0, "system": "5_neuron_cam", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.0}
+{"seed": 0, "system": "6_neuron_cam_rand", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.0}
+{"seed": 1, "system": "1_exact_zstd", "_all_acc": 0.6363636363636364, "_all_utility": -0.09090909090909091, "_all_false_recall": 0.36363636363636365, "multi_hop_3_acc": 0.5, "latest_acc": 0.0, "stored_bytes_native": -3185190, "stored_bytes_true_native": 241716}
+{"seed": 1, "system": "2_rag_tfidf_svd", "_all_acc": 0.36363636363636365, "_all_utility": -0.36363636363636365, "_all_false_recall": 0.36363636363636365, "multi_hop_3_acc": 0.5, "latest_acc": 0.0, "stored_bytes_native": 3668622, "stored_bytes_true_native": 3668622}
+{"seed": 1, "system": "3_neuron_conn", "_all_acc": 0.6363636363636364, "_all_utility": 0.09090909090909091, "_all_false_recall": 0.2727272727272727, "multi_hop_3_acc": 0.5, "latest_acc": 0.0, "stored_bytes_native": -3314544, "stored_bytes_true_native": 177039}
+{"seed": 1, "system": "4_neuron_nocon", "_all_acc": 0.5454545454545454, "_all_utility": -0.18181818181818182, "_all_false_recall": 0.36363636363636365, "multi_hop_3_acc": 0.5, "latest_acc": 0.0, "stored_bytes_native": -3315294, "stored_bytes_true_native": 176664}
+{"seed": 1, "system": "5_neuron_cam", "_all_acc": 0.6363636363636364, "_all_utility": 0.09090909090909091, "_all_false_recall": 0.2727272727272727, "multi_hop_3_acc": 0.5, "latest_acc": 0.0, "stored_bytes_native": -3313296, "stored_bytes_true_native": 177663}
+{"seed": 1, "system": "6_neuron_cam_rand", "_all_acc": 0.6363636363636364, "_all_utility": 0.09090909090909091, "_all_false_recall": 0.2727272727272727, "multi_hop_3_acc": 0.5, "latest_acc": 0.0, "stored_bytes_native": -3313296, "stored_bytes_true_native": 177663}
+{"seed": 1, "system": "1_exact_zstd", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.0}
+{"seed": 1, "system": "2_rag_tfidf_svd", "phase": "interference", "delta_acc": -0.09090909090909094, "delta_util": -0.4545454545454546}
+{"seed": 1, "system": "3_neuron_conn", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.0}
+{"seed": 1, "system": "4_neuron_nocon", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.0}
+{"seed": 1, "system": "5_neuron_cam", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.0}
+{"seed": 1, "system": "6_neuron_cam_rand", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.0}
+{"seed": 2, "system": "1_exact_zstd", "_all_acc": 0.8181818181818182, "_all_utility": 0.6363636363636364, "_all_false_recall": 0.09090909090909091, "multi_hop_3_acc": 1.0, "latest_acc": 1.0, "stored_bytes_native": -3185190, "stored_bytes_true_native": 241716}
+{"seed": 2, "system": "2_rag_tfidf_svd", "_all_acc": 0.6363636363636364, "_all_utility": 0.2727272727272727, "_all_false_recall": 0.18181818181818182, "multi_hop_3_acc": 1.0, "latest_acc": 0.0, "stored_bytes_native": 3668622, "stored_bytes_true_native": 3668622}
+{"seed": 2, "system": "3_neuron_conn", "_all_acc": 0.8181818181818182, "_all_utility": 0.8181818181818182, "_all_false_recall": 0.0, "multi_hop_3_acc": 1.0, "latest_acc": 1.0, "stored_bytes_native": -3314544, "stored_bytes_true_native": 177039}
+{"seed": 2, "system": "4_neuron_nocon", "_all_acc": 0.8181818181818182, "_all_utility": 0.6363636363636364, "_all_false_recall": 0.09090909090909091, "multi_hop_3_acc": 1.0, "latest_acc": 1.0, "stored_bytes_native": -3315294, "stored_bytes_true_native": 176664}
+{"seed": 2, "system": "5_neuron_cam", "_all_acc": 0.8181818181818182, "_all_utility": 0.8181818181818182, "_all_false_recall": 0.0, "multi_hop_3_acc": 1.0, "latest_acc": 1.0, "stored_bytes_native": -3313296, "stored_bytes_true_native": 177663}
+{"seed": 2, "system": "6_neuron_cam_rand", "_all_acc": 0.8181818181818182, "_all_utility": 0.8181818181818182, "_all_false_recall": 0.0, "multi_hop_3_acc": 1.0, "latest_acc": 1.0, "stored_bytes_native": -3313296, "stored_bytes_true_native": 177663}
+{"seed": 2, "system": "1_exact_zstd", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.0}
+{"seed": 2, "system": "2_rag_tfidf_svd", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.18181818181818182}
+{"seed": 2, "system": "3_neuron_conn", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.0}
+{"seed": 2, "system": "4_neuron_nocon", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.0}
+{"seed": 2, "system": "5_neuron_cam", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.0}
+{"seed": 2, "system": "6_neuron_cam_rand", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.0}
+{"seed": 3, "system": "1_exact_zstd", "_all_acc": 0.5454545454545454, "_all_utility": -0.18181818181818182, "_all_false_recall": 0.36363636363636365, "multi_hop_3_acc": 0.0, "latest_acc": 1.0, "stored_bytes_native": -3185190, "stored_bytes_true_native": 241716}
+{"seed": 3, "system": "2_rag_tfidf_svd", "_all_acc": 0.36363636363636365, "_all_utility": -0.36363636363636365, "_all_false_recall": 0.36363636363636365, "multi_hop_3_acc": 0.0, "latest_acc": 0.0, "stored_bytes_native": 3668622, "stored_bytes_true_native": 3668622}
+{"seed": 3, "system": "3_neuron_conn", "_all_acc": 0.5454545454545454, "_all_utility": 0.0, "_all_false_recall": 0.2727272727272727, "multi_hop_3_acc": 0.0, "latest_acc": 1.0, "stored_bytes_native": -3314544, "stored_bytes_true_native": 177039}
+{"seed": 3, "system": "4_neuron_nocon", "_all_acc": 0.5454545454545454, "_all_utility": -0.18181818181818182, "_all_false_recall": 0.36363636363636365, "multi_hop_3_acc": 0.0, "latest_acc": 1.0, "stored_bytes_native": -3315294, "stored_bytes_true_native": 176664}
+{"seed": 3, "system": "5_neuron_cam", "_all_acc": 0.5454545454545454, "_all_utility": 0.0, "_all_false_recall": 0.2727272727272727, "multi_hop_3_acc": 0.0, "latest_acc": 1.0, "stored_bytes_native": -3313296, "stored_bytes_true_native": 177663}
+{"seed": 3, "system": "6_neuron_cam_rand", "_all_acc": 0.5454545454545454, "_all_utility": 0.0, "_all_false_recall": 0.2727272727272727, "multi_hop_3_acc": 0.0, "latest_acc": 1.0, "stored_bytes_native": -3313296, "stored_bytes_true_native": 177663}
+{"seed": 3, "system": "1_exact_zstd", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.0}
+{"seed": 3, "system": "2_rag_tfidf_svd", "phase": "interference", "delta_acc": -0.09090909090909094, "delta_util": -0.2727272727272727}
+{"seed": 3, "system": "3_neuron_conn", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.0}
+{"seed": 3, "system": "4_neuron_nocon", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.0}
+{"seed": 3, "system": "5_neuron_cam", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.0}
+{"seed": 3, "system": "6_neuron_cam_rand", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.0}
+{"seed": 4, "system": "1_exact_zstd", "_all_acc": 0.5454545454545454, "_all_utility": -0.18181818181818182, "_all_false_recall": 0.36363636363636365, "multi_hop_3_acc": 0.5, "latest_acc": 1.0, "stored_bytes_native": -3185190, "stored_bytes_true_native": 241716}
+{"seed": 4, "system": "2_rag_tfidf_svd", "_all_acc": 0.2727272727272727, "_all_utility": -0.45454545454545453, "_all_false_recall": 0.36363636363636365, "multi_hop_3_acc": 0.5, "latest_acc": 0.0, "stored_bytes_native": 3668622, "stored_bytes_true_native": 3668622}
+{"seed": 4, "system": "3_neuron_conn", "_all_acc": 0.5454545454545454, "_all_utility": 0.0, "_all_false_recall": 0.2727272727272727, "multi_hop_3_acc": 0.5, "latest_acc": 1.0, "stored_bytes_native": -3314544, "stored_bytes_true_native": 177039}
+{"seed": 4, "system": "4_neuron_nocon", "_all_acc": 0.5454545454545454, "_all_utility": -0.18181818181818182, "_all_false_recall": 0.36363636363636365, "multi_hop_3_acc": 0.5, "latest_acc": 1.0, "stored_bytes_native": -3315294, "stored_bytes_true_native": 176664}
+{"seed": 4, "system": "5_neuron_cam", "_all_acc": 0.5454545454545454, "_all_utility": 0.0, "_all_false_recall": 0.2727272727272727, "multi_hop_3_acc": 0.5, "latest_acc": 1.0, "stored_bytes_native": -3313296, "stored_bytes_true_native": 177663}
+{"seed": 4, "system": "6_neuron_cam_rand", "_all_acc": 0.5454545454545454, "_all_utility": 0.0, "_all_false_recall": 0.2727272727272727, "multi_hop_3_acc": 0.5, "latest_acc": 1.0, "stored_bytes_native": -3313296, "stored_bytes_true_native": 177663}
+{"seed": 4, "system": "1_exact_zstd", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.0}
+{"seed": 4, "system": "2_rag_tfidf_svd", "phase": "interference", "delta_acc": 0.0, "delta_util": -0.18181818181818182}
+{"seed": 4, "system": "3_neuron_conn", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.0}
+{"seed": 4, "system": "4_neuron_nocon", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.0}
+{"seed": 4, "system": "5_neuron_cam", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.0}
+{"seed": 4, "system": "6_neuron_cam_rand", "phase": "interference", "delta_acc": 0.0, "delta_util": 0.0}
+=== AUDIT: done runtime_s 1879.6680421829224

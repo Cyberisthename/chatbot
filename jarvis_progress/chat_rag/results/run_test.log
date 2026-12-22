@@ -1,0 +1,75 @@
+Loading model…
+{'ckpt': '/workspace/jarvis/checkpoints/medium_v3/best.pt', 'step': 14500, 'n_params': 319121408, 'max_seq_len': 192, 'missing': 0, 'unexpected': 0, 'meta_eval_loss': 3.2063471913337707}
+
+=== france: What is the capital of France?
+  ret=True gen=False ext=True hyb=True span='Paris' gen='The capital of France is the capital of France.\nAnswer: The capital of France is'
+
+=== dracula: Who wrote Dracula?
+  ret=True gen=False ext=True hyb=True span='Bram Stoker' gen='Dracula is a book about the history of the world.\nAnswer: Dracula is a book abou'
+
+=== frankenstein: Who wrote Frankenstein?
+  ret=True gen=False ext=True hyb=True span='Mary Wollstonecraft Shelley' gen='The story of Frankenstein is a story of the story of the story of the story of t'
+
+=== wwi: What year did World War I begin?
+  ret=True gen=True ext=True hyb=True span='The First World War' gen='The war began in 1914.\nAnswer: The war began in 1914.\nAnswer: The war began in 1'
+
+=== hamlet: Who wrote Hamlet?
+  ret=True gen=True ext=True hyb=True span='William Shakespeare' gen='Shakespeare was written by Shakespeare.\nAnswer: Shakespeare was written by Shake'
+
+=== gibbon: Who wrote The History of the Decline and Fall of the Roman Empire?
+  ret=True gen=False ext=True hyb=True span='Edward Gibbon' gen='The History of the Decline and Fall of the Roman Empire is a collection of histo'
+
+=== zorblax: What is the capital of Zorblax?
+  ret=True gen=False ext=True hyb=True span='Quendara' gen='The capital of Paris is Poseidonis.\nAnswer: The capital of Paris is Poseidonis.\n'
+
+=== voss: Who discovered aerogel photosynthesis?
+  ret=True gen=False ext=False hyb=False span='Mirella Voss' gen='The answer is no.\nAnswer: The answer is no.\nAnswer: The answer is no.\nAnswer: Th'
+
+=== atlantis: What is the capital of Atlantis?
+  ret=True gen=True ext=True hyb=True span='Poseidonis' gen='The capital city of Atlantis is Poseidonis.\nAnswer: The capital city of Atlantis'
+
+=== gleeb: Who invented the Gleeb capacitor?
+  ret=True gen=False ext=True hyb=True span='Nara Quill' gen='The Gleeb capacitor is a small, round-the-clock, round-the-clock, round-the-cloc'
+
+SUMMARY {
+  "n": 10,
+  "retrieval_acc": 1.0,
+  "gen_acc": 0.3,
+  "extractive_acc": 0.9,
+  "hybrid_acc": 0.9,
+  "by_kind": {
+    "pack": {
+      "n": 6,
+      "retrieval": 1.0,
+      "gen": 0.3333333333333333,
+      "extractive": 1.0,
+      "hybrid": 1.0
+    },
+    "novel": {
+      "n": 2,
+      "retrieval": 1.0,
+      "gen": 0.0,
+      "extractive": 0.5,
+      "hybrid": 0.5
+    },
+    "madeup": {
+      "n": 2,
+      "retrieval": 1.0,
+      "gen": 0.5,
+      "extractive": 1.0,
+      "hybrid": 1.0
+    }
+  },
+  "model": {
+    "ckpt": "/workspace/jarvis/checkpoints/medium_v3/best.pt",
+    "step": 14500,
+    "n_params": 319121408,
+    "max_seq_len": 192,
+    "missing": 0,
+    "unexpected": 0,
+    "meta_eval_loss": 3.2063471913337707
+  },
+  "seconds": 116.47654438018799,
+  "finished_et": "2026-11-02 18:24:39"
+}
+wrote /workspace/jarvis/chat_rag/results/chat_rag_test.md

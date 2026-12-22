@@ -1,0 +1,51 @@
+/workspace/jarvis/neuron/neuron11_understanding/adapters/n7_hsr.py:46: ResourceWarning: unclosed file <_io.TextIOWrapper name='/workspace/jarvis/chat_rag/knowledge/uploaded_facts.jsonl' mode='r' encoding='UTF-8'>
+  for i, line in enumerate(path.open(), 1):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/jarvis/neuron/neuron11_understanding/adapters/n7_hsr.py:46: ResourceWarning: unclosed file <_io.TextIOWrapper name='/workspace/jarvis/chat_rag/knowledge/jarvis_notes.jsonl' mode='r' encoding='UTF-8'>
+  for i, line in enumerate(path.open(), 1):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/jarvis/jarvis2_conversation/jarvis2/history.py:75: ResourceWarning: unclosed file <_io.TextIOWrapper name='/workspace/jarvis/jarvis2_conversation/knowledge/history_cards.jsonl' mode='r' encoding='UTF-8'>
+  self.cards = [json.loads(l) for l in open(path)] if Path(path).exists() else []
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/jarvis/jarvis3_smarter/j3/knowledge.py:41: ResourceWarning: unclosed file <_io.TextIOWrapper name='/workspace/jarvis/jarvis3_smarter/knowledge/cards_CC-BY-SA-3.0.jsonl' mode='r' encoding='UTF-8'>
+  for f in sorted((H/'knowledge').glob('cards_*.jsonl')):self.cards.extend(json.loads(l) for l in f.open())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/jarvis/jarvis3_smarter/j3/knowledge.py:41: ResourceWarning: unclosed file <_io.TextIOWrapper name='/workspace/jarvis/jarvis3_smarter/knowledge/cards_CC-BY-SA-4.0.jsonl' mode='r' encoding='UTF-8'>
+  for f in sorted((H/'knowledge').glob('cards_*.jsonl')):self.cards.extend(json.loads(l) for l in f.open())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/jarvis/jarvis3_smarter/j3/knowledge.py:41: ResourceWarning: unclosed file <_io.TextIOWrapper name='/workspace/jarvis/jarvis3_smarter/knowledge/cards_ODbL-1.0.jsonl' mode='r' encoding='UTF-8'>
+  for f in sorted((H/'knowledge').glob('cards_*.jsonl')):self.cards.extend(json.loads(l) for l in f.open())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/jarvis/jarvis3_smarter/j3/knowledge.py:57: ResourceWarning: unclosed file <_io.TextIOWrapper name='/workspace/jarvis/jarvis3_smarter/knowledge/raw/squad-train.json' mode='r' encoding='UTF-8'>
+  raw=json.load(open(H/'knowledge/raw/squad-train.json'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+test_capability_and_real_math (test_j3.TestJ3.test_capability_and_real_math) ... ok
+test_context (test_j3.TestJ3.test_context) ... ok
+test_date_not_author (test_j3.TestJ3.test_date_not_author) ... ok
+test_empathy_before_retrieval (test_j3.TestJ3.test_empathy_before_retrieval) ... ok
+test_epistemic_separation (test_j3.TestJ3.test_epistemic_separation) ... ok
+test_epithet (test_j3.TestJ3.test_epithet) ... ok
+test_event_type (test_j3.TestJ3.test_event_type) ... ok
+test_first_memory (test_j3.TestJ3.test_first_memory) ... ok
+test_gap_no_false_recall_words (test_j3.TestJ3.test_gap_no_false_recall_words) ... ok
+test_hypothetical_no_retrieval (test_j3.TestJ3.test_hypothetical_no_retrieval) ... ok
+test_literature_typo (test_j3.TestJ3.test_literature_typo) ... ok
+test_math_injection (test_j3.TestJ3.test_math_injection) ... ok
+test_no_network_at_answer_time (test_j3.TestJ3.test_no_network_at_answer_time) ... ok
+test_no_repeat (test_j3.TestJ3.test_no_repeat) ... ok
+test_opinion_argument_revision (test_j3.TestJ3.test_opinion_argument_revision) ... ok
+test_opinion_no_pressure_caving (test_j3.TestJ3.test_opinion_no_pressure_caving) ... ok
+test_opinion_schema_grounded (test_j3.TestJ3.test_opinion_schema_grounded) ... ok
+test_overlay_unchanged (test_j3.TestJ3.test_overlay_unchanged) ... ok
+test_pending_irregular (test_j3.TestJ3.test_pending_irregular) ... ok
+test_primary_sense (test_j3.TestJ3.test_primary_sense) ... ok
+test_raw_name (test_j3.TestJ3.test_raw_name) ... ok
+test_style_distress (test_j3.TestJ3.test_style_distress) ... ok
+test_style_switch (test_j3.TestJ3.test_style_switch) ... ok
+test_style_third_party (test_j3.TestJ3.test_style_third_party) ... ok
+test_unknown_definition_no_repair (test_j3.TestJ3.test_unknown_definition_no_repair) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 19.164s
+
+OK

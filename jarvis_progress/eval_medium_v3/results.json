@@ -1,0 +1,678 @@
+{
+  "started": "2026-11-02 17:28:19 +0000",
+  "threads": 2,
+  "verify": {
+    "ckpt": "/workspace/jarvis/checkpoints/medium_v3/best.pt",
+    "step": 14500,
+    "meta": {
+      "attn": "plain",
+      "arch": {
+        "d_model": 1024,
+        "n_layers": 24,
+        "n_heads": 16,
+        "d_ff": 4096,
+        "max_seq_len": 512
+      },
+      "vocab_size": 16000,
+      "n_params": 319121408,
+      "preset": "medium",
+      "eval_loss": 3.2063471913337707,
+      "model_only": true,
+      "fp16": true
+    },
+    "preset_medium": {
+      "d_model": 1024,
+      "n_layers": 24,
+      "n_heads": 16,
+      "d_ff": 4096,
+      "max_seq_len": 512
+    },
+    "loaded_arch": {
+      "d_model": 1024,
+      "n_layers": 24,
+      "n_heads": 16,
+      "d_ff": 4096,
+      "max_seq_len": 512,
+      "attn": "plain",
+      "vocab_size": 16000
+    },
+    "n_params": 319121408,
+    "weights_tied": true,
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "matches_medium_preset": true,
+    "meta_eval_loss": 3.2063471913337707,
+    "train_summary_best_eval_loss": 3.2063471913337707,
+    "train_summary_eval_ppl": 24.767726722407765
+  },
+  "perplexity": {
+    "n_batches": 40,
+    "batch_size": 1,
+    "ctx": 512,
+    "eval_loss": 3.2063374906778335,
+    "eval_ppl": 24.68849858060233,
+    "loss_std": 0.5127611174841161,
+    "seconds": 51.35364389419556,
+    "ckpt_meta_eval_loss": 3.2063471913337707,
+    "base_reported_eval_loss": 3.135,
+    "base_reported_eval_ppl": 22.988635842034803,
+    "vs_base_loss_delta": 0.07133749067783368,
+    "note": "Same TokenDataset + RNG seed 123 as train.py eval_loss; local CPU recompute."
+  },
+  "heldout_text_ppl": {
+    "n": 30,
+    "ppl": 126.54199039900497,
+    "seconds": 10.252938032150269
+  },
+  "samples": [
+    {
+      "prompt": "what's up",
+      "greedy": "what's update.\n- The downside of the video is that it's a good idea to use the video to make a video.\n- The downside of the video is that it's a",
+      "temp_0.8": "what's up! That is the result of the first three years of study. I believe that this is the beginning of all the world and can be changed in 2000.\nThe most important part of the solution is by building a house on the"
+    },
+    {
+      "prompt": "who wrote Dracula?",
+      "greedy": "who wrote Dracula?\nThe first time that the first woman to be born was a woman who was born in the 1960s. She was born in the 1970s.\nShe was born in the 1970s.\nShe was born in",
+      "temp_0.8": "who wrote Dracula?\n- The Evolution of the Differential Cases\n- Cases of the Differential Cases\n- The Human Societies\n- Variations of the Cases\n- D"
+    },
+    {
+      "prompt": "hi, who are you?",
+      "greedy": "hi, who are you?\n- What is the difference between the two.\n- What is the difference between the two?\n- What is the difference between the two?\n- What is the difference between the two?\n- What is the difference between the",
+      "temp_0.8": "hi, who are you?\nHow do you know when you are in it?\nCan you know when you get the blood?\nWhen you are in the hot, dry place, you can get the blood flowing down from the blood vessels and the blood flowing back"
+    },
+    {
+      "prompt": "What is 7 + 5?",
+      "greedy": "What is 7 + 5?\n- What is the difference between the number of points in the number of points in the number of points in the number of points in the number of points in the number of points in the number of points in the number of points in the",
+      "temp_0.8": "What is 7 + 5? We are at the bottom of this line.\nIt is a very simple concept. How many is 7 + 6? We do not think we did not get anything to do.\nSo, if we want to do 8 "
+    },
+    {
+      "prompt": "What is the capital of France?",
+      "greedy": "What is the capital of France?\nThe capital of France is the capital of France. The capital of France is the capital of France. The capital of France is the capital of France. The capital of France is the capital of France. The capital of France is the capital",
+      "temp_0.8": "What is the capital of France?\nThe capital is French territory (European: \"European\"). In Europe, this capital is called the capital of the United States."
+    },
+    {
+      "prompt": "Who wrote Frankenstein?",
+      "greedy": "Who wrote Frankenstein?\nThe first American writer, Frankenstein, was born in 1876. He was a member of the National Academy of Sciences. He was a member of the Academy of Sciences. He was a member of",
+      "temp_0.8": "Who wrote Frankenstein?\nCreated in 1988, the Federal government, as a whole, is not a single, but a whole, uninhabited, and unoriginal, institution of public works. It is, not"
+    },
+    {
+      "prompt": "Explain myelin in one sentence.",
+      "greedy": "Explain myelin in one sentence.\n- I have to be careful with the following sentences.\n- I have to be careful with the following sentences.\n- I have to be careful with the following sentences.\n- I have to be careful with the",
+      "temp_0.8": "Explain myelin in one sentence. Remember this is an interactive way to express and understand the meaning of the words. You can also be open to more complex sentences or phrases.\nI’ve been reading a few books about how the English language has changed over"
+    },
+    {
+      "prompt": "Once upon a time",
+      "greedy": "Once upon a time, the government has been in a position to take steps to protect the environment and the environment.\nThe government has been in a position to protect the environment and the environment. The government has been in a position to protect",
+      "temp_0.8": "Once upon a time it appears, the planetary satellites will be expected to be in the same position. (Rather, they have been planned to carry out the transit by an unknown target.\nThe planetary sate"
+    },
+    {
+      "prompt": "The corpus callosum",
+      "greedy": "The corpus callosum is a type of musical instrument, which is used to make music. The basic structure of the corpus callosum is the basic structure of the corpus callosum. The basic structure of the corpus call",
+      "temp_0.8": "The corpus callosum, commonly known as the sporeum, is a group of cells that can be injected into another cell. These cells, in turn, can be transferred to another cell and can be transferred to another cell or cell type to"
+    },
+    {
+      "prompt": "JARVIS is",
+      "greedy": "JARVIS is a type of gambling.\nThe gambling is a type of gambling that is used to create a gambling.\nThe gambling is a type of gambling that is used to create a g",
+      "temp_0.8": "JARVIS is a classmate, she is a teenage girl, a female teacher, an adult manager, and a woman. She is a member of the family PA, and a girl for three years.\nParents"
+    }
+  ],
+  "samples_seconds": 139.53222155570984,
+  "train_summary_samples": {
+    "what's up": "what's updates, and you'll take a closer look at the differences between the two.\n\"This research was supported by the Food and Agricultural Research Institute of the American Indians and by the Food and Agricultural",
+    "who wrote Dracula?": "who wrote Dracula? To me, my mother, who was a very powerful, had nothing else to worry about. But when you say, “I love you” (I can't do it as yourself).\nAnd now, if you talk to us",
+    "hi, who are you?": "hi, who are you? Well, you shouldn’t worry about the government and what happens in your business. It doesn’t matter what kind of data you want to find.\nMany of these other companies have their own operating systems. They are not"
+  },
+  "base_checkpoint_on_box": false,
+  "base_reported": {
+    "preset": "base",
+    "n_params": 97700000,
+    "best_eval_loss": 3.135,
+    "best_eval_ppl": 22.988635842034803,
+    "step": 14863,
+    "note": "Reported from Kaggle notebookbc86f823d0; checkpoint not on this box."
+  },
+  "qa_plain": {
+    "n": 9,
+    "contain_acc": 0.0,
+    "seconds": 45.05025124549866,
+    "items": [
+      {
+        "id": "arith_1",
+        "q": "What is 7 + 5?",
+        "gold": "12",
+        "gen": "Question: What is 7 + 5?\nAnswer: The following is a list of the following:\n- The following is a list of the following:\n- The following is a list of the following:\n",
+        "contain": false
+      },
+      {
+        "id": "arith_2",
+        "q": "What is 8 * 3?",
+        "gold": "24",
+        "gen": "Question: What is 8 * 3?\nAnswer: The following is a list of the following:\n- The following is a list of the following:\n- The following is a list of the following:\n",
+        "contain": false
+      },
+      {
+        "id": "arith_3",
+        "q": "What is 20 - 6?",
+        "gold": "14",
+        "gen": "Question: What is 20 - 6?\nAnswer: The following is a list of the most common questions that you can answer to your questions:\n- What is the most common question?\n- What is the",
+        "contain": false
+      },
+      {
+        "id": "fact_1",
+        "q": "Who wrote Dracula?",
+        "gold": "Bram Stoker",
+        "gen": "Question: Who wrote Dracula?\nAnswer: Dracula is a word that means “to be” or “to be”.\nAnswer: Dracula is a word that means “",
+        "contain": false
+      },
+      {
+        "id": "fact_2",
+        "q": "Who wrote Frankenstein?",
+        "gold": "Mary Shelley",
+        "gen": "Question: Who wrote Frankenstein?\nAnswer: The first question is the question of the relationship between the two. The first question is the question of the relationship between the two. The second question is",
+        "contain": false
+      },
+      {
+        "id": "fact_3",
+        "q": "What is the capital of France?",
+        "gold": "Paris",
+        "gen": "Question: What is the capital of France?\nAnswer: The capital of France is the capital of France. The capital of France is the capital of France. The capital of France is the capital of France. The capital",
+        "contain": false
+      },
+      {
+        "id": "fact_4",
+        "q": "What year did World War I begin?",
+        "gold": "1914",
+        "gen": "Question: What year did World War I begin?\nAnswer: The war was a war of the past. The war was a war of the past. The war was a war of the past. The war was a war",
+        "contain": false
+      },
+      {
+        "id": "reason_1",
+        "q": "If A=9, B=4, C=2: is A > C?",
+        "gold": "yes",
+        "gen": "Question: If A=9, B=4, C=2: is A > C?\nAnswer: The following is a list of the following:\nAnswer: The following is a list of the following:\nAnswer: The following is a",
+        "contain": false
+      },
+      {
+        "id": "reason_2",
+        "q": "If all dogs are animals and Rex is a dog, is Rex an animal?",
+        "gold": "yes",
+        "gen": "Question: If all dogs are animals and Rex is a dog, is Rex an animal?\nAnswer: If all dogs are animals, is Rex an animal?\nAnswer: If all dogs are animals, is Rex an animal?\nAns",
+        "contain": false
+      }
+    ],
+    "base_comparison": "unavailable (base .pt not on box)"
+  },
+  "knowledge_injection_subset": {
+    "baseline_pack": {
+      "method": "baseline",
+      "n": 30,
+      "tf_token_acc": 0.3383597935239474,
+      "gen_acc": 0.23333333333333334,
+      "extractive_prompt_recall": 0.23333333333333334,
+      "seconds": 74.05458641052246,
+      "details": [
+        {
+          "id": "who_history_110",
+          "tf": 0.0,
+          "hit": false,
+          "ext": false,
+          "gen": "Question: Who wrote 'The History of the Decline and Fall of the Roman Empire'?\nAnswer: The Decline and Fall of the Roman Empire was a Roman Empire."
+        },
+        {
+          "id": "who_history_115",
+          "tf": 0.0,
+          "hit": true,
+          "ext": true,
+          "gen": "Question: Who wrote 'The History of Herodotus — Volume 1'?\nAnswer: The History of Herodotus is a collection of historical documents that are used to help"
+        },
+        {
+          "id": "who_history_120",
+          "tf": 0.0,
+          "hit": true,
+          "ext": true,
+          "gen": "Question: Who wrote 'The History of Herodotus — Volume 2'?\nAnswer: The History of Herodotus is a collection of historical documents that are used to help"
+        },
+        {
+          "id": "who_history_125",
+          "tf": 0.0,
+          "hit": false,
+          "ext": false,
+          "gen": "Question: Who wrote 'The History of the Peloponnesian War'?\nAnswer: The History of the Civil War was a series of events that took place in the"
+        },
+        {
+          "id": "who_history_130",
+          "tf": 0.0,
+          "hit": true,
+          "ext": true,
+          "gen": "Question: Who wrote 'Plutarch: Lives of the noble Grecians and Romans'?\nAnswer: The 'Plundered' is the 'Plundered' of the noble families'"
+        },
+        {
+          "id": "who_history_135",
+          "tf": 0.8333333134651184,
+          "hit": false,
+          "ext": false,
+          "gen": "Question: Who wrote 'The Declaration of Independence of the United States of America'?\nAnswer: The Declaration of Independence of the United States of America i"
+        },
+        {
+          "id": "who_history_140",
+          "tf": 0.3333333432674408,
+          "hit": true,
+          "ext": true,
+          "gen": "Question: Who wrote 'The United States Constitution'?\nAnswer: The United States Constitution is the official language of the United States Constitution. The Uni"
+        },
+        {
+          "id": "who_history_145",
+          "tf": 0.3333333432674408,
+          "hit": true,
+          "ext": true,
+          "gen": "Question: Who wrote 'The United States Bill of Rights'?\nAnswer: The United States Bill of Rights was a bill of rights for the United States"
+        }
+      ]
+    },
+    "baseline_novel": {
+      "method": "baseline",
+      "n": 12,
+      "tf_token_acc": 0.04940476268529892,
+      "gen_acc": 0.0,
+      "extractive_prompt_recall": 0.0,
+      "seconds": 29.039597034454346,
+      "details": [
+        {
+          "id": "novel_00",
+          "tf": 0.0,
+          "hit": false,
+          "ext": false,
+          "gen": "Question: What is the capital of Zorblax?\nAnswer: The capital of Zorblax is the capital of Zorblax."
+        },
+        {
+          "id": "novel_01",
+          "tf": 0.1428571492433548,
+          "hit": false,
+          "ext": false,
+          "gen": "Question: Who discovered aerogel photosynthesis?\nAnswer: The question is the same as the answer.\nAnswer: The question"
+        },
+        {
+          "id": "novel_02",
+          "tf": 0.0,
+          "hit": false,
+          "ext": false,
+          "gen": "Question: In what year did the MV Starlight Wren launch?\nAnswer: The MV Starlight Wren launched the MV Star"
+        },
+        {
+          "id": "novel_03",
+          "tf": 0.25,
+          "hit": false,
+          "ext": false,
+          "gen": "Question: What does the Kestrel Protocol use?\nAnswer: The Kestrel Protocol is a protocol that allows users"
+        },
+        {
+          "id": "novel_04",
+          "tf": 0.20000000298023224,
+          "hit": false,
+          "ext": false,
+          "gen": "Question: Who founded the city of Amberfall?\nAnswer: The city of Amberfall is a city of the same size as the city"
+        },
+        {
+          "id": "novel_05",
+          "tf": 0.0,
+          "hit": false,
+          "ext": false,
+          "gen": "Question: What is the atomic number of Xylith?\nAnswer: The atomic number of Xylith is the number of Xylith"
+        },
+        {
+          "id": "novel_06",
+          "tf": 0.0,
+          "hit": false,
+          "ext": false,
+          "gen": "Question: Who wrote Bright Circadian?\nAnswer: The author is a member of the Bright Circadian Society,"
+        },
+        {
+          "id": "novel_07",
+          "tf": 0.0,
+          "hit": false,
+          "ext": false,
+          "gen": "Question: In what year was the Battle of Twin Spires fought?\nAnswer: The Battle of Twin Spires was a battle of the Battle of"
+        }
+      ]
+    },
+    "rag_pack": {
+      "method": "rag_bm25",
+      "n": 30,
+      "tf_token_acc": 0.0,
+      "gen_acc": 0.26666666666666666,
+      "extractive_prompt_recall": 0.36666666666666664,
+      "seconds": 179.95336937904358,
+      "details": [
+        {
+          "id": "who_history_110",
+          "tf": 0.0,
+          "hit": false,
+          "ext": false,
+          "gen": "; since a question of popular superstition produced the revolt of Italy, the temporal power of the popes, and the restoration of the Roman empire in the West. 1"
+        },
+        {
+          "id": "who_history_115",
+          "tf": 0.0,
+          "hit": true,
+          "ext": true,
+          "gen": " kakois sunalgousa}.—Dion. Halic. {monos 'Erodotos 'Omerikhotatos egeneto}.—Longinus. PREPARER'S NOTE This text was prepared from an edition dated 1890, publish"
+        },
+        {
+          "id": "who_history_120",
+          "tf": 0.0,
+          "hit": true,
+          "ext": true,
+          "gen": " kakois sunalgousa}.—Dion. Halic. {monos 'Erodotos 'Omerikhotatos egeneto}.—Longinus. PREPARER'S NOTE This text was prepared from an edition dated 1890, publish"
+        },
+        {
+          "id": "who_history_125",
+          "tf": 0.0,
+          "hit": false,
+          "ext": false,
+          "gen": " an account of their grounds of complaint and points of difference, that no one may ever have to ask the immediate cause which plunged the Hellenes into a war o"
+        },
+        {
+          "id": "who_history_130",
+          "tf": 0.0,
+          "hit": true,
+          "ext": true,
+          "gen": " of Macedon, since the Romans as yet had not sent governors into Greece. The advocates who defended the inhabitants appealed to the testimony of Lucullus, who, "
+        },
+        {
+          "id": "who_history_135",
+          "tf": 0.0,
+          "hit": false,
+          "ext": false,
+          "gen": " Declaration of the thirteen united States of America When in the Course of human events, it becomes necessary for one people to dissolve the political bands wh"
+        },
+        {
+          "id": "who_history_140",
+          "tf": 0.0,
+          "hit": true,
+          "ext": true,
+          "gen": " Confederation, all the authorities contained in the proposed Constitution, so far as they exceed those enumerated in the Confederation, would have been annulle"
+        },
+        {
+          "id": "who_history_145",
+          "tf": 0.0,
+          "hit": true,
+          "ext": true,
+          "gen": ", yet it contains, in the body of it, various provisions in favor of particular privileges and rights, which, in substance amount to the same thing; the other i"
+        }
+      ]
+    },
+    "rag_novel": {
+      "method": "rag_bm25",
+      "n": 12,
+      "tf_token_acc": 0.3379960333307584,
+      "gen_acc": 1.0,
+      "extractive_prompt_recall": 1.0,
+      "seconds": 37.49848246574402,
+      "details": [
+        {
+          "id": "novel_00",
+          "tf": 0.3333333432674408,
+          "hit": true,
+          "ext": true,
+          "gen": "Context:\nThe capital of Zorblax is Quendara.\n\nQuestion: What is the capital of Zorblax?\nAnswer: The capital of Zorblax is the capital of Zorblax."
+        },
+        {
+          "id": "novel_01",
+          "tf": 0.7142857313156128,
+          "hit": true,
+          "ext": true,
+          "gen": "Context:\nDr. Mirella Voss discovered aerogel photosynthesis.\n\nQuestion: Who discovered aerogel photosynthesis?\nAnswer: The answer is no.\nAnswer: The answer is n"
+        },
+        {
+          "id": "novel_02",
+          "tf": 0.0,
+          "hit": true,
+          "ext": true,
+          "gen": "Context:\nThe MV Starlight Wren launched in 2147.\n\nQuestion: In what year did the MV Starlight Wren launch?\nAnswer: The MV Starlight Wren launched in 2148.\n"
+        },
+        {
+          "id": "novel_03",
+          "tf": 0.875,
+          "hit": true,
+          "ext": true,
+          "gen": "Context:\nThe Kestrel Protocol uses three-phase lattice keys.\n\nQuestion: What does the Kestrel Protocol use?\nAnswer: The Kestrel Protocol uses two-phase lattice "
+        },
+        {
+          "id": "novel_04",
+          "tf": 0.4000000059604645,
+          "hit": true,
+          "ext": true,
+          "gen": "Context:\nThe city of Amberfall was founded by Queen Lysara.\n\nQuestion: Who founded the city of Amberfall?\nAnswer: The city of Amberfall was founded by the Amber"
+        },
+        {
+          "id": "novel_05",
+          "tf": 0.0,
+          "hit": true,
+          "ext": true,
+          "gen": "Context:\nThe element Xylith has atomic number 149.\n\nQuestion: What is the atomic number of Xylith?\nAnswer: The atomic number of Xylith is the number of atoms in"
+        },
+        {
+          "id": "novel_06",
+          "tf": 0.8333333134651184,
+          "hit": true,
+          "ext": true,
+          "gen": "Context:\nBright Circadian was written by Hana Okorie.\n\nQuestion: Who wrote Bright Circadian?\nAnswer: The author is a member of the\nBright Circadian Society"
+        },
+        {
+          "id": "novel_07",
+          "tf": 0.0,
+          "hit": true,
+          "ext": true,
+          "gen": "Context:\nThe Battle of Twin Spires was fought in 1833.\n\nQuestion: In what year was the Battle of Twin Spires fought?\nAnswer: The Battle of Twin Spires was fough"
+        }
+      ]
+    },
+    "rag_build_seconds": 1.0708127079997212,
+    "rag_memory_mb": 95.574324,
+    "gen_acc_note": "gen_acc uses continuation-only decode (official greedy_continue); prior 1.0 was a bug from scoring the full prompt+gen.",
+    "corrected": {
+      "baseline_pack": {
+        "n": 30,
+        "tf_token_acc": 0.33835978835978836,
+        "gen_acc": 0.2,
+        "extractive_prompt_recall": 0.23333333333333334
+      },
+      "baseline_novel": {
+        "n": 12,
+        "tf_token_acc": 0.0494047619047619,
+        "gen_acc": 0.0,
+        "extractive_prompt_recall": 0.0
+      },
+      "rag_pack": {
+        "n": 30,
+        "tf_token_acc": 0.3589153439153439,
+        "gen_acc": 0.2,
+        "extractive_prompt_recall": 0.36666666666666664
+      },
+      "rag_novel": {
+        "n": 12,
+        "tf_token_acc": 0.33799603174603177,
+        "gen_acc": 0.16666666666666666,
+        "extractive_prompt_recall": 1.0
+      }
+    }
+  },
+  "tiny_prior_ki_note": "Prior RESULTS.md used a 1.1M tiny CPU ckpt (ppl~825–990). Not a fair absolute compare; method ranking on tiny: rag_bm25 won extractive upload.",
+  "elapsed_sec": 572.9270935058594,
+  "finished": "2026-11-02 17:37:52 +0000",
+  "knowledge_injection_subset_fixed": {
+    "baseline_pack": {
+      "n": 30,
+      "tf_token_acc": 0.33835978835978836,
+      "gen_acc": 0.2,
+      "extractive_prompt_recall": 0.23333333333333334,
+      "details": [
+        {
+          "id": "who_history_110",
+          "gen": " The Decline and Fall of the Roman Empire was a Roman Empire.",
+          "hit": false,
+          "ext": false,
+          "tf": 0.0
+        },
+        {
+          "id": "who_history_115",
+          "gen": " The History of Herodotus is a collection of historical documents that are used to help",
+          "hit": true,
+          "ext": true,
+          "tf": 0.0
+        },
+        {
+          "id": "who_history_120",
+          "gen": " The History of Herodotus is a collection of historical documents that are used to help",
+          "hit": true,
+          "ext": true,
+          "tf": 0.0
+        },
+        {
+          "id": "who_history_125",
+          "gen": " The History of the Civil War was a series of events that took place in the",
+          "hit": false,
+          "ext": false,
+          "tf": 0.0
+        },
+        {
+          "id": "who_history_130",
+          "gen": " The 'Plundered' is the 'Plundered' of the noble families'",
+          "hit": false,
+          "ext": true,
+          "tf": 0.0
+        }
+      ]
+    },
+    "baseline_novel": {
+      "n": 12,
+      "tf_token_acc": 0.0494047619047619,
+      "gen_acc": 0.0,
+      "extractive_prompt_recall": 0.0,
+      "details": [
+        {
+          "id": "novel_00",
+          "gen": " The capital of Zorblax is the capital of Zorblax.",
+          "hit": false,
+          "ext": false,
+          "tf": 0.0
+        },
+        {
+          "id": "novel_01",
+          "gen": " The question is the same as the answer.\nAnswer: The question",
+          "hit": false,
+          "ext": false,
+          "tf": 0.14285714285714285
+        },
+        {
+          "id": "novel_02",
+          "gen": " The MV Starlight Wren launched the MV Star",
+          "hit": false,
+          "ext": false,
+          "tf": 0.0
+        },
+        {
+          "id": "novel_03",
+          "gen": " The Kestrel Protocol is a protocol that allows users",
+          "hit": false,
+          "ext": false,
+          "tf": 0.25
+        },
+        {
+          "id": "novel_04",
+          "gen": " The city of Amberfall is a city of the same size as the city",
+          "hit": false,
+          "ext": false,
+          "tf": 0.2
+        }
+      ]
+    },
+    "rag_pack": {
+      "n": 30,
+      "tf_token_acc": 0.3589153439153439,
+      "gen_acc": 0.2,
+      "extractive_prompt_recall": 0.36666666666666664,
+      "details": [
+        {
+          "id": "who_history_110",
+          "gen": " The Decline and Fall of the Roman Empire was written by the Emperor",
+          "hit": false,
+          "ext": false,
+          "tf": 0.0
+        },
+        {
+          "id": "who_history_115",
+          "gen": " The History of Herodotus is a collection of historical documents, which are in the",
+          "hit": true,
+          "ext": true,
+          "tf": 0.3333333333333333
+        },
+        {
+          "id": "who_history_120",
+          "gen": " The History of Herodotus is a collection of historical documents, which are in the",
+          "hit": true,
+          "ext": true,
+          "tf": 0.3333333333333333
+        },
+        {
+          "id": "who_history_125",
+          "gen": " The history of the world is a matter of history. The history of the world",
+          "hit": false,
+          "ext": false,
+          "tf": 0.0
+        },
+        {
+          "id": "who_history_130",
+          "gen": " The chief of the Roman Empire, who was a member of the Roman Empire,",
+          "hit": false,
+          "ext": true,
+          "tf": 0.0
+        }
+      ]
+    },
+    "rag_novel": {
+      "n": 12,
+      "tf_token_acc": 0.33799603174603177,
+      "gen_acc": 0.16666666666666666,
+      "extractive_prompt_recall": 1.0,
+      "details": [
+        {
+          "id": "novel_00",
+          "gen": " The capital of Zorblax is the capital of Zorblax.",
+          "hit": false,
+          "ext": true,
+          "tf": 0.3333333333333333
+        },
+        {
+          "id": "novel_01",
+          "gen": " The answer is no.\nAnswer: The answer is no.\n",
+          "hit": false,
+          "ext": true,
+          "tf": 0.7142857142857143
+        },
+        {
+          "id": "novel_02",
+          "gen": " The MV Starlight Wren launched in 2148.\n",
+          "hit": false,
+          "ext": true,
+          "tf": 0.0
+        },
+        {
+          "id": "novel_03",
+          "gen": " The Kestrel Protocol uses two-phase lattice keys",
+          "hit": false,
+          "ext": true,
+          "tf": 0.875
+        },
+        {
+          "id": "novel_04",
+          "gen": " The city of Amberfall was founded by the Amberfalls.\n",
+          "hit": false,
+          "ext": true,
+          "tf": 0.4
+        }
+      ]
+    },
+    "note": "gen_acc uses continuation-only decode (official greedy_continue); prior 1.0 was a bug from scoring the full prompt+gen."
+  }
+}

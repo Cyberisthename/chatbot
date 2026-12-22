@@ -1,0 +1,1269 @@
+{
+  "evaluated_at": "2026-11-09T10:41:46.836458-05:00",
+  "corpus_manifest": {
+    "selection": "sha256 sort of own-model-fair-v1:<conversation_id>, first 32 accepted; first complete utterances within 4096 characters; raw utterances separated by newline; no model-generated content",
+    "source_path": "/workspace/jarvis/own_model_assess/fair_eval_sources/taskmaster1_woz.json",
+    "source_url": "https://raw.githubusercontent.com/google-research-datasets/Taskmaster/master/TM-1-2019/woz-dialogs.json",
+    "source_sha256": "cd3bc4e968487315d412c044d30af2bf0a4b33c3ef8b74c589f1e1fa832bf72f",
+    "license": "CC-BY-4.0",
+    "docs": 32,
+    "tokens": 10163,
+    "utf8_bytes": 30680,
+    "corpus_sha256": "6119550b3841e4272912f4a664a1545e5396e1eb659de38abf8d67e1cda78e10",
+    "tokenizer_sha256": "56eb09d8cb3f92eeac8594cebb2c9c033381728fb7d45f74f0b7e1dcede50492",
+    "training_overlap_check": "four 32-token anchors per document scanned against complete base and medium training token arrays; no exact matches retained; this is a partial exact-overlap check, not proof of zero semantic/near-duplicate contamination",
+    "rejected": [
+      {
+        "id": "dlg-5f3ea03b-5caa-45e9-a480-806a60dbaf4f",
+        "reason": "short or tokenizer not lossless"
+      },
+      {
+        "id": "dlg-a302d383-786d-4ea0-9ceb-dad960e1a643",
+        "reason": "short or tokenizer not lossless"
+      }
+    ],
+    "future_use": "Seal these conversation IDs out of all later SFT and development training. This is an evaluation-only corpus."
+  },
+  "method": {
+    "context": 512,
+    "target_stride": 256,
+    "bos": 1,
+    "score_eos": false,
+    "bits_per_byte": "sum natural-log token negative log likelihood / (ln(2) * original UTF-8 bytes), all text tokens scored once, exact roundtrip and no UNK",
+    "dtype": "float32",
+    "threads": 4,
+    "same_tokenizer": true,
+    "tokenizer_path": "/workspace/jarvis_kaggle/bundle/tokenizer.json"
+  },
+  "models": {
+    "base_14863": {
+      "path": "/workspace/jarvis/checkpoints/base_step_14863/step_14863.pt",
+      "bytes": 1172585057,
+      "step": 14863,
+      "meta": {
+        "attn": "plain",
+        "arch": {
+          "d_model": 768,
+          "n_layers": 12,
+          "n_heads": 12,
+          "d_ff": 3072,
+          "max_seq_len": 512
+        },
+        "vocab_size": 16000,
+        "n_params": 97700352,
+        "preset": "base"
+      },
+      "params": 97700352,
+      "load_seconds": 1.3023350319999736,
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "source_weight_dtype": "torch.float32",
+      "resume": {
+        "optimizer_load_success": true,
+        "optimizer_parameter_states": 148,
+        "bad_shapes": [],
+        "nonfinite_moments": [],
+        "adam_step_values": [
+          14860.0
+        ],
+        "lr": 0.0003,
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "weight_decay": 0.1,
+        "scaler_state_load_success_cpu_validation_only": true,
+        "scaler": {
+          "scale": 524288.0,
+          "growth_factor": 2.0,
+          "backoff_factor": 0.5,
+          "growth_interval": 2000,
+          "_growth_tracker": 1501
+        },
+        "scheduler_saved": false,
+        "rng_saved": false,
+        "exact_stochastic_resume": false
+      },
+      "documents": [
+        {
+          "id": "dlg-5b52b274-74dc-46e0-9a6b-ae5c60d23ed8",
+          "nll": 2702.0155639648438,
+          "tokens": 332,
+          "utf8_bytes": 964,
+          "bits_per_byte": 4.043759807610867,
+          "nll_per_token": 8.13860109627965
+        },
+        {
+          "id": "dlg-4b2e1829-7f80-4372-ba28-321367cc199d",
+          "nll": 1381.001708984375,
+          "tokens": 163,
+          "utf8_bytes": 517,
+          "bits_per_byte": 3.8537027408335423,
+          "nll_per_token": 8.472403122603527
+        },
+        {
+          "id": "dlg-55e24e9d-1d32-4924-846d-ed394dc27418",
+          "nll": 1873.167236328125,
+          "tokens": 230,
+          "utf8_bytes": 684,
+          "bits_per_byte": 3.9508904716465953,
+          "nll_per_token": 8.144205375339673
+        },
+        {
+          "id": "dlg-bd6bf2d4-badf-4a81-93bc-48c730e56b63",
+          "nll": 2669.6356811523438,
+          "tokens": 334,
+          "utf8_bytes": 953,
+          "bits_per_byte": 4.04141674520327,
+          "nll_per_token": 7.992921201054921
+        },
+        {
+          "id": "dlg-89a3c0fc-550a-4b2b-8a6e-038cc8913952",
+          "nll": 3587.8397216796875,
+          "tokens": 417,
+          "utf8_bytes": 1244,
+          "bits_per_byte": 4.160899175218428,
+          "nll_per_token": 8.603932186282224
+        },
+        {
+          "id": "dlg-232cfebe-0274-476f-9f80-c2ef4323f2ee",
+          "nll": 1764.78955078125,
+          "tokens": 227,
+          "utf8_bytes": 670,
+          "bits_per_byte": 3.8000793031713,
+          "nll_per_token": 7.774403307406388
+        },
+        {
+          "id": "dlg-18136f21-148b-4493-94cf-014a29029a0d",
+          "nll": 1730.569091796875,
+          "tokens": 209,
+          "utf8_bytes": 620,
+          "bits_per_byte": 4.026908784921079,
+          "nll_per_token": 8.280234888980264
+        },
+        {
+          "id": "dlg-d923ea95-49fd-4fe5-b76f-b78feda56401",
+          "nll": 2548.5682983398438,
+          "tokens": 296,
+          "utf8_bytes": 894,
+          "bits_per_byte": 4.112759334878878,
+          "nll_per_token": 8.610028034931904
+        },
+        {
+          "id": "dlg-14098240-d80b-4767-9502-1ddcf5269635",
+          "nll": 2208.25048828125,
+          "tokens": 247,
+          "utf8_bytes": 761,
+          "bits_per_byte": 4.186375858717466,
+          "nll_per_token": 8.940285377656883
+        },
+        {
+          "id": "dlg-83d8bbc7-1690-4a04-b455-eb2ee73d1948",
+          "nll": 2082.65673828125,
+          "tokens": 238,
+          "utf8_bytes": 727,
+          "bits_per_byte": 4.132927851708862,
+          "nll_per_token": 8.750658564206933
+        },
+        {
+          "id": "dlg-c2bace98-d5f0-4d99-9ff3-54d5f7b1706f",
+          "nll": 4568.716979980469,
+          "tokens": 563,
+          "utf8_bytes": 1664,
+          "bits_per_byte": 3.9610969532710483,
+          "nll_per_token": 8.11495023087117
+        },
+        {
+          "id": "dlg-410d3613-a98f-4239-8b5b-a2b613422198",
+          "nll": 3957.2181396484375,
+          "tokens": 493,
+          "utf8_bytes": 1576,
+          "bits_per_byte": 3.622499356463611,
+          "nll_per_token": 8.02681164228892
+        },
+        {
+          "id": "dlg-0dabb09e-21de-4f56-9d9e-508ce71d0c20",
+          "nll": 2538.5919189453125,
+          "tokens": 316,
+          "utf8_bytes": 892,
+          "bits_per_byte": 4.1058452604295965,
+          "nll_per_token": 8.033518730839596
+        },
+        {
+          "id": "dlg-e5c22e42-a7f1-435b-aed5-a5f78963c2cf",
+          "nll": 4081.326904296875,
+          "tokens": 483,
+          "utf8_bytes": 1517,
+          "bits_per_byte": 3.881417327011079,
+          "nll_per_token": 8.449952182809264
+        },
+        {
+          "id": "dlg-74016aad-b2f5-4254-a224-4dd84398f54a",
+          "nll": 2666.240692138672,
+          "tokens": 312,
+          "utf8_bytes": 950,
+          "bits_per_byte": 4.0490233940682305,
+          "nll_per_token": 8.545643244034204
+        },
+        {
+          "id": "dlg-8277cc07-2da6-446c-842b-453b0f2500fc",
+          "nll": 4867.9368896484375,
+          "tokens": 569,
+          "utf8_bytes": 1707,
+          "bits_per_byte": 4.114205278298914,
+          "nll_per_token": 8.555249366693213
+        },
+        {
+          "id": "dlg-35205b57-e882-424e-ad5f-4531d60ec6f1",
+          "nll": 1687.8277587890625,
+          "tokens": 221,
+          "utf8_bytes": 550,
+          "bits_per_byte": 4.427310431781298,
+          "nll_per_token": 7.6372296777785635
+        },
+        {
+          "id": "dlg-a12a94e5-944e-4202-9396-42daab8d7ca2",
+          "nll": 2438.337615966797,
+          "tokens": 310,
+          "utf8_bytes": 818,
+          "bits_per_byte": 4.30046159727178,
+          "nll_per_token": 7.865605212796119
+        },
+        {
+          "id": "dlg-855c830e-eefb-486c-ab44-b14ebce6bb1d",
+          "nll": 2379.7415924072266,
+          "tokens": 269,
+          "utf8_bytes": 866,
+          "bits_per_byte": 3.964481979172183,
+          "nll_per_token": 8.846623020101214
+        },
+        {
+          "id": "dlg-61c5f4a5-6b0a-4f14-9335-f6d0a93e61b6",
+          "nll": 1397.492431640625,
+          "tokens": 172,
+          "utf8_bytes": 425,
+          "bits_per_byte": 4.743895060724208,
+          "nll_per_token": 8.124955997910611
+        },
+        {
+          "id": "dlg-89b1ae53-bf8d-4cf9-8389-3f53e4e39f38",
+          "nll": 3339.0325927734375,
+          "tokens": 403,
+          "utf8_bytes": 1285,
+          "bits_per_byte": 3.748798259113507,
+          "nll_per_token": 8.285440676857165
+        },
+        {
+          "id": "dlg-4a868a31-989f-4625-b297-af6dedc01178",
+          "nll": 3194.7832641601562,
+          "tokens": 370,
+          "utf8_bytes": 1126,
+          "bits_per_byte": 4.093337452858715,
+          "nll_per_token": 8.634549362595017
+        },
+        {
+          "id": "dlg-bde55003-0124-44d6-bb78-ccd4c13fea6f",
+          "nll": 2693.867706298828,
+          "tokens": 303,
+          "utf8_bytes": 1026,
+          "bits_per_byte": 3.787943061099655,
+          "nll_per_token": 8.890652496035736
+        },
+        {
+          "id": "dlg-78d7b67d-f45e-456a-9557-e78b2b7a4ff8",
+          "nll": 2576.595458984375,
+          "tokens": 310,
+          "utf8_bytes": 960,
+          "bits_per_byte": 3.872126553181021,
+          "nll_per_token": 8.311598254788306
+        },
+        {
+          "id": "dlg-5e54ebf3-a9e8-43de-b429-f07b942d33bf",
+          "nll": 1842.4383544921875,
+          "tokens": 208,
+          "utf8_bytes": 642,
+          "bits_per_byte": 4.1403063507313105,
+          "nll_per_token": 8.857876704289364
+        },
+        {
+          "id": "dlg-5ca61449-4d2b-4722-becd-64a0bbc0d8e0",
+          "nll": 1780.1746826171875,
+          "tokens": 245,
+          "utf8_bytes": 700,
+          "bits_per_byte": 3.6689274093255726,
+          "nll_per_token": 7.266019112723214
+        },
+        {
+          "id": "dlg-ceff4760-5f01-45b9-b31f-f958ab874823",
+          "nll": 2367.670196533203,
+          "tokens": 300,
+          "utf8_bytes": 933,
+          "bits_per_byte": 3.6611211693451766,
+          "nll_per_token": 7.89223398844401
+        },
+        {
+          "id": "dlg-5118cf79-3552-49ac-b838-1267a4b4e32a",
+          "nll": 1703.5902099609375,
+          "tokens": 207,
+          "utf8_bytes": 602,
+          "bits_per_byte": 4.0826597136505525,
+          "nll_per_token": 8.229904395946559
+        },
+        {
+          "id": "dlg-e55fecb7-883d-4ae6-aea8-f66263d5fb6e",
+          "nll": 1484.013427734375,
+          "tokens": 185,
+          "utf8_bytes": 550,
+          "bits_per_byte": 3.892688750554573,
+          "nll_per_token": 8.021694203969595
+        },
+        {
+          "id": "dlg-01b84f27-acff-4977-9304-d31d6eb66661",
+          "nll": 3510.1209716796875,
+          "tokens": 390,
+          "utf8_bytes": 1261,
+          "bits_per_byte": 4.015887485140868,
+          "nll_per_token": 9.00031018379407
+        },
+        {
+          "id": "dlg-d7f24a4e-cfad-45dd-b501-17af8fd4d6a7",
+          "nll": 3744.2440185546875,
+          "tokens": 434,
+          "utf8_bytes": 1347,
+          "bits_per_byte": 4.010246679619162,
+          "nll_per_token": 8.627290365333382
+        },
+        {
+          "id": "dlg-4c1c02e1-1c52-4b7f-b839-9750c2678a7b",
+          "nll": 2867.41259765625,
+          "tokens": 407,
+          "utf8_bytes": 1249,
+          "bits_per_byte": 3.3120912208336373,
+          "nll_per_token": 7.045239797681204
+        }
+      ],
+      "fair_score": {
+        "nll_sum": 84235.86848449707,
+        "tokens": 10163,
+        "utf8_bytes": 30680,
+        "nll_per_token": 8.28848455028014,
+        "perplexity": 3977.801466420194,
+        "bits_per_byte": 3.961103967651853,
+        "wall_seconds": 8.243561385999783
+      },
+      "samples": [
+        {
+          "id": "continuation_story",
+          "prompt": "Once upon a time, a young student found a mysterious book.",
+          "temperature": 0.7,
+          "seed": 20261109,
+          "output": " It was the letter on which it was addressed to a certain young lady, with a bright little square of lacqu snaffs, which she had just written in a rather hopeless manner, with a cross of the laucer. \u201c",
+          "tokens": 48,
+          "seconds": 1.7612111820017162,
+          "tokens_per_second": 27.253971863524782
+        },
+        {
+          "id": "continuation_story",
+          "prompt": "Once upon a time, a young student found a mysterious book.",
+          "temperature": 1.0,
+          "seed": 20261109,
+          "output": " It was the letter about \u2018_Saturist_.\u201d After that, a few days afterwards, it was open, but the periodical changes of this extraordinary mystery seemed to bring the concealed corpse to some extent\u2014some resembling those assumed ironical",
+          "tokens": 48,
+          "seconds": 1.6241604589995404,
+          "tokens_per_second": 29.553730195825178
+        },
+        {
+          "id": "continuation_world",
+          "prompt": "The Earth orbits the Sun, and the Moon",
+          "temperature": 0.7,
+          "seed": 20261109,
+          "output": ", or Viceilles, or the Baharian, or Themora, a name which, in the name ofhazs, is introduced on the eastern coast of China. The northern, and southern, Asia Minor,",
+          "tokens": 48,
+          "seconds": 1.630575099003181,
+          "tokens_per_second": 29.43746659037282
+        },
+        {
+          "id": "continuation_world",
+          "prompt": "The Earth orbits the Sun, and the Moon",
+          "temperature": 1.0,
+          "seed": 20261109,
+          "output": ", or Tog and Beale, which to the parts of the Atlantic are described by rusers. Though fertilizing Nushrooms are still the seat of the Archipelago Joom. But while those stark",
+          "tokens": 48,
+          "seconds": 2.0108890299998166,
+          "tokens_per_second": 23.87003921345395
+        },
+        {
+          "id": "chat_hi",
+          "prompt": "User: hi\nJARVIS:",
+          "temperature": 0.7,
+          "seed": 20261109,
+          "output": " Re-enterprint in Westhouse, 1894, with the head of the old\nEuropean edition. The new version of Novairi to the Academiepsean of Thibete,\nand Sir",
+          "tokens": 48,
+          "seconds": 1.9277377020007407,
+          "tokens_per_second": 24.899653075302854
+        },
+        {
+          "id": "chat_hi",
+          "prompt": "User: hi\nJARVIS:",
+          "temperature": 1.0,
+          "seed": 20261109,
+          "output": " Thursday, evermore\nGently did I enjoy a disappointment to your wishes than I thought I\nshould have done under conferred my selfish_ and most deserving\ninher life. But where this change was made, I knew as",
+          "tokens": 48,
+          "seconds": 1.6265128779996303,
+          "tokens_per_second": 29.51098675531723
+        },
+        {
+          "id": "chat_followup",
+          "prompt": "User: hi\nJARVIS: Hey! How is your day going?\nUser: good you\nJARVIS:",
+          "temperature": 0.7,
+          "seed": 20261109,
+          "output": " your brown heart is up now; the yellow cold eye\nShooks all the clock, like the humorous ring-papers\nand knaves. You are not ignorant of the state I am thus\ncorroborating",
+          "tokens": 48,
+          "seconds": 2.1371139969996875,
+          "tokens_per_second": 22.460196352364736
+        },
+        {
+          "id": "chat_followup",
+          "prompt": "User: hi\nJARVIS: Hey! How is your day going?\nUser: good you\nJARVIS:",
+          "temperature": 1.0,
+          "seed": 20261109,
+          "output": " your brown heart provokes you everything.\u201d\n\nI set my countenance as I",
+          "tokens": 17,
+          "seconds": 0.5817025139986072,
+          "tokens_per_second": 29.224559961315045
+        },
+        {
+          "id": "chat_how_are_you",
+          "prompt": "User: how are you?\nJARVIS:",
+          "temperature": 0.7,
+          "seed": 20261109,
+          "output": " Thursday, ever-morrow, and whiles, after midnight.\u201d\n\n\u201cWhat is it, sir?\u2014what are you saying?\u201d I asked him sternly.\n\n\u201cI\u2019ll tell you what: I\u2019ll tell",
+          "tokens": 48,
+          "seconds": 1.652795956000773,
+          "tokens_per_second": 29.04169738903787
+        },
+        {
+          "id": "chat_how_are_you",
+          "prompt": "User: how are you?\nJARVIS:",
+          "temperature": 1.0,
+          "seed": 20261109,
+          "output": " Thursday, ever-leavy,\nI never had an o",
+          "tokens": 16,
+          "seconds": 0.40635559300062596,
+          "tokens_per_second": 39.37438114694623
+        },
+        {
+          "id": "fact",
+          "prompt": "Question: What is the capital of France?\nAnswer:",
+          "temperature": 0.7,
+          "seed": 20261109,
+          "output": "\nWhat is the government?\n\nWINCHESTER.\nAnswer to this, if we can.\n\nSCHANTER.\nWhat say you to that; think you that the king\nIs man no great",
+          "tokens": 48,
+          "seconds": 1.5550691170028585,
+          "tokens_per_second": 30.8667952280553
+        },
+        {
+          "id": "fact",
+          "prompt": "Question: What is the capital of France?\nAnswer:",
+          "temperature": 1.0,
+          "seed": 20261109,
+          "output": " Thursday, ever; and the week\nI do not desire to speak with you again,\nThough I desire to visit you, to give you up the best\n instead of a mind stoing for it.\n\n Bo sharing",
+          "tokens": 48,
+          "seconds": 2.182016917002329,
+          "tokens_per_second": 21.997996269406908
+        },
+        {
+          "id": "science",
+          "prompt": "Question: What organ pumps blood around the human body?\nAnswer:",
+          "temperature": 0.7,
+          "seed": 20261109,
+          "output": " Loose that the most just and possible thing; and after that\nthere\u2019s no sense about any human being a sound of good, I began to experience\nthat there were fast, in some of them that a dear would sometimes be",
+          "tokens": 48,
+          "seconds": 2.7520479890008573,
+          "tokens_per_second": 17.441556321634714
+        },
+        {
+          "id": "science",
+          "prompt": "Question: What organ pumps blood around the human body?\nAnswer:",
+          "temperature": 1.0,
+          "seed": 20261109,
+          "output": " Loose that blood, and it shall be seen.\n\nReckoning: What made you think I was?\n\nI was almost begging to await several years, when my lord,\nrecordance, cried out",
+          "tokens": 48,
+          "seconds": 2.752206656998169,
+          "tokens_per_second": 17.440550795104024
+        },
+        {
+          "id": "emotion",
+          "prompt": "User: im tired after school\nJARVIS:",
+          "temperature": 0.7,
+          "seed": 20261109,
+          "output": " a span learn\u2019d, ere love begets do mingle\nFrom one expression.\n\nSON.\nThen to the chime of the spheres",
+          "tokens": 36,
+          "seconds": 1.7525535430031596,
+          "tokens_per_second": 20.541455149102454
+        },
+        {
+          "id": "emotion",
+          "prompt": "User: im tired after school\nJARVIS:",
+          "temperature": 1.0,
+          "seed": 20261109,
+          "output": " a calamity that is, I know none, but I shall back and leave him at five\no\u2019clock.\n\n\n_Mort Diarumur_, early carriage, rewarded me with a cup of tea. I am not in",
+          "tokens": 48,
+          "seconds": 2.5943548920004105,
+          "tokens_per_second": 18.501709287347726
+        },
+        {
+          "id": "grounded_voice",
+          "prompt": "Fact: Humans breathe oxygen.\nUser: What gas do humans breathe?\nJARVIS:",
+          "temperature": 0.7,
+          "seed": 20261109,
+          "output": " Thursday on ever Thursday,\nAnd th\u2019 ensuing night for the morning,\nAugues a sacrifice.\n\nFIRST LORD.\nI that am the King.\n\nSECOND LORD.\nThe liveriest",
+          "tokens": 48,
+          "seconds": 2.9701904199973796,
+          "tokens_per_second": 16.160580034475483
+        },
+        {
+          "id": "grounded_voice",
+          "prompt": "Fact: Humans breathe oxygen.\nUser: What gas do humans breathe?\nJARVIS:",
+          "temperature": 1.0,
+          "seed": 20261109,
+          "output": " Thursday on ever Thursday,\nAnd th\u2019 ensuing night for the morning;\nA subject for a next farewell.\n\n [_Exit an Attendant._]\n\nPILOGUE.\nMarch. Fair Rob",
+          "tokens": 48,
+          "seconds": 2.9357881390023977,
+          "tokens_per_second": 16.349953650371635
+        },
+        {
+          "id": "math",
+          "prompt": "User: whats 3+3\nJARVIS:",
+          "temperature": 0.7,
+          "seed": 20261109,
+          "output": " actual\ncomputing or enjoined after the manner of\nfever, according to the manner in which the hearth was to\nbe prepared. I then placed the end of the table with a firmness not\ncalculated upon my proceedings",
+          "tokens": 48,
+          "seconds": 2.5271174879999307,
+          "tokens_per_second": 18.993972471770302
+        },
+        {
+          "id": "math",
+          "prompt": "User: whats 3+3\nJARVIS:",
+          "temperature": 1.0,
+          "seed": 20261109,
+          "output": " actual library; Ezlth: Van C.2.97; four 8_s; almost any\ndefect containing compared to certain regulations and all the cost\nof our own materials.\n\nSection III. AT",
+          "tokens": 48,
+          "seconds": 2.5134244139990187,
+          "tokens_per_second": 19.097451163700974
+        }
+      ],
+      "overall_tokens_per_second": 22.183884911868418,
+      "raw_samples": [
+        {
+          "prompt": "how are you",
+          "temperature": 0.7,
+          "output": ", dear father? I know you love\nmyself as a brother and wife\u201d (Marmian, hecepticulated with\nBalmedon,",
+          "tokens": 32,
+          "seconds": 1.322778815003403,
+          "tokens_per_second": 24.19149720047314
+        },
+        {
+          "prompt": "how are you",
+          "temperature": 1.0,
+          "output": ", dear father? I see you are quite kind to me!\u201d",
+          "tokens": 14,
+          "seconds": 0.4754688040011388,
+          "tokens_per_second": 29.44462366865707
+        },
+        {
+          "prompt": "Hi, who are you?",
+          "temperature": 0.7,
+          "output": " I hear that voice, that voice which\nhas no visible meaning, and the shrill voice which begins to express it\nat all, only begins to be heard",
+          "tokens": 32,
+          "seconds": 1.4232965999981388,
+          "tokens_per_second": 22.483015838049386
+        },
+        {
+          "prompt": "Hi, who are you?",
+          "temperature": 1.0,
+          "output": " I hear of him in a dream.\u201d\n\n\u201cI am glad he chooses,\u201d replied Miss Bingley. \u201cHe doesn\u2019t bite his\ncomplex",
+          "tokens": 32,
+          "seconds": 1.4377592930031824,
+          "tokens_per_second": 22.256854923996773
+        },
+        {
+          "prompt": "What is the capital of France?",
+          "temperature": 0.7,
+          "output": "\n\nYORK.\nA king of kings! his wealth!\n\nYORK.\nCousin, is he not chronicled thus?\n\nSOM",
+          "tokens": 32,
+          "seconds": 1.440386299000238,
+          "tokens_per_second": 22.216262416694033
+        },
+        {
+          "prompt": "What is the capital of France?",
+          "temperature": 1.0,
+          "output": "\n\nYORK.\nA king of kings! his wealth!\n\nYORK.\nCousin, is he a court?\n\nPUCELLE",
+          "tokens": 32,
+          "seconds": 1.4738066119971336,
+          "tokens_per_second": 21.712482315869973
+        }
+      ],
+      "context_speed": [
+        {
+          "input_tokens": 32,
+          "generated_tokens": 16,
+          "seconds": 0.87910775400087,
+          "tokens_per_second": 18.20027172685382,
+          "threads": 4
+        },
+        {
+          "input_tokens": 128,
+          "generated_tokens": 16,
+          "seconds": 1.7363322009987314,
+          "tokens_per_second": 9.21482651234416,
+          "threads": 4
+        },
+        {
+          "input_tokens": 384,
+          "generated_tokens": 16,
+          "seconds": 4.001880365998659,
+          "tokens_per_second": 3.998120517530074,
+          "threads": 4
+        }
+      ]
+    },
+    "medium_best_14500": {
+      "path": "/workspace/jarvis/checkpoints/medium_v3/best.pt",
+      "bytes": 671103157,
+      "step": 14500,
+      "meta": {
+        "attn": "plain",
+        "arch": {
+          "d_model": 1024,
+          "n_layers": 24,
+          "n_heads": 16,
+          "d_ff": 4096,
+          "max_seq_len": 512
+        },
+        "vocab_size": 16000,
+        "n_params": 319121408,
+        "preset": "medium",
+        "eval_loss": 3.2063471913337707,
+        "model_only": true,
+        "fp16": true
+      },
+      "params": 319121408,
+      "load_seconds": 3.9839482520001184,
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "source_weight_dtype": "torch.float16",
+      "resume": {},
+      "documents": [
+        {
+          "id": "dlg-5b52b274-74dc-46e0-9a6b-ae5c60d23ed8",
+          "nll": 1134.4449920654297,
+          "tokens": 332,
+          "utf8_bytes": 964,
+          "bits_per_byte": 1.6977781786453474,
+          "nll_per_token": 3.4170029881488846
+        },
+        {
+          "id": "dlg-4b2e1829-7f80-4372-ba28-321367cc199d",
+          "nll": 595.407958984375,
+          "tokens": 163,
+          "utf8_bytes": 517,
+          "bits_per_byte": 1.6614934424227799,
+          "nll_per_token": 3.652809564321319
+        },
+        {
+          "id": "dlg-55e24e9d-1d32-4924-846d-ed394dc27418",
+          "nll": 850.2232666015625,
+          "tokens": 230,
+          "utf8_bytes": 684,
+          "bits_per_byte": 1.7932936993779083,
+          "nll_per_token": 3.696622898267663
+        },
+        {
+          "id": "dlg-bd6bf2d4-badf-4a81-93bc-48c730e56b63",
+          "nll": 1114.6991577148438,
+          "tokens": 334,
+          "utf8_bytes": 953,
+          "bits_per_byte": 1.6874826305543649,
+          "nll_per_token": 3.3374226278887535
+        },
+        {
+          "id": "dlg-89a3c0fc-550a-4b2b-8a6e-038cc8913952",
+          "nll": 1503.4274291992188,
+          "tokens": 417,
+          "utf8_bytes": 1244,
+          "bits_per_byte": 1.743558919969579,
+          "nll_per_token": 3.605341556832659
+        },
+        {
+          "id": "dlg-232cfebe-0274-476f-9f80-c2ef4323f2ee",
+          "nll": 811.9384765625,
+          "tokens": 227,
+          "utf8_bytes": 670,
+          "bits_per_byte": 1.7483277815576994,
+          "nll_per_token": 3.576821482654185
+        },
+        {
+          "id": "dlg-18136f21-148b-4493-94cf-014a29029a0d",
+          "nll": 768.5658569335938,
+          "tokens": 209,
+          "utf8_bytes": 620,
+          "bits_per_byte": 1.7883970167656007,
+          "nll_per_token": 3.677348597768391
+        },
+        {
+          "id": "dlg-d923ea95-49fd-4fe5-b76f-b78feda56401",
+          "nll": 1075.3399353027344,
+          "tokens": 296,
+          "utf8_bytes": 894,
+          "bits_per_byte": 1.7353328768804404,
+          "nll_per_token": 3.632905186833562
+        },
+        {
+          "id": "dlg-14098240-d80b-4767-9502-1ddcf5269635",
+          "nll": 940.7095336914062,
+          "tokens": 247,
+          "utf8_bytes": 761,
+          "bits_per_byte": 1.7833863064041537,
+          "nll_per_token": 3.808540622232414
+        },
+        {
+          "id": "dlg-83d8bbc7-1690-4a04-b455-eb2ee73d1948",
+          "nll": 858.6074829101562,
+          "tokens": 238,
+          "utf8_bytes": 727,
+          "bits_per_byte": 1.7038634905978514,
+          "nll_per_token": 3.60759446600906
+        },
+        {
+          "id": "dlg-c2bace98-d5f0-4d99-9ff3-54d5f7b1706f",
+          "nll": 1791.498779296875,
+          "tokens": 563,
+          "utf8_bytes": 1664,
+          "bits_per_byte": 1.5532370220253806,
+          "nll_per_token": 3.182058222552176
+        },
+        {
+          "id": "dlg-410d3613-a98f-4239-8b5b-a2b613422198",
+          "nll": 1709.5315551757812,
+          "tokens": 493,
+          "utf8_bytes": 1576,
+          "bits_per_byte": 1.5649319142736655,
+          "nll_per_token": 3.4676096453869802
+        },
+        {
+          "id": "dlg-0dabb09e-21de-4f56-9d9e-508ce71d0c20",
+          "nll": 1002.4444580078125,
+          "tokens": 316,
+          "utf8_bytes": 892,
+          "bits_per_byte": 1.6213247178637846,
+          "nll_per_token": 3.172292588632318
+        },
+        {
+          "id": "dlg-e5c22e42-a7f1-435b-aed5-a5f78963c2cf",
+          "nll": 1628.639892578125,
+          "tokens": 483,
+          "utf8_bytes": 1517,
+          "bits_per_byte": 1.5488666423311768,
+          "nll_per_token": 3.371925243432971
+        },
+        {
+          "id": "dlg-74016aad-b2f5-4254-a224-4dd84398f54a",
+          "nll": 1060.7986450195312,
+          "tokens": 312,
+          "utf8_bytes": 950,
+          "bits_per_byte": 1.6109567837383258,
+          "nll_per_token": 3.399995657113882
+        },
+        {
+          "id": "dlg-8277cc07-2da6-446c-842b-453b0f2500fc",
+          "nll": 2010.3010711669922,
+          "tokens": 569,
+          "utf8_bytes": 1707,
+          "bits_per_byte": 1.6990342039053257,
+          "nll_per_token": 3.533042304335663
+        },
+        {
+          "id": "dlg-35205b57-e882-424e-ad5f-4531d60ec6f1",
+          "nll": 720.3744506835938,
+          "tokens": 221,
+          "utf8_bytes": 550,
+          "bits_per_byte": 1.8896011774260582,
+          "nll_per_token": 3.259612899020786
+        },
+        {
+          "id": "dlg-a12a94e5-944e-4202-9396-42daab8d7ca2",
+          "nll": 946.2342529296875,
+          "tokens": 310,
+          "utf8_bytes": 818,
+          "bits_per_byte": 1.6688599807101874,
+          "nll_per_token": 3.052368557837702
+        },
+        {
+          "id": "dlg-855c830e-eefb-486c-ab44-b14ebce6bb1d",
+          "nll": 981.0404930114746,
+          "tokens": 269,
+          "utf8_bytes": 866,
+          "bits_per_byte": 1.6343444043636468,
+          "nll_per_token": 3.6469906803400542
+        },
+        {
+          "id": "dlg-61c5f4a5-6b0a-4f14-9335-f6d0a93e61b6",
+          "nll": 546.1278076171875,
+          "tokens": 172,
+          "utf8_bytes": 425,
+          "bits_per_byte": 1.8538726582138312,
+          "nll_per_token": 3.1751616721929508
+        },
+        {
+          "id": "dlg-89b1ae53-bf8d-4cf9-8389-3f53e4e39f38",
+          "nll": 1441.9074401855469,
+          "tokens": 403,
+          "utf8_bytes": 1285,
+          "bits_per_byte": 1.618858142705516,
+          "nll_per_token": 3.577934094753218
+        },
+        {
+          "id": "dlg-4a868a31-989f-4625-b297-af6dedc01178",
+          "nll": 1366.1479187011719,
+          "tokens": 370,
+          "utf8_bytes": 1126,
+          "bits_per_byte": 1.7503861700097332,
+          "nll_per_token": 3.6922916721653296
+        },
+        {
+          "id": "dlg-bde55003-0124-44d6-bb78-ccd4c13fea6f",
+          "nll": 1216.8663330078125,
+          "tokens": 303,
+          "utf8_bytes": 1026,
+          "bits_per_byte": 1.7110789708139467,
+          "nll_per_token": 4.016060504976279
+        },
+        {
+          "id": "dlg-78d7b67d-f45e-456a-9557-e78b2b7a4ff8",
+          "nll": 1022.2633514404297,
+          "tokens": 310,
+          "utf8_bytes": 960,
+          "bits_per_byte": 1.5362648620892079,
+          "nll_per_token": 3.297623714323967
+        },
+        {
+          "id": "dlg-5e54ebf3-a9e8-43de-b429-f07b942d33bf",
+          "nll": 833.4888916015625,
+          "tokens": 208,
+          "utf8_bytes": 642,
+          "bits_per_byte": 1.8730066830990857,
+          "nll_per_token": 4.00715813269982
+        },
+        {
+          "id": "dlg-5ca61449-4d2b-4722-becd-64a0bbc0d8e0",
+          "nll": 834.1680297851562,
+          "tokens": 245,
+          "utf8_bytes": 700,
+          "bits_per_byte": 1.7192143997702316,
+          "nll_per_token": 3.4047674685108418
+        },
+        {
+          "id": "dlg-ceff4760-5f01-45b9-b31f-f958ab874823",
+          "nll": 1084.3839416503906,
+          "tokens": 300,
+          "utf8_bytes": 933,
+          "bits_per_byte": 1.6767795659578195,
+          "nll_per_token": 3.614613138834635
+        },
+        {
+          "id": "dlg-5118cf79-3552-49ac-b838-1267a4b4e32a",
+          "nll": 743.683837890625,
+          "tokens": 207,
+          "utf8_bytes": 602,
+          "bits_per_byte": 1.7822408387277018,
+          "nll_per_token": 3.592675545365338
+        },
+        {
+          "id": "dlg-e55fecb7-883d-4ae6-aea8-f66263d5fb6e",
+          "nll": 689.3704833984375,
+          "tokens": 185,
+          "utf8_bytes": 550,
+          "bits_per_byte": 1.808275232243915,
+          "nll_per_token": 3.7263269372888512
+        },
+        {
+          "id": "dlg-01b84f27-acff-4977-9304-d31d6eb66661",
+          "nll": 1492.9639587402344,
+          "tokens": 390,
+          "utf8_bytes": 1261,
+          "bits_per_byte": 1.7080822359242593,
+          "nll_per_token": 3.8281127147185496
+        },
+        {
+          "id": "dlg-d7f24a4e-cfad-45dd-b501-17af8fd4d6a7",
+          "nll": 1549.1585083007812,
+          "tokens": 434,
+          "utf8_bytes": 1347,
+          "bits_per_byte": 1.6592155140879594,
+          "nll_per_token": 3.5694896504626294
+        },
+        {
+          "id": "dlg-4c1c02e1-1c52-4b7f-b839-9750c2678a7b",
+          "nll": 988.8683166503906,
+          "tokens": 407,
+          "utf8_bytes": 1249,
+          "bits_per_byte": 1.1422221109077149,
+          "nll_per_token": 2.429651883661893
+        }
+      ],
+      "fair_score": {
+        "nll_sum": 35313.62650680542,
+        "tokens": 10163,
+        "utf8_bytes": 30680,
+        "nll_per_token": 3.474724639063802,
+        "perplexity": 32.288936200664835,
+        "bits_per_byte": 1.6605865005597533,
+        "wall_seconds": 23.404024359999312
+      }
+    },
+    "medium_latest_14681": {
+      "path": "/workspace/jarvis/checkpoints/medium_v3/step_14681/step_14681.pt",
+      "bytes": 3829819659,
+      "step": 14681,
+      "meta": {
+        "attn": "plain",
+        "arch": {
+          "d_model": 1024,
+          "n_layers": 24,
+          "n_heads": 16,
+          "d_ff": 4096,
+          "max_seq_len": 512
+        },
+        "vocab_size": 16000,
+        "n_params": 319121408,
+        "preset": "medium",
+        "model_only": false,
+        "fp16": false
+      },
+      "params": 319121408,
+      "load_seconds": 3.171011627000553,
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "source_weight_dtype": "torch.float32",
+      "resume": {
+        "optimizer_load_success": true,
+        "optimizer_parameter_states": 292,
+        "bad_shapes": [],
+        "nonfinite_moments": [],
+        "adam_step_values": [
+          14679.0
+        ],
+        "lr": 0.00015,
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "weight_decay": 0.1,
+        "scaler_state_load_success_cpu_validation_only": true,
+        "scaler": {
+          "scale": 2097152.0,
+          "growth_factor": 2.0,
+          "backoff_factor": 0.5,
+          "growth_interval": 2000,
+          "_growth_tracker": 85
+        },
+        "scheduler_saved": false,
+        "rng_saved": false,
+        "exact_stochastic_resume": false
+      },
+      "documents": [
+        {
+          "id": "dlg-5b52b274-74dc-46e0-9a6b-ae5c60d23ed8",
+          "nll": 1125.6255798339844,
+          "tokens": 332,
+          "utf8_bytes": 964,
+          "bits_per_byte": 1.6845792966019224,
+          "nll_per_token": 3.3904384934758567
+        },
+        {
+          "id": "dlg-4b2e1829-7f80-4372-ba28-321367cc199d",
+          "nll": 607.0928344726562,
+          "tokens": 163,
+          "utf8_bytes": 517,
+          "bits_per_byte": 1.6941002353054653,
+          "nll_per_token": 3.7244959170101613
+        },
+        {
+          "id": "dlg-55e24e9d-1d32-4924-846d-ed394dc27418",
+          "nll": 838.1979370117188,
+          "tokens": 230,
+          "utf8_bytes": 684,
+          "bits_per_byte": 1.7679298348101846,
+          "nll_per_token": 3.6443388565726904
+        },
+        {
+          "id": "dlg-bd6bf2d4-badf-4a81-93bc-48c730e56b63",
+          "nll": 1103.5242919921875,
+          "tokens": 334,
+          "utf8_bytes": 953,
+          "bits_per_byte": 1.6705656070909058,
+          "nll_per_token": 3.3039649460843936
+        },
+        {
+          "id": "dlg-89a3c0fc-550a-4b2b-8a6e-038cc8913952",
+          "nll": 1521.068603515625,
+          "tokens": 417,
+          "utf8_bytes": 1244,
+          "bits_per_byte": 1.7640177903085958,
+          "nll_per_token": 3.64764653121253
+        },
+        {
+          "id": "dlg-232cfebe-0274-476f-9f80-c2ef4323f2ee",
+          "nll": 827.7551879882812,
+          "tokens": 227,
+          "utf8_bytes": 670,
+          "bits_per_byte": 1.7823855295235898,
+          "nll_per_token": 3.6464986254990364
+        },
+        {
+          "id": "dlg-18136f21-148b-4493-94cf-014a29029a0d",
+          "nll": 772.7606201171875,
+          "tokens": 209,
+          "utf8_bytes": 620,
+          "bits_per_byte": 1.7981579265118495,
+          "nll_per_token": 3.6974192350104667
+        },
+        {
+          "id": "dlg-d923ea95-49fd-4fe5-b76f-b78feda56401",
+          "nll": 1078.1927947998047,
+          "tokens": 296,
+          "utf8_bytes": 894,
+          "bits_per_byte": 1.739936687002114,
+          "nll_per_token": 3.642543225675016
+        },
+        {
+          "id": "dlg-14098240-d80b-4767-9502-1ddcf5269635",
+          "nll": 943.202392578125,
+          "tokens": 247,
+          "utf8_bytes": 761,
+          "bits_per_byte": 1.788112239588786,
+          "nll_per_token": 3.81863316833249
+        },
+        {
+          "id": "dlg-83d8bbc7-1690-4a04-b455-eb2ee73d1948",
+          "nll": 868.14453125,
+          "tokens": 238,
+          "utf8_bytes": 727,
+          "bits_per_byte": 1.7227892847444963,
+          "nll_per_token": 3.6476660976890756
+        },
+        {
+          "id": "dlg-c2bace98-d5f0-4d99-9ff3-54d5f7b1706f",
+          "nll": 1825.0375671386719,
+          "tokens": 563,
+          "utf8_bytes": 1664,
+          "bits_per_byte": 1.5823152929970077,
+          "nll_per_token": 3.24162978177384
+        },
+        {
+          "id": "dlg-410d3613-a98f-4239-8b5b-a2b613422198",
+          "nll": 1719.0250244140625,
+          "tokens": 493,
+          "utf8_bytes": 1576,
+          "bits_per_byte": 1.5736223844455566,
+          "nll_per_token": 3.486866175282074
+        },
+        {
+          "id": "dlg-0dabb09e-21de-4f56-9d9e-508ce71d0c20",
+          "nll": 992.8860321044922,
+          "tokens": 316,
+          "utf8_bytes": 892,
+          "bits_per_byte": 1.6058651958352812,
+          "nll_per_token": 3.1420444053939627
+        },
+        {
+          "id": "dlg-e5c22e42-a7f1-435b-aed5-a5f78963c2cf",
+          "nll": 1647.4226684570312,
+          "tokens": 483,
+          "utf8_bytes": 1517,
+          "bits_per_byte": 1.5667294093810296,
+          "nll_per_token": 3.4108129781719074
+        },
+        {
+          "id": "dlg-74016aad-b2f5-4254-a224-4dd84398f54a",
+          "nll": 1086.2525177001953,
+          "tokens": 312,
+          "utf8_bytes": 950,
+          "bits_per_byte": 1.6496117057254975,
+          "nll_per_token": 3.481578582372421
+        },
+        {
+          "id": "dlg-8277cc07-2da6-446c-842b-453b0f2500fc",
+          "nll": 1993.6627807617188,
+          "tokens": 569,
+          "utf8_bytes": 1707,
+          "bits_per_byte": 1.6849721189278455,
+          "nll_per_token": 3.503801020670859
+        },
+        {
+          "id": "dlg-35205b57-e882-424e-ad5f-4531d60ec6f1",
+          "nll": 702.1795043945312,
+          "tokens": 221,
+          "utf8_bytes": 550,
+          "bits_per_byte": 1.841874343279746,
+          "nll_per_token": 3.177282825314621
+        },
+        {
+          "id": "dlg-a12a94e5-944e-4202-9396-42daab8d7ca2",
+          "nll": 932.2041244506836,
+          "tokens": 310,
+          "utf8_bytes": 818,
+          "bits_per_byte": 1.6441152413707083,
+          "nll_per_token": 3.007110078873173
+        },
+        {
+          "id": "dlg-855c830e-eefb-486c-ab44-b14ebce6bb1d",
+          "nll": 983.5177001953125,
+          "tokens": 269,
+          "utf8_bytes": 866,
+          "bits_per_byte": 1.6384712571573852,
+          "nll_per_token": 3.656199628978857
+        },
+        {
+          "id": "dlg-61c5f4a5-6b0a-4f14-9335-f6d0a93e61b6",
+          "nll": 541.7440185546875,
+          "tokens": 172,
+          "utf8_bytes": 425,
+          "bits_per_byte": 1.8389915505884855,
+          "nll_per_token": 3.1496745264807413
+        },
+        {
+          "id": "dlg-89b1ae53-bf8d-4cf9-8389-3f53e4e39f38",
+          "nll": 1456.0852966308594,
+          "tokens": 403,
+          "utf8_bytes": 1285,
+          "bits_per_byte": 1.6347759039382692,
+          "nll_per_token": 3.6131148799773185
+        },
+        {
+          "id": "dlg-4a868a31-989f-4625-b297-af6dedc01178",
+          "nll": 1347.8310546875,
+          "tokens": 370,
+          "utf8_bytes": 1126,
+          "bits_per_byte": 1.7269175653230884,
+          "nll_per_token": 3.6427866342905406
+        },
+        {
+          "id": "dlg-bde55003-0124-44d6-bb78-ccd4c13fea6f",
+          "nll": 1202.4617004394531,
+          "tokens": 303,
+          "utf8_bytes": 1026,
+          "bits_per_byte": 1.6908241053439663,
+          "nll_per_token": 3.968520463496545
+        },
+        {
+          "id": "dlg-78d7b67d-f45e-456a-9557-e78b2b7a4ff8",
+          "nll": 1009.0366821289062,
+          "tokens": 310,
+          "utf8_bytes": 960,
+          "bits_per_byte": 1.5163877264400274,
+          "nll_per_token": 3.254957039125504
+        },
+        {
+          "id": "dlg-5e54ebf3-a9e8-43de-b429-f07b942d33bf",
+          "nll": 845.3580932617188,
+          "tokens": 208,
+          "utf8_bytes": 642,
+          "bits_per_byte": 1.8996790170156255,
+          "nll_per_token": 4.064221602219802
+        },
+        {
+          "id": "dlg-5ca61449-4d2b-4722-becd-64a0bbc0d8e0",
+          "nll": 813.0350341796875,
+          "tokens": 245,
+          "utf8_bytes": 700,
+          "bits_per_byte": 1.6756594455428915,
+          "nll_per_token": 3.318510343590561
+        },
+        {
+          "id": "dlg-ceff4760-5f01-45b9-b31f-f958ab874823",
+          "nll": 1112.8187561035156,
+          "tokens": 300,
+          "utf8_bytes": 933,
+          "bits_per_byte": 1.720748232410254,
+          "nll_per_token": 3.7093958536783855
+        },
+        {
+          "id": "dlg-5118cf79-3552-49ac-b838-1267a4b4e32a",
+          "nll": 739.8197021484375,
+          "tokens": 207,
+          "utf8_bytes": 602,
+          "bits_per_byte": 1.77298042432143,
+          "nll_per_token": 3.5740082229393115
+        },
+        {
+          "id": "dlg-e55fecb7-883d-4ae6-aea8-f66263d5fb6e",
+          "nll": 683.48291015625,
+          "tokens": 185,
+          "utf8_bytes": 550,
+          "bits_per_byte": 1.7928316454814162,
+          "nll_per_token": 3.6945022170608106
+        },
+        {
+          "id": "dlg-01b84f27-acff-4977-9304-d31d6eb66661",
+          "nll": 1479.7589111328125,
+          "tokens": 390,
+          "utf8_bytes": 1261,
+          "bits_per_byte": 1.6929744986538944,
+          "nll_per_token": 3.7942536182892628
+        },
+        {
+          "id": "dlg-d7f24a4e-cfad-45dd-b501-17af8fd4d6a7",
+          "nll": 1568.5276489257812,
+          "tokens": 434,
+          "utf8_bytes": 1347,
+          "bits_per_byte": 1.6799606982943205,
+          "nll_per_token": 3.6141190067414315
+        },
+        {
+          "id": "dlg-4c1c02e1-1c52-4b7f-b839-9750c2678a7b",
+          "nll": 1001.9850158691406,
+          "tokens": 407,
+          "utf8_bytes": 1249,
+          "bits_per_byte": 1.1573729491108555,
+          "nll_per_token": 2.461879645870124
+        }
+      ],
+      "fair_score": {
+        "nll_sum": 35369.69751739502,
+        "tokens": 10163,
+        "utf8_bytes": 30680,
+        "nll_per_token": 3.480241810232709,
+        "perplexity": 32.46757211788462,
+        "bits_per_byte": 1.663223181424005,
+        "wall_seconds": 24.497734761000174
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "comparison": "medium_best_14500 minus base_14863",
+      "bits_per_byte_delta": -2.3005174670920994,
+      "paired_document_bootstrap_95_interval": [
+        -2.3556679866845456,
+        -2.2424772820694177
+      ],
+      "documents_medium_lower_nll": 32,
+      "n_documents": 32,
+      "warning": "Sampling uncertainty across these 32 human dialogues only; not a general-purpose intelligence or chat-quality guarantee."
+    },
+    {
+      "comparison": "medium_latest_14681 minus base_14863",
+      "bits_per_byte_delta": -2.297880786227848,
+      "paired_document_bootstrap_95_interval": [
+        -2.3557587922073044,
+        -2.2373618202442906
+      ],
+      "documents_medium_lower_nll": 32,
+      "n_documents": 32,
+      "warning": "Sampling uncertainty across these 32 human dialogues only; not a general-purpose intelligence or chat-quality guarantee."
+    }
+  ],
+  "peak_rss_kib": 5546364
+}
