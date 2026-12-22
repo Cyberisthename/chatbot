@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#031018" />
+  <meta name="description" content="JARVIS, a local desktop assistant with voice, notes, reminders, and memory." />
+  <title>J.A.R.V.I.S.</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="brand">
+      <span class="mark" aria-hidden="true"></span>
+      <div>
+        <p class="eyebrow">Stark interface · local</p>
+        <h1>J.A.R.V.I.S.</h1>
+      </div>
+    </div>
+    <div class="status-cluster">
+      <span id="clock">--:--</span>
+      <span id="link-state" class="pill">Local core</span>
+      <button id="install-btn" class="ghost" type="button" hidden>Install on this PC</button>
+      <a id="download-link" class="ghost linkish" href="JARVIS-for-Windows.zip" download>Download for Windows</a>
+    </div>
+  </header>
+
+  <main class="stage">
+    <section class="hud" aria-label="JARVIS core">
+      <div class="reactor" id="reactor" aria-hidden="true">
+        <span class="ring r1"></span>
+        <span class="ring r2"></span>
+        <span class="ring r3"></span>
+        <span class="core"></span>
+      </div>
+      <p id="mode-label" class="mode">Standing by</p>
+      <p id="heard" class="heard">Say “Jarvis”, or type below.</p>
+      <div class="hud-actions">
+        <button id="mic-btn" class="primary" type="button">Talk to JARVIS</button>
+        <button id="wake-btn" class="ghost" type="button" aria-pressed="false">Listen for “Jarvis”</button>
+        <button id="speak-btn" class="ghost" type="button" aria-pressed="true">Voice on</button>
+      </div>
+      <dl class="readouts">
+        <div><dt>Memory</dt><dd id="stat-facts">0 facts</dd></div>
+        <div><dt>Notes</dt><dd id="stat-notes">0</dd></div>
+        <div><dt>Reminders</dt><dd id="stat-reminders">0 open</dd></div>
+        <div><dt>Model</dt><dd id="stat-model">Local rules</dd></div>
+      </dl>
+    </section>
+
+    <section class="console" aria-label="Conversation">
+      <div id="log" class="log" role="log" aria-live="polite"></div>
+      <form id="composer" class="composer" autocomplete="off">
+        <label class="sr-only" for="input">Message JARVIS</label>
+        <input id="input" name="message" type="text" placeholder="Ask JARVIS anything…" />
+        <button class="primary" type="submit">Send</button>
+      </form>
+      <p class="hint">Try “what time is it”, “12 miles to km”, “note buy milk”, or “remind me in 5 minutes to stretch”.</p>
+    </section>
+  </main>
+
+  <script src="brain.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
